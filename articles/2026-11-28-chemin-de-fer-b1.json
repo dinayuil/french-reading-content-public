@@ -1,0 +1,318 @@
+{
+  "id": "2026-11-28-chemin-de-fer-b1",
+  "title": "L’histoire du chemin de fer",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Le chemin de fer est né dans les mines, puis il a transformé les transports et la société au XIXe siècle. Les banques et l’État ont joué un rôle important dans son développement en France.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le chemin de fer est d’abord une voie ferrée.",
+        "Les trains roulent sur deux rails.",
+        "Au XVIe siècle, dans les mines, on a installé des rails en bois.",
+        "Les lourds chariots creusaient le sol, donc on a consolidé le passage."
+      ]
+    },
+    {
+      "sentences": [
+        "Plus tard, on a remplacé le bois par des barres de fonte.",
+        "En 1782, Daubenton a décrit les mines du Montcenis près du Creusot.",
+        "Il a expliqué qu’un seul cheval pouvait tirer presque deux tonnes sur ces rails."
+      ]
+    },
+    {
+      "sentences": [
+        "Les premiers trains ont longtemps été tirés par des chevaux.",
+        "Sur rails, un cheval pouvait remorquer plus de poids que sur une route.",
+        "En 1802, le Surrey Iron Railway en Angleterre est la première ligne ouverte au public.",
+        "Cette ligne était tirée par des chevaux."
+      ]
+    },
+    {
+      "sentences": [
+        "La première locomotive à vapeur fonctionnelle apparaît en 1811.",
+        "En 1829, George Stephenson gagne un concours avec sa machine Rocket.",
+        "Elle atteint 48 km/h et consomme moins de charbon.",
+        "Dès 1832, une machine de Stephenson équipe la ligne Lyon-Saint-Étienne."
+      ]
+    },
+    {
+      "sentences": [
+        "En France, les frères Péreire obtiennent en 1835 une ligne entre Paris et Saint-Germain-en-Laye.",
+        "Le train est inauguré le 24 août 1837 et il connaît un grand succès.",
+        "L’État construit les infrastructures, puis des compagnies privées exploitent les lignes pendant 99 ans.",
+        "Les banques financent ces grandes compagnies."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1938, plusieurs compagnies se regroupent pour créer la SNCF.",
+        "Le chemin de fer a ainsi changé les transports, l’industrie et la vie des voyageurs."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "voie ferrée"
+    },
+    {
+      "term": "rails"
+    },
+    {
+      "term": "fonte"
+    },
+    {
+      "term": "locomotive à vapeur"
+    },
+    {
+      "term": "infrastructures"
+    },
+    {
+      "term": "compagnies privées"
+    },
+    {
+      "term": "remorquer"
+    },
+    {
+      "term": "consolidé"
+    },
+    {
+      "term": "exploitent"
+    },
+    {
+      "term": "regroupent"
+    },
+    {
+      "term": "inauguré"
+    },
+    {
+      "term": "charbon"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi a-t-on consolidé le passage dans les mines ?",
+      "options": [
+        "Pour permettre à un cheval de tirer presque deux tonnes sur ces rails.",
+        "Pour remplacer le bois par des barres de fonte.",
+        "Parce que les lourds chariots creusaient le sol.",
+        "Pour ouvrir une ligne au public en Angleterre."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les lourds chariots creusaient le sol, donc on a consolidé le passage.",
+      "explanation": "Le mot « donc » indique que la consolidation est la conséquence du sol creusé par les chariots. Les autres réponses renvoient à d’autres faits du texte, sans être la cause de cette consolidation."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle idée principale l’article présente-t-il ?",
+      "options": [
+        "Le chemin de fer a d’abord servi aux voyageurs avant d’être utilisé dans les mines.",
+        "L’histoire du chemin de fer va des rails en bois à la création de la SNCF et à ses effets sur la société.",
+        "La locomotive Rocket a été la première machine à tirer des chariots dans les mines.",
+        "Toutes les lignes françaises ont été construites par des compagnies privées sans aide de l’État."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le chemin de fer a ainsi changé les transports, l’industrie et la vie des voyageurs.",
+      "explanation": "L’article retrace une évolution depuis les rails en bois jusqu’à la SNCF, puis conclut sur les changements apportés. Les autres options isolent un détail ou contredisent le texte, notamment le rôle de l’État."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dans le passage sur la France, quel rôle l’État joue-t-il ?",
+      "options": [
+        "Il finance les compagnies privées mais ne construit rien.",
+        "Il exploite directement les lignes pendant 99 ans.",
+        "Il organise le concours de 1829 pour choisir une locomotive.",
+        "Il construit les infrastructures, puis des compagnies privées exploitent les lignes."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’État construit les infrastructures, puis des compagnies privées exploitent les lignes pendant 99 ans.",
+      "explanation": "Le texte distingue la construction des infrastructures par l’État et l’exploitation des lignes par des compagnies privées. Les autres options attribuent à l’État un rôle que le passage ne lui donne pas."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que retient l’article de la machine Rocket ?",
+      "options": [
+        "Elle a été financée par les banques pour la ligne Paris–Saint-Germain-en-Laye.",
+        "Elle a été choisie lors d’un concours et a atteint 48 km/h en consommant moins de charbon.",
+        "Elle a servi dès 1832 à équiper la ligne Lyon-Saint-Étienne.",
+        "Elle a remplacé les rails en bois dans les mines du Montcenis."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1829, George Stephenson gagne un concours avec sa machine Rocket.",
+      "explanation": "Le texte associe Rocket à la victoire de Stephenson à un concours, puis donne sa vitesse et sa consommation de charbon. Les autres options attribuent à Rocket un financement, une ligne ou un usage dans les mines qui ne sont pas dans le texte."
+    },
+    {
+      "id": "q7",
+      "prompt": "Que s’est-il passé dans les mines au XVIe siècle ?",
+      "options": [
+        "On y a remplacé le bois par des barres de fonte.",
+        "On y a fait circuler les premiers trains tirés par des chevaux.",
+        "On y a consolidé le passage avec des barres de fonte.",
+        "On y a posé des rails fabriqués en bois."
+      ],
+      "answerIndex": 3,
+      "evidence": "Au XVIe siècle, dans les mines, on a installé des rails en bois.",
+      "explanation": "Le texte place l’installation de rails en bois dans les mines au XVIe siècle ; la fonte arrive plus tard. Les autres options déplacent des faits dans le temps ou confondent les matériaux."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "铁路的历史",
+      "summary": "铁路诞生于矿山，随后在19世纪改变了交通和社会。银行和国家在法国铁路发展中发挥了重要作用。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "铁路首先是一条轨道线路。",
+            "列车行驶在两条钢轨上。",
+            "16世纪时，人们在矿山里铺设了木制轨道。",
+            "沉重的货车压坏了地面，因此人们加固了通道。"
+          ]
+        },
+        {
+          "sentences": [
+            "后来，人们用铸铁条取代了木材。",
+            "1782年，多邦通描述了勒克勒佐附近蒙塞尼的矿山。",
+            "他解释说，一匹马在这些轨道上几乎能拉动两吨重物。"
+          ]
+        },
+        {
+          "sentences": [
+            "最早的列车长期由马匹牵引。",
+            "在轨道上，一匹马能拖动的重量比在道路上更多。",
+            "1802年，英格兰的萨里铁铁路是第一条向公众开放的线路。",
+            "这条线路由马匹牵引。"
+          ]
+        },
+        {
+          "sentences": [
+            "第一台可运行的蒸汽机车出现于1811年。",
+            "1829年，乔治·斯蒂芬森凭借他的“火箭号”机器赢得了一场比赛。",
+            "它达到每小时48公里，并且消耗更少的煤。",
+            "从1832年起，一台斯蒂芬森的机器装备了里昂—圣艾蒂安线路。"
+          ]
+        },
+        {
+          "sentences": [
+            "在法国，佩雷尔兄弟于1835年获得一条巴黎与圣日耳曼昂莱之间的线路。",
+            "这条铁路于1837年8月24日举行通车仪式，并取得巨大成功。",
+            "国家建设基础设施，随后私营公司经营这些线路99年。",
+            "银行资助这些大型公司。"
+          ]
+        },
+        {
+          "sentences": [
+            "1938年，多家公司合并成立了法国国家铁路公司（SNCF）。",
+            "铁路就这样改变了交通、工业以及旅客的生活。"
+          ]
+        }
+      ],
+      "glossary": {
+        "voie ferrée": "由钢轨构成的铁路线路，供列车行驶。",
+        "rails": "铺设在铁路线路上、供车轮滚动的金属条。",
+        "fonte": "铸铁，一种含碳量较高的铁合金，可用于制造轨道条等。",
+        "locomotive à vapeur": "用蒸汽机产生动力来牵引列车的机车。",
+        "infrastructures": "铁路运行所需的基础设施，如线路、车站、桥梁等。",
+        "compagnies privées": "由私人资本拥有或经营的铁路公司。",
+        "remorquer": "牵引、拖曳车辆或货物。",
+        "consolidé": "加固、使更稳固。",
+        "exploitent": "经营、运营线路。",
+        "regroupent": "合并、联合起来。",
+        "inauguré": "正式启用、举行通车仪式。",
+        "charbon": "煤，蒸汽机车常用的燃料。"
+      },
+      "questions": {
+        "q2": "证据句中的“因此”表明，加固通道是沉重货车压挖地面的结果。因此第三项“因为沉重的货车压挖地面”直接复现了这一因果关系。第一项说让一匹马在轨道上拉动近两吨，第二项说用铸铁条取代木材，第四项说在英格兰开通向公众开放的线路；这些都是文中其他事实，并不是加固通道的原因。",
+        "q3": "文章从矿山中的木制轨道讲起，经铸铁条、马拉列车、蒸汽机车、法国线路建设，最后说到1938年多家公司合并成立SNCF，并以铁路改变交通、工业和旅客生活作结，因此第二项概括了这条从木轨到SNCF及其社会影响的线索。第一项把旅客服务置于矿山之前，与开头相反；第三项把“火箭号”与矿山货车混在一起；第四项说所有法国线路由私营公司独立修建，与“国家建设基础设施”相矛盾。",
+        "q5": "证据句明确区分：国家建设基础设施，随后私营公司经营线路99年，因此第四项“它建设基础设施，随后私营公司经营线路”符合文意。第一项说国家只资助公司却不建设任何东西，与证据相矛盾；第二项说国家直接经营线路99年，把经营主体错给了国家；第三项说国家组织1829年比赛，文中没有这一说法。",
+        "q6": "证据句把“火箭号”与斯蒂芬森在1829年赢得比赛联系起来，后文又补充它达到48公里/小时且耗煤更少，因此第二项用“在比赛中胜出，并以高速和较低耗煤量著称”概括了机器“火箭号”的相关信息。第一项把银行资助和巴黎—圣日耳曼昂莱线路错接给“火箭号”；第三项把1832年装备里昂—圣艾蒂安线路的斯蒂芬森机器与“火箭号”混淆；第四项说它取代蒙塞尼矿山的木轨，文中没有依据。",
+        "q7": "证据句把16世纪矿山与“安装木制轨道”直接相连，后文又说沉重货车压挖地面促使人们加固通道，因此第四项“那里为货车铺设了木制轨道”是对这一史实的概括。第一项说用铸铁条取代木材，这是后来的变化；第二项说让最早的马拉列车通行，这不是16世纪矿山的情形；第三项说用铸铁条加固通道，但文中加固通道并未说明使用铸铁条，铸铁条属于后一阶段。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么人们加固了矿山里的通道？",
+          "options": [
+            "为了让一匹马在这些轨道上几乎能拉动两吨重物。",
+            "为了用铸铁条取代木材。",
+            "因为沉重的货车压挖地面。",
+            "为了在英格兰开通一条向公众开放的线路。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章提出了哪个主要观点？",
+          "options": [
+            "铁路最初服务于旅客，之后才用于矿山。",
+            "铁路的历史从木制轨道发展到法国国家铁路公司的创建及其对社会的影响。",
+            "火箭号机车是第一台在矿山牵引货车的机器。",
+            "所有法国线路都由私营公司修建，没有国家帮助。"
+          ]
+        },
+        "q5": {
+          "prompt": "在关于法国的段落中，国家扮演什么角色？",
+          "options": [
+            "它资助私营公司，但不建设任何东西。",
+            "它直接经营线路99年。",
+            "它组织1829年的比赛来挑选机车。",
+            "它建设基础设施，随后私营公司经营线路。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章如何概括“火箭号”机器？",
+          "options": [
+            "它由银行为巴黎—圣日耳曼昂莱线路提供资金。",
+            "一台名为“火箭号”的机器在比赛中胜出，并以高速和较低耗煤量著称。",
+            "它从1832年起用于装备里昂—圣艾蒂安线路。",
+            "它取代了蒙塞尼矿山里的木制轨道。"
+          ]
+        },
+        "q7": {
+          "prompt": "16世纪时矿山里发生了什么？",
+          "options": [
+            "那里用铸铁条取代了木材。",
+            "那里让最早的马拉列车通行。",
+            "那里用铸铁条加固了通道。",
+            "那里为货车铺设了木制轨道。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Chemin de fer",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2553622&title=Chemin%20de%20fer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "2553622"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-chemin-de-fer-b1-976bffe0d6f4.jpg",
+    "alt": "Matterhorn from the train to the Gornergrat",
+    "author": "Alps",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Matterhorn.jpg?oldid=976839039",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 960×1373 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1373,
+    "byteLength": 454833,
+    "sha256": "976bffe0d6f4f89b376e5cc346355b47dd84ce682f3696128b68c3d30c90567d",
+    "fileRevisionId": "976839039",
+    "retrievedAt": "2026-11-28"
+  }
+}

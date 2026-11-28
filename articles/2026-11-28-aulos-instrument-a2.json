@@ -1,0 +1,292 @@
+{
+  "id": "2026-11-28-aulos-instrument-a2",
+  "title": "L’aulos, un instrument de l’Antiquité",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "L’aulos était un instrument à vent important dans l’Antiquité grecque et romaine. Il servait dans les fêtes, les rites et les concours, avant de disparaître peu à peu.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’aulos est un instrument à vent de l’Antiquité.",
+        "Les Grecs et les Romains l’utilisaient souvent.",
+        "Il avait une anche simple ou double.",
+        "On le jouait souvent par deux."
+      ]
+    },
+    {
+      "sentences": [
+        "Il servait dans les rites religieux et les fêtes.",
+        "Il accompagnait les sacrifices, les banquets et les funérailles.",
+        "Il aidait aussi les rameurs des bateaux de guerre."
+      ]
+    },
+    {
+      "sentences": [
+        "Les musiciens s’appelaient des aulètes.",
+        "Ils jouaient un rôle important dans les concours.",
+        "Un concours d’aulos a existé aux Jeux pythiques dès 586 av. J.-C."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Romains ont amélioré l’instrument à partir du Ier siècle.",
+        "Ils ont ajouté des pièces techniques.",
+        "Des morceaux complets et des fragments sont conservés dans des musées."
+      ]
+    },
+    {
+      "sentences": [
+        "L’aulos a disparu vers les IVe et Ve siècles.",
+        "Les chrétiens rejetaient les fêtes païennes liées à cet instrument.",
+        "Son jeu difficile a peut-être aussi causé sa disparition."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "aulos"
+    },
+    {
+      "term": "anche"
+    },
+    {
+      "term": "rites"
+    },
+    {
+      "term": "sacrifices"
+    },
+    {
+      "term": "funérailles"
+    },
+    {
+      "term": "rameurs"
+    },
+    {
+      "term": "aulètes"
+    },
+    {
+      "term": "Jeux pythiques"
+    },
+    {
+      "term": "fragments"
+    },
+    {
+      "term": "païennes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Selon le texte, qu’est-ce qui a peut-être causé la disparition de l’aulos en plus du rejet des fêtes païennes ?",
+      "options": [
+        "L’ajout de pièces techniques par les Romains.",
+        "L’usage de l’aulos par les rameurs.",
+        "La création des concours de musique.",
+        "La difficulté du jeu de l’instrument."
+      ],
+      "answerIndex": 3,
+      "evidence": "Son jeu difficile a peut-être aussi causé sa disparition.",
+      "explanation": "Le texte ajoute que la difficulté du jeu a peut-être contribué à la disparition ; les autres éléments sont présentés comme des usages ou des améliorations, pas comme cette cause supplémentaire."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "L’histoire et les usages d’un instrument de musique de l’Antiquité.",
+        "Les différents concours de musique des Jeux pythiques.",
+        "Le travail des rameurs sur les bateaux de guerre.",
+        "Les fêtes religieuses des chrétiens aux IVe et Ve siècles."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’aulos est un instrument à vent de l’Antiquité.",
+      "explanation": "Le texte parle d’un instrument antique, de ses usages, de ses musiciens, de son évolution et de sa fin ; les autres options ne concernent qu’un détail ou un passage."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que faisait l’aulos lors des banquets et des funérailles ?",
+      "options": [
+        "Il donnait le rythme aux rameurs.",
+        "Il faisait de la musique pendant ces cérémonies.",
+        "Il servait à améliorer les pièces techniques.",
+        "Il était utilisé pour les concours de musique."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il accompagnait les sacrifices, les banquets et les funérailles.",
+      "explanation": "Le texte indique que l’aulos accompagnait notamment les banquets et les funérailles, c’est-à-dire qu’il faisait de la musique lors de ces moments ; les autres options concernent les rameurs, les améliorations romaines ou les concours."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel rôle l’aulos pouvait-il avoir pour les rameurs des bateaux de guerre ?",
+      "options": [
+        "Il donnait le rythme aux rameurs.",
+        "Il accompagnait les sacrifices.",
+        "Il participait aux concours de musique.",
+        "Il ajoutait des pièces techniques."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il aidait aussi les rameurs des bateaux de guerre.",
+      "explanation": "Le texte indique que l’aulos aidait les rameurs ; l’option correcte reformule cet appui sous la forme du rythme donné pour ramer. Les autres options concernent d’autres usages ou les transformations romaines."
+    },
+    {
+      "id": "q6",
+      "prompt": "Comment nommait-on les joueurs de cet instrument ?",
+      "options": [
+        "Des rameurs.",
+        "Des chrétiens.",
+        "Des aulètes.",
+        "Des Romains."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les musiciens s’appelaient des aulètes.",
+      "explanation": "Le texte précise que les musiciens qui jouaient de l’aulos étaient appelés des aulètes ; les autres noms désignent des personnes ou groupes présents dans d’autres passages."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "aulos：一种古代乐器",
+      "summary": "aulos是古希腊和古罗马重要的管乐器。它用于节庆、仪式和比赛，后来逐渐消失。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "aulos是古代的一种管乐器。",
+            "希腊人和罗马人经常使用它。",
+            "它有一个单簧或双簧。",
+            "人们常常成对演奏它。"
+          ]
+        },
+        {
+          "sentences": [
+            "它用于宗教仪式和节庆。",
+            "它为献祭、宴会和葬礼伴奏。",
+            "它也曾帮助战船上的划船者。"
+          ]
+        },
+        {
+          "sentences": [
+            "音乐家被称为aulètes。",
+            "他们在比赛中扮演重要角色。",
+            "从公元前586年起，皮提亚竞技会就有了aulos比赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "罗马人从公元1世纪起改进了这种乐器。",
+            "他们添加了一些技术部件。",
+            "完整的乐曲和残片保存在博物馆中。"
+          ]
+        },
+        {
+          "sentences": [
+            "aulos在四、五世纪左右消失。",
+            "基督徒排斥与这种乐器有关的异教节庆。",
+            "它演奏困难也可能导致了它的消失。"
+          ]
+        }
+      ],
+      "glossary": {
+        "aulos": "古希腊罗马的一种管乐器，常成对演奏，带单簧或双簧。",
+        "anche": "管乐器上用于发声的簧片。",
+        "rites": "宗教或社会仪式。",
+        "sacrifices": "向神灵献祭的仪式行为。",
+        "funérailles": "葬礼。",
+        "rameurs": "划船的人。",
+        "aulètes": "演奏aulos的音乐家。",
+        "Jeux pythiques": "古希腊德尔斐举行的泛希腊竞技与音乐节。",
+        "fragments": "保存下来的残片。",
+        "païennes": "非基督教的、多神教的，此处指与古代宗教节庆有关的。"
+      },
+      "questions": {
+        "q2": "文本最后一句说“它演奏困难也可能导致了它的消失”，因此除了排斥异教节庆外，另一个可能原因是演奏难度。第一项是罗马人的技术改进，第二项是划船者使用，第三项是音乐比赛的创立；这些都不是文中补充的消失原因。",
+        "q3": "文章从aulos是古代管乐器谈起，随后介绍它在仪式、节庆、比赛中的用途、演奏者、罗马人的改进以及消失，所以主题是古代一种乐器的历史与用途。其他选项只涉及文中一个细节或片段，不能概括全文。",
+        "q4": "文本说aulos伴随献祭、宴会和葬礼，“伴随”在这里指在这些场合奏乐。第一项讲划船者，第三项讲技术改进，第四项讲比赛，均不是宴会和葬礼上的作用。",
+        "q5": "文本说aulos也帮助战船上的划船者；结合划船需要统一动作，正确项把它理解为给划船者打节奏。第二项是宗教献祭的用途，第三项是比赛用途，第四项是罗马人的技术改动，都不是对划船者的帮助。",
+        "q6": "文中把演奏这种乐器的音乐家称为“aulètes”，所以问演奏者名称时对应第三项。第一项指划船的人，第二项指基督徒，第四项指罗马人，这些都不是该乐器演奏者的称呼。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "根据文本，除了对异教节庆的排斥之外，什么可能导致了aulos的消失？",
+          "options": [
+            "罗马人添加技术部件。",
+            "划船者使用aulos。",
+            "音乐比赛的创立。",
+            "乐器演奏的困难。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "古代一种乐器的历史与用途。",
+            "皮提亚竞技会上的各种音乐比赛。",
+            "战船上划船者的工作。",
+            "四、五世纪基督徒的宗教节庆。"
+          ]
+        },
+        "q4": {
+          "prompt": "在宴会和葬礼上，aulos做什么？",
+          "options": [
+            "它为划船者打节奏。",
+            "它在这些仪式期间奏乐。",
+            "它用来改进技术部件。",
+            "它被用于音乐比赛。"
+          ]
+        },
+        "q5": {
+          "prompt": "对于战船上的划船者，aulos可能起什么作用？",
+          "options": [
+            "它为划船者打节奏。",
+            "它伴随献祭。",
+            "它参加音乐比赛。",
+            "它添加技术部件。"
+          ]
+        },
+        "q6": {
+          "prompt": "这种乐器的演奏者被称为什么？",
+          "options": [
+            "划船者。",
+            "基督徒。",
+            "aulètes。",
+            "罗马人。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aulos (instrument)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241222152",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "241222152"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-aulos-instrument-a2-1adb6b874eb9.jpg",
+    "alt": "Aulos (double reedpipes or double clarinets), from Attic red-figure cup, Banquet Euaion Louvre G467 n2, 460 BC–450 BC.",
+    "author": "unknown artist, ancient Greece photographer Jastrow (released to Wikimedia Commons under tag PD-self",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banquet_Euaion_Louvre_G467_n2_cropped.jpg?oldid=993381072",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1100,
+    "height": 776,
+    "byteLength": 956236,
+    "sha256": "1adb6b874eb915a0428901e9ae258b10d0c961c590c8aae5c7b4b5790b714d19",
+    "fileRevisionId": "993381072",
+    "retrievedAt": "2026-11-28"
+  }
+}

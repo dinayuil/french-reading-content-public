@@ -1,0 +1,291 @@
+{
+  "id": "2026-11-28-aulos-instrument",
+  "title": "L’aulos, un instrument important de l’Antiquité",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-11-28",
+  "summary": "L’aulos est un instrument à vent de l’Antiquité, très utilisé en Grèce et à Rome. Il accompagnait les rites religieux, les fêtes et les concours musicaux.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’aulos est un instrument à vent de l’Antiquité.",
+        "Les Grecs l’appelaient aulos et les Romains tibia.",
+        "Il avait une anche et se jouait souvent par paire."
+      ]
+    },
+    {
+      "sentences": [
+        "Il servait dans les rites religieux et sociaux.",
+        "L’aulète avait un rôle central pendant les sacrifices.",
+        "Il dirigeait aussi l’orchestre antique et participait aux concours."
+      ]
+    },
+    {
+      "sentences": [
+        "Son origine remonterait aux Cyclades, entre le IIIe et le IIe millénaire av. J.-C.",
+        "Les sources grecques vont du VIe siècle av. J.-C. au IVe siècle apr. J.-C.",
+        "Des fragments sont conservés dans des musées, surtout en Grèce et en Italie."
+      ]
+    },
+    {
+      "sentences": [
+        "L’instrument avait une anche, deux bulbes d’accord et un tuyau percé de trous.",
+        "Il était souvent fabriqué en roseau, en buis, en os ou en ivoire.",
+        "Les musiciens le jouaient généralement debout et par paire."
+      ]
+    },
+    {
+      "sentences": [
+        "L’aulos accompagnait les banquets, les funérailles et les sacrifices.",
+        "Il rythmait aussi les rames des navires de guerre.",
+        "Un solo d’aulos a été introduit aux Jeux pythiques dès 586 av. J.-C."
+      ]
+    },
+    {
+      "sentences": [
+        "À Athènes, l’aulos a fait partie de l’éducation des jeunes, avec la lyre.",
+        "Cependant, il a été retiré de cette éducation entre 450 et 440 av. J.-C.",
+        "Chez les Romains, la tibia est restée très utilisée dans les cérémonies.",
+        "Les dernières mentions apparaissent aux IVe et Ve siècles."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "aulos"
+    },
+    {
+      "term": "tibia"
+    },
+    {
+      "term": "anche"
+    },
+    {
+      "term": "aulète"
+    },
+    {
+      "term": "Cyclades"
+    },
+    {
+      "term": "bulbes"
+    },
+    {
+      "term": "roseau"
+    },
+    {
+      "term": "buis"
+    },
+    {
+      "term": "ivoire"
+    },
+    {
+      "term": "rames"
+    },
+    {
+      "term": "pythiques"
+    },
+    {
+      "term": "cérémonies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel rôle l’aulète avait-il pendant les sacrifices ?",
+      "options": [
+        "Il occupait une place importante dans les sacrifices.",
+        "Il rythmait les rames des navires de guerre.",
+        "Il dirigeait l’orchestre antique pendant les concours.",
+        "Il fabriquait des instruments en roseau."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’aulète avait un rôle central pendant les sacrifices.",
+      "explanation": "Le texte dit que l’aulète avait un rôle central pendant les sacrifices, ce qui correspond à une place importante. Les autres options concernent d’autres activités de l’aulos ou de l’aulète, mais pas les sacrifices."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que s’est-il passé à Athènes entre 450 et 440 av. J.-C. concernant l’aulos ?",
+      "options": [
+        "Il est entré dans l’éducation des jeunes avec la lyre.",
+        "Il a été introduit aux Jeux pythiques.",
+        "Il a cessé de faire partie de l’éducation des jeunes.",
+        "Il est resté très utilisé dans les cérémonies romaines."
+      ],
+      "answerIndex": 2,
+      "evidence": "Cependant, il a été retiré de cette éducation entre 450 et 440 av. J.-C.",
+      "explanation": "Le passage indique que l’aulos a été retiré de l’éducation athénienne à cette période, donc qu’il n’en faisait plus partie. Les autres options renvoient à d’autres moments ou à d’autres usages mentionnés ailleurs dans le texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pourquoi le texte mentionne-t-il les Cyclades ?",
+      "options": [
+        "Pour indiquer où les fragments sont conservés.",
+        "Pour donner une origine possible de l’instrument.",
+        "Pour situer les concours musicaux.",
+        "Pour expliquer comment on fabriquait l’aulos."
+      ],
+      "answerIndex": 1,
+      "evidence": "Son origine remonterait aux Cyclades, entre le IIIe et le IIe millénaire av. J.-C.",
+      "explanation": "La phrase situe l’origine probable de l’aulos dans les Cyclades. Les fragments sont conservés surtout en Grèce et en Italie, et les autres options ne correspondent pas à cette information."
+    },
+    {
+      "id": "q4",
+      "prompt": "Avec quels matériaux l’aulos était-il souvent fabriqué ?",
+      "options": [
+        "Avec du métal et du cuir.",
+        "Uniquement avec du roseau.",
+        "Avec une anche et deux bulbes d’accord.",
+        "Avec des matières comme le roseau, le buis, l’os ou l’ivoire."
+      ],
+      "answerIndex": 3,
+      "evidence": "Il était souvent fabriqué en roseau, en buis, en os ou en ivoire.",
+      "explanation": "Le texte cite plusieurs matériaux possibles pour la fabrication de l’instrument. L’option avec l’anche et les bulbes décrit des parties de l’aulos, pas les matériaux de fabrication."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿夫洛斯管：古代重要乐器",
+      "summary": "阿夫洛斯管是古代管乐器，在希腊和罗马非常常用。它为宗教仪式、节庆和音乐比赛伴奏。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿夫洛斯管是古代的一种管乐器。",
+            "希腊人称它为aulos，罗马人称它为tibia。",
+            "它有一个簧片，并且常常成对演奏。"
+          ]
+        },
+        {
+          "sentences": [
+            "它用于宗教和社会仪式。",
+            "阿夫洛斯管演奏者在献祭过程中扮演核心角色。",
+            "他还指挥古代乐队并参加竞赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "它的起源可能可追溯到公元前三千纪至两千纪之间的基克拉泽斯群岛。",
+            "希腊文献资料的时间跨度从公元前6世纪到公元4世纪。",
+            "一些残片保存在博物馆中，尤其是在希腊和意大利。"
+          ]
+        },
+        {
+          "sentences": [
+            "这种乐器有一个簧片、两个调音球和一个带孔的管身。",
+            "它常常用芦苇、黄杨木、骨头或象牙制成。",
+            "乐手们通常站着成对演奏它。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿夫洛斯管为宴会、葬礼和献祭伴奏。",
+            "它也为战船的船桨打节奏。",
+            "早在公元前586年，阿夫洛斯管独奏就被引入皮提亚竞技会。"
+          ]
+        },
+        {
+          "sentences": [
+            "在雅典，阿夫洛斯管与里拉琴一起成为青年教育的一部分。",
+            "然而，在公元前450年至公元前440年间，它被从这一教育中移除。",
+            "在罗马人中，提比娅管（tibia）仍在仪式中非常常用。",
+            "最后的提及出现在4世纪和5世纪。"
+          ]
+        }
+      ],
+      "glossary": {
+        "aulos": "古希腊管乐器，罗马人称为tibia；常成对演奏，用于宗教、节庆和比赛。",
+        "tibia": "罗马人对阿夫洛斯管（aulos）的称呼。",
+        "anche": "管乐器上用于振动发声的簧片。",
+        "aulète": "古希腊演奏阿夫洛斯管的人。",
+        "Cyclades": "爱琴海中的基克拉泽斯群岛，文中指阿夫洛斯管可能的起源地。",
+        "bulbes": "阿夫洛斯管上的球状部件，用于调音。",
+        "roseau": "芦苇，一种可用于制作乐器的植物材料。",
+        "buis": "黄杨木，一种可用于制作乐器的木材。",
+        "ivoire": "象牙，一种可用于制作乐器的材料。",
+        "rames": "船桨；文中指用阿夫洛斯管为划桨打节奏。",
+        "pythiques": "与皮提亚竞技会（Jeux pythiques）有关；文中指该竞技会。",
+        "cérémonies": "仪式、典礼；文中指罗马人的仪式。"
+      },
+      "questions": {
+        "q1": "文本说阿夫洛斯管演奏者在献祭中有核心角色，这与“在献祭中占据重要地位”对应。为战船船桨打节奏、在比赛期间指挥古代乐队是文中提到的其他活动；用芦苇制作乐器不是该句关于献祭角色的内容。",
+        "q2": "文本指出，阿夫洛斯管在公元前450年至公元前440年间被从雅典的青年教育中移除，因此它不再属于这一教育的一部分。与里拉琴一起进入青年教育发生在更早的时候；被引入皮提亚竞技会是在公元前586年；在罗马仪式中仍常用是后来另一语境。",
+        "q3": "文本说它的起源可能追溯到基克拉泽斯群岛，因此提到该群岛是为了给出乐器可能的起源。残片主要保存在希腊和意大利，不是基克拉泽斯群岛；音乐比赛的地点并未由该群岛说明；制作方法也不是提到该群岛的原因。",
+        "q4": "文本列出阿夫洛斯管常用芦苇、黄杨木、骨头或象牙制作，因此对应“芦苇、黄杨木、骨头或象牙等材料”。金属和皮革未提及；“只用芦苇”过于限定；簧片和两个调音球是乐器的部件，不是制作材料。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "在献祭期间，阿夫洛斯管演奏者扮演什么角色？",
+          "options": [
+            "他在献祭中占据重要地位。",
+            "他为战船的船桨打节奏。",
+            "他在比赛期间指挥古代乐队。",
+            "他用芦苇制作乐器。"
+          ]
+        },
+        "q2": {
+          "prompt": "公元前450年至公元前440年间，雅典在阿夫洛斯管方面发生了什么？",
+          "options": [
+            "它与里拉琴一起进入青年教育。",
+            "它被引入皮提亚竞技会。",
+            "它不再属于青年教育的一部分。",
+            "它在罗马仪式中仍然非常常用。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本为什么提到基克拉泽斯群岛？",
+          "options": [
+            "为了指出残片保存在哪里。",
+            "为了给出这种乐器可能的起源。",
+            "为了确定音乐比赛的地点。",
+            "为了解释阿夫洛斯管是如何制作的。"
+          ]
+        },
+        "q4": {
+          "prompt": "阿夫洛斯管常常用什么材料制作？",
+          "options": [
+            "用金属和皮革。",
+            "只用芦苇。",
+            "用簧片和两个调音球。",
+            "用芦苇、黄杨木、骨头或象牙等材料。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aulos (instrument)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241222152",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "241222152"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-aulos-instrument-1adb6b874eb9.jpg",
+    "alt": "Aulos (double reedpipes or double clarinets), from Attic red-figure cup, Banquet Euaion Louvre G467 n2, 460 BC–450 BC.",
+    "author": "unknown artist, ancient Greece photographer Jastrow (released to Wikimedia Commons under tag PD-self",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banquet_Euaion_Louvre_G467_n2_cropped.jpg?oldid=993381072",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1100,
+    "height": 776,
+    "byteLength": 956236,
+    "sha256": "1adb6b874eb915a0428901e9ae258b10d0c961c590c8aae5c7b4b5790b714d19",
+    "fileRevisionId": "993381072",
+    "retrievedAt": "2026-11-28"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-28",
+  "articles": [
+    {
+      "id": "2026-11-28-hms-agamemnon-1781",
+      "title": "Le HMS Agamemnon, navire favori de Nelson",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-11-28",
+      "summary": "Le HMS Agamemnon, vaisseau britannique de 64 canons, sert de la guerre d’indépendance américaine à Trafalgar, où il contribue à la capture du Santísima Trinidad, avant de s’échouer en 1809.",
+      "path": "articles/2026-11-28-hms-agamemnon-1781.json",
+      "variants": [
+        {
+          "id": "2026-11-28-hms-agamemnon-1781-b1",
+          "title": "Le HMS Agamemnon, le navire préféré de Nelson",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-11-28",
+          "summary": "Le HMS Agamemnon est un navire de guerre britannique du XVIIIe siècle. Il a servi sous Nelson et a participé à plusieurs batailles avant de couler en 1809.",
+          "path": "articles/2026-11-28-hms-agamemnon-1781-b1.json"
+        },
+        {
+          "id": "2026-11-28-hms-agamemnon-1781-a2",
+          "title": "Le HMS Agamemnon, navire préféré de Nelson",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-11-28",
+          "summary": "Le HMS Agamemnon était un navire de guerre britannique à 64 canons. Il a servi pendant plusieurs guerres et Horatio Nelson l'aimait beaucoup.",
+          "path": "articles/2026-11-28-hms-agamemnon-1781-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-chemin-de-fer",
+      "title": "L’histoire du chemin de fer",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-11-28",
+      "summary": "Cet article retrace l’histoire du chemin de fer, des rails en bois des mines aux locomotives à vapeur, puis aux premières lignes de voyageurs et aux compagnies financées par les banques.",
+      "path": "articles/2026-11-28-chemin-de-fer.json",
+      "variants": [
+        {
+          "id": "2026-11-28-chemin-de-fer-b1",
+          "title": "L’histoire du chemin de fer",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-11-28",
+          "summary": "Le chemin de fer est né dans les mines, puis il a transformé les transports et la société au XIXe siècle. Les banques et l’État ont joué un rôle important dans son développement en France.",
+          "path": "articles/2026-11-28-chemin-de-fer-b1.json"
+        },
+        {
+          "id": "2026-11-28-chemin-de-fer-a2",
+          "title": "L’histoire du chemin de fer",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-11-28",
+          "summary": "Le chemin de fer est né dans les mines avec des rails en bois. Il a ensuite changé les transports grâce aux rails métalliques et aux locomotives à vapeur.",
+          "path": "articles/2026-11-28-chemin-de-fer-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-aulos-instrument",
+      "title": "L’aulos, un instrument important de l’Antiquité",
+      "level": "B1",
+      "theme": "culture",
+      "date": "2026-11-28",
+      "summary": "L’aulos est un instrument à vent de l’Antiquité, très utilisé en Grèce et à Rome. Il accompagnait les rites religieux, les fêtes et les concours musicaux.",
+      "path": "articles/2026-11-28-aulos-instrument.json",
+      "variants": [
+        {
+          "id": "2026-11-28-aulos-instrument-a2",
+          "title": "L’aulos, un instrument de l’Antiquité",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-11-28",
+          "summary": "L’aulos était un instrument à vent important dans l’Antiquité grecque et romaine. Il servait dans les fêtes, les rites et les concours, avant de disparaître peu à peu.",
+          "path": "articles/2026-11-28-aulos-instrument-a2.json"
+        },
+        {
+          "id": "2026-11-28-aulos-instrument-b2",
+          "title": "L’aulos, un instrument au cœur de l’Antiquité gréco-romaine",
+          "level": "B2",
+          "theme": "culture",
+          "date": "2026-11-28",
+          "summary": "L’aulos, instrument à vent à anche de l’Antiquité gréco-romaine, accompagne les rites, les concours et la vie sociale avant de disparaître progressivement.",
+          "path": "articles/2026-11-28-aulos-instrument-b2.json"
+        }
+      ]
+    }
+  ]
+}

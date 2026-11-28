@@ -1,0 +1,281 @@
+{
+  "id": "2026-11-28-chemin-de-fer-a2",
+  "title": "L’histoire du chemin de fer",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Le chemin de fer est né dans les mines avec des rails en bois. Il a ensuite changé les transports grâce aux rails métalliques et aux locomotives à vapeur.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le chemin de fer est une voie ferrée pour les trains.",
+        "Il sert à transporter des personnes et des marchandises.",
+        "Au début, on l’utilise surtout dans les mines."
+      ]
+    },
+    {
+      "sentences": [
+        "Dès le XVIe siècle, des rails en bois guident les chariots dans les mines.",
+        "Plus tard, on utilise des barres de fonte, puis des rails d’acier.",
+        "Les chevaux tirent longtemps les premiers wagons."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1802, le Surrey Iron Railway ouvre au public en Angleterre.",
+        "C’est d’abord une ligne avec des chevaux.",
+        "En 1812, le Middleton Railway utilise le train pour le commerce."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1829, George Stephenson gagne un concours avec sa locomotive Rocket.",
+        "Elle atteint 48 km/h et consomme moins de charbon.",
+        "En France, la ligne Saint-Étienne–Lyon ouvre en 1833."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1837, la ligne Paris–Saint-Germain est inaugurée.",
+        "Elle connaît un grand succès auprès du public.",
+        "Les voyageurs découvrent ce nouveau transport avec enthousiasme."
+      ]
+    },
+    {
+      "sentences": [
+        "Ensuite, les lignes se multiplient entre les grandes villes.",
+        "En 1938, plusieurs compagnies forment la SNCF.",
+        "Le chemin de fer devient un transport très important."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "voie ferrée"
+    },
+    {
+      "term": "marchandises"
+    },
+    {
+      "term": "rails"
+    },
+    {
+      "term": "fonte"
+    },
+    {
+      "term": "acier"
+    },
+    {
+      "term": "locomotive"
+    },
+    {
+      "term": "consomme"
+    },
+    {
+      "term": "inaugurée"
+    },
+    {
+      "term": "enthousiasme"
+    },
+    {
+      "term": "compagnies"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la locomotive Rocket est-elle importante en 1829 ?",
+      "options": [
+        "Parce qu’elle aide George Stephenson à gagner un concours.",
+        "Parce qu’elle transporte les voyageurs entre Paris et Saint-Germain.",
+        "Parce qu’elle ouvre la ligne Saint-Étienne–Lyon.",
+        "Parce qu’elle forme la SNCF avec plusieurs compagnies."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 1829, George Stephenson gagne un concours avec sa locomotive Rocket.",
+      "explanation": "La phrase montre que Rocket permet à George Stephenson de gagner un concours en 1829. Les autres options concernent d’autres lignes ou la SNCF."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La vie de George Stephenson et ses concours.",
+        "Les mines de charbon et les chariots.",
+        "L’histoire et l’évolution du chemin de fer.",
+        "Les voyages entre Paris et Saint-Germain."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le chemin de fer est une voie ferrée pour les trains.",
+      "explanation": "La première phrase définit le chemin de fer, puis l’article raconte son histoire. Les autres choix sont trop limités à un détail."
+    },
+    {
+      "id": "q4",
+      "prompt": "À quoi sert le chemin de fer ?",
+      "options": [
+        "Pour guider les chariots dans les mines avec des rails en bois.",
+        "Pour emmener des gens et des choses d’un endroit à un autre.",
+        "Pour gagner un concours avec une locomotive rapide.",
+        "Pour créer une société nationale en 1938."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il sert à transporter des personnes et des marchandises.",
+      "explanation": "Le texte explique que le chemin de fer transporte des personnes et des marchandises, c’est-à-dire des gens et des choses. Les autres options décrivent seulement des usages anciens ou des événements précis."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que font plusieurs compagnies en 1938 ?",
+      "options": [
+        "Elles ouvrent la ligne Paris–Saint-Germain.",
+        "Elles utilisent le train pour le commerce.",
+        "Elles remplacent les rails d’acier par des rails en bois.",
+        "Elles créent ensemble une société nationale des chemins de fer."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1938, plusieurs compagnies forment la SNCF.",
+      "explanation": "En 1938, plusieurs compagnies se réunissent pour former la SNCF, une société nationale des chemins de fer. Les autres choix correspondent à d’autres dates ou à des étapes plus anciennes."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "铁路的历史",
+      "summary": "铁路诞生于矿井中，使用木制轨道。后来，它凭借金属轨道和蒸汽机车改变了运输。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "铁路是供列车行驶的轨道。",
+            "它用于运送人员和货物。",
+            "起初，它主要用于矿井中。"
+          ]
+        },
+        {
+          "sentences": [
+            "从16世纪起，木制轨道在矿井中引导矿车。",
+            "后来，人们使用铸铁条，再后来使用钢轨。",
+            "马匹长期牵引最早的货车。"
+          ]
+        },
+        {
+          "sentences": [
+            "1802年，萨里铁铁路在英国向公众开放。",
+            "它最初是一条用马匹牵引的线路。",
+            "1812年，米德尔顿铁路将列车用于商业运输。"
+          ]
+        },
+        {
+          "sentences": [
+            "1829年，乔治·斯蒂芬森凭借他的“火箭号”机车赢得了一场比赛。",
+            "它达到每小时48公里，并且消耗更少的煤。",
+            "在法国，圣艾蒂安—里昂线路于1833年开通。"
+          ]
+        },
+        {
+          "sentences": [
+            "1837年，巴黎—圣日耳曼线路落成启用。",
+            "它受到公众的热烈欢迎。",
+            "旅客们满怀热情地发现这种新的交通工具。"
+          ]
+        },
+        {
+          "sentences": [
+            "随后，各大城市之间的线路不断增多。",
+            "1938年，多家公司组成法国国家铁路公司（SNCF）。",
+            "铁路成为一种非常重要的运输方式。"
+          ]
+        }
+      ],
+      "glossary": {
+        "voie ferrée": "供列车行驶的轨道线路。",
+        "marchandises": "货物，指被运输的物品。",
+        "rails": "铁轨，供车辆或列车行驶的轨道。",
+        "fonte": "铸铁，一种铁合金材料。",
+        "acier": "钢，比铸铁更坚韧的金属材料。",
+        "locomotive": "机车，牵引列车的动力车辆。",
+        "consomme": "消耗；这里指机车使用或消耗的煤更少。",
+        "inaugurée": "正式落成并开始使用，这里指线路启用。",
+        "enthousiasme": "热情、热忱。",
+        "compagnies": "公司，这里指铁路公司。"
+      },
+      "questions": {
+        "q2": "文中说1829年乔治·斯蒂芬森靠“火箭号”机车赢得一场比赛，因此第一项“因为它帮助乔治·斯蒂芬森赢得一场比赛”是正确原因。第二项“因为它在巴黎—圣日耳曼之间运送旅客”对应1837年的线路，不是1829年的火箭号；第三项“因为它开通圣艾蒂安—里昂线路”对应1833年的法国线路；第四项“因为它与多家公司组成法国国家铁路公司（SNCF）”对应1938年，不是1829年。",
+        "q3": "文章开头先定义铁路，随后按时间讲述从矿井木轨、金属轨、机车到法国国家铁路公司（SNCF）的发展，因此主题是铁路的历史和演变，即第三项“铁路的历史和演变”。第一项只涉及乔治·斯蒂芬森及其比赛；第二项只涉及早期矿井和矿车；第四项只涉及巴黎—圣日耳曼线路，都过于局部。",
+        "q4": "文中说铁路用于运送人员和货物，也就是把人和东西从一个地方运到另一个地方，因此第二项“把人和东西从一个地方运到另一个地方”正确。第一项只描述早期矿井中用木轨引导矿车；第三项只描述用快速机车赢得比赛；第四项只描述1938年创建全国性公司，都不是铁路的一般用途。",
+        "q5": "文中说1938年多家公司组成法国国家铁路公司（SNCF），而SNCF是一家全国性铁路公司，所以第四项“它们共同创建一家全国性铁路公司”正确。第一项对应1837年巴黎—圣日耳曼线路开通；第二项对应1812年米德尔顿铁路将列车用于商业运输；第三项说用木轨取代钢轨，与文中从木轨发展到钢轨的过程相反，也未在文中提及。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么“火箭号”机车在1829年很重要？",
+          "options": [
+            "因为它帮助乔治·斯蒂芬森赢得一场比赛。",
+            "因为它在巴黎—圣日耳曼之间运送旅客。",
+            "因为它开通圣艾蒂安—里昂线路。",
+            "因为它与多家公司组成法国国家铁路公司（SNCF）。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "乔治·斯蒂芬森的生平及其比赛。",
+            "煤矿和矿车。",
+            "铁路的历史和演变。",
+            "巴黎—圣日耳曼之间的旅行。"
+          ]
+        },
+        "q4": {
+          "prompt": "铁路有什么用途？",
+          "options": [
+            "用木轨在矿井中引导矿车。",
+            "把人和东西从一个地方运到另一个地方。",
+            "用快速机车赢得一场比赛。",
+            "在1938年创建一家全国性公司。"
+          ]
+        },
+        "q5": {
+          "prompt": "1938年多家公司做了什么？",
+          "options": [
+            "它们开通巴黎—圣日耳曼线路。",
+            "它们将列车用于商业运输。",
+            "它们用木轨取代钢轨。",
+            "它们共同创建一家全国性铁路公司。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Chemin de fer",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2553622&title=Chemin%20de%20fer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "2553622"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-chemin-de-fer-a2-976bffe0d6f4.jpg",
+    "alt": "Matterhorn from the train to the Gornergrat",
+    "author": "Alps",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Matterhorn.jpg?oldid=976839039",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 960×1373 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1373,
+    "byteLength": 454833,
+    "sha256": "976bffe0d6f4f89b376e5cc346355b47dd84ce682f3696128b68c3d30c90567d",
+    "fileRevisionId": "976839039",
+    "retrievedAt": "2026-11-28"
+  }
+}

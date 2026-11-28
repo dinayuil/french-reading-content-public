@@ -1,0 +1,317 @@
+{
+  "id": "2026-11-28-hms-agamemnon-1781",
+  "title": "Le HMS Agamemnon, navire favori de Nelson",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Le HMS Agamemnon, vaisseau britannique de 64 canons, sert de la guerre d’indépendance américaine à Trafalgar, où il contribue à la capture du Santísima Trinidad, avant de s’échouer en 1809.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le HMS Agamemnon est un navire de ligne britannique de troisième rang, doté de 64 canons et appartenant à la Royal Navy.",
+        "Il participe à la guerre d’indépendance des États-Unis, aux guerres de la Révolution française et aux guerres napoléoniennes.",
+        "Nommé d’après le héros grec Agamemnon, il est le premier navire de la Royal Navy à porter ce nom et devient le navire préféré d’Horatio Nelson."
+      ]
+    },
+    {
+      "sentences": [
+        "Commandé en février 1777, il est construit à Buckler’s Hard avec du bois de la New Forest et lancé le 10 avril 1781 pour environ 38 303 livres.",
+        "En 1781, il participe à l’interception d’un convoi français dans le golfe de Gascogne, puis il combat aux Antilles en 1782.",
+        "Après la paix, il est mis en réserve, avant d’être remis en service en janvier 1793 sous le commandement de Nelson."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant trois ans et trois mois, Nelson commande l’Agamemnon en Méditerranée, où le navire participe au blocus de Toulon et à des opérations en Corse.",
+        "En 1794, ses marins contribuent à la prise de Bastia et au siège de Calvi, où Nelson perd l’usage de son œil droit.",
+        "En 1797, il est impliqué dans la mutinerie du Nore, puis il s’échoue à Copenhague en 1801 avant de participer pleinement aux combats."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1805, il combat à Trafalgar dans la colonne de Nelson et contribue à démâter le Santísima Trinidad, qui se rend avec 216 morts.",
+        "L’Agamemnon ne déplore que deux morts et huit blessés, puis il remorque le Colossus jusqu’à Gibraltar malgré son état.",
+        "Il sert ensuite aux Antilles et au Brésil, où son état général se détériore fortement."
+      ]
+    },
+    {
+      "sentences": [
+        "Le 16 juin 1809, il s’échoue sur un écueil dans la baie de Maldonado, mais son équipage est sauvé sans perte humaine.",
+        "Le capitaine Rose est acquitté par une cour martiale, car les défauts du navire expliquent en grande partie sa perte.",
+        "L’épave est localisée en 1993 et des objets, dont un canon, sont récupérés; le nom Agamemnon est ensuite réutilisé par la Royal Navy."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "troisième rang"
+    },
+    {
+      "term": "navire de ligne"
+    },
+    {
+      "term": "convoi"
+    },
+    {
+      "term": "mis en réserve"
+    },
+    {
+      "term": "blocus"
+    },
+    {
+      "term": "mutinerie"
+    },
+    {
+      "term": "s’échoue"
+    },
+    {
+      "term": "démâter"
+    },
+    {
+      "term": "cour martiale"
+    },
+    {
+      "term": "écueil"
+    },
+    {
+      "term": "épave"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que précise l’article à propos du nom du HMS Agamemnon ?",
+      "options": [
+        "Il vient du héros grec Agamemnon et c’est le premier navire de la Royal Navy à le porter.",
+        "Il vient du héros grec Agamemnon et c’est le dernier navire de la Royal Navy à le porter.",
+        "Il vient du capitaine Rose et c’est le premier navire de la Royal Navy à le porter.",
+        "Il vient du héros grec Agamemnon et c’est le navire préféré du capitaine Rose."
+      ],
+      "answerIndex": 0,
+      "evidence": "Nommé d’après le héros grec Agamemnon, il est le premier navire de la Royal Navy à porter ce nom et devient le navire préféré d’Horatio Nelson.",
+      "explanation": "Le texte rattache explicitement le nom au héros grec et précise qu’il s’agit d’une première pour la Royal Navy ; il indique aussi que Nelson en fait son navire préféré, ce qui invalide les autres options."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dans quelles circonstances Nelson perd-il l’usage de son œil droit ?",
+      "options": [
+        "Pendant le blocus de Toulon, avant les opérations en Corse.",
+        "Lors des opérations de 1794 à Bastia et au siège de Calvi.",
+        "À Trafalgar, en contribuant à démâter le Santísima Trinidad.",
+        "À Copenhague, après la mutinerie du Nore."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1794, ses marins contribuent à la prise de Bastia et au siège de Calvi, où Nelson perd l’usage de son œil droit.",
+      "explanation": "Le texte situe la perte de l’œil droit dans le cadre des opérations de 1794 en Corse, et non à Toulon, Trafalgar ou Copenhague."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que fait l’Agamemnon juste après la bataille de Trafalgar ?",
+      "options": [
+        "Il remorque le Santísima Trinidad jusqu’à Gibraltar.",
+        "Il débarque 216 morts à Gibraltar.",
+        "Il remorque le Colossus jusqu’à Gibraltar malgré son état.",
+        "Il retourne à Buckler’s Hard pour être réparé."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’Agamemnon ne déplore que deux morts et huit blessés, puis il remorque le Colossus jusqu’à Gibraltar malgré son état.",
+      "explanation": "Après avoir donné le bilan des pertes, le texte mentionne le remorquage du Colossus ; le Santísima Trinidad est seulement cité comme navire démâté et rendu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pour quelle raison le capitaine Rose est-il acquitté par la cour martiale ?",
+      "options": [
+        "Parce que son équipage a été sauvé sans perte humaine.",
+        "Parce que l’épave a été localisée en 1993.",
+        "Parce que Nelson le considérait comme son capitaine préféré.",
+        "Parce que les défauts du navire expliquent en grande partie sa perte."
+      ],
+      "answerIndex": 3,
+      "evidence": "Le capitaine Rose est acquitté par une cour martiale, car les défauts du navire expliquent en grande partie sa perte.",
+      "explanation": "L’acquittement est justifié par les défauts du navire, qui expliquent en grande partie la perte ; le sauvetage de l’équipage et la découverte de l’épave sont des faits distincts."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle idée principale l’article développe-t-il ?",
+      "options": [
+        "Le parcours d’un navire de guerre britannique, de sa construction à sa perte.",
+        "La biographie d’Horatio Nelson à travers ses commandements.",
+        "L’évolution des techniques de construction navale au XVIIIe siècle.",
+        "L’histoire des noms donnés aux navires de la Royal Navy."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le HMS Agamemnon est un navire de ligne britannique de troisième rang, doté de 64 canons et appartenant à la Royal Navy.",
+      "explanation": "L’article suit principalement l’histoire du HMS Agamemnon, depuis sa construction jusqu’à son épave, même si Nelson y occupe une place importante."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel ordre chronologique l’article indique-t-il pour la mise en service du navire ?",
+      "options": [
+        "Il est lancé en 1777, puis commandé en février 1781.",
+        "Il est commandé en février 1777, puis lancé le 10 avril 1781.",
+        "Il est commandé en avril 1781, puis lancé en février 1777.",
+        "Il est lancé en 1781, puis commandé en 1793."
+      ],
+      "answerIndex": 1,
+      "evidence": "Commandé en février 1777, il est construit à Buckler’s Hard avec du bois de la New Forest et lancé le 10 avril 1781 pour environ 38 303 livres.",
+      "explanation": "Le texte donne la commande en février 1777 et le lancement en avril 1781 ; les autres options inversent ou déplacent ces dates."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "HMS阿伽门农号：纳尔逊最喜爱的战舰",
+      "summary": "英国64门炮战舰HMS阿伽门农号从美国独立战争服役到特拉法加，在那里协助捕获“至圣三位一体”号，后于1809年搁浅。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "HMS阿伽门农号是一艘英国三级战列舰，装备64门火炮，隶属于皇家海军。",
+            "它参加了美国独立战争、法国革命战争和拿破仑战争。",
+            "它以希腊英雄阿伽门农命名，是皇家海军第一艘使用该名称的舰船，并成为霍雷肖·纳尔逊最喜爱的战舰。"
+          ]
+        },
+        {
+          "sentences": [
+            "它于1777年2月订购，在巴克勒斯哈德用新森林的木材建造，于1781年4月10日下水，造价约38 303英镑。",
+            "1781年，它参加在比斯开湾拦截一支法国船队的行动，随后于1782年在安的列斯群岛作战。",
+            "和平之后，它被转入预备役，随后于1793年1月在纳尔逊的指挥下重新服役。"
+          ]
+        },
+        {
+          "sentences": [
+            "在三年零三个月里，纳尔逊在地中海指挥阿伽门农号，该舰参加了对土伦的封锁以及科西嘉的行动。",
+            "1794年，其水兵协助攻占巴斯蒂亚并参加卡尔维围城战，纳尔逊在那里失去了右眼视力。",
+            "1797年，它卷入诺尔哗变，随后于1801年在哥本哈根搁浅，之后才全面参加战斗。"
+          ]
+        },
+        {
+          "sentences": [
+            "1805年，它在特拉法加在纳尔逊的纵队中作战，并协助击毁“至圣三位一体”号的桅杆，该舰在216人死亡后投降。",
+            "阿伽门农号仅损失两人死亡、八人受伤，随后尽管自身状况不佳，仍将“巨人”号拖航至直布罗陀。",
+            "它随后在安的列斯群岛和巴西服役，其总体状况在那里严重恶化。"
+          ]
+        },
+        {
+          "sentences": [
+            "1809年6月16日，它在马尔多纳多湾的一处暗礁上搁浅，但船员获救，无人丧生。",
+            "罗斯舰长被军事法庭宣判无罪，因为舰船的缺陷在很大程度上解释了它的损失。",
+            "沉船于1993年被定位，一些物品包括一门火炮被回收；阿伽门农这一名称随后被皇家海军重新使用。"
+          ]
+        }
+      ],
+      "glossary": {
+        "troisième rang": "三级：在皇家海军分级中，三级战列舰通常配备64至80门火炮，属于主力战列舰等级。",
+        "navire de ligne": "战列舰：风帆时代的主力战舰，设计用于在战列线中作战。",
+        "convoi": "船队：由多艘运输船或商船组成、通常有军舰护航的编队。",
+        "mis en réserve": "转入预备役：舰船停止现役任务、被封存或保留待命的状态。",
+        "blocus": "封锁：用海军力量阻止船只进出敌方港口或海岸。",
+        "mutinerie": "哗变：舰员或士兵反抗上级指挥的集体叛乱。",
+        "s’échoue": "搁浅：舰船驶上浅滩、暗礁或海岸而无法航行。",
+        "démâter": "击毁桅杆：用炮火打断敌舰桅杆，使其失去航行和操控能力。",
+        "cour martiale": "军事法庭：审理军人违纪或失职案件的法庭。",
+        "écueil": "暗礁：隐藏在水下、对航行构成危险的岩石或珊瑚礁。",
+        "épave": "沉船残骸：沉没或失事船只的残骸。"
+      },
+      "questions": {
+        "q1": "原文明确说舰名来自希腊英雄阿伽门农，且它是皇家海军第一艘使用此名的舰船；因此第一项正确。第二项把“第一艘”改成“最后一艘”，与原文相反；第三项把命名来源说成罗斯舰长，原文无此说法；第四项把“纳尔逊最喜爱的战舰”错写成“罗斯舰长最喜爱的战舰”。",
+        "q2": "证据句把右眼失明放在1794年攻占巴斯蒂亚和卡尔维围城战的语境中，所以第二项正确。第一项把时间地点误置为土伦封锁；第三项移到1805年特拉法加；第四项移到1801年哥本哈根，均与原文不符。",
+        "q3": "证据句用“puis”表明阿伽门农号在损失轻微之后拖航的是“巨人”号至直布罗陀，因此第三项正确。第一项把被拖航对象换成“至圣三位一体”号；原文只说该舰被击毁桅杆后投降，且216人死亡，并未说由阿伽门农号拖航。第二项把216名死者说成由阿伽门农号在直布罗陀卸下，张冠李戴。第四项说返回巴克勒斯哈德修理，原文没有此信息。",
+        "q4": "原文用“car”明确给出无罪理由：舰船的缺陷在很大程度上解释其损失，所以第四项正确。第一项把“船员获救”当成理由，但原文只是并列事实；第二项把1993年定位沉船当成理由，时间上也不可能是当时审判的依据；第三项把纳尔逊对阿伽门农号的喜爱误加到罗斯舰长身上，原文没有说罗斯是纳尔逊最喜爱的舰长。",
+        "q5": "全文以HMS阿伽门农号为主线，从订购、建造、下水写到服役经历和1809年搁浅沉没，因此第一项概括了主旨。第二项范围过窄且偏离：纳尔逊是重要人物，但文章并非他的传记。第三项只在建造段提到木材和造价，未讨论造船技术演变。第四项只涉及开头一句关于舰名的说明，不能覆盖全文。",
+        "q6": "原文按时间顺序说：1777年2月订购，1781年4月10日下水，所以第二项正确。第一项把下水提前到1777年、把订购推后到1781年2月；第三项把订购说成1781年4月、下水说成1777年2月；第四项把1781年下水与1793年重新服役混作“订购”，均与原文的订购和下水时间不符。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章关于HMS阿伽门农号的名称说明了什么？",
+          "options": [
+            "它来自希腊英雄阿伽门农，并且是皇家海军第一艘使用该名称的舰船。",
+            "它来自希腊英雄阿伽门农，并且是皇家海军最后一艘使用该名称的舰船。",
+            "它来自罗斯舰长，并且是皇家海军第一艘使用该名称的舰船。",
+            "它来自希腊英雄阿伽门农，并且是罗斯舰长最喜爱的战舰。"
+          ]
+        },
+        "q2": {
+          "prompt": "纳尔逊在什么情况下失去右眼视力？",
+          "options": [
+            "在土伦封锁期间，即科西嘉行动之前。",
+            "在1794年巴斯蒂亚行动和卡尔维围城战期间。",
+            "在特拉法加，协助击毁“至圣三位一体”号的桅杆时。",
+            "在哥本哈根，诺尔哗变之后。"
+          ]
+        },
+        "q3": {
+          "prompt": "特拉法加海战刚结束后，阿伽门农号做了什么？",
+          "options": [
+            "它将“至圣三位一体”号拖航至直布罗陀。",
+            "它在直布罗陀卸下216名死者。",
+            "尽管自身状况不佳，它仍将“巨人”号拖航至直布罗陀。",
+            "它返回巴克勒斯哈德进行修理。"
+          ]
+        },
+        "q4": {
+          "prompt": "罗斯舰长为何被军事法庭宣判无罪？",
+          "options": [
+            "因为他的船员获救，无人丧生。",
+            "因为沉船于1993年被定位。",
+            "因为纳尔逊认为他是自己最喜爱的舰长。",
+            "因为舰船的缺陷在很大程度上解释了它的损失。"
+          ]
+        },
+        "q5": {
+          "prompt": "文章主要阐述了什么观点？",
+          "options": [
+            "一艘英国军舰从建造到损失的经历。",
+            "霍雷肖·纳尔逊通过其指挥经历的传记。",
+            "18世纪造船技术的演变。",
+            "皇家海军舰船命名史。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章对舰船服役给出了怎样的时间顺序？",
+          "options": [
+            "它于1777年下水，随后于1781年2月订购。",
+            "它于1777年2月订购，随后于1781年4月10日下水。",
+            "它于1781年4月订购，随后于1777年2月下水。",
+            "它于1781年下水，随后于1793年订购。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "HMS Agamemnon (1781)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240310509",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "240310509"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-hms-agamemnon-1781-abd60603388d.jpg",
+    "alt": "Illustration de l'article « Le HMS Agamemnon, navire favori de Nelson »",
+    "author": "William Ridley",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BenjaminCaldwell1820.jpg?oldid=1303826156",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 540,
+    "height": 737,
+    "byteLength": 109940,
+    "sha256": "abd60603388de9f094963dc986cc11beb33d14c0c22525704ea9f47e55797830",
+    "fileRevisionId": "1303826156",
+    "retrievedAt": "2026-11-28"
+  }
+}

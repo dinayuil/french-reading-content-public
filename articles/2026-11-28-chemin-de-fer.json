@@ -1,0 +1,304 @@
+{
+  "id": "2026-11-28-chemin-de-fer",
+  "title": "L’histoire du chemin de fer",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Cet article retrace l’histoire du chemin de fer, des rails en bois des mines aux locomotives à vapeur, puis aux premières lignes de voyageurs et aux compagnies financées par les banques.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le chemin de fer désigne d’abord une voie ferrée sur laquelle circulent des trains, puis le transport de personnes et de marchandises.",
+        "Dès le XVIe siècle, dans les mines, on installe des rails en bois pour guider les chariots.",
+        "Plus tard, ces rails sont remplacés par des barres de fonte, puis par des rails d’acier fixés sur des traverses et stabilisés par du ballast."
+      ]
+    },
+    {
+      "sentences": [
+        "Longtemps, les chevaux tirent les premiers wagons, car le faible frottement des roues sur les rails permet de transporter de lourdes charges.",
+        "En 1802, le Surrey Iron Railway est la première ligne publique, mais elle reste hippomobile.",
+        "La première locomotive à vapeur fonctionnelle apparaît en 1811, et le Middleton Railway devient commercial en 1812.",
+        "En 1829, la Rocket de George Stephenson remporte le concours de Liverpool-Manchester en atteignant 48 km/h."
+      ]
+    },
+    {
+      "sentences": [
+        "L’usage du chemin de fer est d’abord industriel, car il permet d’acheminer le charbon et les produits lourds.",
+        "En France, la ligne Saint-Étienne–Andrézieux-Bouthéon ouvre en 1827, puis Lyon est relié en 1833.",
+        "Les voyageurs demandent bientôt à profiter de ce moyen de transport, malgré les craintes de maladies et d’asphyxie dans les tunnels.",
+        "La ligne Paris–Saint-Germain-en-Laye, construite par les frères Péreire, est inaugurée le 24 août 1837 et connaît un grand succès."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1835, la France est en retard sur l’Angleterre et la Belgique, mais l’industrie a besoin de meilleurs transports.",
+        "L’État prend en charge les infrastructures, tandis que des compagnies privées obtiennent une concession d’exploitation de 99 ans.",
+        "Les banques jouent un rôle essentiel, car elles seules peuvent rassembler les sommes nécessaires.",
+        "En 1851, on compte 28 compagnies, et la SNCF est créée en 1938 par la nationalisation des dernières grandes compagnies."
+      ]
+    },
+    {
+      "sentences": [
+        "Le vocabulaire ferroviaire montre l’influence de l’anglais, même si certains mots ont été traduits, comme « chemin de fer » pour railway.",
+        "On conserve « rail », « ballast », « tender », « wagon » et « tunnel », tandis que « voiture » désigne les places des voyageurs.",
+        "Le mot « gare » servait d’abord à désigner une voie de croisement avant de nommer les bâtiments d’accueil."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ballast"
+    },
+    {
+      "term": "traverses"
+    },
+    {
+      "term": "hippomobile"
+    },
+    {
+      "term": "locomotive"
+    },
+    {
+      "term": "acheminer"
+    },
+    {
+      "term": "asphyxie"
+    },
+    {
+      "term": "concession"
+    },
+    {
+      "term": "nationalisation"
+    },
+    {
+      "term": "tender"
+    },
+    {
+      "term": "croisement"
+    },
+    {
+      "term": "frottement"
+    },
+    {
+      "term": "infrastructures"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi les chevaux ont-ils d’abord été utilisés pour tirer les wagons ?",
+      "options": [
+        "Parce que les locomotives à vapeur n’étaient autorisées que sur les lignes publiques.",
+        "Parce que le faible frottement des roues sur les rails rendait possible le transport de charges lourdes.",
+        "Parce que les rails en bois ne supportaient pas le poids des locomotives.",
+        "Parce que le transport de voyageurs rapportait plus que celui des marchandises."
+      ],
+      "answerIndex": 1,
+      "evidence": "Longtemps, les chevaux tirent les premiers wagons, car le faible frottement des roues sur les rails permet de transporter de lourdes charges.",
+      "explanation": "La cause avancée est le faible frottement qui facilite le transport de charges lourdes ; les autres options ajoutent des raisons absentes ou contredisent la chronologie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que dit le texte du Surrey Iron Railway ?",
+      "options": [
+        "C’est la première ligne publique équipée d’une locomotive à vapeur.",
+        "C’est la ligne où la Rocket a atteint 48 km/h en 1829.",
+        "C’est la première ligne publique, mais elle fonctionnait encore avec des chevaux.",
+        "C’est la première ligne française ouverte en 1827."
+      ],
+      "answerIndex": 2,
+      "evidence": "En 1802, le Surrey Iron Railway est la première ligne publique, mais elle reste hippomobile.",
+      "explanation": "Le texte qualifie cette ligne de première ligne publique tout en précisant qu’elle reste hippomobile, donc sans locomotive à vapeur."
+    },
+    {
+      "id": "q4",
+      "prompt": "En France, comment l’État et les compagnies privées interviennent-ils dans le chemin de fer ?",
+      "options": [
+        "L’État exploite le réseau pendant 99 ans, tandis que les compagnies privées construisent les infrastructures.",
+        "Les banques construisent les infrastructures, et l’État accorde une concession aux voyageurs.",
+        "Les compagnies privées prennent en charge les infrastructures, et l’État exploite les lignes.",
+        "L’État construit les infrastructures, et des compagnies privées exploitent le réseau pendant 99 ans."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’État prend en charge les infrastructures, tandis que des compagnies privées obtiennent une concession d’exploitation de 99 ans.",
+      "explanation": "Le passage répartit clairement les rôles : infrastructures à l’État, exploitation par des compagnies privées pendant 99 ans ; les options inversent ces rôles."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que désignait d’abord le mot « gare » ?",
+      "options": [
+        "Une voie de croisement.",
+        "Un bâtiment destiné à l’accueil des voyageurs.",
+        "Une voiture réservée aux places des passagers.",
+        "Un terme anglais équivalent de railway."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le mot « gare » servait d’abord à désigner une voie de croisement avant de nommer les bâtiments d’accueil.",
+      "explanation": "Le texte oppose l’ancien sens, voie de croisement, au sens plus récent de bâtiment d’accueil."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle idée principale le passage sur le vocabulaire ferroviaire défend-il ?",
+      "options": [
+        "Tous les termes ferroviaires anglais ont été remplacés par des traductions françaises.",
+        "Le français a emprunté des mots à l’anglais, tout en en traduisant certains.",
+        "Le mot « voiture » désigne désormais les wagons de marchandises.",
+        "Le mot « gare » vient de l’anglais railway et n’a pas changé de sens."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le vocabulaire ferroviaire montre l’influence de l’anglais, même si certains mots ont été traduits, comme « chemin de fer » pour railway.",
+      "explanation": "Le paragraphe part de l’influence anglaise puis donne des exemples de traduction et d’emprunts conservés, ce qui correspond à une influence mêlée d’adaptations."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "铁路的历史",
+      "summary": "本文追溯铁路的历史，从矿山的木轨到蒸汽机车，再到最早的客运线路以及由银行资助的铁路公司。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "铁路首先指列车行驶的轨道线路，后来也指人员和货物的运输。",
+            "早在16世纪，矿山中就铺设木轨来引导货车。",
+            "后来，这些木轨被铸铁条取代，随后又被固定在轨枕上并用道砟稳定的钢轨取代。"
+          ]
+        },
+        {
+          "sentences": [
+            "长期以来，最初的货车由马匹牵引，因为车轮在轨道上的摩擦力小，可以运输重物。",
+            "1802年，萨里铁铁路（Surrey Iron Railway）是最早的公共线路，但它仍靠马拉。",
+            "第一台可运行的蒸汽机车于1811年出现，米德尔顿铁路（Middleton Railway）于1812年投入商业运营。",
+            "1829年，乔治·斯蒂芬森的“火箭号”在利物浦—曼彻斯特竞赛中以48公里/小时的速度获胜。"
+          ]
+        },
+        {
+          "sentences": [
+            "铁路的用途最初是工业性的，因为它可以运送煤炭和重货。",
+            "在法国，圣艾蒂安—安德烈济厄—布泰翁线路于1827年开通，随后里昂于1833年被连接起来。",
+            "旅客很快要求享用这种交通方式，尽管人们担心隧道中会生病和窒息。",
+            "由佩雷尔兄弟修建的巴黎—圣日耳曼昂莱线路于1837年8月24日启用，并取得巨大成功。"
+          ]
+        },
+        {
+          "sentences": [
+            "1835年，法国落后于英国和比利时，但工业需要更好的运输。",
+            "国家负责基础设施，而私营公司获得为期99年的经营特许权。",
+            "银行发挥关键作用，因为只有它们才能筹集所需资金。",
+            "1851年有28家公司，而法国国家铁路公司（SNCF）于1938年通过将最后几家大公司国有化而成立。"
+          ]
+        },
+        {
+          "sentences": [
+            "铁路词汇显示出英语的影响，尽管有些词已被翻译，例如用“铁路”（chemin de fer）翻译railway。",
+            "保留了“rail”“ballast”“tender”“wagon”和“tunnel”等词，而“voiture”指旅客座位。",
+            "“gare”一词最初指交会线路，后来才指接待建筑。"
+          ]
+        }
+      ],
+      "glossary": {
+        "ballast": "铺在轨枕下、用来固定和稳定轨道的碎石层。",
+        "traverses": "横向铺在轨道下、用来固定钢轨的轨枕。",
+        "hippomobile": "由马匹牵引的，指依靠马拉运行。",
+        "locomotive": "牵引列车的机车，常指蒸汽机车等动力车。",
+        "acheminer": "把货物或人员运送到目的地。",
+        "asphyxie": "因缺氧而窒息，文中指隧道内空气不足的担忧。",
+        "concession": "政府授予私营公司一定期限的经营权。",
+        "nationalisation": "国家将私营企业收归国有。",
+        "tender": "蒸汽机车后挂的煤水车，用来装载煤和水。",
+        "croisement": "两条线路交会或列车错车的地方。",
+        "frottement": "物体接触移动时产生的摩擦阻力。",
+        "infrastructures": "铁路线路、车站等基础设施。"
+      },
+      "questions": {
+        "q2": "原文把马拉货车的原因明确归为车轮在轨道上摩擦力小，便于运输重物。正确项是第二种说法；其他项提到机车只许在公共线路运行、木轨承重不足或客运更赚钱，原文均未支持，且有的与时间顺序不符。",
+        "q3": "原文说1802年萨里铁铁路是最早的公共线路，但同时指出它仍靠马拉，即hippomobile。正确项是第三种说法；说它配备蒸汽机车、是火箭号创纪录线路或法国1827年线路，都与原文信息不符。",
+        "q4": "原文明确分工：国家承担基础设施，私营公司获得99年经营特许权。正确项是第四种说法；前三项把国家与公司的角色对调，或把银行说成建设者、把特许权给旅客，均不符合原文。",
+        "q5": "原文说gare最初指 voie de croisement（交会线路），后来才指接待建筑。正确项是第一种说法；把接待建筑、旅客座位车厢或英语railway等同词当作最初含义，都与原文的时间先后不符。",
+        "q6": "该段先指出铁路词汇受英语影响，又举例说明有些词被翻译、有些词被保留，因此主旨是法语既借入英语词也翻译部分词。正确项是第二种说法；说所有英语词都被替换、voiture指货运车厢、gare来自railway且词义未变，均与原文相反或无关。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么最初用马来拉货车？",
+          "options": [
+            "因为蒸汽机车只被允许在公共线路上运行。",
+            "因为车轮在轨道上的摩擦力小，使运输重物成为可能。",
+            "因为木轨承受不了机车的重量。",
+            "因为运送旅客比运送货物更赚钱。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本如何说萨里铁铁路（Surrey Iron Railway）？",
+          "options": [
+            "它是最早配备蒸汽机车的公共线路。",
+            "它是1829年火箭号达到48公里/小时的线路。",
+            "它是最早的公共线路，但仍靠马拉运行。",
+            "它是1827年开通的法国最早线路。"
+          ]
+        },
+        "q4": {
+          "prompt": "在法国，国家和私营公司如何参与铁路？",
+          "options": [
+            "国家经营铁路网99年，而私营公司建设基础设施。",
+            "银行建设基础设施，国家向旅客授予特许权。",
+            "私营公司承担基础设施，国家经营线路。",
+            "国家建设基础设施，私营公司经营铁路网99年。"
+          ]
+        },
+        "q5": {
+          "prompt": "“gare”一词最初指什么？",
+          "options": [
+            "一条交会线路。",
+            "一座用于接待旅客的建筑。",
+            "一节专供旅客座位的车厢。",
+            "一个等同于railway的英语词。"
+          ]
+        },
+        "q6": {
+          "prompt": "关于铁路词汇的段落主张的主要观点是什么？",
+          "options": [
+            "所有英语铁路术语都被法语翻译取代了。",
+            "法语借用了英语词，同时也翻译了其中一些词。",
+            "“voiture”一词现在指货运车厢。",
+            "“gare”一词来自英语railway，且词义没有变化。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Chemin de fer",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2553622&title=Chemin%20de%20fer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "2553622"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-chemin-de-fer-976bffe0d6f4.jpg",
+    "alt": "Matterhorn from the train to the Gornergrat",
+    "author": "Alps",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Matterhorn.jpg?oldid=976839039",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 960×1373 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1373,
+    "byteLength": 454833,
+    "sha256": "976bffe0d6f4f89b376e5cc346355b47dd84ce682f3696128b68c3d30c90567d",
+    "fileRevisionId": "976839039",
+    "retrievedAt": "2026-11-28"
+  }
+}

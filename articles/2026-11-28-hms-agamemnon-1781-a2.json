@@ -1,0 +1,240 @@
+{
+  "id": "2026-11-28-hms-agamemnon-1781-a2",
+  "title": "Le HMS Agamemnon, navire préféré de Nelson",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Le HMS Agamemnon était un navire de guerre britannique à 64 canons. Il a servi pendant plusieurs guerres et Horatio Nelson l'aimait beaucoup.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le HMS Agamemnon est un navire de guerre de la Royal Navy.",
+        "Il a 64 canons et il est le premier navire à porter ce nom.",
+        "Il participe à la guerre d'indépendance des États-Unis et aux guerres de Napoléon."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1793, Horatio Nelson devient capitaine du navire pendant trois ans.",
+        "Le navire navigue en Méditerranée.",
+        "En 1797, il connaît des révoltes de marins.",
+        "En 1801, il participe à la bataille de Copenhague, mais il s'échoue avant les combats."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1805, l'Agamemnon combat à la bataille de Trafalgar.",
+        "Il est dans le groupe de navires de Nelson.",
+        "Il réussit à capturer le navire espagnol Santísima Trinidad.",
+        "Après cela, il sert au large du Brésil."
+      ]
+    },
+    {
+      "sentences": [
+        "En juin 1809, une tempête pousse le navire sur un rocher.",
+        "L'Agamemnon coule dans le río de la Plata.",
+        "Personne ne meurt et l'équipage sauve beaucoup de provisions.",
+        "En 1993, on retrouve l'épave dans la baie de Maldonado."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "canons"
+    },
+    {
+      "term": "guerre d'indépendance"
+    },
+    {
+      "term": "Méditerranée"
+    },
+    {
+      "term": "révoltes"
+    },
+    {
+      "term": "s'échoue"
+    },
+    {
+      "term": "capturer"
+    },
+    {
+      "term": "provisions"
+    },
+    {
+      "term": "épave"
+    },
+    {
+      "term": "baie"
+    },
+    {
+      "term": "Trafalgar"
+    },
+    {
+      "term": "Copenhague"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Que se passe-t-il en juin 1809 pour l'Agamemnon ?",
+      "options": [
+        "Il capture le navire espagnol Santísima Trinidad.",
+        "Il participe à la bataille de Trafalgar.",
+        "Une tempête le pousse sur un rocher.",
+        "Horatio Nelson devient son capitaine."
+      ],
+      "answerIndex": 2,
+      "evidence": "En juin 1809, une tempête pousse le navire sur un rocher.",
+      "explanation": "La date de juin 1809 est associée à une tempête et à un rocher ; les autres faits ont d'autres dates dans l'article."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle phrase résume le mieux l'article ?",
+      "options": [
+        "Le HMS Agamemnon est un navire espagnol capturé à Trafalgar.",
+        "Le HMS Agamemnon est un navire de guerre qui participe à plusieurs guerres et batailles, puis coule.",
+        "Le HMS Agamemnon est un navire de commerce qui transporte des provisions au Brésil.",
+        "Le HMS Agamemnon est un navire construit en 1993 pour chercher une épave."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le HMS Agamemnon est un navire de guerre de la Royal Navy.",
+      "explanation": "Le texte décrit d'abord un navire de guerre, puis ses combats et son naufrage ; les autres options ajoutent un rôle ou une origine absents."
+    },
+    {
+      "id": "q4",
+      "prompt": "À la bataille de Copenhague en 1801, que fait l'Agamemnon ?",
+      "options": [
+        "Il coule dans le río de la Plata.",
+        "Il navigue au large du Brésil.",
+        "Il capture le Santísima Trinidad.",
+        "Il s'échoue avant les combats."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1801, il participe à la bataille de Copenhague, mais il s'échoue avant les combats.",
+      "explanation": "Copenhague est liée à un échouement avant les combats, et non à une capture ou à un naufrage en Amérique du Sud."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "HMS阿伽门农号：纳尔逊最喜爱的战舰",
+      "summary": "HMS阿伽门农号是一艘有64门火炮的英国军舰。它曾参加多场战争，霍雷肖·纳尔逊非常喜欢它。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "HMS阿伽门农号是英国皇家海军的一艘军舰。",
+            "它拥有64门火炮，并且是第一艘以这个名字命名的舰船。",
+            "它参加了美国独立战争和拿破仑战争。"
+          ]
+        },
+        {
+          "sentences": [
+            "1793年，霍雷肖·纳尔逊成为该舰舰长，任期三年。",
+            "该舰航行于地中海。",
+            "1797年，它经历了水兵叛乱。",
+            "1801年，它参加了哥本哈根海战，但在战斗前搁浅。"
+          ]
+        },
+        {
+          "sentences": [
+            "1805年，阿伽门农号参加了特拉法加海战。",
+            "它属于纳尔逊的舰船编队。",
+            "它成功俘获了西班牙船只圣三位一体号。",
+            "此后，它在巴西沿海服役。"
+          ]
+        },
+        {
+          "sentences": [
+            "1809年6月，一场风暴把该舰推到岩石上。",
+            "阿伽门农号在拉普拉塔河沉没。",
+            "无人死亡，船员救下了大量补给品。",
+            "1993年，人们在马尔多纳多湾找到了沉船残骸。"
+          ]
+        }
+      ],
+      "glossary": {
+        "canons": "火炮；舰炮，指军舰上装备的用于射击的武器。",
+        "guerre d'indépendance": "独立战争；此处指美国独立战争，即北美殖民地脱离英国统治的战争。",
+        "Méditerranée": "地中海，位于欧洲、非洲和亚洲之间的海域。",
+        "révoltes": "叛乱；此处指水兵发动的反抗或起义。",
+        "s'échoue": "搁浅；指船只因触礁或驶入浅水而无法航行。",
+        "capturer": "俘获；指在战斗中夺取敌方船只或人员。",
+        "provisions": "补给品；指食物、物资等储备。",
+        "épave": "沉船残骸；指沉没或损毁后留下的船体。",
+        "baie": "海湾；海岸线凹入陆地形成的海域。",
+        "Trafalgar": "特拉法加；1805年英国海军与法西联合舰队交战的海角或海战地点。",
+        "Copenhague": "哥本哈根；丹麦首都，此处指1801年哥本哈根海战。"
+      },
+      "questions": {
+        "q2": "证据句把1809年6月与“一场风暴把该舰推到岩石上”直接联系起来；因此正确内容是“一场风暴把它推到岩石上”。“它俘获了西班牙船只圣三位一体号”发生在1805年特拉法加海战；“它参加了特拉法加海战”也是1805年；“霍雷肖·纳尔逊成为它的舰长”发生在1793年，均不是1809年6月。",
+        "q3": "文章开头说HMS阿伽门农号是皇家海军军舰，随后叙述它参加多场战争与战斗，最后写它沉没；因此“一艘参加多场战争和战斗、后来沉没的军舰”最能概括全文。“在特拉法加被俘获的西班牙船只”与文章相反：它是英国军舰，并俘获了西班牙船只；“在巴西运输补给品的商船”把军舰误作商船，且巴西只是服役地点；“建于1993年、用于寻找沉船的船”混淆了1993年找到残骸的事实。",
+        "q4": "证据句说1801年它参加哥本哈根海战，“但在战斗前搁浅”；因此正确内容是“它在战斗前搁浅”。“它沉没在拉普拉塔河”发生在1809年；“它在巴西沿海航行”是特拉法加之后的事；“它俘获了圣三位一体号”发生在1805年特拉法加海战，均不属于1801年哥本哈根海战。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "1809年6月，阿伽门农号发生了什么？",
+          "options": [
+            "它俘获了西班牙船只圣三位一体号。",
+            "它参加了特拉法加海战。",
+            "一场风暴把它推到岩石上。",
+            "霍雷肖·纳尔逊成为它的舰长。"
+          ]
+        },
+        "q3": {
+          "prompt": "哪句话最能概括文章？",
+          "options": [
+            "HMS阿伽门农号是一艘在特拉法加被俘获的西班牙船只。",
+            "HMS阿伽门农号是一艘参加多场战争和战斗、后来沉没的军舰。",
+            "HMS阿伽门农号是一艘在巴西运输补给品的商船。",
+            "HMS阿伽门农号是一艘建于1993年、用于寻找沉船的船。"
+          ]
+        },
+        "q4": {
+          "prompt": "1801年哥本哈根海战中，阿伽门农号做了什么？",
+          "options": [
+            "它沉没在拉普拉塔河。",
+            "它在巴西沿海航行。",
+            "它俘获了圣三位一体号。",
+            "它在战斗前搁浅。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "HMS Agamemnon (1781)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240310509",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "240310509"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-hms-agamemnon-1781-a2-abd60603388d.jpg",
+    "alt": "Illustration de l'article « Le HMS Agamemnon, navire préféré de Nelson »",
+    "author": "William Ridley",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BenjaminCaldwell1820.jpg?oldid=1303826156",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 540,
+    "height": 737,
+    "byteLength": 109940,
+    "sha256": "abd60603388de9f094963dc986cc11beb33d14c0c22525704ea9f47e55797830",
+    "fileRevisionId": "1303826156",
+    "retrievedAt": "2026-11-28"
+  }
+}

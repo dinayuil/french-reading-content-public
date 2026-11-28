@@ -1,0 +1,283 @@
+{
+  "id": "2026-11-28-hms-agamemnon-1781-b1",
+  "title": "Le HMS Agamemnon, le navire préféré de Nelson",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-11-28",
+  "summary": "Le HMS Agamemnon est un navire de guerre britannique du XVIIIe siècle. Il a servi sous Nelson et a participé à plusieurs batailles avant de couler en 1809.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le HMS Agamemnon est un navire de ligne britannique de 64 canons.",
+        "Il appartient à la Royal Navy et porte le nom d’un héros grec.",
+        "C’est le premier navire de la Royal Navy à utiliser ce nom."
+      ]
+    },
+    {
+      "sentences": [
+        "Le navire participe à la guerre d’indépendance des États-Unis.",
+        "Il sert aussi pendant les guerres de la Révolution française et les guerres napoléoniennes.",
+        "Horatio Nelson est son capitaine de janvier 1793 à 1796.",
+        "Il considère l’Agamemnon comme son navire préféré."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1797, l’équipage participe à une révolte de marins, la mutinerie du Nore.",
+        "En 1801, le navire est présent à la première bataille de Copenhague, mais il s’échoue.",
+        "En 1805, il combat à Trafalgar avec Nelson.",
+        "Il aide à capturer le grand navire espagnol Santísima Trinidad."
+      ]
+    },
+    {
+      "sentences": [
+        "Après Trafalgar, l’Agamemnon sert au large de l’Amérique du Sud.",
+        "Le navire est très usé et il a besoin de réparations.",
+        "En juin 1809, il heurte un écueil dans l’embouchure du río de la Plata.",
+        "La tempête et le mauvais état du navire empêchent de le sauver."
+      ]
+    },
+    {
+      "sentences": [
+        "Aucun mort n’est à déplorer et la plupart des provisions sont sauvées.",
+        "Le capitaine est dégagé de toute responsabilité.",
+        "L’épave est retrouvée en 1993 dans la baie de Maldonado.",
+        "Des objets sont récupérés, dont un canon du navire."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "navire de ligne"
+    },
+    {
+      "term": "Royal Navy"
+    },
+    {
+      "term": "guerre d’indépendance"
+    },
+    {
+      "term": "guerres napoléoniennes"
+    },
+    {
+      "term": "mutinerie du Nore"
+    },
+    {
+      "term": "s’échoue"
+    },
+    {
+      "term": "Santísima Trinidad"
+    },
+    {
+      "term": "écueil"
+    },
+    {
+      "term": "embouchure"
+    },
+    {
+      "term": "épave"
+    },
+    {
+      "term": "baie de Maldonado"
+    },
+    {
+      "term": "provisions"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi l’Agamemnon ne peut-il pas être sauvé après avoir heurté un écueil en juin 1809 ?",
+      "options": [
+        "Parce que le capitaine est dégagé de toute responsabilité.",
+        "Parce que le mauvais temps et l’état dégradé du navire rendent le sauvetage impossible.",
+        "Parce que la plupart des provisions ont été sauvées.",
+        "Parce que l’épave est retrouvée en 1993."
+      ],
+      "answerIndex": 1,
+      "evidence": "La tempête et le mauvais état du navire empêchent de le sauver.",
+      "explanation": "Le sauvetage échoue à cause de deux facteurs indiqués ensemble : les conditions météorologiques et l’usure du navire. Les autres options concernent le bilan, la responsabilité du capitaine ou la découverte ultérieure de l’épave."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quand Horatio Nelson est-il capitaine de l’Agamemnon ?",
+      "options": [
+        "En 1797, pendant la mutinerie du Nore.",
+        "En 1801, à la première bataille de Copenhague.",
+        "De janvier 1793 à 1796.",
+        "En 1805, à Trafalgar."
+      ],
+      "answerIndex": 2,
+      "evidence": "Horatio Nelson est son capitaine de janvier 1793 à 1796.",
+      "explanation": "Le texte donne cette période précise pour le commandement de Nelson. Les autres dates correspondent à d’autres événements du navire, pas à la durée de son commandement."
+    },
+    {
+      "id": "q4",
+      "prompt": "En 1801, que se passe-t-il pour l’Agamemnon à la première bataille de Copenhague ?",
+      "options": [
+        "Il est absent, car il sert au large de l’Amérique du Sud.",
+        "Il capture le grand navire espagnol Santísima Trinidad.",
+        "Il est dégagé de toute responsabilité après la bataille.",
+        "Il participe à la bataille, mais il s’échoue."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1801, le navire est présent à la première bataille de Copenhague, mais il s’échoue.",
+      "explanation": "Le texte indique que le navire est présent à la bataille, puis qu’il s’échoue. La capture du Santísima Trinidad est liée à Trafalgar, et les autres options ne correspondent pas à cet épisode."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel est le rôle principal du dernier paragraphe ?",
+      "options": [
+        "Il présente le bilan de la perte du navire et la redécouverte de l’épave.",
+        "Il explique les causes de la mutinerie du Nore.",
+        "Il raconte la carrière de Nelson avant son commandement.",
+        "Il liste les réparations faites après la bataille de Trafalgar."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’épave est retrouvée en 1993 dans la baie de Maldonado.",
+      "explanation": "Le paragraphe enchaîne le bilan humain et matériel, la responsabilité du capitaine, puis la redécouverte de l’épave et la récupération d’objets. Il ne traite ni de la mutinerie, ni de Nelson avant 1793, ni des réparations après Trafalgar."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "HMS阿伽门农号：纳尔逊最喜爱的军舰",
+      "summary": "HMS阿伽门农号是18世纪的一艘英国军舰。它曾在纳尔逊麾下服役，并参加过多次战斗，于1809年沉没。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "HMS阿伽门农号是一艘英国64门炮战列舰。",
+            "它属于英国皇家海军，并以一位希腊英雄的名字命名。",
+            "它是英国皇家海军第一艘使用这一名称的军舰。"
+          ]
+        },
+        {
+          "sentences": [
+            "这艘船参加了美国独立战争。",
+            "它也在法国大革命战争和拿破仑战争期间服役。",
+            "霍雷肖·纳尔逊从1793年1月到1796年担任它的舰长。",
+            "他认为阿伽门农号是他最喜欢的军舰。"
+          ]
+        },
+        {
+          "sentences": [
+            "1797年，船员参与了一场水手起义，即诺尔兵变。",
+            "1801年，这艘船参加了第一次哥本哈根海战，但搁浅了。",
+            "1805年，它与纳尔逊一起在特拉法尔加作战。",
+            "它协助俘获了西班牙大型军舰圣三位一体号。"
+          ]
+        },
+        {
+          "sentences": [
+            "特拉法尔加之后，阿伽门农号在南美洲外海服役。",
+            "这艘船磨损严重，需要修理。",
+            "1809年6月，它在拉普拉塔河河口撞上暗礁。",
+            "风暴和船只的糟糕状况使救援无法进行。"
+          ]
+        },
+        {
+          "sentences": [
+            "没有人员死亡，大部分补给被抢救下来。",
+            "舰长被免除了全部责任。",
+            "1993年，沉船残骸在马尔多纳多湾被发现。",
+            "一些物品被打捞上来，其中包括这艘船的一门炮。"
+          ]
+        }
+      ],
+      "glossary": {
+        "navire de ligne": "指风帆时代的主力战列舰，按火炮数量分级并排成战列线作战。",
+        "Royal Navy": "英国皇家海军，英国的海军力量。",
+        "guerre d’indépendance": "这里指美国独立战争，北美殖民地脱离英国统治的战争。",
+        "guerres napoléoniennes": "拿破仑战争，指拿破仑时期法国与欧洲多国之间的一系列战争。",
+        "mutinerie du Nore": "诺尔兵变，1797年英国皇家海军水手在诺尔锚地发生的起义。",
+        "s’échoue": "搁浅，指船只误入浅水或触底而无法航行。",
+        "Santísima Trinidad": "圣三位一体号，西班牙大型战舰，在特拉法尔加海战中被俘。",
+        "écueil": "暗礁，水下或接近水面的岩石，对航行有危险。",
+        "embouchure": "河口，河流注入海洋或湖泊的地方。",
+        "épave": "沉船残骸，失事船只的遗留物。",
+        "baie de Maldonado": "马尔多纳多湾，位于乌拉圭的海湾。",
+        "provisions": "补给品，船上储备的食物和其他物资。"
+      },
+      "questions": {
+        "q2": "证据句把无法救援归因于风暴和船只状况糟糕这两个因素。第二项“恶劣天气和船只状况恶化使救援不可能”正是这两点的合并；第一项讲舰长免责，第三项讲补给获救，第四项讲1993年发现残骸，都是事后结果而非无法救援的原因。",
+        "q3": "证据句给出纳尔逊任舰长的精确时段：1793年1月至1796年。第三项“从1793年1月到1796年”与之完全一致；第一项1797年诺尔兵变、第二项1801年哥本哈根、第四项1805年特拉法尔加都是该舰其他事件的时间，不是纳尔逊的指挥期。",
+        "q4": "证据句说明1801年该舰出现在第一次哥本哈根海战，但随后搁浅。第四项“它参加了战斗，但搁浅了”对应这一转折；第一项说它缺席并在南美外海服役不符合1801年，第二项俘获圣三位一体号属于特拉法尔加，第三项把免除责任说成战斗后发生也不符合该段所述。",
+        "q5": "最后一段先写无人员死亡和补给获救，再写舰长免责，最后写1993年在马尔多纳多湾发现残骸并打捞物品；因此主要作用是呈现损失结果和残骸重新发现。第一项“它介绍了军舰损失的结果以及残骸的重新发现”概括了这一点；第二项诺尔兵变在第三段，第三项纳尔逊早期生涯不在该段，第四项特拉法尔加后的修理也不是该段重点。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么阿伽门农号在1809年6月撞上暗礁后无法获救？",
+          "options": [
+            "因为舰长被免除了全部责任。",
+            "因为恶劣天气和船只状况恶化使救援不可能。",
+            "因为大部分补给已被抢救下来。",
+            "因为沉船残骸于1993年被发现。"
+          ]
+        },
+        "q3": {
+          "prompt": "霍雷肖·纳尔逊何时担任阿伽门农号舰长？",
+          "options": [
+            "1797年，诺尔兵变期间。",
+            "1801年，第一次哥本哈根海战期间。",
+            "从1793年1月到1796年。",
+            "1805年，特拉法尔加期间。"
+          ]
+        },
+        "q4": {
+          "prompt": "1801年第一次哥本哈根海战时，阿伽门农号发生了什么？",
+          "options": [
+            "它缺席，因为它在南美洲外海服役。",
+            "它俘获了西班牙大型军舰圣三位一体号。",
+            "战斗后它被免除了全部责任。",
+            "它参加了战斗，但搁浅了。"
+          ]
+        },
+        "q5": {
+          "prompt": "最后一段的主要作用是什么？",
+          "options": [
+            "它介绍了军舰损失的结果以及残骸的重新发现。",
+            "它解释了诺尔兵变的原因。",
+            "它讲述了纳尔逊在担任舰长之前的生涯。",
+            "它列出了特拉法尔加海战后进行的修理。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "HMS Agamemnon (1781)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240310509",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "240310509"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-hms-agamemnon-1781-b1-abd60603388d.jpg",
+    "alt": "Illustration de l'article « Le HMS Agamemnon, le navire préféré de Nelson »",
+    "author": "William Ridley",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BenjaminCaldwell1820.jpg?oldid=1303826156",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 540,
+    "height": 737,
+    "byteLength": 109940,
+    "sha256": "abd60603388de9f094963dc986cc11beb33d14c0c22525704ea9f47e55797830",
+    "fileRevisionId": "1303826156",
+    "retrievedAt": "2026-11-28"
+  }
+}

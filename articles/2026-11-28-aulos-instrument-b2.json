@@ -1,0 +1,331 @@
+{
+  "id": "2026-11-28-aulos-instrument-b2",
+  "title": "L’aulos, un instrument au cœur de l’Antiquité gréco-romaine",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-11-28",
+  "summary": "L’aulos, instrument à vent à anche de l’Antiquité gréco-romaine, accompagne les rites, les concours et la vie sociale avant de disparaître progressivement.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’aulos est un instrument à vent très répandu dans l’Antiquité grecque et romaine, où il sert lors de rites religieux et de nombreuses occasions sociales.",
+        "Il est composé d’un tuyau percé de trous et d’une anche battante, simple ou double, et il est souvent joué par paire.",
+        "Bien qu’on le traduise parfois par « flûte », cette expression est inexacte, car son fonctionnement se rapproche plutôt de la clarinette ou du hautbois.",
+        "Les Romains l’appellent tibia et y apportent des innovations techniques à partir du Ier siècle de notre ère."
+      ]
+    },
+    {
+      "sentences": [
+        "L’origine de l’aulos grec remonterait à la civilisation des Cyclades, entre le IIIe et le IIe millénaire avant notre ère.",
+        "Des instruments comparables apparaissent ensuite en Égypte, tandis que les sources grecques couvrent environ dix siècles, du VIe siècle avant notre ère au IVe siècle après.",
+        "Des exemplaires complets et de nombreux fragments, surtout en os ou en ivoire, sont conservés dans les musées, notamment en Grèce et en Italie.",
+        "Quelques rares instruments en bois sont exposés au Louvre et au British Museum."
+      ]
+    },
+    {
+      "sentences": [
+        "L’aulos n’est jamais considéré comme un instrument national, mais il accompagne presque toutes les activités sociales.",
+        "Il est présent dans les banquets, les funérailles, les sacrifices et même sur les navires de guerre, où il rythme les mouvements des rameurs.",
+        "En Grèce, il fait partie de l’éducation aristocratique, même si Athènes le bannit de l’enseignement des citoyens entre 450 et 440 avant notre ère.",
+        "Les aulètes, souvent des professionnels, jouent un rôle central dans les sacrifices et dirigent parfois l’ensemble musical."
+      ]
+    },
+    {
+      "sentences": [
+        "L’aulos est associé à des concours prestigieux : un solo figure aux Jeux pythiques dès 586 avant notre ère, avant celui de la lyre.",
+        "Les meilleurs aulètes deviennent des vedettes, voyagent pour donner des récitals et peuvent gagner beaucoup d’argent.",
+        "Dans la mythologie, l’instrument est lié à Marsyas, qui perd un défi face à Apollon et subit un châtiment cruel.",
+        "À partir du IVe et du Ve siècle, les dernières mentions de l’aulos apparaissent chez des poètes, puis l’instrument disparaît progressivement."
+      ]
+    },
+    {
+      "sentences": [
+        "Les auloi forment une famille d’instruments à vent qui comprend notamment l’aulos phrygien, le monaule et le plagiaule.",
+        "Leur fabrication est exigeante : les anches sont taillées dans du roseau et les tuyaux peuvent être en roseau, en buis, en os, en ivoire ou en métal.",
+        "Certains instruments professionnels, très coûteux, comportent de nombreux trous et des viroles permettant de modifier les intervalles.",
+        "Cette complexité explique en partie la difficulté de leur pratique et la nécessité d’un long apprentissage."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "anche battante"
+    },
+    {
+      "term": "hautbois"
+    },
+    {
+      "term": "tibia"
+    },
+    {
+      "term": "Cyclades"
+    },
+    {
+      "term": "aulètes"
+    },
+    {
+      "term": "Jeux pythiques"
+    },
+    {
+      "term": "viroles"
+    },
+    {
+      "term": "plagiaule"
+    },
+    {
+      "term": "monaule"
+    },
+    {
+      "term": "buis"
+    },
+    {
+      "term": "roseau"
+    },
+    {
+      "term": "auloi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi l’emploi du mot « flûte » pour désigner l’aulos est-il jugé inexact ?",
+      "options": [
+        "Parce que l’aulos est toujours joué par paire, contrairement à la flûte.",
+        "Parce que son mécanisme sonore le rapproche de la clarinette ou du hautbois.",
+        "Parce qu’il est fabriqué uniquement en os ou en ivoire.",
+        "Parce que les Romains l’appellent tibia et non flûte."
+      ],
+      "answerIndex": 1,
+      "evidence": "Bien qu’on le traduise parfois par « flûte », cette expression est inexacte, car son fonctionnement se rapproche plutôt de la clarinette ou du hautbois.",
+      "explanation": "Le texte oppose l’étiquette « flûte » au mode de production du son de l’aulos, qu’il rapproche de celui de la clarinette ou du hautbois ; les autres options portent sur la paire, les matériaux ou le nom latin."
+    },
+    {
+      "id": "q2",
+      "prompt": "Selon le texte, pourquoi la pratique de certains auloi professionnels exige-t-elle un long apprentissage ?",
+      "options": [
+        "Parce que leur conception complexe, avec de nombreux trous et viroles, rend leur maîtrise difficile.",
+        "Parce que leur fabrication est si peu coûteuse qu’ils sont accessibles à tous.",
+        "Parce qu’ils servent uniquement lors des funérailles.",
+        "Parce qu’ils sont toujours joués seuls, sans ensemble musical."
+      ],
+      "answerIndex": 0,
+      "evidence": "Cette complexité explique en partie la difficulté de leur pratique et la nécessité d’un long apprentissage.",
+      "explanation": "Le paragraphe relie la complexité de certains instruments professionnels, avec trous et viroles, à la difficulté de jeu et à un apprentissage long ; les autres causes proposées ne sont pas données."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel rôle joue le deuxième paragraphe dans l’article ?",
+      "options": [
+        "Il explique les innovations techniques apportées par les Romains.",
+        "Il retrace les origines possibles de l’aulos et la nature des sources conservées.",
+        "Il décrit la carrière prestigieuse des meilleurs aulètes.",
+        "Il présente la famille des auloi et leurs matériaux de fabrication."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’origine de l’aulos grec remonterait à la civilisation des Cyclades, entre le IIIe et le IIe millénaire avant notre ère.",
+      "explanation": "Ce paragraphe ouvre sur l’origine cycladique puis évoque les sources et les fragments conservés ; il ne traite ni des innovations romaines ni de la famille des auloi."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quelle idée générale l’article donne-t-il de la place sociale de l’aulos ?",
+      "options": [
+        "Il est réservé aux cérémonies religieuses et absent des banquets comme des navires.",
+        "Il est très présent dans la vie sociale sans être l’instrument national d’un peuple.",
+        "Il est d’origine romaine et remplace les instruments grecs dès le Ier siècle.",
+        "Il disparaît dès le IVe siècle avant notre ère, après les Jeux pythiques."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’aulos n’est jamais considéré comme un instrument national, mais il accompagne presque toutes les activités sociales.",
+      "explanation": "Le texte oppose explicitement l’absence de statut national à une présence dans presque toutes les activités sociales ; les autres options restreignent à tort son usage, lui donnent une origine romaine ou fixent une disparition trop précoce."
+    },
+    {
+      "id": "q9",
+      "prompt": "Que dit le texte du rapport entre l’aulos et l’éducation en Grèce ?",
+      "options": [
+        "Il est obligatoire pour tous les citoyens athéniens à partir de 450 avant notre ère.",
+        "Il est absent de l’éducation aristocratique mais enseigné aux rameurs.",
+        "Athènes l’impose dans l’enseignement des citoyens entre 450 et 440 avant notre ère.",
+        "Intégré à la formation de l’aristocratie, il est cependant écarté de l’enseignement des citoyens à Athènes pendant les années 450-440 avant notre ère."
+      ],
+      "answerIndex": 3,
+      "evidence": "En Grèce, il fait partie de l’éducation aristocratique, même si Athènes le bannit de l’enseignement des citoyens entre 450 et 440 avant notre ère.",
+      "explanation": "Le texte présente l’aulos comme lié à l’éducation aristocratique, tout en soulignant son exclusion de l’enseignement athénien durant une période précise ; les autres options contredisent cette exclusion ou en inversent le cadre."
+    },
+    {
+      "id": "q10",
+      "prompt": "Dans quel contexte l’aulos peut-il avoir une fonction de rythme ?",
+      "options": [
+        "À bord des bâtiments militaires, pour donner la cadence aux rameurs.",
+        "Lors des funérailles, pour régler la marche des pleureuses.",
+        "Dans les banquets, pour annoncer les sacrifices.",
+        "Pendant les concours, pour accompagner la lyre."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il est présent dans les banquets, les funérailles, les sacrifices et même sur les navires de guerre, où il rythme les mouvements des rameurs.",
+      "explanation": "Le texte mentionne explicitement les navires de guerre et le rythme imprimé aux mouvements des rameurs ; les autres contextes sont cités comme occasions sociales, mais sans fonction de cadence."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿夫洛斯管：古希腊罗马时代的一种核心乐器",
+      "summary": "阿夫洛斯管是古希腊罗马时期带簧片的管乐器，伴随仪式、竞赛和社会生活，后逐渐消失。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿夫洛斯管是古希腊罗马时期非常流行的管乐器，用于宗教仪式和许多社会场合。",
+            "它由一根钻有孔洞的管子和一片单簧或双簧的拍打簧组成，并且常常成对演奏。",
+            "虽然人们有时把它译作“长笛”，但这个说法并不准确，因为它的运作方式更接近单簧管或双簧管。",
+            "罗马人称它为tibia，并从公元1世纪起对它进行技术革新。"
+          ]
+        },
+        {
+          "sentences": [
+            "希腊阿夫洛斯管的起源可追溯到基克拉泽斯文明，时间在公元前第三至第二千年之间。",
+            "此后在埃及出现了类似乐器，而希腊文献资料覆盖约十个世纪，从公元前6世纪到公元4世纪。",
+            "完整的实物和许多残片，尤其是骨制或象牙制的，保存在博物馆中，特别是在希腊和意大利。",
+            "少数罕见的木制乐器陈列在卢浮宫和大英博物馆。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿夫洛斯管从未被视为民族乐器，但它几乎伴随所有社会活动。",
+            "它出现在宴会、葬礼、献祭中，甚至出现在战船上，为划桨手的动作打节奏。",
+            "在希腊，它属于贵族教育的一部分，尽管雅典在公元前450至440年间禁止在公民教育中使用它。",
+            "阿夫洛斯管演奏者往往是专业人士，在献祭中发挥核心作用，有时还指挥整个乐队。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿夫洛斯管与一些著名竞赛有关：从公元前586年起，皮提亚竞技会就有独奏项目，早于里拉琴的独奏。",
+            "最优秀的演奏者成为明星，四处旅行举办演奏会，并能赚很多钱。",
+            "在神话中，这件乐器与马西亚斯有关，他在与阿波罗的比赛中落败并遭受残酷惩罚。",
+            "从公元4世纪和5世纪起，诗人们笔下出现关于阿夫洛斯管的最后记载，随后这件乐器逐渐消失。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿夫洛斯管族（auloi）构成一个管乐器家族，尤其包括弗里吉亚阿夫洛斯管、单管和侧管。",
+            "它们的制作要求很高：簧片用芦苇削成，管身可以用芦苇、黄杨木、骨、象牙或金属制成。",
+            "某些专业乐器非常昂贵，带有许多孔和箍环，可用来改变音程。",
+            "这种复杂性部分解释了它们演奏的难度以及长期学习的必要性。"
+          ]
+        }
+      ],
+      "glossary": {
+        "anche battante": "一种靠簧片拍打而发声的簧片；文中说阿夫洛斯管使用单簧或双簧的拍打簧。",
+        "hautbois": "双簧管，一种以双簧发声的木管乐器；文中用它说明阿夫洛斯管的发声方式更接近双簧管而非长笛。",
+        "tibia": "罗马人对阿夫洛斯管的称呼；文中说明罗马人从公元1世纪起对这类乐器有所改良。",
+        "Cyclades": "基克拉泽斯群岛，位于爱琴海；文中把希腊阿夫洛斯管的可能起源追溯到该地文明。",
+        "aulètes": "阿夫洛斯管演奏者；文中说他们常是专业人士，在献祭中作用重要，有时指挥乐队。",
+        "Jeux pythiques": "皮提亚竞技会，古希腊重要竞赛；文中说公元前586年起有阿夫洛斯管独奏项目，早于里拉琴。",
+        "viroles": "乐器上的箍环或套管；文中说某些专业阿夫洛斯管用它们改变音程。",
+        "plagiaule": "阿夫洛斯管族中的一种管乐器，名称见于文中与弗里吉亚阿夫洛斯管、单管并列。",
+        "monaule": "单管阿夫洛斯管，文中列为阿夫洛斯管族的一种。",
+        "buis": "黄杨木，一种木材；文中列为阿夫洛斯管管身可能使用的材料之一。",
+        "roseau": "芦苇，文中说簧片由芦苇削成，管身也可用芦苇制作。",
+        "auloi": "阿夫洛斯管的复数形式，指这一族管乐器；文中说该族包括弗里吉亚阿夫洛斯管、单管和侧管等。"
+      },
+      "questions": {
+        "q1": "文中把“长笛”这一称呼判为不准确，理由是阿夫洛斯管的发声机制更接近单簧管或双簧管，因此正确项是第二项。第一项谈成对演奏，第三项谈骨或象牙材料，第四项谈拉丁名，均不是文中给出的不准确原因。",
+        "q2": "末段把某些专业乐器的复杂性（许多孔和箍环）与演奏困难、需要长期学习联系起来，所以正确项是第一项。第二项把昂贵说成低廉，第三项把用途限为葬礼，第四项说总是独奏，均与文本相反或无据。",
+        "q5": "第二段先提出基克拉泽斯起源，再谈埃及类似乐器、希腊文献跨度、博物馆藏品和木制乐器，因此它追溯可能起源并说明保存资料的性质，正确项是第二项。第一项属于第一段罗马革新，第三项在第四段，第四项在第五段。",
+        "q7": "文中明确说阿夫洛斯管从未被视为民族乐器，却几乎伴随所有社会活动，因此正确项是第二项。第一项把宴会和船只排除，第三项把起源说成罗马并称取代希腊乐器，第四项把消失提前到公元前4世纪，均与文本不符。",
+        "q9": "文本一方面说阿夫洛斯管属于贵族教育，另一方面说雅典在公元前450至440年间禁止它进入公民教育；第四项同时保留这两层意思，故正确。第一项把禁止说成义务，第二项否认贵族教育，第三项把禁止说成强加，均与文本相反。",
+        "q10": "文本在列举宴会、葬礼、献祭后，特别说战船上阿夫洛斯管为划桨手动作打节奏；第一项对应这一节奏功能，故正确。第二、第三、第四项虽提到葬礼、宴会或竞赛，但文本没有给它们配以送葬步伐、献祭宣告或伴奏里拉琴的节奏功能。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么用“长笛”一词来指称阿夫洛斯管被认为不准确？",
+          "options": [
+            "因为阿夫洛斯管总是成对演奏，而长笛不是。",
+            "因为它的发声机制更接近单簧管或双簧管。",
+            "因为它只用骨或象牙制作。",
+            "因为罗马人称它为tibia而不是长笛。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，为什么某些专业阿夫洛斯管的演奏需要长期学习？",
+          "options": [
+            "因为其复杂设计带有许多孔和箍环，使其难以掌握。",
+            "因为其制作成本如此低廉，以致人人可用。",
+            "因为它们只在葬礼上使用。",
+            "因为它们总是独奏，没有合奏。"
+          ]
+        },
+        "q5": {
+          "prompt": "第二段在文章中起什么作用？",
+          "options": [
+            "解释罗马人带来的技术创新。",
+            "追溯阿夫洛斯管可能的起源以及保存下来的资料性质。",
+            "描述最优秀阿夫洛斯管演奏者的辉煌生涯。",
+            "介绍阿夫洛斯管族及其制作材料。"
+          ]
+        },
+        "q7": {
+          "prompt": "文章对阿夫洛斯管的社会地位给出了什么总体看法？",
+          "options": [
+            "它专用于宗教仪式，在宴会和船只上都缺席。",
+            "它广泛存在于社会生活中，但不是某个民族的民族乐器。",
+            "它起源于罗马，并从公元1世纪起取代希腊乐器。",
+            "它在公元前4世纪、皮提亚竞技会之后不久就消失了。"
+          ]
+        },
+        "q9": {
+          "prompt": "文本如何说明阿夫洛斯管与希腊教育的关系？",
+          "options": [
+            "从公元前450年起，它对所有雅典公民都是义务性的。",
+            "它不在贵族教育中，却教给划桨手。",
+            "雅典在公元前450至440年间把它强加给公民教育。",
+            "它虽被纳入贵族培养，但在公元前450—440年这十年间被排除在雅典人的教育之外。"
+          ]
+        },
+        "q10": {
+          "prompt": "在什么情境中阿夫洛斯管可能起节奏作用？",
+          "options": [
+            "在战船上，为划桨动作定节拍。",
+            "在葬礼上，为送葬队伍的步伐定节奏。",
+            "在宴会上，为宣布献祭定节奏。",
+            "在竞赛中，为伴奏里拉琴定节奏。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aulos (instrument)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241222152",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-28",
+    "revisionId": "241222152"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-28",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-28-aulos-instrument-b2-1adb6b874eb9.jpg",
+    "alt": "Aulos (double reedpipes or double clarinets), from Attic red-figure cup, Banquet Euaion Louvre G467 n2, 460 BC–450 BC.",
+    "author": "unknown artist, ancient Greece photographer Jastrow (released to Wikimedia Commons under tag PD-self",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banquet_Euaion_Louvre_G467_n2_cropped.jpg?oldid=993381072",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1100,
+    "height": 776,
+    "byteLength": 956236,
+    "sha256": "1adb6b874eb915a0428901e9ae258b10d0c961c590c8aae5c7b4b5790b714d19",
+    "fileRevisionId": "993381072",
+    "retrievedAt": "2026-11-28"
+  }
+}
