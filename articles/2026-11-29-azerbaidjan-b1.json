@@ -1,0 +1,308 @@
+{
+  "id": "2026-11-29-azerbaidjan-b1",
+  "title": "L’Azerbaïdjan, un pays du Caucase",
+  "level": "B1",
+  "theme": "géographie",
+  "date": "2026-11-29",
+  "summary": "L’Azerbaïdjan est un pays du Caucase, principalement en Asie, dont la capitale est Bakou. Son passé est lié à la Russie et à l’URSS, et son pétrole a eu de l’importance.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’Azerbaïdjan est un pays du massif du Caucase, surtout situé en Asie.",
+        "Une petite partie se trouve au nord du Grand Caucase, près de la mer Caspienne.",
+        "Le pays est membre du Conseil de l’Europe et sa capitale est Bakou.",
+        "Autrefois membre de l’URSS, il est indépendant depuis 1991 ; sa monnaie est le manat et sa langue officielle est l’azéri."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1804, le tsar Alexandre conquiert Gandja, alors possession perse.",
+        "Le traité de Golestan donne à la Russie, en 1813, des provinces perses au nord de l’Araks.",
+        "Bakou est rattachée à la Russie et devient la capitale d’un gouvernement après les traités de 1828.",
+        "À la fin du XIXe siècle, la Russie découvre le pétrole du pays et Bakou devient le premier producteur mondial."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1918, l’Azerbaïdjan se proclame république indépendante avec ses pays frontaliers ; cette république démocratique existe jusqu’en 1920.",
+        "C’est alors le premier pays démocratique musulman d’Asie et le premier pays musulman à donner le droit de vote aux femmes.",
+        "En 1920, l’Armée rouge occupe le pays et le rattache à l’Union soviétique ; en 1922, il entre dans la Fédération transcaucasienne.",
+        "L’Azerbaïdjan proclame son indépendance le 30 août 1991."
+      ]
+    },
+    {
+      "sentences": [
+        "Le pays est limité à l’est par la mer Caspienne.",
+        "Il a des frontières avec la Turquie, la Russie, la Géorgie, l’Arménie et l’Iran.",
+        "Sa superficie est de 86 100 km² et sa densité est de 89 habitants par km².",
+        "Au nord, le Grand Caucase abrite le plus haut sommet du pays, le Bazardüzü Daği, à 4 466 mètres."
+      ]
+    },
+    {
+      "sentences": [
+        "L’Azerbaïdjan est divisé en 59 districts, 11 villes et une république autonome, le Nakhitchevan, qui compte 7 districts et 1 ville.",
+        "Le pays comprend aussi quatre enclaves en Arménie, qui font partie de l’Azerbaïdjan, et le Haut-Karabagh, une république auto-proclamée non reconnue internationalement.",
+        "L’Azerbaïdjan est une république présidentielle ; les dirigeants sont alliés aux États-Unis.",
+        "Le président actuel est İlham Əliyev, fils de l’ancien président Heydər Əliyev."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "massif"
+    },
+    {
+      "term": "Caucase"
+    },
+    {
+      "term": "Caspienne"
+    },
+    {
+      "term": "manat"
+    },
+    {
+      "term": "azéri"
+    },
+    {
+      "term": "tsar"
+    },
+    {
+      "term": "traités"
+    },
+    {
+      "term": "pétrole"
+    },
+    {
+      "term": "Fédération transcaucasienne"
+    },
+    {
+      "term": "superficie"
+    },
+    {
+      "term": "densité"
+    },
+    {
+      "term": "enclaves"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "À quelle date l’Azerbaïdjan proclame-t-il son indépendance ?",
+      "options": [
+        "Le 30 août 1918",
+        "Le 30 août 1920",
+        "Le 30 août 1991",
+        "Le 30 août 1992"
+      ],
+      "answerIndex": 2,
+      "evidence": "L’Azerbaïdjan proclame son indépendance le 30 août 1991.",
+      "explanation": "Le texte situe la proclamation d’indépendance en 1991, et non en 1918, 1920 ou 1992. Les autres dates correspondent à d’autres événements ou ne sont pas mentionnées."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Bakou devient-elle le premier producteur mondial à la fin du XIXe siècle ?",
+      "options": [
+        "Parce que la Russie découvre le pétrole du pays.",
+        "Parce que le traité de Golestan donne des provinces à la Russie.",
+        "Parce que Bakou devient capitale d’un gouvernement après 1828.",
+        "Parce que l’Armée rouge rattache le pays à l’Union soviétique."
+      ],
+      "answerIndex": 0,
+      "evidence": "À la fin du XIXe siècle, la Russie découvre le pétrole du pays et Bakou devient le premier producteur mondial.",
+      "explanation": "Le texte relie la découverte du pétrole par la Russie au rôle de premier producteur de Bakou. Les autres options concernent des événements différents, comme un traité, un statut de capitale ou une occupation militaire."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que décrit surtout le dernier paragraphe de l’article ?",
+      "options": [
+        "Les frontières et la superficie du pays.",
+        "L’histoire du pétrole et de Bakou.",
+        "La république démocratique de 1918 et le droit de vote.",
+        "La division administrative et les dirigeants politiques du pays."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’Azerbaïdjan est divisé en 59 districts, 11 villes et une république autonome, le Nakhitchevan, qui compte 7 districts et 1 ville.",
+      "explanation": "Ce paragraphe présente d’abord l’organisation en districts et villes, puis évoque le type de république et le président actuel. Les autres options renvoient à des passages sur la géographie, le pétrole ou l’histoire de 1918."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que devient la république indépendante proclamée en 1918 à partir de 1920 ?",
+      "options": [
+        "Elle donne le droit de vote aux femmes et reste indépendante.",
+        "Elle est occupée par l’Armée rouge et rattachée à l’Union soviétique.",
+        "Elle devient le premier producteur mondial de pétrole.",
+        "Elle est divisée en 59 districts et 11 villes."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1920, l’Armée rouge occupe le pays et le rattache à l’Union soviétique ; en 1922, il entre dans la Fédération transcaucasienne.",
+      "explanation": "Le texte indique qu’en 1920 l’Armée rouge occupe le pays et le rattache à l’URSS. Les autres options correspondent à des faits d’autres périodes ou à l’organisation administrative actuelle."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle particularité l’Azerbaïdjan a-t-il en 1918 d’après le texte ?",
+      "options": [
+        "Il est le premier producteur mondial de pétrole.",
+        "Il est membre du Conseil de l’Europe.",
+        "Il est le premier pays musulman à donner le droit de vote aux femmes.",
+        "Il est une république présidentielle alliée aux États-Unis."
+      ],
+      "answerIndex": 2,
+      "evidence": "C’est alors le premier pays démocratique musulman d’Asie et le premier pays musulman à donner le droit de vote aux femmes.",
+      "explanation": "Le passage sur 1918 mentionne que l’Azerbaïdjan est le premier pays musulman à accorder le droit de vote aux femmes. Les autres éléments concernent le pétrole, le Conseil de l’Europe ou la situation politique actuelle."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿塞拜疆，一个高加索国家",
+      "summary": "阿塞拜疆是主要位于亚洲的高加索国家，首都是巴库。它的过去与俄罗斯和苏联有关，其石油曾具有重要性。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿塞拜疆是一个高加索山脉国家，主要位于亚洲。",
+            "一小部分位于大高加索山脉以北，靠近里海。",
+            "该国是欧洲委员会成员，首都是巴库。",
+            "它曾是苏联成员，自1991年起独立；其货币是马纳特，官方语言是阿塞拜疆语。"
+          ]
+        },
+        {
+          "sentences": [
+            "1804年，沙皇亚历山大征服了当时属于波斯的甘贾。",
+            "《古利斯坦条约》于1813年将阿拉克斯河以北的波斯诸省交给俄罗斯。",
+            "巴库被并入俄罗斯，并在1828年各项条约后成为一个省督辖区的首府。",
+            "19世纪末，俄罗斯发现了该国的石油，巴库成为世界第一大生产地。"
+          ]
+        },
+        {
+          "sentences": [
+            "1918年，阿塞拜疆与邻国一起宣布成为独立共和国；这个民主共和国一直存在到1920年。",
+            "当时它是亚洲第一个穆斯林民主国家，也是第一个赋予妇女投票权的穆斯林国家。",
+            "1920年，红军占领该国并将其并入苏联；1922年，它加入外高加索联邦。",
+            "阿塞拜疆于1991年8月30日宣布独立。"
+          ]
+        },
+        {
+          "sentences": [
+            "该国东临里海。",
+            "它与土耳其、俄罗斯、格鲁吉亚、亚美尼亚和伊朗接壤。",
+            "其面积为86100平方公里，人口密度为每平方公里89人。",
+            "在北部，大高加索山脉拥有该国最高峰巴扎尔迪祖山，海拔4466米。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿塞拜疆分为59个区、11个城市和一个自治共和国——纳希切万，后者包括7个区和1个城市。",
+            "该国还包括位于亚美尼亚境内、属于阿塞拜疆的四块飞地，以及国际上未获承认的自行宣布成立的共和国纳戈尔诺-卡拉巴赫。",
+            "阿塞拜疆是总统制共和国；其领导人与美国结盟。",
+            "现任总统是伊利哈姆·阿利耶夫，他是前总统盖达尔·阿利耶夫之子。"
+          ]
+        }
+      ],
+      "glossary": {
+        "massif": "指由多座山峰和相连高地组成的大片山地，如高加索山脉。",
+        "Caucase": "位于黑海与里海之间的地区，包括大高加索山脉和小高加索山脉等。",
+        "Caspienne": "指里海，世界上最大的内陆水域，位于欧亚大陆交界处。",
+        "manat": "阿塞拜疆的货币单位。",
+        "azéri": "阿塞拜疆的官方语言，也指阿塞拜疆民族。",
+        "tsar": "俄罗斯帝国君主的称号。",
+        "traités": "国家间签订的正式书面协议，通常称条约。",
+        "pétrole": "一种天然存在的可燃液体矿物资源，是重要能源和化工原料。",
+        "Fédération transcaucasienne": "苏联时期由外高加索地区几个共和国组成的联邦实体。",
+        "superficie": "指一个国家或地区表面的大小，通常用平方公里表示。",
+        "densité": "这里指人口密度，即单位面积上居住的人口数。",
+        "enclaves": "指一国位于另一国境内、与该国主要领土不相连的领土。"
+      },
+      "questions": {
+        "q1": "文中末句明确说“阿塞拜疆于1991年8月30日宣布独立”，因此第三项“1991年8月30日”正确。第一项“1918年8月30日”对应的是1918年宣布成立的共和国，而不是该句给出的独立日期；第二项“1920年8月30日”对应红军占领和并入苏联的时期；第四项“1992年8月30日”在文中没有被提及。",
+        "q2": "证据句说“19世纪末，俄罗斯发现了该国的石油，巴库成为世界第一大生产地”，所以第一项“因为俄罗斯发现了该国的石油”正确，它直接解释了巴库成为第一大生产地的原因。第二项《古利斯坦条约》涉及的是更早的领土转让；第三项讲巴库在1828年后成为省督辖区首府，是行政地位变化；第四项讲红军将该国并入苏联，属于1920年后的政治事件，都不是巴库成为第一大生产地的原因。",
+        "q3": "最后一段首先说阿塞拜疆分为59个区、11个城市和一个自治共和国，接着讲飞地、自治共和国和国际承认问题，最后说明它是总统制共和国并提到现任总统，因此第四项“该国的行政区划和政治领导人”正确。第一项“边界和面积”主要出现在前一段的地理介绍；第二项“石油和巴库的历史”出现在第二段；第三项“1918年的民主共和国和投票权”出现在第三段。",
+        "q4": "证据句说“1920年，红军占领该国并将其并入苏联”，因此第二项“它被红军占领并并入苏联”正确。第一项说它赋予妇女投票权并保持独立，与1920年被占领和并入苏联相矛盾；第三项说它成为世界第一大石油生产地，这是19世纪末石油发现后的情况；第四项说它被分为59个区和11个城市，这是文章最后一段介绍的现行行政区划，不是1920年后的变化。",
+        "q5": "证据句说“当时它是亚洲第一个穆斯林民主国家，也是第一个赋予妇女投票权的穆斯林国家”，因此第三项“它是第一个赋予妇女投票权的穆斯林国家”正确。第一项“世界第一大石油生产地”是19世纪末石油发现后的情况；第二项“欧洲委员会成员”是文章开头介绍的当代成员身份；第四项“与美国结盟的总统制共和国”是最后一段介绍的当前政治状况，都不属于1918年的特点。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "阿塞拜疆在哪一天宣布独立？",
+          "options": [
+            "1918年8月30日",
+            "1920年8月30日",
+            "1991年8月30日",
+            "1992年8月30日"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么巴库在19世纪末成为世界第一大生产地？",
+          "options": [
+            "因为俄罗斯发现了该国的石油。",
+            "因为《古利斯坦条约》将一些省份交给俄罗斯。",
+            "因为巴库在1828年后成为一个省督辖区的首府。",
+            "因为红军将该国并入苏联。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章最后一段主要描述了什么？",
+          "options": [
+            "该国的边界和面积。",
+            "石油和巴库的历史。",
+            "1918年的民主共和国和投票权。",
+            "该国的行政区划和政治领导人。"
+          ]
+        },
+        "q4": {
+          "prompt": "1918年宣布成立的独立共和国从1920年起变成了什么？",
+          "options": [
+            "它赋予妇女投票权并保持独立。",
+            "它被红军占领并并入苏联。",
+            "它成为世界第一大石油生产地。",
+            "它被分为59个区和11个城市。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，阿塞拜疆在1918年有什么特点？",
+          "options": [
+            "它是世界第一大石油生产地。",
+            "它是欧洲委员会成员。",
+            "它是第一个赋予妇女投票权的穆斯林国家。",
+            "它是与美国结盟的总统制共和国。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Azerbaïdjan",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2562367&title=Azerba%C3%AFdjan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "2562367"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-azerbaidjan-b1-2f05b28da9e9.jpg",
+    "alt": "A Panoramic view of Xinaliq",
+    "author": "Gilad.rom",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xinaliq_Panorama.jpg?oldid=1185759303",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Réduite à 1280×314 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 314,
+    "byteLength": 124245,
+    "sha256": "2f05b28da9e9cbd5a4c312711a0af6076ebcf60d50a5969a7b5c66296b5921e8",
+    "fileRevisionId": "1185759303",
+    "retrievedAt": "2026-11-29"
+  }
+}

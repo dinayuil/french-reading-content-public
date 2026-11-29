@@ -1,0 +1,252 @@
+{
+  "id": "2026-11-29-avenir-de-la-terre-a2",
+  "title": "Le futur lointain de la Terre",
+  "level": "A2",
+  "theme": "science",
+  "date": "2026-11-29",
+  "summary": "La Terre va changer beaucoup dans le futur. Le Soleil va devenir plus chaud et la vie va disparaître petit à petit.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Aujourd'hui, les humains modifient la planète.",
+        "Ils causent une extinction massive appelée extinction de l'Holocène.",
+        "Cette crise peut durer cinq millions d'années.",
+        "La technologie peut aussi menacer l'humanité."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans 250 à 350 millions d'années, les continents vont peut-être former un supercontinent.",
+        "La Méditerranée pourrait disparaître dans 50 millions d'années.",
+        "L'Afrique et l'Europe vont entrer en collision.",
+        "Une grande chaîne de montagnes va se former."
+      ]
+    },
+    {
+      "sentences": [
+        "Le Soleil va devenir plus lumineux avec le temps.",
+        "Dans environ 600 millions d'années, les arbres ne pourront plus vivre.",
+        "Les plantes vont disparaître, puis les animaux.",
+        "La vie sur Terre va donc devenir très difficile."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans environ 1,1 milliard d'années, les océans vont commencer à s'évaporer.",
+        "L'atmosphère va devenir très chaude.",
+        "La tectonique des plaques va s'arrêter.",
+        "Le champ magnétique de la Terre va disparaître."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans environ 7,5 milliards d'années, le Soleil va devenir une géante rouge.",
+        "Il va probablement absorber la Terre.",
+        "Avant cela, la vie de surface va disparaître beaucoup plus tôt."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "extinction massive"
+    },
+    {
+      "term": "extinction de l'Holocène"
+    },
+    {
+      "term": "supercontinent"
+    },
+    {
+      "term": "collision"
+    },
+    {
+      "term": "chaîne de montagnes"
+    },
+    {
+      "term": "s'évaporer"
+    },
+    {
+      "term": "tectonique des plaques"
+    },
+    {
+      "term": "champ magnétique"
+    },
+    {
+      "term": "géante rouge"
+    },
+    {
+      "term": "atmosphère"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l'article ?",
+      "options": [
+        "Les changements très lointains qui vont rendre la Terre difficile à vivre.",
+        "La vie des humains aujourd'hui et leur technologie.",
+        "La formation de la Méditerranée et des montagnes.",
+        "Les voyages dans l'espace pour quitter la Terre."
+      ],
+      "answerIndex": 0,
+      "evidence": "La vie sur Terre va donc devenir très difficile.",
+      "explanation": "Le texte décrit surtout des événements futurs, comme le supercontinent, la disparition des plantes et l'évolution du Soleil, qui rendent la planète de moins en moins habitable. Les autres propositions ne concernent qu'un détail ou un sujet absent."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que pourrait-il arriver à la Méditerranée dans 50 millions d'années ?",
+      "options": [
+        "Elle pourrait devenir plus chaude.",
+        "Elle pourrait ne plus exister.",
+        "Elle pourrait former une grande chaîne de montagnes.",
+        "Elle pourrait entrer en collision avec l'Europe."
+      ],
+      "answerIndex": 1,
+      "evidence": "La Méditerranée pourrait disparaître dans 50 millions d'années.",
+      "explanation": "L'article indique qu'à cette date, la mer Méditerranée pourrait cesser d'exister ; « ne plus exister » reformule cette idée. Les autres options parlent de chaleur, de montagnes ou d'une collision qui ne concernent pas directement la Méditerranée."
+    },
+    {
+      "id": "q5",
+      "prompt": "D'après le texte, que va-t-il arriver aux animaux ?",
+      "options": [
+        "Ils vont disparaître avant les plantes.",
+        "Ils vont s'adapter sans les plantes.",
+        "Ils vont disparaître après les plantes.",
+        "Ils vont rester inchangés."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les plantes vont disparaître, puis les animaux.",
+      "explanation": "L'ordre donné place la disparition des plantes avant celle des animaux ; la vie animale s'éteint donc ensuite. Les autres options contredisent cet ordre ou supposent une adaptation ou un maintien que le texte ne mentionne pas."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "地球的遥远未来",
+      "summary": "地球在未来会发生很大变化。太阳会变得更热，生命会逐渐消失。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "今天，人类正在改变地球。",
+            "他们造成了一场被称为全新世灭绝的大规模灭绝。",
+            "这场危机可能持续五百万年。",
+            "技术也可能威胁人类。"
+          ]
+        },
+        {
+          "sentences": [
+            "在2.5亿至3.5亿年后，各大陆也许会形成一个超大陆。",
+            "地中海可能在5000万年后消失。",
+            "非洲和欧洲将会碰撞。",
+            "一条大型山脉将会形成。"
+          ]
+        },
+        {
+          "sentences": [
+            "太阳会随着时间变得更明亮。",
+            "在大约6亿年后，树木将无法继续生存。",
+            "植物会消失，然后动物也会消失。",
+            "因此，地球上的生命将变得非常艰难。"
+          ]
+        },
+        {
+          "sentences": [
+            "在大约11亿年后，海洋将开始蒸发。",
+            "大气层会变得非常热。",
+            "板块构造运动将会停止。",
+            "地球磁场将会消失。"
+          ]
+        },
+        {
+          "sentences": [
+            "在大约75亿年后，太阳将变成一颗红巨星。",
+            "它可能会吞没地球。",
+            "在此之前，地表生命会早得多地消失。"
+          ]
+        }
+      ],
+      "glossary": {
+        "extinction massive": "大量物种在较短时间内大范围消失的事件。",
+        "extinction de l'Holocène": "人类活动导致的当前大规模物种灭绝，又称全新世灭绝。",
+        "supercontinent": "由多个大陆拼合而成的巨大陆块。",
+        "collision": "两个物体或板块相撞。",
+        "chaîne de montagnes": "由许多相连山脉组成的地形带。",
+        "s'évaporer": "液体变成气体的过程，这里指海水蒸发。",
+        "tectonique des plaques": "地球岩石圈板块运动及其相互作用的过程。",
+        "champ magnétique": "地球周围由内部运动产生的磁场。",
+        "géante rouge": "恒星晚年膨胀、变红变亮的阶段。",
+        "atmosphère": "包围地球的气体层。"
+      },
+      "questions": {
+        "q3": "文章主要描述未来的事件，例如超大陆、植物消失和太阳演化，这些会让地球越来越不适合居住。第一个选项概括了这一主题；第二个选项只涉及今天的人类和技术，第三个选项只是地中海和山脉的细节，第四个选项提到的太空旅行文中没有出现。",
+        "q4": "证据句说地中海可能在5000万年后消失，也就是第二个选项“不再存在”的同义表达。第一个选项“变得更热”文中没有针对地中海；第三个选项把形成大山脉归给地中海，但文中是非洲和欧洲碰撞后形成山脉；第四个选项把碰撞主体说成地中海，与文中非洲和欧洲相撞不符。",
+        "q5": "证据句“植物会消失，然后动物也会消失”给出先后顺序：植物先消失，动物随后消失。因此第三个选项“它们会在植物之后消失”符合文意。第一个选项说动物在植物之前消失，与顺序相反；第二个选项说没有植物也能适应，文中没有依据；第四个选项说保持不变，与动物会消失相矛盾。"
+      },
+      "questionTexts": {
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "非常遥远的、将使地球难以居住的变化。",
+            "今天人类的生活及其技术。",
+            "地中海和山脉的形成。",
+            "为了离开地球而进行的太空旅行。"
+          ]
+        },
+        "q4": {
+          "prompt": "5000万年后地中海可能会发生什么？",
+          "options": [
+            "它可能变得更热。",
+            "它可能不再存在。",
+            "它可能形成一条大型山脉。",
+            "它可能与欧洲碰撞。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文章，地球上的动物将会怎样？",
+          "options": [
+            "它们会在植物之前消失。",
+            "它们会在没有植物的情况下适应。",
+            "它们会在植物之后消失。",
+            "它们会保持不变。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Avenir de la Terre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=239110963",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "239110963"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-avenir-de-la-terre-a2-1845be720de0.png",
+    "alt": "Estimation and appoximation of Pangea Ultima , based on information at [1] ; not for scientific use.",
+    "author": "Pokéfan95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PangeaUltimaRoughEstimation.png?oldid=1069607340",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 776,
+    "height": 684,
+    "byteLength": 16883,
+    "sha256": "1845be720de0a3f4c54c6e8103becafb62d7623aeff8aa5bb90473ac2b0debde",
+    "fileRevisionId": "1069607340",
+    "retrievedAt": "2026-11-29"
+  }
+}

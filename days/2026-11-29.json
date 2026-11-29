@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "id": "2026-11-29-azerbaidjan",
+      "title": "L’Azerbaïdjan : histoire, géographie et politique",
+      "level": "B2",
+      "theme": "géographie",
+      "date": "2026-11-29",
+      "summary": "Situé dans le Caucase et majoritairement en Asie, l’Azerbaïdjan possède une histoire marquée par la Russie et le pétrole, une géographie contrastée et un régime présidentiel confronté à la question du Haut-Karabagh.",
+      "path": "articles/2026-11-29-azerbaidjan.json",
+      "variants": [
+        {
+          "id": "2026-11-29-azerbaidjan-b1",
+          "title": "L’Azerbaïdjan, un pays du Caucase",
+          "level": "B1",
+          "theme": "géographie",
+          "date": "2026-11-29",
+          "summary": "L’Azerbaïdjan est un pays du Caucase, principalement en Asie, dont la capitale est Bakou. Son passé est lié à la Russie et à l’URSS, et son pétrole a eu de l’importance.",
+          "path": "articles/2026-11-29-azerbaidjan-b1.json"
+        },
+        {
+          "id": "2026-11-29-azerbaidjan-a2",
+          "title": "L’Azerbaïdjan : un pays du Caucase",
+          "level": "A2",
+          "theme": "géographie",
+          "date": "2026-11-29",
+          "summary": "L’Azerbaïdjan est un pays du Caucase, surtout situé en Asie. Il a une histoire riche, du pétrole de Bakou à son indépendance en 1991.",
+          "path": "articles/2026-11-29-azerbaidjan-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-avenir-de-la-terre",
+      "title": "L'avenir lointain de la Terre et de la vie",
+      "level": "B2",
+      "theme": "science",
+      "date": "2026-11-29",
+      "summary": "Cet article décrit comment l’évolution du Soleil, la tectonique et les risques cosmiques transformeront la Terre, jusqu’à rendre la vie impossible et peut-être à l’engloutir.",
+      "path": "articles/2026-11-29-avenir-de-la-terre.json",
+      "variants": [
+        {
+          "id": "2026-11-29-avenir-de-la-terre-b1",
+          "title": "L’avenir lointain de la Terre",
+          "level": "B1",
+          "theme": "science",
+          "date": "2026-11-29",
+          "summary": "Les scientifiques pensent que le Soleil va devenir plus chaud et que la vie sur Terre disparaîtra petit à petit. L’être humain joue aussi un rôle important dans cette évolution.",
+          "path": "articles/2026-11-29-avenir-de-la-terre-b1.json"
+        },
+        {
+          "id": "2026-11-29-avenir-de-la-terre-a2",
+          "title": "Le futur lointain de la Terre",
+          "level": "A2",
+          "theme": "science",
+          "date": "2026-11-29",
+          "summary": "La Terre va changer beaucoup dans le futur. Le Soleil va devenir plus chaud et la vie va disparaître petit à petit.",
+          "path": "articles/2026-11-29-avenir-de-la-terre-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-a-day-in-the-life",
+      "title": "A Day in the Life : une chanson innovante des Beatles",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-11-29",
+      "summary": "A Day in the Life, chanson des Beatles qui clôt Sgt. Pepper, est un collage innovant de Lennon et McCartney, célèbre pour ses paroles surréalistes et sa montée orchestrale.",
+      "path": "articles/2026-11-29-a-day-in-the-life.json",
+      "variants": [
+        {
+          "id": "2026-11-29-a-day-in-the-life-b1",
+          "title": "A Day in the Life : une chanson des Beatles",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-11-29",
+          "summary": "A Day in the Life est une chanson célèbre des Beatles, sortie en 1967. Elle mélange deux idées de John Lennon et Paul McCartney et se termine par une grande montée d’orchestre.",
+          "path": "articles/2026-11-29-a-day-in-the-life-b1.json"
+        },
+        {
+          "id": "2026-11-29-a-day-in-the-life-a2",
+          "title": "A Day in the Life des Beatles",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-11-29",
+          "summary": "A Day in the Life est une chanson célèbre des Beatles. Elle ferme l’album Sgt. Pepper et mélange deux idées de John Lennon et Paul McCartney.",
+          "path": "articles/2026-11-29-a-day-in-the-life-a2.json"
+        }
+      ]
+    }
+  ]
+}

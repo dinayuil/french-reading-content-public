@@ -1,0 +1,300 @@
+{
+  "id": "2026-11-29-azerbaidjan",
+  "title": "L’Azerbaïdjan : histoire, géographie et politique",
+  "level": "B2",
+  "theme": "géographie",
+  "date": "2026-11-29",
+  "summary": "Situé dans le Caucase et majoritairement en Asie, l’Azerbaïdjan possède une histoire marquée par la Russie et le pétrole, une géographie contrastée et un régime présidentiel confronté à la question du Haut-Karabagh.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’Azerbaïdjan, appelé officiellement République d’Azerbaïdjan, est un pays du massif du Caucase, majoritairement situé en Asie.",
+        "Bien qu’une petite partie de son territoire se trouve au nord du Grand Caucase, près de la mer Caspienne, le pays est traditionnellement considéré comme asiatique.",
+        "Il est toutefois membre du Conseil de l’Europe et sa capitale, Bakou, se situe en Europe."
+      ]
+    },
+    {
+      "sentences": [
+        "Ancienne république soviétique, l’Azerbaïdjan est sorti de l’URSS en 1991 ; sa monnaie est le manat et sa langue officielle l’azéri.",
+        "Au XIXe siècle, la Russie a pris le contrôle de plusieurs territoires perses, dont Bakou, qui est devenue un grand centre pétrolier.",
+        "En 1918, le pays a proclamé son indépendance et a formé avec ses voisins la République fédérative transcaucasienne.",
+        "La république démocratique d’Azerbaïdjan, premier pays démocratique musulman d’Asie et premier pays musulman à donner le droit de vote aux femmes, a existé jusqu’en 1920, avant l’occupation par l’Armée rouge."
+      ]
+    },
+    {
+      "sentences": [
+        "Limité à l’est par la mer Caspienne, le pays partage des frontières avec la Turquie, la Russie, la Géorgie, l’Arménie et l’Iran.",
+        "Il couvre 86 100 km² et sa densité est de 89 habitants par km².",
+        "Au nord, le Grand Caucase abrite le Bazardüzü Daği, point culminant du pays avec 4 466 mètres."
+      ]
+    },
+    {
+      "sentences": [
+        "La capitale est Bakou.",
+        "L’Azerbaïdjan est divisé en 59 districts, 11 villes et une république autonome appelée Nakhitchevan, qui compte 7 districts et 1 ville.",
+        "Le pays comprend aussi quatre enclaves en Arménie : elles appartiennent politiquement à l’Azerbaïdjan, mais il faut franchir la frontière pour les rejoindre."
+      ]
+    },
+    {
+      "sentences": [
+        "L’Azerbaïdjan est une république à régime présidentiel dont les dirigeants ont choisi une alliance politique avec les États-Unis.",
+        "Le pays contient le Haut-Karabagh, une république auto-proclamée que la communauté internationale ne reconnaît pas comme une république.",
+        "Le président actuel est İlham Əliyev, fils de l’ancien président Heydər Əliyev."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "massif"
+    },
+    {
+      "term": "Caucase"
+    },
+    {
+      "term": "Caspienne"
+    },
+    {
+      "term": "soviétique"
+    },
+    {
+      "term": "manat"
+    },
+    {
+      "term": "azéri"
+    },
+    {
+      "term": "transcaucasienne"
+    },
+    {
+      "term": "fédérative"
+    },
+    {
+      "term": "enclaves"
+    },
+    {
+      "term": "densité"
+    },
+    {
+      "term": "culminant"
+    },
+    {
+      "term": "auto-proclamée"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Bakou est-elle devenue un grand centre pétrolier au XIXe siècle selon le texte ?",
+      "options": [
+        "Parce que le pays a proclamé son indépendance en 1918.",
+        "Parce que la Russie a pris le contrôle de plusieurs territoires perses, dont Bakou.",
+        "Parce que Bakou est devenue la capitale de la République fédérative transcaucasienne.",
+        "Parce que la mer Caspienne a favorisé le commerce du manat."
+      ],
+      "answerIndex": 1,
+      "evidence": "Au XIXe siècle, la Russie a pris le contrôle de plusieurs territoires perses, dont Bakou, qui est devenue un grand centre pétrolier.",
+      "explanation": "Le texte relie directement la prise de contrôle russe de territoires perses, incluant Bakou, à l’essor de Bakou comme grand centre pétrolier. Les autres options renvoient à des événements ou à des causes qui ne sont pas présentés comme l’origine de ce développement."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que s’est-il passé entre 1918 et 1920 selon le texte ?",
+      "options": [
+        "La République fédérative transcaucasienne a été reconnue par la communauté internationale jusqu’en 1920.",
+        "L’Azerbaïdjan est sorti de l’URSS en 1991 et a adopté le manat.",
+        "La république démocratique d’Azerbaïdjan a existé jusqu’en 1920, avant l’occupation par l’Armée rouge.",
+        "Au XIXe siècle, la Russie a pris le contrôle de Bakou et en a fait un centre pétrolier."
+      ],
+      "answerIndex": 2,
+      "evidence": "La république démocratique d’Azerbaïdjan, premier pays démocratique musulman d’Asie et premier pays musulman à donner le droit de vote aux femmes, a existé jusqu’en 1920, avant l’occupation par l’Armée rouge.",
+      "explanation": "Le texte situe la fin de la république démocratique d’Azerbaïdjan en 1920 et indique que l’occupation par l’Armée rouge a suivi. Les autres réponses portent sur d’autres périodes ou sur des faits que le texte ne mentionne pas."
+    },
+    {
+      "id": "q4",
+      "prompt": "Comment l’Azerbaïdjan est-il administrativement organisé d’après le texte ?",
+      "options": [
+        "L’Azerbaïdjan est divisé en 11 districts, 59 villes et quatre républiques autonomes.",
+        "Le pays ne comprend que 59 districts et 11 villes, sans république autonome.",
+        "Le Nakhitchevan compte 59 districts et 11 villes, tandis que le pays comprend 7 districts et 1 ville.",
+        "L’Azerbaïdjan est divisé en 59 districts, 11 villes et une république autonome appelée Nakhitchevan, qui compte 7 districts et 1 ville."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’Azerbaïdjan est divisé en 59 districts, 11 villes et une république autonome appelée Nakhitchevan, qui compte 7 districts et 1 ville.",
+      "explanation": "Le texte donne une répartition précise : 59 districts et 11 villes pour le pays, plus le Nakhitchevan comme république autonome avec 7 districts et 1 ville. Les autres options inversent les nombres ou suppriment la république autonome."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle particularité les quatre enclaves situées en Arménie présentent-elles ?",
+      "options": [
+        "Elles appartiennent politiquement à l’Azerbaïdjan, mais il faut franchir la frontière pour les rejoindre.",
+        "Elles sont reconnues comme une république autonome par la communauté internationale.",
+        "Elles font partie du Nakhitchevan et comptent 7 districts.",
+        "Elles se trouvent au nord du Grand Caucase, près de la mer Caspienne."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le pays comprend aussi quatre enclaves en Arménie : elles appartiennent politiquement à l’Azerbaïdjan, mais il faut franchir la frontière pour les rejoindre.",
+      "explanation": "Le texte précise que ces enclaves relèvent politiquement de l’Azerbaïdjan tout en étant séparées par une frontière. Les autres options les confondent avec le Nakhitchevan, avec une république reconnue ou avec une localisation géographique différente."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que dit le texte sur le régime politique de l’Azerbaïdjan ?",
+      "options": [
+        "C’est une république autonome dirigée par le Nakhitchevan.",
+        "C’est une république à régime présidentiel dont les dirigeants ont choisi une alliance politique avec les États-Unis.",
+        "C’est une république parlementaire dont l’ancien président est İlham Əliyev.",
+        "C’est une république auto-proclamée que la communauté internationale ne reconnaît pas."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’Azerbaïdjan est une république à régime présidentiel dont les dirigeants ont choisi une alliance politique avec les États-Unis.",
+      "explanation": "Le texte qualifie l’Azerbaïdjan de république à régime présidentiel et indique une alliance politique avec les États-Unis. Les autres options déplacent des éléments du texte : le Nakhitchevan est une république autonome interne, İlham Əliyev est le président actuel, et la république auto-proclamée non reconnue est le Haut-Karabagh."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿塞拜疆：历史、地理与政治",
+      "summary": "阿塞拜疆位于高加索，大部分在亚洲，其历史受俄罗斯和石油影响，地理对比鲜明，实行总统制，并面临纳戈尔诺-卡拉巴赫问题。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿塞拜疆，正式名称为阿塞拜疆共和国，是高加索山脉地区的一个国家，大部分位于亚洲。",
+            "尽管其一小部分领土位于大高加索山脉以北、靠近里海，该国传统上仍被视为亚洲国家。",
+            "不过，它是欧洲委员会成员，其首都巴库位于欧洲。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿塞拜疆曾是苏联加盟共和国，于1991年脱离苏联；其货币为马纳特，官方语言为阿塞拜疆语。",
+            "19世纪，俄罗斯控制了包括巴库在内的若干波斯领土，巴库由此成为重要的石油中心。",
+            "1918年，该国宣布独立，并与邻国组成外高加索联邦共和国。",
+            "阿塞拜疆民主共和国是亚洲第一个穆斯林民主国家，也是第一个赋予妇女投票权的穆斯林国家，它一直存在到1920年，随后被红军占领。"
+          ]
+        },
+        {
+          "sentences": [
+            "该国东临里海，与土耳其、俄罗斯、格鲁吉亚、亚美尼亚和伊朗接壤。",
+            "国土面积86,100平方公里，人口密度为每平方公里89人。",
+            "在北部，大高加索山脉中有巴扎尔迪聚山，海拔4,466米，是该国最高峰。"
+          ]
+        },
+        {
+          "sentences": [
+            "首都是巴库。",
+            "阿塞拜疆划分为59个区、11个城市以及一个名为纳希切万的自治共和国，后者包括7个区和1个城市。",
+            "该国还包括四块位于亚美尼亚境内的飞地：它们在政治上属于阿塞拜疆，但必须越过边界才能到达。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿塞拜疆是一个总统制共和国，其领导人选择了与美国结盟的政治路线。",
+            "该国境内有纳戈尔诺-卡拉巴赫，这是一个自行宣布成立的共和国，国际社会不承认其为共和国。",
+            "现任总统是伊利哈姆·阿利耶夫，他是前总统盖达尔·阿利耶夫之子。"
+          ]
+        }
+      ],
+      "glossary": {
+        "massif": "由相连山脉或高地组成的地形单元；文中指高加索山脉地区。",
+        "Caucase": "位于黑海和里海之间的山脉及地区，分为大高加索和小高加索。",
+        "Caspienne": "里海，位于欧亚交界处的内陆水域，文中指阿塞拜疆东临的里海。",
+        "soviétique": "苏联的；文中指阿塞拜疆曾是苏联加盟共和国。",
+        "manat": "马纳特，阿塞拜疆的货币单位。",
+        "azéri": "阿塞拜疆语，阿塞拜疆的官方语言；也可指阿塞拜疆族或阿塞拜疆人。",
+        "transcaucasienne": "外高加索的，指高加索山脉以南、包括阿塞拜疆、亚美尼亚和格鲁吉亚的地区。",
+        "fédérative": "联邦的，指由多个成员单位组成的联邦制国家结构。",
+        "enclaves": "飞地，指属于一国但被另一国领土包围或与其本土分离的土地。",
+        "densité": "密度；文中指人口密度，即每平方公里居民人数。",
+        "culminant": "最高的；文中指山峰的最高点。",
+        "auto-proclamée": "自行宣布成立的，指未获国际社会普遍承认而单方面宣布建立的政权或国家。"
+      },
+      "questions": {
+        "q2": "所引句子直接说明：19世纪俄罗斯控制了包括巴库在内的若干波斯领土，巴库由此成为重要石油中心，因此原因是俄罗斯的控制。第一项谈1918年独立，第三项谈外高加索联邦共和国首都而文本未这样说，第四项谈里海与马纳特贸易而文本也未这样说，都不是文本给出的原因。",
+        "q3": "所引句子明确说阿塞拜疆民主共和国一直存在到1920年，随后被红军占领，因此第三项正确。第一项说外高加索联邦共和国获国际承认至1920年，文本没有这样说；第二项是1991年脱离苏联，时间不符；第四项是19世纪俄罗斯控制巴库，也非1918年至1920年的事件。",
+        "q4": "所引句子给出具体划分：全国为59个区、11个城市，外加纳希切万自治共和国，后者有7个区和1个城市。第四项完整对应这些数字和结构。第一项把区、城市和自治共和国数目颠倒；第二项删去自治共和国；第三项把纳希切万与全国的数目对调。",
+        "q5": "所引句子说这些飞地在政治上属于阿塞拜疆，但必须越过边界才能到达，因此第一项正确。第二项说国际承认其为自治共和国，文本没有；第三项把它与纳希切万混同；第四项给出的是大高加索山脉以北、靠近里海的位置，与亚美尼亚境内的飞地不符。",
+        "q6": "所引句子称阿塞拜疆是总统制共和国，并说其领导人选择了与美国结盟的政治路线，第二项直接对应。第一项把纳希切万这一内部自治共和国说成领导全国；第三项把现任总统伊利哈姆·阿利耶夫说成前总统，且政体说成议会制；第四项把自行宣布成立且未获承认的共和国说成阿塞拜疆本身，文本指的是纳戈尔诺-卡拉巴赫。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "根据文本，为什么巴库在19世纪成为重要的石油中心？",
+          "options": [
+            "因为该国于1918年宣布独立。",
+            "因为俄罗斯控制了包括巴库在内的若干波斯领土。",
+            "因为巴库成为外高加索联邦共和国的首都。",
+            "因为里海促进了马纳特贸易。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文本，1918年至1920年间发生了什么？",
+          "options": [
+            "外高加索联邦共和国直到1920年才得到国际社会承认。",
+            "阿塞拜疆于1991年脱离苏联并采用马纳特。",
+            "阿塞拜疆民主共和国一直存在到1920年，随后被红军占领。",
+            "19世纪，俄罗斯控制了巴库并使其成为石油中心。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文本，阿塞拜疆在行政上是如何组织的？",
+          "options": [
+            "阿塞拜疆划分为11个区、59个城市和四个自治共和国。",
+            "该国只包括59个区和11个城市，没有自治共和国。",
+            "纳希切万包括59个区和11个城市，而该国包括7个区和1个城市。",
+            "阿塞拜疆划分为59个区、11个城市和一个名为纳希切万的自治共和国，后者包括7个区和1个城市。"
+          ]
+        },
+        "q5": {
+          "prompt": "位于亚美尼亚境内的四块飞地有什么特点？",
+          "options": [
+            "它们在政治上属于阿塞拜疆，但必须越过边界才能到达。",
+            "它们被国际社会承认为一个自治共和国。",
+            "它们属于纳希切万，并包括7个区。",
+            "它们位于大高加索山脉以北、靠近里海。"
+          ]
+        },
+        "q6": {
+          "prompt": "文本如何描述阿塞拜疆的政治制度？",
+          "options": [
+            "它是一个由纳希切万领导的自治共和国。",
+            "它是一个总统制共和国，其领导人选择了与美国结盟的政治路线。",
+            "它是一个议会制共和国，前总统是伊利哈姆·阿利耶夫。",
+            "它是一个自行宣布成立、国际社会不承认的共和国。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Azerbaïdjan",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2562367&title=Azerba%C3%AFdjan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "2562367"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-azerbaidjan-2f05b28da9e9.jpg",
+    "alt": "A Panoramic view of Xinaliq",
+    "author": "Gilad.rom",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xinaliq_Panorama.jpg?oldid=1185759303",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Réduite à 1280×314 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 314,
+    "byteLength": 124245,
+    "sha256": "2f05b28da9e9cbd5a4c312711a0af6076ebcf60d50a5969a7b5c66296b5921e8",
+    "fileRevisionId": "1185759303",
+    "retrievedAt": "2026-11-29"
+  }
+}

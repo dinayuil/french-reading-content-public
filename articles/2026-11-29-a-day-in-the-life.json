@@ -1,0 +1,317 @@
+{
+  "id": "2026-11-29-a-day-in-the-life",
+  "title": "A Day in the Life : une chanson innovante des Beatles",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-11-29",
+  "summary": "A Day in the Life, chanson des Beatles qui clôt Sgt. Pepper, est un collage innovant de Lennon et McCartney, célèbre pour ses paroles surréalistes et sa montée orchestrale.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "A Day in the Life est une chanson des Beatles qui termine l’album Sgt. Pepper’s Lonely Hearts Club Band, publié le 1er juin 1967 au Royaume-Uni et le lendemain aux États-Unis.",
+        "Signée Lennon/McCartney, elle réunit deux morceaux inachevés de John Lennon et de Paul McCartney, la partie de ce dernier étant placée au centre.",
+        "Souvent considérée comme le joyau de l’album, elle est marquée par l’atmosphère psychédélique de l’époque."
+      ]
+    },
+    {
+      "sentences": [
+        "John Lennon commence à écrire après avoir lu deux articles du Daily Mail du 1er janvier 1967.",
+        "L’un évoque la mort de Tara Browne, héritier Guinness, dans un accident de voiture le 18 décembre 1966 ; l’autre parle de quatre mille nids-de-poule à Blackburn.",
+        "Lennon ajoute aussi une référence au film How I Won the War, où l’armée anglaise gagne la guerre."
+      ]
+    },
+    {
+      "sentences": [
+        "Paul McCartney apporte une courte partie au piano inspirée de ses souvenirs d’école, lorsqu’il courait prendre le bus et fumait une cigarette.",
+        "Il imagine également la fameuse montée orchestrale de vingt-quatre mesures, qui relie les couplets de Lennon à sa propre section.",
+        "Un orchestre de quarante musiciens est convoqué, puis l’enregistrement est répété quatre fois pour obtenir un effet plus puissant."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Beatles enregistrent la chanson à Abbey Road à partir du 19 janvier 1967, sous le titre provisoire In the Life of….",
+        "Le travail demande trente-quatre heures, avec des essais de basse, de batterie et de voix, ainsi que des techniques de synchronisation inédites.",
+        "La chanson se termine par un accord de piano de mi majeur tenu environ quarante-sept secondes."
+      ]
+    },
+    {
+      "sentences": [
+        "A Day in the Life est souvent citée parmi les chansons les plus influentes de l’histoire du rock.",
+        "Elle figure dans plusieurs classements prestigieux et a été reprise ou évoquée par de nombreux artistes, de Wes Montgomery à Paul McCartney en concert.",
+        "Son manuscrit original a même été vendu aux enchères pour plus d’un million de dollars en 2010."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "psychédélique"
+    },
+    {
+      "term": "inachevés"
+    },
+    {
+      "term": "nids-de-poule"
+    },
+    {
+      "term": "héritier"
+    },
+    {
+      "term": "montée orchestrale"
+    },
+    {
+      "term": "provisoire"
+    },
+    {
+      "term": "synchronisation"
+    },
+    {
+      "term": "prestigieux"
+    },
+    {
+      "term": "manuscrit"
+    },
+    {
+      "term": "enchères"
+    },
+    {
+      "term": "convoqué"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi John Lennon commence-t-il à écrire A Day in the Life ?",
+      "options": [
+        "Après avoir vu le film How I Won the War, où l’armée anglaise gagne la guerre.",
+        "Après une discussion avec Paul McCartney sur leurs souvenirs d’école.",
+        "Après avoir lu deux articles du Daily Mail du 1er janvier 1967.",
+        "Après avoir appris la mort de Tara Browne dans un accident le 18 décembre 1966."
+      ],
+      "answerIndex": 2,
+      "evidence": "John Lennon commence à écrire après avoir lu deux articles du Daily Mail du 1er janvier 1967.",
+      "explanation": "Le texte présente la lecture des deux articles comme le point de départ de l’écriture; la mort de Tara Browne est évoquée dans l’un de ces articles, et le film est un ajout de Lennon, non le déclencheur."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pour quelle raison l’enregistrement de l’orchestre est-il répété quatre fois ?",
+      "options": [
+        "Pour cumuler les prises et donner une impression sonore plus imposante.",
+        "Pour permettre aux musiciens de mieux mémoriser la partition.",
+        "Pour synchroniser les couplets de Lennon avec la section de McCartney.",
+        "Pour prolonger l’accord final pendant environ quarante-sept secondes."
+      ],
+      "answerIndex": 0,
+      "evidence": "Un orchestre de quarante musiciens est convoqué, puis l’enregistrement est répété quatre fois pour obtenir un effet plus puissant.",
+      "explanation": "La répétition de l’enregistrement vise à renforcer l’effet sonore, non à faire apprendre la partition ni à régler la liaison entre couplets et section."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que dit l’article de la partie de Paul McCartney dans la chanson ?",
+      "options": [
+        "Elle est développée à partir de deux articles du Daily Mail de janvier 1967.",
+        "Elle est enregistrée quatre fois pour obtenir un effet plus puissant.",
+        "Elle se termine par un accord de piano tenu environ quarante-sept secondes.",
+        "Elle est placée au centre d’une chanson réunissant deux morceaux inachevés."
+      ],
+      "answerIndex": 3,
+      "evidence": "Signée Lennon/McCartney, elle réunit deux morceaux inachevés de John Lennon et de Paul McCartney, la partie de ce dernier étant placée au centre.",
+      "explanation": "La phrase indique que la partie de McCartney est placée au centre de deux morceaux inachevés réunis; les autres options renvoient à la genèse de Lennon, à l’orchestre ou à la fin de la chanson."
+    },
+    {
+      "id": "q4",
+      "prompt": "À quelle date les Beatles commencent-ils l’enregistrement de la chanson à Abbey Road ?",
+      "options": [
+        "Le 1er juin 1967",
+        "Le 19 janvier 1967",
+        "Le 18 décembre 1966",
+        "Le 1er janvier 1967"
+      ],
+      "answerIndex": 1,
+      "evidence": "Les Beatles enregistrent la chanson à Abbey Road à partir du 19 janvier 1967, sous le titre provisoire In the Life of….",
+      "explanation": "Le texte situe le début de l’enregistrement à Abbey Road au 19 janvier 1967; les autres dates correspondent à la publication de l’album, à la mort de Tara Browne et aux articles du Daily Mail."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment se termine A Day in the Life ?",
+      "options": [
+        "Par une montée orchestrale de vingt-quatre mesures.",
+        "Par la reprise du titre provisoire In the Life of….",
+        "Par un accord de piano de mi majeur aussitôt interrompu.",
+        "Par un accord de piano prolongé, dont le son s’éteint lentement."
+      ],
+      "answerIndex": 3,
+      "evidence": "La chanson se termine par un accord de piano de mi majeur tenu environ quarante-sept secondes.",
+      "explanation": "Le texte précise que la chanson s’achève sur un accord de mi majeur tenu longtemps; l’option correcte traduit cette durée en évocation d’un son qui s’éteint lentement."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle affirmation résume le mieux le propos de l’article ?",
+      "options": [
+        "L’article explique uniquement pourquoi l’album Sgt. Pepper’s Lonely Hearts Club Band a été publié en 1967.",
+        "L’article compare les carrières solo de John Lennon et de Paul McCartney après les Beatles.",
+        "L’article retrace l’origine, l’enregistrement et la postérité de A Day in the Life.",
+        "L’article décrit les règles de composition d’un orchestre de quarante musiciens."
+      ],
+      "answerIndex": 2,
+      "evidence": "A Day in the Life est une chanson des Beatles qui termine l’album Sgt. Pepper’s Lonely Hearts Club Band, publié le 1er juin 1967 au Royaume-Uni et le lendemain aux États-Unis.",
+      "explanation": "Le texte évoque successivement la genèse de la chanson, les séances à Abbey Road et sa reconnaissance; il ne se limite donc pas à la publication de l’album ni à un mode d’emploi pour orchestre."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "A Day in the Life：一首创新的披头士歌曲",
+      "summary": "《A Day in the Life》是披头士为《Sgt. Pepper》收尾的歌曲，由列侬和麦卡特尼创新拼贴而成，以其超现实歌词和管弦乐渐强著称。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《A Day in the Life》是一首披头士歌曲，收尾专辑《Sgt. Pepper’s Lonely Hearts Club Band》，该专辑于1967年6月1日在英国发行，次日在美国发行。",
+            "这首歌署名列侬/麦卡特尼，把约翰·列侬和保罗·麦卡特尼两段未完成的素材合在一起，其中麦卡特尼的部分被放在中间。",
+            "它常被视为专辑的明珠，带有那个时代的迷幻氛围。"
+          ]
+        },
+        {
+          "sentences": [
+            "约翰·列侬是在读了1967年1月1日《每日邮报》的两篇文章后开始写作的。",
+            "其中一篇提到吉尼斯继承人塔拉·布朗于1966年12月18日死于车祸；另一篇谈到布莱克本有四千个路面坑洼。",
+            "列侬还加入了对电影《How I Won the War》的指涉，片中英国军队赢得了战争。"
+          ]
+        },
+        {
+          "sentences": [
+            "保罗·麦卡特尼带来一段简短的钢琴部分，灵感来自他的学校回忆：他当时跑去赶公交，并抽了一支烟。",
+            "他还构思了著名的二十四小节管弦乐渐强，把列侬的主歌与自己的部分连接起来。",
+            "一支四十人的管弦乐队被召集起来，随后录音被重复四次，以获得更强的效果。"
+          ]
+        },
+        {
+          "sentences": [
+            "披头士从1967年1月19日起在艾比路录制这首歌，暂定标题为《In the Life of…》。",
+            "工作耗时三十四小时，期间试录了贝斯、鼓和人声，并使用了新的同步技术。",
+            "歌曲以一个约持续四十七秒的E大调钢琴和弦结束。"
+          ]
+        },
+        {
+          "sentences": [
+            "《A Day in the Life》常被列为摇滚史上最具影响力的歌曲之一。",
+            "它出现在多个享有盛誉的榜单中，并被许多艺术家翻唱或提及，从韦斯·蒙哥马利到保罗·麦卡特尼的现场演出。",
+            "它的原始手稿甚至在2010年以超过一百万美元的价格被拍卖。"
+          ]
+        }
+      ],
+      "glossary": {
+        "psychédélique": "迷幻的；指20世纪60年代与幻觉、感官变形相关的艺术氛围。",
+        "inachevés": "未完成的；指列侬和麦卡特尼各自尚未写完的音乐片段。",
+        "nids-de-poule": "路面坑洼；法语字面为“鸡窝”，此处指道路上的凹坑。",
+        "héritier": "继承人；指继承吉尼斯家族财富的人。",
+        "montée orchestrale": "管弦乐渐强段；指器乐音量与张力逐步上升的段落。",
+        "provisoire": "暂定的；指录制时临时使用、之后可能更改的标题。",
+        "synchronisation": "同步；指让不同录音或声部在时间上对齐的技术。",
+        "prestigieux": "享有盛誉的；指很有声望、权威性高的。",
+        "manuscrit": "手稿；指作者亲手写下的原始文稿。",
+        "enchères": "拍卖；指公开竞价出售物品。",
+        "convoqué": "被召集的；指为录音而请来的乐手或乐队。"
+      },
+      "questions": {
+        "q1": "证据把“开始写作”的直接触发点定在阅读1967年1月1日《每日邮报》的两篇文章上；塔拉·布朗之死只是其中一篇文章的内容，电影指涉是列侬后来加入的，学校回忆则属于麦卡特尼的部分，因此第三项最准确。",
+        "q2": "证据说录音被重复四次，是为了得到更强效果；这应理解为把多次录音叠加，使管弦乐听感比实际人数更宏大。让乐手背谱、同步列侬段落与麦卡特尼部分、延长最后和弦都不是重复录音的目的，所以第一项正确。",
+        "q3": "证据明确指出，这首歌合并列侬和麦卡特尼两段未完成素材，而麦卡特尼的部分被放在中央。第一项讲列侬读报的来源，第二项讲管弦乐录音重复，第三项讲结尾和弦，均不说明麦卡特尼部分的位置与来源，因此第四项正确。",
+        "q4": "证据把在艾比路开始录制的日期定为1967年1月19日。1967年6月1日是专辑发行日，1966年12月18日是塔拉·布朗去世日，1967年1月1日是《每日邮报》文章日期，所以第二项正确。",
+        "q5": "证据说结尾是一个约持续四十七秒的E大调钢琴和弦；持续近四十七秒意味着和弦被拉长，声音逐渐消散，而不是马上中断。二十四小节管弦乐渐强出现在中段连接处，暂定标题用于录音阶段，立即中断与长持续相矛盾，因此第四项正确。",
+        "q6": "文章开头先定位这首歌是披头士收尾《Sgt. Pepper》的歌曲，随后依次讲创作来源、录音过程和后世声誉，因此主旨是追溯这首歌的起源、录制与影响。只谈专辑发行、比较个人生涯或描述管弦乐队规则都只抓局部或并非文章内容，所以第三项正确。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么约翰·列侬开始创作《A Day in the Life》？",
+          "options": [
+            "在看了英国军队赢得战争的电影《How I Won the War》之后。",
+            "在与保罗·麦卡特尼讨论学校回忆之后。",
+            "在读了1967年1月1日《每日邮报》的两篇文章之后。",
+            "在得知塔拉·布朗于1966年12月18日死于车祸之后。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么管弦乐队的录音要重复四次？",
+          "options": [
+            "为了叠加多次录音，营造出远比实际更充实的管弦乐效果。",
+            "为了让乐手更好地记住乐谱。",
+            "为了让列侬的主歌与麦卡特尼的部分同步。",
+            "为了让最后和弦延长约四十七秒。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章如何说明保罗·麦卡特尼在歌曲中的部分？",
+          "options": [
+            "它是在1967年1月《每日邮报》的两篇文章基础上发展出来的。",
+            "它被录制四次以获得更强效果。",
+            "它以持续约四十七秒的钢琴和弦结束。",
+            "它位于一首由两段未完成素材合并而成的歌曲的中央。"
+          ]
+        },
+        "q4": {
+          "prompt": "披头士于哪一天在艾比路开始录制这首歌？",
+          "options": [
+            "1967年6月1日",
+            "1967年1月19日",
+            "1966年12月18日",
+            "1967年1月1日"
+          ]
+        },
+        "q5": {
+          "prompt": "《A Day in the Life》如何结束？",
+          "options": [
+            "以二十四小节的管弦乐渐强结束。",
+            "以重新使用暂定标题《In the Life of…》结束。",
+            "以一个E大调钢琴和弦立即中断结束。",
+            "以一个被极度延长、声音逐渐消散的钢琴和弦结束。"
+          ]
+        },
+        "q6": {
+          "prompt": "哪一说法最能概括文章的主旨？",
+          "options": [
+            "文章只解释《Sgt. Pepper’s Lonely Hearts Club Band》为何于1967年发行。",
+            "文章比较约翰·列侬和保罗·麦卡特尼在披头士之后的个人生涯。",
+            "文章追溯《A Day in the Life》的起源、录音和后世影响。",
+            "文章描述四十人管弦乐队的作曲规则。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "A Day in the Life",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240961259",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "240961259"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-a-day-in-the-life-7162046e9eee.jpg",
+    "alt": "Lotus Elan S4 Sprint Coupé model 36",
+    "author": "Charles01",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Elan_Hardtop_1980.JPG?oldid=960870978",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 1280×768 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 768,
+    "byteLength": 350248,
+    "sha256": "7162046e9eee3a9f9ec7e7021b635613bd43a8fcfcc6a12f3dc2f743ac245183",
+    "fileRevisionId": "960870978",
+    "retrievedAt": "2026-11-29"
+  }
+}

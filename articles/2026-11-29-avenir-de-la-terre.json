@@ -1,0 +1,310 @@
+{
+  "id": "2026-11-29-avenir-de-la-terre",
+  "title": "L'avenir lointain de la Terre et de la vie",
+  "level": "B2",
+  "theme": "science",
+  "date": "2026-11-29",
+  "summary": "Cet article décrit comment l’évolution du Soleil, la tectonique et les risques cosmiques transformeront la Terre, jusqu’à rendre la vie impossible et peut-être à l’engloutir.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’avenir biologique et géologique de la Terre peut être étudié à partir de données scientifiques, comme la chimie de surface, le refroidissement interne et la luminosité du Soleil.",
+        "Les technologies humaines introduisent toutefois une incertitude, car l’extinction de l’Holocène pourrait durer cinq millions d’années.",
+        "Si l’humanité disparaissait, la Terre reviendrait lentement à une évolution surtout naturelle."
+      ]
+    },
+    {
+      "sentences": [
+        "Sur de longues périodes, des événements célestes — impacts de comètes ou d’astéroïdes de 5 à 10 km, supernovas proches — menacent la biosphère.",
+        "Les paramètres de Milanković annoncent encore des glaciations, tandis que la tectonique devrait former un supercontinent dans 250 à 350 millions d’années.",
+        "Dans 1,5 à 4,5 milliards d’années, l’axe terrestre pourrait varier fortement."
+      ]
+    },
+    {
+      "sentences": [
+        "La luminosité du Soleil augmentera régulièrement, ce qui accélérera l’altération des silicates et réduira le dioxyde de carbone atmosphérique.",
+        "Dans environ 600 millions d’années, les arbres ne pourront plus survivre, puis la vie végétale s’éteindra et entraînera la disparition de presque tous les animaux.",
+        "Dans 1,1 milliard d’années, une « serre humide » provoquera l’évaporation des océans et la fin probable de la tectonique actuelle."
+      ]
+    },
+    {
+      "sentences": [
+        "Les humains dominent aujourd’hui de nombreux écosystèmes et causent une extinction massive continue, parfois appelée crise biologique.",
+        "Au rythme actuel, 30 % des espèces risquent de disparaître dans les cent prochaines années, même si les données restent incomplètes.",
+        "Entre 1970 et 2012, les populations de vertébrés ont diminué de 58 % globalement et de 81 % en eau douce.",
+        "La géoingénierie est envisagée pour stabiliser le climat, mais ses effets restent incertains."
+      ]
+    },
+    {
+      "sentences": [
+        "Si l’humanité s’éteignait, ses grandes structures se dégraderaient en environ mille ans, mais certains monuments pourraient subsister un million d’années.",
+        "Les risques anthropiques incluent le dérèglement climatique, l’épuisement des ressources, le nucléaire et le génie génétique.",
+        "Les risques naturels, comme une pandémie virulente ou un impact cosmique, sont plus difficiles à prévoir."
+      ]
+    },
+    {
+      "sentences": [
+        "Enfin, le Soleil deviendra une géante rouge et absorbera probablement la Terre dans environ 7,5 milliards d’années.",
+        "Avant cela, la surface terrestre deviendra un océan de lave et l’atmosphère sera perdue dans l’espace.",
+        "Après cette phase, le Soleil évoluera en naine blanche, laissant les planètes survivantes glacées."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Holocène"
+    },
+    {
+      "term": "Milanković"
+    },
+    {
+      "term": "supernovas"
+    },
+    {
+      "term": "supercontinent"
+    },
+    {
+      "term": "silicates"
+    },
+    {
+      "term": "altération"
+    },
+    {
+      "term": "géoingénierie"
+    },
+    {
+      "term": "anthropiques"
+    },
+    {
+      "term": "biosphère"
+    },
+    {
+      "term": "naine blanche"
+    },
+    {
+      "term": "vertébrés"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Selon le texte, quelle conséquence l’extinction de la vie végétale aurait-elle dans environ 600 millions d’années ?",
+      "options": [
+        "Elle accélérerait l’altération des silicates et ferait baisser le dioxyde de carbone.",
+        "Elle provoquerait l’évaporation des océans et la fin de la tectonique actuelle.",
+        "Elle entraînerait la disparition de presque tous les animaux.",
+        "Elle empêcherait les arbres de survivre et supprimerait les glaciations."
+      ],
+      "answerIndex": 2,
+      "evidence": "Dans environ 600 millions d’années, les arbres ne pourront plus survivre, puis la vie végétale s’éteindra et entraînera la disparition de presque tous les animaux.",
+      "explanation": "L’enchaînement indiqué est arbres, puis vie végétale, puis animaux : la disparition des végétaux entraîne celle de presque tous les animaux. Les autres options reprennent d’autres phénomènes, comme les silicates, les océans ou les glaciations, sans être causées par cette extinction."
+    },
+    {
+      "id": "q2",
+      "prompt": "D’après le texte, pourquoi le dioxyde de carbone atmosphérique diminue-t-il lorsque la luminosité du Soleil augmente ?",
+      "options": [
+        "Parce que l’altération des silicates s’accélère.",
+        "Parce que les océans s’évaporent et libèrent leurs gaz.",
+        "Parce que les impacts d’astéroïdes modifient la chimie de surface.",
+        "Parce que la géoingénierie stabilise le climat."
+      ],
+      "answerIndex": 0,
+      "evidence": "La luminosité du Soleil augmentera régulièrement, ce qui accélérera l’altération des silicates et réduira le dioxyde de carbone atmosphérique.",
+      "explanation": "Le texte relie directement l’augmentation de luminosité à une altération plus rapide des silicates, puis à la baisse du CO2 atmosphérique. Les océans qui s’évaporent et la géoingénierie interviennent ailleurs, avec d’autres effets."
+    },
+    {
+      "id": "q3",
+      "prompt": "Si l’humanité disparaissait, que deviendraient les constructions humaines selon le texte ?",
+      "options": [
+        "Toutes disparaîtraient en mille ans, y compris les monuments.",
+        "Les grandes structures se dégraderaient en environ mille ans, mais certains monuments pourraient subsister un million d’années.",
+        "Les grandes structures subsisteraient un million d’années, tandis que les monuments se dégraderaient en mille ans.",
+        "Elles seraient absorbées avec la Terre par le Soleil dans 7,5 milliards d’années."
+      ],
+      "answerIndex": 1,
+      "evidence": "Si l’humanité s’éteignait, ses grandes structures se dégraderaient en environ mille ans, mais certains monuments pourraient subsister un million d’années.",
+      "explanation": "Le texte distingue deux durées : dégradation des grandes structures en environ mille ans, persistance possible de certains monuments jusqu’à un million d’années. Les options inversent ces durées ou déplacent la fin de la Terre."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel risque le texte associe-t-il au rythme actuel d’extinction pour les cent prochaines années ?",
+      "options": [
+        "Environ 58 % des espèces pourraient disparaître dans les cent prochaines années.",
+        "Environ 81 % des vertébrés d’eau douce pourraient disparaître dans les cent prochaines années.",
+        "La crise biologique serait arrêtée par la géoingénierie dans les cent prochaines années.",
+        "Environ 30 % des espèces risquent de disparaître dans les cent prochaines années."
+      ],
+      "answerIndex": 3,
+      "evidence": "Au rythme actuel, 30 % des espèces risquent de disparaître dans les cent prochaines années, même si les données restent incomplètes.",
+      "explanation": "Le chiffre de 30 % concerne les espèces menacées dans les cent prochaines années, avec des données incomplètes. Les 58 % et 81 % décrivent la baisse passée des populations de vertébrés, et la géoingénierie n’est pas présentée comme une solution certaine."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel rôle joue le deuxième paragraphe dans l’article ?",
+      "options": [
+        "Il montre que les activités humaines sont la principale menace à long terme.",
+        "Il présente des facteurs naturels et géologiques qui transformeront la Terre sur de très longues périodes.",
+        "Il explique comment la géoingénierie pourrait stabiliser le climat.",
+        "Il décrit la fin du Soleil et la transformation de la Terre en océan de lave."
+      ],
+      "answerIndex": 1,
+      "evidence": "Sur de longues périodes, des événements célestes — impacts de comètes ou d’astéroïdes de 5 à 10 km, supernovas proches — menacent la biosphère.",
+      "explanation": "Ce paragraphe rassemble des menaces célestes et des évolutions géologiques prévues sur de très longues durées. Il ne traite ni de la géoingénierie ni de la fin du Soleil, et les activités humaines sont évoquées dans d’autres paragraphes."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "地球与生命的遥远未来",
+      "summary": "本文描述太阳演化、构造运动和宇宙风险将如何改变地球，直至使生命无法存在，并可能将其吞噬。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "地球在生物学和地质学上的未来可以根据科学数据来研究，例如地表化学、内部冷却和太阳光度。",
+            "不过，人类技术带来了不确定性，因为全新世的灭绝可能持续五百万年。",
+            "如果人类消失，地球将缓慢回到以自然演化为主的状态。"
+          ]
+        },
+        {
+          "sentences": [
+            "在漫长时期中，天体事件——直径5至10公里的彗星或小行星撞击、近距离超新星——威胁着生物圈。",
+            "米兰科维奇参数还预示着冰川期，而构造运动预计将在2.5亿至3.5亿年后形成一个超大陆。",
+            "在15亿至45亿年后，地球自转轴可能发生剧烈变化。"
+          ]
+        },
+        {
+          "sentences": [
+            "太阳光度将稳步增加，这会加速硅酸盐风化并减少大气中的二氧化碳。",
+            "约6亿年后，树木将无法再存活，随后植物生命将灭绝，并导致几乎所有动物消失。",
+            "11亿年后，“湿润温室”将导致海洋蒸发，并可能使当前构造运动终结。"
+          ]
+        },
+        {
+          "sentences": [
+            "如今人类主导着许多生态系统，并造成持续的大规模灭绝，有时被称为生物危机。",
+            "按目前速度，未来一百年内30%的物种可能消失，尽管数据仍不完整。",
+            "1970年至2012年间，全球脊椎动物种群减少了58%，淡水脊椎动物种群减少了81%。",
+            "人们考虑用地球工程来稳定气候，但其影响仍不确定。"
+          ]
+        },
+        {
+          "sentences": [
+            "如果人类灭绝，其大型结构将在大约一千年内退化，但某些纪念碑可能存留一百万年。",
+            "人为风险包括气候失调、资源枯竭、核能和基因工程。",
+            "自然风险，如烈性大流行病或宇宙撞击，则更难预测。"
+          ]
+        },
+        {
+          "sentences": [
+            "最后，太阳将变成红巨星，并可能在大约75亿年后吞噬地球。",
+            "在此之前，地球表面将变成熔岩海洋，大气将逸失到太空中。",
+            "在这一阶段之后，太阳将演化为白矮星，使幸存的行星处于冰封状态。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Holocène": "全新世，约1.17万年前至今的地质时代。",
+        "Milanković": "米兰科维奇参数或周期，描述地球轨道和自转轴变化对气候的长期影响。",
+        "supernovas": "超新星，恒星剧烈爆炸；近距离超新星可威胁地球生物圈。",
+        "supercontinent": "超大陆，多个大陆板块聚合形成的巨大陆块。",
+        "silicates": "硅酸盐，岩石中常见矿物，其风化会消耗大气中的二氧化碳。",
+        "altération": "风化或蚀变，岩石与大气或水反应而分解的过程。",
+        "géoingénierie": "地球工程，人为大规模干预气候系统以减缓气候变化。",
+        "anthropiques": "人类活动造成的，用于描述风险或影响。",
+        "biosphère": "生物圈，地球上生物及其环境的总和。",
+        "naine blanche": "白矮星，低质量恒星末期留下的致密残骸。",
+        "vertébrés": "脊椎动物，具有脊柱的动物类群。"
+      },
+      "questions": {
+        "q1": "文本说约6亿年后树木无法存活，随后植物生命灭绝，并导致几乎所有动物消失；因此植物灭绝的后果是第三项“导致几乎所有动物消失”。第一项把硅酸盐风化加速和二氧化碳下降当作后果，但那是太阳光度增加相关的过程；第二项是11亿年后湿润温室导致海洋蒸发和当前构造终结；第四项把树木无法存活与取消冰川期混在一起，文本并未说植物灭绝会取消冰川期。",
+        "q2": "文本直接给出因果链：太阳光度增加使硅酸盐风化加速，进而减少大气中的二氧化碳；所以正确是第一项“因为硅酸盐风化加速”。第二项说海洋蒸发释放气体，并非此处解释；第三项小行星撞击改变地表化学是别处内容；第四项地球工程稳定气候也在别处，且文本说其效果不确定。",
+        "q3": "文本区分两种时长：大型结构约一千年内退化，而某些纪念碑可能存留一百万年；因此第二项正确。第一项说所有建筑包括纪念碑都在一千年内消失，过于绝对；第三项把两个时长颠倒；第四项把地球被太阳吞噬的远期事件当作人类建筑的消失方式。",
+        "q4": "文本说按当前速度，未来一百年内约30%的物种有消失风险，且数据仍不完整；因此第四项“未来一百年内约30%的物种可能消失”正确。第一项的58%指1970年至2012年全球脊椎动物种群下降；第二项的81%指淡水脊椎动物种群下降；第三项说地球工程会阻止生物危机，文本并未保证。",
+        "q6": "第二段列举彗星或小行星撞击、近距离超新星、米兰科维奇冰川期、超大陆形成和地轴变化等自然与地质因素，说明它们会在极长时期内改变地球；因此第二项正确。第一项人类活动不是该段主旨；第三项地球工程在第四段讨论；第四项太阳末期和熔岩海洋在末段描述。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，约6亿年后植物生命灭绝会带来什么后果？",
+          "options": [
+            "它会加速硅酸盐风化并使二氧化碳下降。",
+            "它会导致海洋蒸发并终结当前的构造运动。",
+            "它会导致几乎所有动物消失。",
+            "它会使树木无法存活并取消冰川期。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，为什么太阳光度增加时大气中的二氧化碳会减少？",
+          "options": [
+            "因为硅酸盐风化加速。",
+            "因为海洋蒸发并释放其气体。",
+            "因为小行星撞击改变地表化学。",
+            "因为地球工程稳定了气候。"
+          ]
+        },
+        "q3": {
+          "prompt": "如果人类消失，根据文本，人类建筑会变成什么样？",
+          "options": [
+            "所有建筑都会在一千年内消失，包括纪念碑。",
+            "大型结构会在大约一千年内退化，但某些纪念碑可能存留一百万年。",
+            "大型结构会存留一百万年，而纪念碑会在一千年内退化。",
+            "它们会在大约75亿年后随地球一起被太阳吸收。"
+          ]
+        },
+        "q4": {
+          "prompt": "文本把当前灭绝速度与未来一百年内的什么风险联系起来？",
+          "options": [
+            "未来一百年内约58%的物种可能消失。",
+            "未来一百年内约81%的淡水脊椎动物可能消失。",
+            "生物危机将在未来一百年内被地球工程阻止。",
+            "未来一百年内约30%的物种可能消失。"
+          ]
+        },
+        "q6": {
+          "prompt": "第二段在文章中起什么作用？",
+          "options": [
+            "它表明人类活动是主要的长期威胁。",
+            "它介绍将在极长时期内改变地球的自然和地质因素。",
+            "它解释地球工程如何稳定气候。",
+            "它描述太阳的终结以及地球变成熔岩海洋。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Avenir de la Terre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=239110963",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "239110963"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-avenir-de-la-terre-1845be720de0.png",
+    "alt": "Estimation and appoximation of Pangea Ultima , based on information at [1] ; not for scientific use.",
+    "author": "Pokéfan95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PangeaUltimaRoughEstimation.png?oldid=1069607340",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 776,
+    "height": 684,
+    "byteLength": 16883,
+    "sha256": "1845be720de0a3f4c54c6e8103becafb62d7623aeff8aa5bb90473ac2b0debde",
+    "fileRevisionId": "1069607340",
+    "retrievedAt": "2026-11-29"
+  }
+}

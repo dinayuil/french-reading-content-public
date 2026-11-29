@@ -1,0 +1,304 @@
+{
+  "id": "2026-11-29-avenir-de-la-terre-b1",
+  "title": "L’avenir lointain de la Terre",
+  "level": "B1",
+  "theme": "science",
+  "date": "2026-11-29",
+  "summary": "Les scientifiques pensent que le Soleil va devenir plus chaud et que la vie sur Terre disparaîtra petit à petit. L’être humain joue aussi un rôle important dans cette évolution.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’avenir de la Terre dépend de la chimie de sa surface, de son refroidissement interne et du Soleil.",
+        "Les activités humaines peuvent aussi modifier la planète de façon importante.",
+        "Aujourd’hui, l’extinction de l’Holocène est causée par la technologie humaine.",
+        "Ses effets pourraient durer cinq millions d’années."
+      ]
+    },
+    {
+      "sentences": [
+        "Les humains dominent beaucoup d’écosystèmes et provoquent une extinction massive.",
+        "Au rythme actuel, 30 % des espèces risquent de disparaître dans les cent prochaines années.",
+        "Entre 1970 et 2012, les populations de vertébrés ont diminué de 81 % en eau douce.",
+        "De 1750 à 2011, le CO2 a augmenté de 40 % et le méthane de plus de 150 %."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans environ 600 millions d’années, le Soleil sera plus lumineux.",
+        "Le CO2 dans l’atmosphère sera alors trop faible pour les arbres et les plantes en C3.",
+        "Les plantes en C4 pourront survivre plus longtemps, mais la vie végétale finira par s’éteindre.",
+        "La disparition des plantes entraînera celle de presque tous les animaux."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans environ 1,1 milliard d’années, le Soleil sera 10 % plus intense.",
+        "Les océans commenceront à s’évaporer et l’atmosphère deviendra une « serre humide ».",
+        "La tectonique des plaques pourrait s’arrêter et le champ magnétique disparaître.",
+        "Dans quatre milliards d’années, un emballement de l’effet de serre rendra la surface très hostile à la vie."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans environ 7,5 milliards d’années, le Soleil deviendra une géante rouge.",
+        "Son rayon dépassera l’orbite actuelle de la Terre, qui sera probablement absorbée.",
+        "Avant cela, les grandes structures humaines pourraient disparaître en environ 1 000 ans.",
+        "Certains monuments en pierre pourraient rester un million d’années."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Holocène"
+    },
+    {
+      "term": "vertébrés"
+    },
+    {
+      "term": "emballement"
+    },
+    {
+      "term": "tectonique"
+    },
+    {
+      "term": "géante rouge"
+    },
+    {
+      "term": "atmosphère"
+    },
+    {
+      "term": "écosystèmes"
+    },
+    {
+      "term": "CO2"
+    },
+    {
+      "term": "méthane"
+    },
+    {
+      "term": "orbite"
+    },
+    {
+      "term": "C3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Selon le texte, quelle part des espèces risque de disparaître dans les cent prochaines années si le rythme actuel continue ?",
+      "options": [
+        "10 %",
+        "30 %",
+        "40 %",
+        "81 %"
+      ],
+      "answerIndex": 1,
+      "evidence": "Au rythme actuel, 30 % des espèces risquent de disparaître dans les cent prochaines années.",
+      "explanation": "Le passage chiffre ce risque à 30 % ; les autres pourcentages correspondent à d’autres données du texte, comme l’augmentation du CO2 ou la baisse des populations de vertébrés."
+    },
+    {
+      "id": "q2",
+      "prompt": "D’après le texte, quelle conséquence aura la disparition des plantes ?",
+      "options": [
+        "La disparition de presque tous les animaux.",
+        "L’arrêt de la tectonique des plaques.",
+        "L’évaporation complète des océans.",
+        "La fin de l’augmentation du CO2."
+      ],
+      "answerIndex": 0,
+      "evidence": "La disparition des plantes entraînera celle de presque tous les animaux.",
+      "explanation": "Le texte relie directement la fin des plantes à celle de presque tous les animaux ; les autres phénomènes sont présentés dans d’autres passages ou ne sont pas liés ainsi."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle idée principale le deuxième paragraphe développe-t-il ?",
+      "options": [
+        "Les vertébrés d’eau douce ont augmenté entre 1970 et 2012.",
+        "Le méthane a diminué de plus de 150 % depuis 1750.",
+        "Les humains ont un impact important sur les écosystèmes et la biodiversité.",
+        "Les activités humaines n’ont pas modifié les écosystèmes."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les humains dominent beaucoup d’écosystèmes et provoquent une extinction massive.",
+      "explanation": "Ce paragraphe commence par l’idée de domination humaine et d’extinction massive, puis donne des chiffres qui illustrent cet impact ; les autres options contredisent les données ou le sens général."
+    },
+    {
+      "id": "q4",
+      "prompt": "Dans combien de temps le Soleil sera-t-il environ 10 % plus intense ?",
+      "options": [
+        "Dans environ 600 millions d’années.",
+        "Dans environ 1,1 milliard d’années.",
+        "Dans environ 4 milliards d’années.",
+        "Dans environ 7,5 milliards d’années."
+      ],
+      "answerIndex": 1,
+      "evidence": "Dans environ 1,1 milliard d’années, le Soleil sera 10 % plus intense.",
+      "explanation": "Le texte situe cette augmentation à environ 1,1 milliard d’années ; les autres dates correspondent à des étapes différentes de l’évolution du Soleil ou de la Terre."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel groupe de plantes pourra survivre plus longtemps, selon le texte ?",
+      "options": [
+        "Les arbres.",
+        "Les plantes en C3.",
+        "Les animaux.",
+        "Les plantes en C4."
+      ],
+      "answerIndex": 3,
+      "evidence": "Les plantes en C4 pourront survivre plus longtemps, mais la vie végétale finira par s’éteindre.",
+      "explanation": "Le texte oppose les plantes en C4 aux plantes en C3 en indiquant qu’elles résisteront plus longtemps ; il ne dit pas que les arbres ou les animaux survivront davantage."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "地球的遥远未来",
+      "summary": "科学家认为太阳会变得更热，地球上的生命将逐渐消失。人类在这一演变中也扮演重要角色。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "地球的未来取决于其表面的化学、内部冷却以及太阳。",
+            "人类活动也可能以重要方式改变这颗行星。",
+            "如今，全新世的灭绝是由人类技术造成的。",
+            "其影响可能持续五百万年。"
+          ]
+        },
+        {
+          "sentences": [
+            "人类支配着许多生态系统，并引发大规模灭绝。",
+            "按目前的速度，未来一百年内可能有30%的物种消失。",
+            "1970年至2012年间，淡水中的脊椎动物种群减少了81%。",
+            "1750年至2011年，二氧化碳增加了40%，甲烷增加了超过150%。"
+          ]
+        },
+        {
+          "sentences": [
+            "大约6亿年后，太阳会变得更明亮。",
+            "届时，大气中的二氧化碳对树木和C3植物来说将过低。",
+            "C4植物能存活更久，但植物生命最终会灭绝。",
+            "植物的消失将导致几乎所有动物消失。"
+          ]
+        },
+        {
+          "sentences": [
+            "大约11亿年后，太阳的强度将增加10%。",
+            "海洋将开始蒸发，大气将变成“潮湿温室”。",
+            "板块构造可能停止，磁场可能消失。",
+            "40亿年后，温室效应的失控将使地表对生命极为不利。"
+          ]
+        },
+        {
+          "sentences": [
+            "大约75亿年后，太阳将变成一颗红巨星。",
+            "其半径将超过地球目前的轨道，地球很可能被吞没。",
+            "在此之前，大型人类建筑可能在大约1000年内消失。",
+            "一些石制纪念碑可能留存一百万年。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Holocène": "全新世，目前的地质时代，常指约1.17万年前至今的时期。",
+        "vertébrés": "脊椎动物，具有脊柱的动物类群。",
+        "emballement": "失控式加剧；文中指温室效应自我强化、难以逆转。",
+        "tectonique": "构造运动或板块构造，指岩石圈板块的运动及其地质影响。",
+        "géante rouge": "红巨星，恒星晚年膨胀并变红的阶段。",
+        "atmosphère": "大气层，包围地球的气体层。",
+        "écosystèmes": "生态系统，生物群落与其环境相互作用形成的整体。",
+        "CO2": "二氧化碳，一种温室气体，文中用其浓度变化说明环境变化。",
+        "méthane": "甲烷，一种强效温室气体。",
+        "orbite": "轨道，天体围绕另一天体运动的路径。",
+        "C3": "C3植物，光合作用最初固定碳形成三碳化合物的植物，通常对低二氧化碳更敏感。"
+      },
+      "questions": {
+        "q1": "证据句明确把这一风险定为30%；因此正确选项是“30 %”。“10 %”不是该句给出的比例，“40 %”对应二氧化碳增加幅度，“81 %”对应淡水脊椎动物种群下降幅度。",
+        "q2": "证据句直接说明植物消失会导致几乎所有动物消失，因此正确选项是“几乎所有动物的消失。”；“板块构造运动的停止”“海洋完全蒸发”“二氧化碳增加的结束”出现在其他段落，或并非由植物消失直接推出。",
+        "q3": "第二段开头提出人类支配许多生态系统并造成大规模灭绝，随后用物种消失风险、脊椎动物减少和温室气体增加等数字说明人类对生态系统与生物多样性的重大影响；因此正确选项是“人类对生态系统和生物多样性有重大影响。”。“淡水脊椎动物在1970年至2012年间增加了”和“甲烷自1750年以来下降了超过150%”与文中数据相反，“人类活动没有改变生态系统”与整段意思相反。",
+        "q4": "证据句把太阳强度增加约10%的时间定在约11亿年后，因此正确选项是“约11亿年后。”；“约6亿年后”对应太阳更明亮、二氧化碳过低，“约40亿年后”对应温室效应失控，“约75亿年后”对应太阳成为红巨星。",
+        "q5": "证据句说C4植物能存活更久，但植物生命最终会灭绝；文中将C4植物与C3植物对比，并说树木和C3植物会先受二氧化碳过低影响，动物则因植物消失而消失，因此正确选项是“C4植物。”。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，如果目前的速度继续，未来一百年内可能有多少比例的物种消失？",
+          "options": [
+            "10 %",
+            "30 %",
+            "40 %",
+            "81 %"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，植物消失会带来什么后果？",
+          "options": [
+            "几乎所有动物的消失。",
+            "板块构造运动的停止。",
+            "海洋完全蒸发。",
+            "二氧化碳增加的结束。"
+          ]
+        },
+        "q3": {
+          "prompt": "第二段主要阐述了什么观点？",
+          "options": [
+            "淡水脊椎动物在1970年至2012年间增加了。",
+            "甲烷自1750年以来下降了超过150%。",
+            "人类对生态系统和生物多样性有重大影响。",
+            "人类活动没有改变生态系统。"
+          ]
+        },
+        "q4": {
+          "prompt": "大约多久之后太阳会变得强度约增加10%？",
+          "options": [
+            "约6亿年后。",
+            "约11亿年后。",
+            "约40亿年后。",
+            "约75亿年后。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，哪一类植物能存活更久？",
+          "options": [
+            "树木。",
+            "C3植物。",
+            "动物。",
+            "C4植物。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Avenir de la Terre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=239110963",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "239110963"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-avenir-de-la-terre-b1-1845be720de0.png",
+    "alt": "Estimation and appoximation of Pangea Ultima , based on information at [1] ; not for scientific use.",
+    "author": "Pokéfan95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PangeaUltimaRoughEstimation.png?oldid=1069607340",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 776,
+    "height": 684,
+    "byteLength": 16883,
+    "sha256": "1845be720de0a3f4c54c6e8103becafb62d7623aeff8aa5bb90473ac2b0debde",
+    "fileRevisionId": "1069607340",
+    "retrievedAt": "2026-11-29"
+  }
+}

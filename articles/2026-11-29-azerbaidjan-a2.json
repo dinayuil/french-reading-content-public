@@ -1,0 +1,270 @@
+{
+  "id": "2026-11-29-azerbaidjan-a2",
+  "title": "L’Azerbaïdjan : un pays du Caucase",
+  "level": "A2",
+  "theme": "géographie",
+  "date": "2026-11-29",
+  "summary": "L’Azerbaïdjan est un pays du Caucase, surtout situé en Asie. Il a une histoire riche, du pétrole de Bakou à son indépendance en 1991.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’Azerbaïdjan est un pays du Caucase.",
+        "Il est surtout situé en Asie.",
+        "Une petite partie est au nord du Grand Caucase.",
+        "Le pays touche la mer Caspienne."
+      ]
+    },
+    {
+      "sentences": [
+        "Sa capitale est Bakou.",
+        "Sa langue officielle est l’azéri.",
+        "Sa monnaie est le manat.",
+        "Le pays a quitté l’URSS en 1991."
+      ]
+    },
+    {
+      "sentences": [
+        "Au 19e siècle, la Russie conquiert des terres perses.",
+        "En 1813, le traité de Golestan donne des provinces à la Russie.",
+        "Bakou devient capitale en 1828.",
+        "À la fin du 19e siècle, Bakou est le premier producteur mondial de pétrole."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1918, l’Azerbaïdjan devient une république indépendante.",
+        "Elle existe jusqu’en 1920.",
+        "C’est le premier pays musulman à donner le droit de vote aux femmes.",
+        "En 1920, l’Armée rouge occupe le pays."
+      ]
+    },
+    {
+      "sentences": [
+        "Le pays est indépendant depuis le 30 août 1991.",
+        "Il a des frontières avec la Turquie, la Russie, la Géorgie, l’Arménie et l’Iran.",
+        "Sa superficie est de 86 100 km².",
+        "Le Grand Caucase est au nord."
+      ]
+    },
+    {
+      "sentences": [
+        "Le plus haut sommet est le Bazardüzü Daği.",
+        "Il mesure 4 466 mètres.",
+        "Le pays est divisé en 59 districts et 11 villes.",
+        "Il comprend aussi la république autonome du Nakhitchevan."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Caucase"
+    },
+    {
+      "term": "Caspienne"
+    },
+    {
+      "term": "azéri"
+    },
+    {
+      "term": "manat"
+    },
+    {
+      "term": "URSS"
+    },
+    {
+      "term": "Golestan"
+    },
+    {
+      "term": "pétrole"
+    },
+    {
+      "term": "superficie"
+    },
+    {
+      "term": "Bazardüzü Daği"
+    },
+    {
+      "term": "Nakhitchevan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quelle est la langue officielle de l’Azerbaïdjan ?",
+      "options": [
+        "L’azéri.",
+        "Le manat.",
+        "Le russe.",
+        "Le persan."
+      ],
+      "answerIndex": 0,
+      "evidence": "Sa langue officielle est l’azéri.",
+      "explanation": "Le texte associe l’azéri à la langue officielle ; le manat est la monnaie, et le russe ou le persan ne sont pas présentés comme langue officielle."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de ce texte ?",
+      "options": [
+        "La vie politique en Turquie.",
+        "La géographie et l’histoire de l’Azerbaïdjan.",
+        "Le pétrole de la mer Caspienne.",
+        "Les langues du Caucase."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’Azerbaïdjan est un pays du Caucase.",
+      "explanation": "Le texte présente la situation géographique, la capitale, la langue, la monnaie et plusieurs dates historiques de l’Azerbaïdjan ; il ne se limite pas au pétrole ou à un autre pays."
+    },
+    {
+      "id": "q4",
+      "prompt": "Combien de districts y a-t-il en Azerbaïdjan ?",
+      "options": [
+        "11",
+        "86 100",
+        "4 466",
+        "59"
+      ],
+      "answerIndex": 3,
+      "evidence": "Le pays est divisé en 59 districts et 11 villes.",
+      "explanation": "Le texte distingue 59 districts et 11 villes ; les autres nombres correspondent à la superficie ou à l’altitude du plus haut sommet."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿塞拜疆：高加索地区的一个国家",
+      "summary": "阿塞拜疆是高加索地区的一个国家，主要位于亚洲。它有着丰富的历史，从巴库的石油到1991年的独立。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿塞拜疆是高加索地区的一个国家。",
+            "它主要位于亚洲。",
+            "一小部分位于大高加索山脉以北。",
+            "该国濒临里海。"
+          ]
+        },
+        {
+          "sentences": [
+            "它的首都是巴库。",
+            "它的官方语言是阿塞拜疆语。",
+            "它的货币是马纳特。",
+            "该国于1991年脱离苏联。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪，俄罗斯征服了波斯的土地。",
+            "1813年，《戈莱斯坦条约》将一些省份割让给俄罗斯。",
+            "巴库于1828年成为首都。",
+            "19世纪末，巴库是世界第一大石油生产国。"
+          ]
+        },
+        {
+          "sentences": [
+            "1918年，阿塞拜疆成为一个独立共和国。",
+            "它一直存在到1920年。",
+            "它是第一个赋予妇女投票权的穆斯林国家。",
+            "1920年，红军占领该国。"
+          ]
+        },
+        {
+          "sentences": [
+            "该国自1991年8月30日起独立。",
+            "它与土耳其、俄罗斯、格鲁吉亚、亚美尼亚和伊朗接壤。",
+            "它的面积为86 100平方公里。",
+            "大高加索山脉在北部。"
+          ]
+        },
+        {
+          "sentences": [
+            "最高峰是巴扎尔迪祖山。",
+            "它高4 466米。",
+            "该国分为59个区和11个城市。",
+            "它还包括纳希切万自治共和国。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Caucase": "高加索，位于欧亚交界处的山脉和地区；阿塞拜疆位于这一地区。",
+        "Caspienne": "里海，位于欧亚之间的内陆水域；文中指阿塞拜疆濒临里海。",
+        "azéri": "阿塞拜疆语，阿塞拜疆的官方语言。",
+        "manat": "马纳特，阿塞拜疆的货币。",
+        "URSS": "苏联，即苏维埃社会主义共和国联盟；文中阿塞拜疆于1991年脱离苏联。",
+        "Golestan": "戈莱斯坦，指1813年俄罗斯与波斯签订的《戈莱斯坦条约》。",
+        "pétrole": "石油；文中提到巴库在19世纪末是世界第一大石油生产国。",
+        "superficie": "面积；文中阿塞拜疆的面积为86 100平方公里。",
+        "Bazardüzü Daği": "巴扎尔迪祖山，阿塞拜疆最高峰，海拔4 466米。",
+        "Nakhitchevan": "纳希切万，阿塞拜疆的自治共和国。"
+      },
+      "questions": {
+        "q1": "文中明确说“它的官方语言是阿塞拜疆语”，因此正确项是第一项“阿塞拜疆语。”；马纳特是货币，俄语和波斯语在文中没有被说成官方语言。",
+        "q3": "开头“阿塞拜疆是高加索地区的一个国家”只是引入，全文还介绍地理位置、首都、语言、货币和多个历史日期，因此主题是第二项“阿塞拜疆的地理和历史。”；文中没有讲土耳其政治，石油只是历史的一部分，语言也不是全文主题。",
+        "q4": "证据“该国分为59个区和11个城市”中，问区数对应59，因此第四项“59”正确；11是城市数，86 100是面积，4 466是最高峰海拔。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "阿塞拜疆的官方语言是什么？",
+          "options": [
+            "阿塞拜疆语。",
+            "马纳特。",
+            "俄语。",
+            "波斯语。"
+          ]
+        },
+        "q3": {
+          "prompt": "本文的主题是什么？",
+          "options": [
+            "土耳其的政治生活。",
+            "阿塞拜疆的地理和历史。",
+            "里海的石油。",
+            "高加索的语言。"
+          ]
+        },
+        "q4": {
+          "prompt": "阿塞拜疆有多少个区？",
+          "options": [
+            "11",
+            "86 100",
+            "4 466",
+            "59"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Azerbaïdjan",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2562367&title=Azerba%C3%AFdjan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "2562367"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-azerbaidjan-a2-2f05b28da9e9.jpg",
+    "alt": "A Panoramic view of Xinaliq",
+    "author": "Gilad.rom",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xinaliq_Panorama.jpg?oldid=1185759303",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Réduite à 1280×314 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 314,
+    "byteLength": 124245,
+    "sha256": "2f05b28da9e9cbd5a4c312711a0af6076ebcf60d50a5969a7b5c66296b5921e8",
+    "fileRevisionId": "1185759303",
+    "retrievedAt": "2026-11-29"
+  }
+}

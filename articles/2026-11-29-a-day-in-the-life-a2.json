@@ -1,0 +1,277 @@
+{
+  "id": "2026-11-29-a-day-in-the-life-a2",
+  "title": "A Day in the Life des Beatles",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-11-29",
+  "summary": "A Day in the Life est une chanson célèbre des Beatles. Elle ferme l’album Sgt. Pepper et mélange deux idées de John Lennon et Paul McCartney.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "A Day in the Life est une chanson des Beatles.",
+        "Elle termine l’album Sgt. Pepper’s Lonely Hearts Club Band, sorti le 1er juin 1967.",
+        "La chanson est signée Lennon/McCartney."
+      ]
+    },
+    {
+      "sentences": [
+        "La chanson est un collage de deux morceaux inachevés.",
+        "John Lennon écrit une partie et Paul McCartney ajoute une autre partie au milieu.",
+        "Lennon s’inspire de deux articles du Daily Mail du 1er janvier 1967.",
+        "Il parle de Tara Browne, mort dans un accident, et de trous dans les rues de Blackburn."
+      ]
+    },
+    {
+      "sentences": [
+        "La partie de Paul McCartney vient de son enfance à Liverpool.",
+        "Il se rappelle le bus pour l’école et une cigarette.",
+        "Dans le bus, quelqu’un parle et il se met à rêver."
+      ]
+    },
+    {
+      "sentences": [
+        "Entre les parties, il y a une montée orchestrale de vingt-quatre mesures.",
+        "Quarante musiciens jouent de la note la plus basse à la plus haute.",
+        "George Martin trouve d’abord cette idée trop chère.",
+        "Le groupe engage la moitié d’un orchestre et le fait jouer deux fois."
+      ]
+    },
+    {
+      "sentences": [
+        "L’enregistrement commence le 19 janvier 1967 à Abbey Road.",
+        "Les Beatles travaillent trente-quatre heures sur cette chanson.",
+        "À la fin, un accord de piano dure environ quarante-sept secondes.",
+        "Cette chanson complexe est souvent considérée comme le joyau de l’album."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "collage"
+    },
+    {
+      "term": "inachevés"
+    },
+    {
+      "term": "s’inspire"
+    },
+    {
+      "term": "montée orchestrale"
+    },
+    {
+      "term": "mesures"
+    },
+    {
+      "term": "orchestre"
+    },
+    {
+      "term": "enregistrement"
+    },
+    {
+      "term": "joyau"
+    },
+    {
+      "term": "complexe"
+    },
+    {
+      "term": "signée"
+    },
+    {
+      "term": "trous"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Paul McCartney écrit-il sa partie de la chanson ?",
+      "options": [
+        "Il se souvient de son trajet en bus pour aller à l’école.",
+        "Il raconte un accident arrivé à Tara Browne.",
+        "Il décrit des trous dans les rues de Blackburn.",
+        "Il explique comment il a rencontré John Lennon."
+      ],
+      "answerIndex": 0,
+      "evidence": "La partie de Paul McCartney vient de son enfance à Liverpool.",
+      "explanation": "Cette phrase indique que la partie de McCartney vient de son enfance ; le texte ajoute qu’il se rappelle le bus pour l’école. Les autres options concernent les articles lus par Lennon ou ne sont pas dans le texte."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel problème George Martin voit-il d’abord dans la montée orchestrale ?",
+      "options": [
+        "Il la juge trop courte pour la chanson.",
+        "Il la trouve trop coûteuse à réaliser.",
+        "Il pense qu’elle est déjà utilisée par un autre groupe.",
+        "Il craint que les musiciens ne soient pas disponibles."
+      ],
+      "answerIndex": 1,
+      "evidence": "George Martin trouve d’abord cette idée trop chère.",
+      "explanation": "« Trop chère » signifie que l’idée coûte trop d’argent ; le groupe engage ensuite une partie d’un orchestre. Les autres problèmes ne sont pas mentionnés dans le texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal du texte ?",
+      "options": [
+        "La vie des Beatles à Liverpool.",
+        "Un concert des Beatles à Abbey Road.",
+        "La création de la chanson A Day in the Life.",
+        "Les articles du Daily Mail en 1967."
+      ],
+      "answerIndex": 2,
+      "evidence": "La chanson est un collage de deux morceaux inachevés.",
+      "explanation": "Le texte raconte comment la chanson A Day in the Life a été formée, enregistrée et terminée. Il ne raconte pas la vie quotidienne des Beatles ni un concert."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que se passe-t-il à la fin de la chanson ?",
+      "options": [
+        "Un orchestre joue vingt-quatre mesures.",
+        "Les Beatles chantent une dernière fois.",
+        "George Martin parle dans le studio.",
+        "Un son de piano reste longtemps audible."
+      ],
+      "answerIndex": 3,
+      "evidence": "À la fin, un accord de piano dure environ quarante-sept secondes.",
+      "explanation": "Le texte dit que le dernier accord de piano dure environ quarante-sept secondes, donc un son de piano reste longtemps audible. Les autres options correspondent à d’autres passages ou ne sont pas dans le texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "披头士乐队的《A Day in the Life》",
+      "summary": "《A Day in the Life》是披头士乐队的一首著名歌曲。它为《Sgt. Pepper》专辑收尾，并融合了约翰·列侬和保罗·麦卡特尼的两个想法。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《A Day in the Life》是披头士乐队的一首歌曲。",
+            "它为1967年6月1日发行的专辑《Sgt. Pepper’s Lonely Hearts Club Band》收尾。",
+            "这首歌署名为列侬/麦卡特尼。"
+          ]
+        },
+        {
+          "sentences": [
+            "这首歌是把两段未完成的作品拼贴起来的产物。",
+            "约翰·列侬写了一部分，保罗·麦卡特尼在中间加入了另一部分。",
+            "列侬从1967年1月1日《每日邮报》的两篇文章中获得灵感。",
+            "文章谈到在事故中去世的塔拉·布朗，以及布莱克本街道上的坑洞。"
+          ]
+        },
+        {
+          "sentences": [
+            "保罗·麦卡特尼的那部分来自他在利物浦的童年。",
+            "他回忆起去学校的公交车和一支香烟。",
+            "在公交车上，有人说话，他开始做起梦来。"
+          ]
+        },
+        {
+          "sentences": [
+            "两部分之间有一段二十四小节的管弦乐渐强段。",
+            "四十名音乐家从最低音演奏到最高音。",
+            "乔治·马丁起初觉得这个想法太贵了。",
+            "乐队雇用了半个管弦乐队，并让它演奏了两次。"
+          ]
+        },
+        {
+          "sentences": [
+            "录音于1967年1月19日在艾比路开始。",
+            "披头士乐队为这首歌工作了三十四个小时。",
+            "结尾处，一个钢琴和弦持续约四十七秒。",
+            "这首复杂的歌曲常被视为专辑中的瑰宝。"
+          ]
+        }
+      ],
+      "glossary": {
+        "collage": "拼贴；把不同音乐片段组合在一起的手法。",
+        "inachevés": "未完成的；尚未写完的。",
+        "s’inspire": "从中获得灵感；借鉴。",
+        "montée orchestrale": "管弦乐渐强段；由低到高推进的器乐段落。",
+        "mesures": "小节；音乐中按拍子划分的单位。",
+        "orchestre": "管弦乐队；由多种乐器组成的大型乐队。",
+        "enregistrement": "录音；录制过程。",
+        "joyau": "瑰宝；比喻最珍贵、最出色的作品。",
+        "complexe": "复杂的；结构不简单的。",
+        "signée": "署名的；标明由某人创作。",
+        "trous": "坑洞；路面上的洞。"
+      },
+      "questions": {
+        "q1": "证据句“保罗·麦卡特尼的那部分来自他在利物浦的童年”说明他的创作素材来自童年回忆；正文紧接着补充他记得去学校的公交车和香烟，所以“他回忆起自己坐公交车去上学的路程”是对这一来源的具体概括。塔拉·布朗的事故和布莱克本街道的坑洞属于列侬从《每日邮报》文章中取材的内容，不是麦卡特尼这部分；文中也没有提到他如何遇见约翰·列侬。",
+        "q2": "证据句“乔治·马丁起初觉得这个想法太贵了”中的“太贵”直接指向制作费用过高；后文说乐队只雇用半个管弦乐队，也说明难点在成本。因此“他觉得实现这段太昂贵了”正确。文中没有说他嫌这段太短、说别的乐队用过，或担心乐手没空。",
+        "q3": "证据句“这首歌是把两段未完成的作品拼贴起来的产物”引出全篇核心：列侬和麦卡特尼的两部分如何组成歌曲，以及管弦乐段和录音过程，所以主要主题是《A Day in the Life》的创作。文章不是讲披头士在利物浦的日常生活，也不是讲艾比路的演唱会；《每日邮报》文章只是列侬部分的灵感来源之一。",
+        "q4": "证据句“结尾处，一个钢琴和弦持续约四十七秒”说明歌曲最后留下的钢琴声音会持续很久，因此“钢琴声在很长时间内仍可听见”正确。二十四小节的管弦乐段出现在两部分之间，不是结尾；文中没有说披头士最后再唱一次，也没有说乔治·马丁在录音室讲话。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "保罗·麦卡特尼为什么创作歌曲中属于他的那部分？",
+          "options": [
+            "他回忆起自己坐公交车去上学的路程。",
+            "他讲述塔拉·布朗遭遇的一场事故。",
+            "他描述布莱克本街道上的坑洞。",
+            "他解释自己是如何遇见约翰·列侬的。"
+          ]
+        },
+        "q2": {
+          "prompt": "乔治·马丁起初在管弦乐渐强段中看到了什么问题？",
+          "options": [
+            "他认为这段对这首歌来说太短了。",
+            "他觉得实现这段太昂贵了。",
+            "他认为另一个乐队已经用过这段。",
+            "他担心乐手们没有空。"
+          ]
+        },
+        "q3": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "披头士在利物浦的生活。",
+            "披头士在艾比路的一场演唱会。",
+            "歌曲《A Day in the Life》的创作过程。",
+            "1967年《每日邮报》的文章。"
+          ]
+        },
+        "q4": {
+          "prompt": "歌曲结尾发生了什么？",
+          "options": [
+            "一支管弦乐队演奏二十四小节。",
+            "披头士最后一次演唱。",
+            "乔治·马丁在录音室里说话。",
+            "钢琴声在很长时间内仍可听见。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "A Day in the Life",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240961259",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-29",
+    "revisionId": "240961259"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-29",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-29-a-day-in-the-life-a2-7162046e9eee.jpg",
+    "alt": "Lotus Elan S4 Sprint Coupé model 36",
+    "author": "Charles01",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Elan_Hardtop_1980.JPG?oldid=960870978",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 1280×768 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 768,
+    "byteLength": 350248,
+    "sha256": "7162046e9eee3a9f9ec7e7021b635613bd43a8fcfcc6a12f3dc2f743ac245183",
+    "fileRevisionId": "960870978",
+    "retrievedAt": "2026-11-29"
+  }
+}
