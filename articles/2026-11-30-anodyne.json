@@ -1,0 +1,323 @@
+{
+  "id": "2026-11-30-anodyne",
+  "title": "Anodyne d’Uncle Tupelo : un dernier album entre rock et country",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Anodyne, dernier album d’Uncle Tupelo, marque le passage du groupe chez Sire et précède sa séparation, tout en étant réédité et salué pour son équilibre entre rock et country.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Anodyne est le quatrième et dernier album studio d’Uncle Tupelo, sorti le 5 octobre 1993.",
+        "Avant l’enregistrement, le batteur Mike Heidorn a quitté le groupe, remplacé par Ken Coomer, tandis que John Stirratt et Max Johnston rejoignaient aussi la formation.",
+        "Peu avant les sessions, le groupe a signé avec Sire Records ; Anodyne reste sa seule sortie sur un grand label."
+      ]
+    },
+    {
+      "sentences": [
+        "L’album précédent, March 16–20, 1992, était paru chez Rockville Records le 3 août 1992 et privilégiait la folk acoustique et la country.",
+        "Heidorn y jouait peu, car il voulait passer plus de temps avec sa famille, et il a quitté définitivement le groupe.",
+        "Rockville refusait de payer des redevances malgré 40 000 copies vendues des deux premiers albums.",
+        "Tony Margherita a donc cherché un nouveau contrat, et Uncle Tupelo a signé sept albums avec Sire en 1992, avec 150 000 $ pour le premier."
+      ]
+    },
+    {
+      "sentences": [
+        "Pour Anodyne, le groupe a auditionné vingt-quatre batteurs ; Bill Belzer a d’abord été engagé, puis renvoyé après six mois au profit de Coomer.",
+        "Uncle Tupelo a aussi recruté Johnston et Stirratt pour dépasser le format du trio, ce qui a permis à Tweedy de jouer de la guitare sur ses chansons.",
+        "L’album a été enregistré de mai à juin 1993 au studio Cedar Creek à Austin, avec Brian Paulson à la production et au mixage.",
+        "Les chansons étaient captées en direct, en une seule prise, si bien que les séances n’ont duré que deux semaines."
+      ]
+    },
+    {
+      "sentences": [
+        "Farrar a écrit six des onze chansons et Tweedy les cinq autres ; leurs textes, influencés par la country des années 1950 et 1960, parlent davantage des relations humaines.",
+        "Tweedy a notamment composé Acuff-Rose, We’ve Been Had et New Madrid, cette dernière évoquant une prédiction erronée de séisme dans le Missouri.",
+        "Pendant la tournée, le groupe a rencontré Doug Sahm à Boston et l’a invité à chanter sa reprise Give Back the Key to My Heart."
+      ]
+    },
+    {
+      "sentences": [
+        "Anodyne est le seul disque d’Uncle Tupelo classé dans le Heatseekers de Billboard ; sans single, il a dépassé 15 000 copies et la tournée a souvent rempli les salles.",
+        "Farrar a annoncé en janvier 1994 son départ, puis a accepté une dernière tournée par loyauté envers Tony Margherita ; les tensions avec Tweedy se sont aggravées.",
+        "Le groupe a donné son dernier concert le 1er mai 1994 au Mississippi Nights de Saint-Louis, puis les membres restants ont formé Wilco.",
+        "Rhino a réédité Anodyne le 11 mars 2003 avec cinq pistes supplémentaires, et l’album reste salué pour son équilibre entre rock et country."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "grand label"
+    },
+    {
+      "term": "sessions"
+    },
+    {
+      "term": "redevances"
+    },
+    {
+      "term": "auditionné"
+    },
+    {
+      "term": "captées"
+    },
+    {
+      "term": "mixage"
+    },
+    {
+      "term": "trio"
+    },
+    {
+      "term": "prédiction"
+    },
+    {
+      "term": "Heatseekers"
+    },
+    {
+      "term": "loyauté"
+    },
+    {
+      "term": "réédité"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Tony Margherita a-t-il cherché un nouveau contrat pour Uncle Tupelo ?",
+      "options": [
+        "Parce que le groupe souhaitait enregistrer un album entièrement acoustique.",
+        "Parce que Mike Heidorn venait de quitter définitivement la formation.",
+        "Parce que Rockville ne payait pas les redevances dues malgré les ventes.",
+        "Parce que Sire Records avait proposé 150 000 $ pour le premier album."
+      ],
+      "answerIndex": 2,
+      "evidence": "Rockville refusait de payer des redevances malgré 40 000 copies vendues des deux premiers albums.",
+      "explanation": "Le texte relie la recherche d’un nouveau contrat au refus de Rockville de verser les redevances. Les autres options évoquent des faits présents dans l’article, mais ils ne constituent pas la raison indiquée pour ce changement de label."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi les séances d’enregistrement d’Anodyne n’ont-elles duré que deux semaines ?",
+      "options": [
+        "Parce que le groupe a auditionné vingt-quatre batteurs avant de choisir Coomer.",
+        "Parce que Brian Paulson devait assurer à la fois la production et le mixage.",
+        "Parce que Sire Records imposait de livrer rapidement le premier album.",
+        "Parce que les chansons étaient enregistrées en direct, en une seule prise."
+      ],
+      "answerIndex": 3,
+      "evidence": "Les chansons étaient captées en direct, en une seule prise, si bien que les séances n’ont duré que deux semaines.",
+      "explanation": "La brièveté des séances est présentée comme la conséquence directe du mode d’enregistrement en direct et en une seule prise. Les autres options mentionnent des éléments du texte ou une contrainte absente, mais sans lien avec cette durée."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle répartition des chansons d’Anodyne le texte indique-t-il ?",
+      "options": [
+        "Tweedy a écrit six chansons et Farrar cinq.",
+        "Farrar et Tweedy ont écrit chacun cinq chansons, la onzième étant une reprise.",
+        "Farrar a composé six chansons et Tweedy les cinq restantes.",
+        "Les onze chansons ont été écrites par Farrar et Tweedy ensemble."
+      ],
+      "answerIndex": 2,
+      "evidence": "Farrar a écrit six des onze chansons et Tweedy les cinq autres ; leurs textes, influencés par la country des années 1950 et 1960, parlent davantage des relations humaines.",
+      "explanation": "Le passage attribue explicitement six chansons à Farrar et les cinq autres à Tweedy. Les options qui inversent les nombres ou supposent une écriture commune ne correspondent pas à cette indication."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que précise le texte sur les résultats d’Anodyne après sa sortie ?",
+      "options": [
+        "Il a été classé dans le Heatseekers grâce à un single très diffusé.",
+        "Il a dépassé 15 000 copies, mais la tournée a peu rempli les salles.",
+        "Il est le seul disque du groupe classé dans le Heatseekers et a dépassé 15 000 copies sans single.",
+        "Il n’a pas dépassé 15 000 copies, mais la tournée a souvent rempli les salles."
+      ],
+      "answerIndex": 2,
+      "evidence": "Anodyne est le seul disque d’Uncle Tupelo classé dans le Heatseekers de Billboard ; sans single, il a dépassé 15 000 copies et la tournée a souvent rempli les salles.",
+      "explanation": "Le texte signale à la fois le classement dans le Heatseekers, l’absence de single et le dépassement de 15 000 copies. Les autres options contredisent un de ces points, notamment l’absence de single ou le remplissage des salles."
+    },
+    {
+      "id": "q5",
+      "prompt": "Pourquoi Uncle Tupelo a-t-il recruté Max Johnston et John Stirratt ?",
+      "options": [
+        "Pour remplacer Mike Heidorn, qui venait de quitter le groupe.",
+        "Pour élargir la formation au-delà du trio et permettre à Tweedy de jouer de la guitare.",
+        "Pour assurer la production et le mixage de l’album avec Brian Paulson.",
+        "Pour interpréter la reprise Give Back the Key to My Heart avec Doug Sahm."
+      ],
+      "answerIndex": 1,
+      "evidence": "Uncle Tupelo a aussi recruté Johnston et Stirratt pour dépasser le format du trio, ce qui a permis à Tweedy de jouer de la guitare sur ses chansons.",
+      "explanation": "Le recrutement est justifié par la volonté de dépasser le trio, avec pour effet que Tweedy pouvait jouer de la guitare. Les autres options attribuent à ces musiciens des rôles qui concernent d’autres personnes ou d’autres épisodes du texte."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle phrase résume le mieux le propos général de l’article ?",
+      "options": [
+        "Il présente Anodyne comme le dernier album d’Uncle Tupelo, en expliquant son contexte, son enregistrement et sa réception.",
+        "Il compare surtout Anodyne aux albums de Wilco formés après la séparation du groupe.",
+        "Il défend la supériorité de March 16–20, 1992 sur Anodyne en matière de folk acoustique.",
+        "Il raconte principalement la carrière de Doug Sahm et sa rencontre avec Uncle Tupelo."
+      ],
+      "answerIndex": 0,
+      "evidence": "Anodyne est le quatrième et dernier album studio d’Uncle Tupelo, sorti le 5 octobre 1993.",
+      "explanation": "L’article suit bien Anodyne comme dernier album du groupe, depuis les changements de formation et l’enregistrement jusqu’aux résultats et à la séparation. Les autres options réduisent le texte à une comparaison, à un jugement ou à un épisode secondaire."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Uncle Tupelo 的《Anodyne》：一张介于摇滚与乡村之间的最后专辑",
+      "summary": "《Anodyne》是Uncle Tupelo的最后一张专辑，标志着乐队转投Sire并先于其解散，同时被再版并因摇滚与乡村的平衡而受赞誉。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Anodyne 是 Uncle Tupelo 的第四张也是最后一张录音室专辑，于1993年10月5日发行。",
+            "录制前，鼓手 Mike Heidorn 离开了乐队，由 Ken Coomer 接替，同时 John Stirratt 和 Max Johnston 也加入了阵容。",
+            "在录音前不久，乐队与 Sire Records 签约；Anodyne 仍是其在大厂牌的唯一发行。"
+          ]
+        },
+        {
+          "sentences": [
+            "上一张专辑《March 16–20, 1992》于1992年8月3日由 Rockville Records 发行，更偏向原声民谣和乡村音乐。",
+            "Heidorn 在其中演奏不多，因为他想多花时间陪家人，后来他彻底离开了乐队。",
+            "尽管前两张专辑卖出了4万张，Rockville 仍拒绝支付版税。",
+            "因此 Tony Margherita 寻找新合同，Uncle Tupelo 于1992年与 Sire 签下七张专辑的合约，第一张为15万美元。"
+          ]
+        },
+        {
+          "sentences": [
+            "为了 Anodyne，乐队试听了24名鼓手；Bill Belzer 起初被聘用，但六个月后被解雇，由 Coomer 取代。",
+            "Uncle Tupelo 还招募了 Johnston 和 Stirratt，以突破三人组的编制，这也让 Tweedy 能在自己的歌曲中弹吉他。",
+            "专辑于1993年5月至6月在奥斯汀的 Cedar Creek 录音室录制，Brian Paulson 负责制作和混音。",
+            "歌曲是现场直接录制的，一次成型，因此录音期只持续了两周。"
+          ]
+        },
+        {
+          "sentences": [
+            "Farrar 写了十一首歌中的六首，Tweedy 写了另外五首；他们的歌词受1950年代和1960年代乡村音乐影响，更多谈论人际关系。",
+            "Tweedy 尤其创作了《Acuff-Rose》《We’ve Been Had》和《New Madrid》，后者讲述密苏里州一次错误的地震预测。",
+            "巡演期间，乐队在波士顿遇到 Doug Sahm，并邀请他演唱其翻唱的《Give Back the Key to My Heart》。"
+          ]
+        },
+        {
+          "sentences": [
+            "Anodyne 是 Uncle Tupelo 唯一进入 Billboard Heatseekers 榜的唱片；在没有单曲的情况下，它销量超过1.5万张，巡演也常常满座。",
+            "Farrar 于1994年1月宣布离队，随后出于对 Tony Margherita 的忠诚同意进行最后一次巡演；他与 Tweedy 的紧张关系加剧。",
+            "乐队于1994年5月1日在圣路易斯的 Mississippi Nights 举行了最后一场演出，随后留下的成员组建了 Wilco。",
+            "Rhino 于2003年3月11日再版了 Anodyne，附加五首曲目，这张专辑仍因摇滚与乡村的平衡而受到赞誉。"
+          ]
+        }
+      ],
+      "glossary": {
+        "grand label": "大型唱片公司，指拥有广泛发行和推广资源的公司；文中指 Sire Records。",
+        "sessions": "录音时段或录音过程，这里指为录制 Anodyne 进行的录音工作。",
+        "redevances": "版税，唱片公司按销售等向艺人支付的报酬。",
+        "auditionné": "为选拔而试听或试演，文中指试听多名鼓手。",
+        "captées": "被录制或拾取声音，文中指歌曲被现场直接录下。",
+        "mixage": "混音，把多轨录音平衡、组合成最终音轨的后期工作。",
+        "trio": "三人组；文中指 Uncle Tupelo 原本的三人编制。",
+        "prédiction": "预测，文中指关于地震的错误预报。",
+        "Heatseekers": "Billboard 的一个排行榜，关注新晋或尚未成名的艺人。",
+        "loyauté": "忠诚；文中指 Farrar 出于对 Tony Margherita 的忠诚而同意最后巡演。",
+        "réédité": "再版或重新发行；文中指 Rhino 重新发行 Anodyne。"
+      },
+      "questions": {
+        "q1": "证据句说明，Rockville 在前两张专辑卖出4万张的情况下仍拒绝支付版税，因此 Tony Margherita 才去寻找新合同；正确选项“尽管销量不错，Rockville 却不支付应付版税”正是这一因果链的原因。第一项“希望录制一张完全原声的专辑”文中没有作为换约原因；第二项“Mike Heidorn 刚永久离开”是事实，但不是寻找新合同的理由；第四项“Sire 已为首张专辑出价15万美元”是签约条件或结果，不是寻找合同的动因。",
+        "q2": "证据句把“歌曲现场直接录制、一次成型”直接连到“录音期只持续两周”，所以第四项是原因。第一项“试听了24名鼓手”是选鼓手过程；第二项“Brian Paulson 同时制作和混音”是分工事实；第三项“Sire 要求尽快交付首张专辑”文中没有依据，都不是缩短录音期的原因。",
+        "q3": "证据句明确说 Farrar 写了十一首中的六首、Tweedy 写了另外五首，因此第三项“Farrar 创作六首、Tweedy 创作其余五首”正确。第一项把两人的数量颠倒；第二项说各五首且第十一首为翻唱，与原文不符；第四项说十一首共同创作，也不符合原文分工。",
+        "q4": "证据句同时给出三点：唯一进入 Billboard Heatseekers、没有单曲、销量超过1.5万张；因此第三项完整对应。第一项说因单曲进入榜，与“没有单曲”矛盾；第二项说巡演很少满座，与“巡演常常满座”相反；第四项说销量未超过1.5万张，与原文相反。",
+        "q5": "证据句说明招募 Johnston 和 Stirratt 是为了突破三人组编制，并因此让 Tweedy 能在自己的歌曲中弹吉他；所以第二项正确。第一项替换 Heidorn 的是 Coomer；第三项制作和混音由 Brian Paulson 负责；第四项与 Doug Sahm 的合作是巡演中的翻唱插曲，都不是招募这两人的原因。",
+        "q6": "文章开头把 Anodyne 定为 Uncle Tupelo 的第四张也是最后一张录音室专辑，随后依次讲换成员、签约、录制、歌曲分配、成绩和解散，因此第一项“介绍为最后专辑并说明背景、录制和反响”最概括。第二项把重点放在与 Wilco 专辑比较，文中没有展开；第三项说主张《March 16–20, 1992》更优，文中没有这种评价；第四项说主要讲 Doug Sahm 的职业生涯，但文中只把它作为巡演中的次要相遇。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "Tony Margherita 为什么为 Uncle Tupelo 寻找新合同？",
+          "options": [
+            "因为乐队希望录制一张完全原声的专辑。",
+            "因为 Mike Heidorn 刚刚永久离开乐队。",
+            "因为尽管销量不错，Rockville 却不支付应付版税。",
+            "因为 Sire Records 已为首张专辑出价15万美元。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么 Anodyne 的录音期只持续了两周？",
+          "options": [
+            "因为乐队在选定 Coomer 前试听了24名鼓手。",
+            "因为 Brian Paulson 必须同时负责制作和混音。",
+            "因为 Sire Records 要求尽快交付首张专辑。",
+            "因为歌曲是现场直接录制、一次成型的。"
+          ]
+        },
+        "q3": {
+          "prompt": "文中说明 Anodyne 的歌曲是如何分配的？",
+          "options": [
+            "Tweedy 写了六首歌，Farrar 写了五首。",
+            "Farrar 和 Tweedy 各写了五首，第十一首是翻唱。",
+            "Farrar 创作了六首歌，Tweedy 创作了其余五首。",
+            "十一首歌都由 Farrar 和 Tweedy 共同创作。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于 Anodyne 发行后的成绩，文中明确说了什么？",
+          "options": [
+            "它因一支广泛传播的单曲而进入 Heatseekers 榜。",
+            "它销量超过1.5万张，但巡演很少满座。",
+            "它是乐队唯一进入 Heatseekers 榜的唱片，并在没有单曲的情况下销量超过1.5万张。",
+            "它销量未超过1.5万张，但巡演常常满座。"
+          ]
+        },
+        "q5": {
+          "prompt": "Uncle Tupelo 为什么招募 Max Johnston 和 John Stirratt？",
+          "options": [
+            "为了替换刚刚离开乐队的 Mike Heidorn。",
+            "为了把编制扩大到三人组之外，并让 Tweedy 能弹吉他。",
+            "为了与 Brian Paulson 一起负责专辑的制作和混音。",
+            "为了与 Doug Sahm 一起演唱翻唱曲《Give Back the Key to My Heart》。"
+          ]
+        },
+        "q6": {
+          "prompt": "哪句话最能概括文章的整体主旨？",
+          "options": [
+            "它把 Anodyne 介绍为 Uncle Tupelo 的最后一张专辑，并说明其背景、录制和反响。",
+            "它主要把 Anodyne 与乐队解散后组建的 Wilco 的专辑作比较。",
+            "它主张《March 16–20, 1992》在原声民谣方面优于 Anodyne。",
+            "它主要讲述 Doug Sahm 的职业生涯及其与 Uncle Tupelo 的相遇。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Anodyne",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241712918",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241712918"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-anodyne-ebc725cfe05e.jpg",
+    "alt": "Jeff Tweedy",
+    "author": "Alterna2 http:/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Tweedy-01.jpg?oldid=1199937790",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 149556,
+    "sha256": "ebc725cfe05e1196a07882fffd1bfb044d330173fd9640c36bb0c68021e08cbc",
+    "fileRevisionId": "1199937790",
+    "retrievedAt": "2026-11-30"
+  }
+}

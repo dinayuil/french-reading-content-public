@@ -1,0 +1,317 @@
+{
+  "id": "2026-11-30-cinema",
+  "title": "Le cinéma : art, technique et industrie",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Le cinéma, désigné comme septième art, est à la fois une technique, une industrie et un média qui a transformé la représentation et la diffusion des récits depuis la fin du XIXe siècle.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma est un art du spectacle souvent appelé « septième art », expression associée au critique Ricciotto Canudo dans les années 1920.",
+        "Il repose sur la projection d’un film, c’est-à-dire d’un récit fictionnel ou documentaire enregistré sur un support puis montré au public.",
+        "Cette projection crée l’illusion du mouvement et distingue le cinéma du spectacle vivant."
+      ]
+    },
+    {
+      "sentences": [
+        "À la fin du XIXe siècle, Thomas Edison et son collaborateur William Kennedy Laurie Dickson mettent au point le kinétographe et le kinétoscope.",
+        "Dès 1891, leurs premiers films sont présentés au public, même si certains historiens les considèrent encore comme des essais.",
+        "En 1895, les frères Lumière organisent à Paris des projections payantes qui donnent au cinéma un large retentissement."
+      ]
+    },
+    {
+      "sentences": [
+        "Émile Reynaud avait déjà projeté ses pantomimes lumineuses au musée Grévin en 1892, avec une musique composée pour l’occasion.",
+        "Le passage du muet au parlant, puis l’usage de la couleur, ont profondément transformé les films et leur industrie.",
+        "Ces innovations ont renforcé l’attrait du cinéma tout en modifiant ses conditions de production."
+      ]
+    },
+    {
+      "sentences": [
+        "Le cinéma est aussi devenu une industrie puissante, dominée en partie par Hollywood, où les studios produisent et distribuent des films à grande échelle.",
+        "Les critiques et les théoriciens ont contribué à le faire reconnaître comme un art, notamment à travers les Cahiers du cinéma et les débats sur le montage.",
+        "La télévision et les supports domestiques ont ensuite changé la diffusion des œuvres et la fréquentation des salles."
+      ]
+    },
+    {
+      "sentences": [
+        "Depuis les années 2000, le numérique remplace progressivement la pellicule et facilite la diffusion sur diverses plateformes.",
+        "Le cinéma reste cependant un média influent, utilisé pour divertir, informer, convaincre ou transmettre des valeurs.",
+        "Son histoire montre ainsi l’alliance durable entre création artistique, technique et économie."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "septième art"
+    },
+    {
+      "term": "fictionnel"
+    },
+    {
+      "term": "kinétographe"
+    },
+    {
+      "term": "kinétoscope"
+    },
+    {
+      "term": "pantomimes lumineuses"
+    },
+    {
+      "term": "retentissement"
+    },
+    {
+      "term": "muet"
+    },
+    {
+      "term": "parlant"
+    },
+    {
+      "term": "pellicule"
+    },
+    {
+      "term": "plateformes"
+    },
+    {
+      "term": "montage"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "D’après l’article, à quel moment les premiers films d’Edison et de Dickson sont-ils présentés au public ?",
+      "options": [
+        "Dès 1891, avant les projections payantes des frères Lumière à Paris.",
+        "En 1895, en même temps que les projections des frères Lumière.",
+        "En 1892, lors des pantomimes lumineuses d’Émile Reynaud.",
+        "À la fin du XIXe siècle, mais seulement après les projections des frères Lumière."
+      ],
+      "answerIndex": 0,
+      "evidence": "Dès 1891, leurs premiers films sont présentés au public, même si certains historiens les considèrent encore comme des essais.",
+      "explanation": "Le texte date ces premières présentations de 1891, alors qu’il situe les projections payantes des Lumière en 1895. Les autres options déplacent la date ou attribuent ces films à un autre moment ou à une autre personne."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que permet de comprendre la mention des pantomimes lumineuses d’Émile Reynaud en 1892 ?",
+      "options": [
+        "Émile Reynaud a organisé les premières projections payantes à Paris.",
+        "Émile Reynaud a inventé le cinéma parlant et en couleur.",
+        "Émile Reynaud a fait reconnaître le cinéma comme art par les Cahiers du cinéma.",
+        "Des projections avec musique existaient déjà avant les transformations techniques évoquées ensuite."
+      ],
+      "answerIndex": 3,
+      "evidence": "Émile Reynaud avait déjà projeté ses pantomimes lumineuses au musée Grévin en 1892, avec une musique composée pour l’occasion.",
+      "explanation": "L’exemple montre des projections accompagnées de musique dès 1892, avant le passage au parlant et à la couleur. Les autres options attribuent à Reynaud des faits liés aux Lumière, aux innovations techniques ou aux critiques."
+    },
+    {
+      "id": "q5",
+      "prompt": "Qu’est-ce qui, selon l’article, permet de distinguer le cinéma du spectacle vivant ?",
+      "options": [
+        "La présence d’acteurs qui interprètent une histoire devant un public.",
+        "Le fait de diffuser devant le public une œuvre enregistrée qui donne l’impression d’images animées.",
+        "La capacité de raconter une histoire fictive ou documentaire dans une salle.",
+        "L’usage d’une musique composée spécialement pour chaque projection."
+      ],
+      "answerIndex": 1,
+      "evidence": "Cette projection crée l’illusion du mouvement et distingue le cinéma du spectacle vivant.",
+      "explanation": "Le texte oppose le cinéma au spectacle vivant par la projection d’un film enregistré, qui produit l’illusion du mouvement. Les autres options décrivent des éléments du cinéma ou d’autres pratiques, mais pas ce qui le sépare du spectacle vivant."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel effet l’article attribue-t-il au passage du muet au parlant et à l’usage de la couleur ?",
+      "options": [
+        "Ils ont rendu les films plus faciles à produire et ont réduit leur coût.",
+        "Ils ont permis aux critiques de reconnaître le cinéma comme un art.",
+        "Ils ont élargi l’attrait du cinéma et bouleversé la façon de fabriquer les films.",
+        "Ils ont entraîné le déclin des salles au profit de la télévision."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ces innovations ont renforcé l’attrait du cinéma tout en modifiant ses conditions de production.",
+      "explanation": "Le texte relie ces innovations à un intérêt accru pour le cinéma et à une transformation de ses conditions de production. Les autres options attribuent à ces changements des conséquences qui concernent les critiques, les coûts ou la télévision, non mentionnées ici."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quelle place l’article accorde-t-il à Hollywood dans l’industrie cinématographique ?",
+      "options": [
+        "Une place secondaire, car les studios européens dominent la production mondiale.",
+        "Un rôle majeur, car des studios y fabriquent et diffusent des films à grande échelle.",
+        "Un rôle purement artistique, sans lien avec la production ou la distribution.",
+        "Une influence limitée aux films documentaires et aux supports domestiques."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le cinéma est aussi devenu une industrie puissante, dominée en partie par Hollywood, où les studios produisent et distribuent des films à grande échelle.",
+      "explanation": "Le passage présente Hollywood comme un pôle important d’une industrie puissante, avec des studios qui produisent et distribuent massivement. Les autres options contredisent cette domination partielle ou déplacent son rôle vers des domaines que le texte ne lui attribue pas."
+    },
+    {
+      "id": "q8",
+      "prompt": "Quelle idée générale l’article défend-il sur l’histoire du cinéma ?",
+      "options": [
+        "Le cinéma s’est imposé surtout grâce aux critiques, qui ont fixé ses règles techniques.",
+        "Le cinéma s’est développé grâce à l’interaction permanente entre l’art, les procédés techniques et les enjeux économiques.",
+        "Le cinéma a remplacé le spectacle vivant parce qu’il ne dépend plus de la technique.",
+        "Le cinéma est resté un divertissement local, malgré l’apparition du numérique."
+      ],
+      "answerIndex": 1,
+      "evidence": "Son histoire montre ainsi l’alliance durable entre création artistique, technique et économie.",
+      "explanation": "L’article retrace à la fois les innovations techniques, la reconnaissance artistique et la dimension industrielle du cinéma pour aboutir à leur association durable. Les autres options réduisent cette histoire à un seul facteur ou contredisent des éléments développés dans le texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "电影：艺术、技术与产业",
+      "summary": "电影被称为第七艺术，既是一种技术，也是一种产业和媒体；自19世纪末以来，它改变了叙事的表现与传播。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影是一种表演艺术，常被称为“第七艺术”，这一说法与评论家里乔托·卡努多在1920年代的提法相关。",
+            "它依赖于影片的放映，即把记录在某种载体上的虚构或纪录性叙事随后展示给公众。",
+            "这种放映制造出运动的错觉，并把电影与现场表演区分开来。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪末，托马斯·爱迪生及其合作者威廉·肯尼迪·劳里·迪克森研制出活动电影摄影机和活动电影视镜。",
+            "从1891年起，他们的最早影片就向公众展示，尽管一些历史学家仍把它们视为试验。",
+            "1895年，卢米埃尔兄弟在巴黎组织付费放映，使电影获得广泛反响。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃米尔·雷诺已于1892年在格雷万博物馆放映他的“光哑剧”，并配有为此场合创作的音乐。",
+            "从无声到有声的转变，随后色彩的使用，深刻改变了电影及其产业。",
+            "这些创新增强了电影的吸引力，同时改变了它的生产条件。"
+          ]
+        },
+        {
+          "sentences": [
+            "电影也成为一种强大的产业，部分由好莱坞主导；那里的制片厂大规模生产和发行影片。",
+            "评论家和理论家帮助电影被承认为一门艺术，尤其是通过《电影手册》以及关于蒙太奇的争论。",
+            "电视和家庭载体随后改变了作品的传播和影院的上座率。"
+          ]
+        },
+        {
+          "sentences": [
+            "自2000年代以来，数字技术逐渐取代胶片，并便于在各种平台上传播。",
+            "然而电影仍是一种有影响力的媒体，被用来娱乐、告知、说服或传递价值观。",
+            "它的历史由此显示出艺术创作、技术与经济之间持久的结合。"
+          ]
+        }
+      ],
+      "glossary": {
+        "septième art": "指电影被视为“第七艺术”的称呼；这一说法与评论家里乔托·卡努多在1920年代的提法相关，用来说明电影是一门艺术。",
+        "fictionnel": "虚构的、非纪实的；用于形容由想象创作而非记录真实事件的故事。",
+        "kinétographe": "爱迪生和迪克森研制的一种早期活动影像摄影机，用于拍摄连续画面。",
+        "kinétoscope": "一种早期电影观看装置，观众通过窥孔观看活动影像，常为单人使用。",
+        "pantomimes lumineuses": "埃米尔·雷诺在1892年放映的带发光效果的动画哑剧，并配有专门创作的音乐。",
+        "retentissement": "广泛的反响、影响或轰动效应。",
+        "muet": "无声电影，即没有同步声音或对白的电影。",
+        "parlant": "有声电影，即带有同步声音和对白的电影。",
+        "pellicule": "胶片，用于拍摄和放映电影的光敏或感光材料。",
+        "plateformes": "平台，这里指传播电影等作品的数字或在线渠道。",
+        "montage": "蒙太奇或剪辑，即把镜头组接起来以形成影片意义和节奏的工作。"
+      },
+      "questions": {
+        "q2": "文章把爱迪生和迪克森最早影片向公众展示的时间定在1891年，而卢米埃尔兄弟的付费放映在1895年，所以正确项是“早在1891年，在卢米埃尔兄弟于巴黎的付费放映之前”。把时间说成1895年与卢米埃尔同时、说成1892年与雷诺的光哑剧同时，或说成仅在卢米埃尔之后，都与原文时间线不符。",
+        "q4": "雷诺1892年的光哑剧配有专门创作的音乐，说明在随后所述从无声到有声、使用色彩等技术变化之前，带音乐的放映已经存在；因此正确项是“带音乐的放映在随后提到的技术变革之前就已经存在”。巴黎最早付费放映是卢米埃尔兄弟1895年的事，有声彩色电影是后来的发展，《电影手册》和评论界承认电影为艺术也不是雷诺此举的直接内容。",
+        "q5": "文章用“放映一部影片”来定义电影，并指出这种放映制造运动错觉，从而区别于现场表演；正确项是“向公众放映一部已录制的作品，并让人产生画面在活动的印象”。演员在观众面前表演故事更接近现场表演；在影厅讲述虚构或纪录故事没有点明放映与运动错觉这一区分；为每次放映专门作曲也不是文中用来区分电影与现场表演的标准。",
+        "q6": "原文说这些创新增强电影吸引力并改变生产条件，因此正确项是“它们扩大了电影的吸引力，并彻底改变了电影的制造方式”。文中没有说它们让制作更容易或降低成本；评论家承认电影为艺术是另一条论述；影院受电视影响是后文所述传播变化，并非从无声到有声和彩色使用直接造成的后果。",
+        "q7": "文章称电影成为强大产业，并“部分由好莱坞主导”，那里的制片厂大规模生产和发行影片；正确项是“核心角色，因为全球很大一部分制作和传播集中在那里”。说欧洲制片厂主导全球生产与原文相矛盾；说好莱坞只具艺术角色、与制作发行无关，或影响仅限纪录片和家庭载体，都不符合原文对产业和发行的描述。",
+        "q8": "文章从技术发明、艺术承认、产业主导到数字传播依次展开，最后归结为艺术创作、技术与经济的持久结合；正确项是“电影的发展得益于艺术、技术工艺和经济利益之间的持续互动”。把电影确立主要归功于评论家只抓一个因素；说电影取代现场表演是因为不再依赖技术，与全文强调技术相矛盾；说电影仍是地方性娱乐，则忽略了文中提到的全球产业和多种平台传播。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "根据文章，爱迪生和迪克森最早的电影是在什么时候向公众放映的？",
+          "options": [
+            "早在1891年，在卢米埃尔兄弟于巴黎的付费放映之前。",
+            "1895年，与卢米埃尔兄弟的放映同时。",
+            "1892年，在埃米尔·雷诺的“光哑剧”放映时。",
+            "19世纪末，但只是在卢米埃尔兄弟的放映之后。"
+          ]
+        },
+        "q4": {
+          "prompt": "提到1892年埃米尔·雷诺的“光哑剧”能让人理解什么？",
+          "options": [
+            "埃米尔·雷诺在巴黎组织了最早的付费放映。",
+            "埃米尔·雷诺发明了有声彩色电影。",
+            "埃米尔·雷诺使《电影手册》承认电影是一门艺术。",
+            "带音乐的放映在随后提到的技术变革之前就已经存在。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文章，什么使电影区别于现场表演？",
+          "options": [
+            "有演员在观众面前表演一个故事。",
+            "向公众放映一部已录制的作品，并让人产生画面在活动的印象。",
+            "能在影厅里讲述虚构或纪录性的故事。",
+            "使用为每次放映专门创作的音乐。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章认为从无声到有声的转变以及色彩的使用带来了什么影响？",
+          "options": [
+            "它们使电影更容易制作并降低了成本。",
+            "它们使评论家承认电影是一门艺术。",
+            "它们扩大了电影的吸引力，并彻底改变了电影的制造方式。",
+            "它们导致影院衰落，使电视受益。"
+          ]
+        },
+        "q7": {
+          "prompt": "文章赋予好莱坞在电影产业中怎样的地位？",
+          "options": [
+            "次要地位，因为欧洲制片厂主导全球生产。",
+            "核心角色，因为全球很大一部分制作和传播集中在那里。",
+            "纯粹艺术性的角色，与制作或发行无关。",
+            "影响仅限于纪录片和家庭载体。"
+          ]
+        },
+        "q8": {
+          "prompt": "文章对电影史提出了什么总体观点？",
+          "options": [
+            "电影主要靠评论家确立其技术规则而得以确立。",
+            "电影的发展得益于艺术、技术工艺和经济利益之间的持续互动。",
+            "电影取代了现场表演，因为它不再依赖技术。",
+            "尽管数字技术出现，电影仍是一种地方性娱乐。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241512291",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241512291"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-cinema-47045a96db33.jpg",
+    "alt": "A 35mm Debrie Parvo movie camera, Model L, made in 1927. Mounted on a Debrie Tripod. Seen at the Museum of the Moving Image, Astoria, New York.",
+    "author": "Fletcher6",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Debrie_Parvo_35mm_Movie_Camera.jpg?oldid=1269461473",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 232226,
+    "sha256": "47045a96db33d559c218f6ad69efe6d2064aecba45a5447dc8cecbfb00b720f1",
+    "fileRevisionId": "1269461473",
+    "retrievedAt": "2026-11-30"
+  }
+}

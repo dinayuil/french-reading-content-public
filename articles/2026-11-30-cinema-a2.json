@@ -1,0 +1,248 @@
+{
+  "id": "2026-11-30-cinema-a2",
+  "title": "Le cinéma : un art populaire",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Le cinéma est un art populaire et une industrie. Il est né à la fin du XIXe siècle avec des inventeurs comme Edison, Reynaud et les frères Lumière.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma est un art du spectacle.",
+        "En français, on l’appelle aussi le « septième art ».",
+        "Cette expression vient du critique Ricciotto Canudo, dans les années 1920."
+      ]
+    },
+    {
+      "sentences": [
+        "Le cinéma naît à la fin du XIXe siècle.",
+        "Thomas Edison et William Dickson font les premiers films en 1891.",
+        "Ils utilisent le kinétographe et le kinétoscope."
+      ]
+    },
+    {
+      "sentences": [
+        "Émile Reynaud projette ses dessins animés au musée Grévin en 1892.",
+        "Un pianiste joue de la musique pendant la projection.",
+        "Ces séances montrent déjà le lien entre le cinéma et la musique."
+      ]
+    },
+    {
+      "sentences": [
+        "Les frères Lumière organisent une projection payante à Paris le 28 décembre 1895.",
+        "Trente-trois spectateurs viennent au Grand Café.",
+        "Le bouche-à-oreille attire vite beaucoup de monde."
+      ]
+    },
+    {
+      "sentences": [
+        "Le cinéma devient un divertissement, une industrie et un média.",
+        "Il sert aussi pour la publicité, la pédagogie ou la recherche.",
+        "Aujourd’hui, le numérique change la diffusion des films."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "septième art"
+    },
+    {
+      "term": "critique"
+    },
+    {
+      "term": "kinétographe"
+    },
+    {
+      "term": "kinétoscope"
+    },
+    {
+      "term": "projection"
+    },
+    {
+      "term": "spectateurs"
+    },
+    {
+      "term": "bouche-à-oreille"
+    },
+    {
+      "term": "divertissement"
+    },
+    {
+      "term": "industrie"
+    },
+    {
+      "term": "pédagogie"
+    },
+    {
+      "term": "numérique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi beaucoup de personnes viennent-elles aux séances des frères Lumière ?",
+      "options": [
+        "Parce que les spectateurs en parlent entre eux.",
+        "Parce que l’entrée est gratuite.",
+        "Parce qu’un pianiste joue pendant la séance.",
+        "Parce que les films sont très longs."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le bouche-à-oreille attire vite beaucoup de monde.",
+      "explanation": "Le bouche-à-oreille signifie que les gens parlent des séances, ce qui fait venir du public. Le texte dit que la projection est payante, et le pianiste concerne les séances de Reynaud."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que montrent les séances d’Émile Reynaud en 1892 ?",
+      "options": [
+        "Que le cinéma sert à la publicité.",
+        "Que les frères Lumière font des dessins animés.",
+        "Que le kinétoscope est une machine payante.",
+        "Qu’il y a déjà un lien entre le cinéma et la musique."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ces séances montrent déjà le lien entre le cinéma et la musique.",
+      "explanation": "Un pianiste accompagne la projection de Reynaud, ce qui illustre ce lien. Les autres options renvoient à d’autres passages ou à des informations absentes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quand les frères Lumière organisent-ils une projection payante à Paris ?",
+      "options": [
+        "En 1891",
+        "Le 28 décembre 1895",
+        "En 1892",
+        "Dans les années 1920"
+      ],
+      "answerIndex": 1,
+      "evidence": "Les frères Lumière organisent une projection payante à Paris le 28 décembre 1895.",
+      "explanation": "La date de la projection payante au Grand Café est le 28 décembre 1895. Les autres dates correspondent à Edison et Dickson, Reynaud ou Canudo."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "电影：一门大众艺术",
+      "summary": "电影是一种大众艺术和一种工业。它诞生于19世纪末，伴随爱迪生、雷诺和卢米埃尔兄弟等发明家。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影是一门表演艺术。",
+            "在法语中，它也被称为“第七艺术”。",
+            "这一说法来自评论家里乔托·卡努杜，在20世纪20年代。"
+          ]
+        },
+        {
+          "sentences": [
+            "电影诞生于19世纪末。",
+            "托马斯·爱迪生和威廉·迪克森在1891年拍摄了最早的影片。",
+            "他们使用活动电影摄影机和活动电影放映机。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃米尔·雷诺于1892年在格雷万博物馆放映他的动画片。",
+            "一位钢琴师在放映期间演奏音乐。",
+            "这些放映场次已经显示出电影与音乐之间的联系。"
+          ]
+        },
+        {
+          "sentences": [
+            "卢米埃尔兄弟于1895年12月28日在巴黎组织了一场收费放映。",
+            "三十三位观众来到大咖啡馆。",
+            "口口相传很快吸引了许多人。"
+          ]
+        },
+        {
+          "sentences": [
+            "电影成为一种娱乐、一种工业和一种媒体。",
+            "它也用于广告、教育或研究。",
+            "如今，数字技术改变着电影的传播。"
+          ]
+        }
+      ],
+      "glossary": {
+        "septième art": "法语中对电影的称呼，把电影视为继六种传统艺术之后的“第七艺术”。",
+        "critique": "评论家，指撰写评论、分析艺术作品的人；文中指里乔托·卡努杜。",
+        "kinétographe": "早期电影摄影设备，用于拍摄活动影像。",
+        "kinétoscope": "早期电影观看设备，观众通过窥视孔观看活动影像。",
+        "projection": "放映，指把影像投射到银幕上供观众观看。",
+        "spectateurs": "观众，指观看放映或演出的人。",
+        "bouche-à-oreille": "口头传播、口口相传，指人们彼此谈论某事物而带来信息扩散。",
+        "divertissement": "娱乐、消遣，指让人放松和消磨时间的活动。",
+        "industrie": "工业、产业，指规模化生产和经营的经济部门；文中指电影产业。",
+        "pédagogie": "教育学、教学法，也指教育或教学用途。",
+        "numérique": "数字的、数字技术，指以数字形式处理、存储或传播信息的技术。"
+      },
+      "questions": {
+        "q2": "文中说“口口相传很快吸引了许多人”，意思是观众彼此谈论这些放映，消息传开后引来更多观众，所以应选第一项“因为观众之间互相谈论”。第二项“因为入场免费”与文中“收费放映”相反；第三项“因为放映期间有一位钢琴师演奏”对应的是雷诺的放映，不是卢米埃尔兄弟的场次；第四项“因为影片非常长”在文中没有依据。",
+        "q3": "文中说这些放映场次“已经显示出电影与音乐之间的联系”，因为雷诺放映时有一位钢琴师演奏音乐，所以应选第四项“电影与音乐之间已经存在联系”。第一项“电影可用于广告”是后文才提到的用途；第二项“卢米埃尔兄弟制作动画片”与文中雷诺放映动画片不符；第三项“活动电影放映机是一台收费机器”在文中没有说明。",
+        "q4": "文中给出卢米埃尔兄弟在巴黎组织收费放映的日期是1895年12月28日，所以应选第二项“1895年12月28日”。第一项“1891年”是爱迪生和迪克森拍最早影片的年份；第三项“1892年”是雷诺在格雷万博物馆放映的年份；第四项“20世纪20年代”是卡努杜提出“第七艺术”说法的时期。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么很多人来观看卢米埃尔兄弟的放映场次？",
+          "options": [
+            "因为观众之间互相谈论。",
+            "因为入场免费。",
+            "因为放映期间有一位钢琴师演奏。",
+            "因为影片非常长。"
+          ]
+        },
+        "q3": {
+          "prompt": "埃米尔·雷诺1892年的放映场次显示了什么？",
+          "options": [
+            "电影可用于广告。",
+            "卢米埃尔兄弟制作动画片。",
+            "活动电影放映机是一台收费机器。",
+            "电影与音乐之间已经存在联系。"
+          ]
+        },
+        "q4": {
+          "prompt": "卢米埃尔兄弟什么时候在巴黎组织了一场收费放映？",
+          "options": [
+            "1891年",
+            "1895年12月28日",
+            "1892年",
+            "20世纪20年代"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241512291",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241512291"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-cinema-a2-47045a96db33.jpg",
+    "alt": "A 35mm Debrie Parvo movie camera, Model L, made in 1927. Mounted on a Debrie Tripod. Seen at the Museum of the Moving Image, Astoria, New York.",
+    "author": "Fletcher6",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Debrie_Parvo_35mm_Movie_Camera.jpg?oldid=1269461473",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 232226,
+    "sha256": "47045a96db33d559c218f6ad69efe6d2064aecba45a5447dc8cecbfb00b720f1",
+    "fileRevisionId": "1269461473",
+    "retrievedAt": "2026-11-30"
+  }
+}

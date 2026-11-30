@@ -1,0 +1,335 @@
+{
+  "id": "2026-11-30-bande-dessinee",
+  "title": "La bande dessinée, un art populaire",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "La bande dessinée raconte des histoires avec des dessins et du texte. Elle est devenue un art populaire, avec des auteurs célèbres, des comics américains et des mangas japonais.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Une bande dessinée, ou BD, raconte une histoire avec des dessins dans des cases et peu de texte.",
+        "Les personnages parlent souvent dans des bulles.",
+        "Pour ses fans, la BD est un art.",
+        "Ils l’appellent le « neuvième art », après le cinéma et la télévision."
+      ]
+    },
+    {
+      "sentences": [
+        "Certains pensent que les ancêtres de la BD sont très anciens.",
+        "Ils citent les dessins de la grotte de Lascaux, les fresques égyptiennes ou la tapisserie de Bayeux.",
+        "Au XVIIIe siècle, William Hogarth a publié des dessins qui racontent une histoire.",
+        "Thomas Rowlandson aurait utilisé des bulles entre 1780 et 1800."
+      ]
+    },
+    {
+      "sentences": [
+        "Au début du XIXe siècle, Rodolphe Töpffer crée des dessins avec des légendes.",
+        "À la fin du XIXe siècle, les Américains inventent la BD moderne dans la presse.",
+        "Les comics sont d’abord drôles et critiquent la société avec humour.",
+        "Vers 1920, ils deviennent des récits d’aventure."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1929, Popeye est un marin très fort grâce aux épinards, et Mandrake, un magicien, apparaît en 1934.",
+        "Superman est inventé en 1933.",
+        "Mickey, créé pour le cinéma en 1928, devient un personnage de BD dix ans plus tard.",
+        "L’âge d’or des comics se situe autour de la Seconde Guerre mondiale."
+      ]
+    },
+    {
+      "sentences": [
+        "Des auteurs belges et français sont célèbres : Hergé a créé Tintin, Uderzo a dessiné Astérix, et Morris a créé Lucky Luke.",
+        "Au Japon, la BD s’appelle manga.",
+        "Ce mot vient de Hokusai, qui a publié des carnets illustrés.",
+        "Aujourd’hui, la BD sert aussi à l’école et elle a son festival à Angoulême depuis 1974."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "cases"
+    },
+    {
+      "term": "bulles"
+    },
+    {
+      "term": "neuvième art"
+    },
+    {
+      "term": "fresques égyptiennes"
+    },
+    {
+      "term": "tapisserie de Bayeux"
+    },
+    {
+      "term": "légendes"
+    },
+    {
+      "term": "comics"
+    },
+    {
+      "term": "âge d’or"
+    },
+    {
+      "term": "Seconde Guerre mondiale"
+    },
+    {
+      "term": "carnets illustrés"
+    },
+    {
+      "term": "manga"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Au XVIIIe siècle, quel auteur a publié des dessins qui racontent une histoire ?",
+      "options": [
+        "Rodolphe Töpffer",
+        "Thomas Rowlandson",
+        "Hergé",
+        "William Hogarth"
+      ],
+      "answerIndex": 3,
+      "evidence": "Au XVIIIe siècle, William Hogarth a publié des dessins qui racontent une histoire.",
+      "explanation": "La phrase attribue explicitement cette publication à William Hogarth au XVIIIe siècle. Rowlandson est associé aux bulles, Töpffer au début du XIXe siècle et Hergé à Tintin."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quand Mandrake apparaît-il ?",
+      "options": [
+        "En 1929",
+        "En 1933",
+        "En 1934",
+        "En 1928"
+      ],
+      "answerIndex": 2,
+      "evidence": "En 1929, Popeye est un marin très fort grâce aux épinards, et Mandrake, un magicien, apparaît en 1934.",
+      "explanation": "La phrase donne 1929 pour Popeye et 1934 pour Mandrake. Les autres dates correspondent à Popeye, Superman ou Mickey, pas à Mandrake."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle phrase résume le mieux l’idée principale de l’article ?",
+      "options": [
+        "La BD est un art ancien qui n’a pas changé depuis Lascaux.",
+        "La BD est un art populaire, avec des origines débattues, une histoire moderne et des auteurs célèbres dans plusieurs pays.",
+        "La BD américaine est la seule à avoir produit des personnages célèbres.",
+        "La BD sert uniquement à l’école et son festival est réservé aux auteurs français."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pour ses fans, la BD est un art.",
+      "explanation": "L’article présente d’abord la BD comme un art, puis retrace ses ancêtres, l’apparition des comics, des personnages et des auteurs belges, français et japonais. Les autres options réduisent l’article à une seule partie ou ajoutent une limite absente."
+    },
+    {
+      "id": "q6",
+      "prompt": "Comment les fans de la BD situent-ils le « neuvième art » par rapport au cinéma et à la télévision ?",
+      "options": [
+        "Comme un art à part entière, qu’ils classent après le cinéma et la télévision.",
+        "Comme un simple passe-temps, moins important que le cinéma et la télévision.",
+        "Comme le premier des arts, avant le cinéma et la télévision.",
+        "Comme un art sans rapport avec le cinéma ou la télévision."
+      ],
+      "answerIndex": 0,
+      "evidence": "Ils l’appellent le « neuvième art », après le cinéma et la télévision.",
+      "explanation": "Le texte indique que les fans considèrent la BD comme un art et la placent après le cinéma et la télévision. Les autres options changent ce classement ou nient le lien avec ces deux médias."
+    },
+    {
+      "id": "q7",
+      "prompt": "Que deviennent les comics vers 1920 ?",
+      "options": [
+        "Ils restent des histoires drôles qui critiquent la société.",
+        "Ils deviennent des récits d’aventure, après avoir été drôles et critiques.",
+        "Ils deviennent des récits destinés seulement à l’école.",
+        "Ils sont d’abord des récits d’aventure, puis des histoires drôles."
+      ],
+      "answerIndex": 1,
+      "evidence": "Vers 1920, ils deviennent des récits d’aventure.",
+      "explanation": "Le passage montre un changement : les comics sont d’abord drôles et critiques, puis deviennent des récits d’aventure vers 1920. Les autres options suppriment ce changement, inversent l’ordre ou ajoutent un usage scolaire absent."
+    },
+    {
+      "id": "q8",
+      "prompt": "Depuis quand la ville d’Angoulême a-t-elle un festival de BD ?",
+      "options": [
+        "Depuis 1929",
+        "Depuis 1934",
+        "Depuis 1974",
+        "Depuis 1928"
+      ],
+      "answerIndex": 2,
+      "evidence": "Aujourd’hui, la BD sert aussi à l’école et elle a son festival à Angoulême depuis 1974.",
+      "explanation": "La date du festival d’Angoulême est clairement donnée dans la dernière phrase. Les autres dates concernent des personnages ou leur création, pas ce festival."
+    },
+    {
+      "id": "q9",
+      "prompt": "Quand Mickey devient-il un personnage de bande dessinée ?",
+      "options": [
+        "Dès sa création pour le cinéma en 1928",
+        "Dix ans après sa création pour le cinéma",
+        "En 1933, en même temps que Superman",
+        "En 1934, avec Mandrake"
+      ],
+      "answerIndex": 1,
+      "evidence": "Mickey, créé pour le cinéma en 1928, devient un personnage de BD dix ans plus tard.",
+      "explanation": "Le texte précise que Mickey passe à la BD dix ans après sa création pour le cinéma. Les autres options donnent de mauvais moments ou associent Mickey à d’autres personnages."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "漫画，一种大众艺术",
+      "summary": "漫画用图画和文字讲述故事。它已成为一种大众艺术，拥有著名作者、美国漫画和日本漫画。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "漫画，或称BD，用分格中的图画和很少的文字讲述故事。",
+            "人物常常在气泡框里说话。",
+            "对它的粉丝来说，漫画是一种艺术。",
+            "他们称它为“第九艺术”，排在电影和电视之后。"
+          ]
+        },
+        {
+          "sentences": [
+            "有些人认为漫画的祖先非常古老。",
+            "他们提到拉斯科洞窟的图画、埃及壁画或贝叶挂毯。",
+            "18世纪，William Hogarth发表了讲述故事的图画。",
+            "Thomas Rowlandson可能在1780年至1800年间使用了气泡框。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪初，Rodolphe Töpffer创作了带说明文字的图画。",
+            "19世纪末，美国人在报刊中发明了现代漫画。",
+            "美国漫画最初是滑稽的，并用幽默批评社会。",
+            "大约1920年，它们变成了冒险故事。"
+          ]
+        },
+        {
+          "sentences": [
+            "1929年，大力水手Popeye是一个因菠菜而非常强壮的水手；魔术师Mandrake则在1934年出现。",
+            "Superman于1933年被创造出来。",
+            "Mickey于1928年为电影而创作，十年后成为漫画人物。",
+            "美国漫画的黄金时代大约在第二次世界大战前后。"
+          ]
+        },
+        {
+          "sentences": [
+            "一些比利时和法国作者很有名：Hergé创作了Tintin，Uderzo绘制了Astérix，Morris创作了Lucky Luke。",
+            "在日本，漫画被称为manga。",
+            "这个词来自Hokusai，他出版过带插图的画册。",
+            "今天，漫画也用于学校，并且自1974年起在Angoulême有自己的漫画节。"
+          ]
+        }
+      ],
+      "glossary": {
+        "cases": "漫画中分隔画面的格子。",
+        "bulles": "人物说话或思考时使用的气泡框。",
+        "neuvième art": "漫画在法国常被称为“第九艺术”，排在电影和电视之后。",
+        "fresques égyptiennes": "古埃及的壁画。",
+        "tapisserie de Bayeux": "贝叶挂毯，一幅描绘历史场景的中世纪刺绣长卷。",
+        "légendes": "图画下方的说明文字或题注。",
+        "comics": "美国漫画，尤指报刊连载漫画或超级英雄漫画。",
+        "âge d’or": "黄金时代，指漫画尤其美国漫画的繁荣时期。",
+        "Seconde Guerre mondiale": "第二次世界大战（1939—1945）。",
+        "carnets illustrés": "带插图的画册或速写本。",
+        "manga": "日本漫画。"
+      },
+      "questions": {
+        "q2": "证据句把18世纪发表讲述故事图画的人明确指为William Hogarth。Rodolphe Töpffer属于19世纪初，Thomas Rowlandson与气泡框有关，Hergé创作了Tintin，所以三者都不是18世纪这一发表行为的作者。",
+        "q4": "证据句把Popeye放在1929年，把Mandrake的出现放在1934年。1929对应Popeye，1933对应Superman，1928对应Mickey的创作，因此只有1934符合Mandrake。",
+        "q5": "文章先称漫画为艺术，再讨论其古老祖先、现代报刊漫画的出现，以及多国著名作者和人物；第二项综合这些层次。第一项说自古未变，第三项把范围缩为美国漫画，第四项说只用于学校且节庆只给法国作者，都遗漏或添加了原文没有的限制。",
+        "q6": "证据句说粉丝称漫画为“第九艺术”，并把它排在电影和电视之后；这说明他们把它视为一种完整的艺术，同时按顺序列在二者之后。第二项把它降为简单消遣且更不重要，第三项说它排在最前，第四项说它与电影电视无关，都不符合这种定位。",
+        "q7": "前一句说美国漫画最初滑稽并带社会批评，证据句说大约1920年变成冒险故事；因此正确项应表达从社会幽默转向冒险。第一项说仍保持滑稽批评，第三项加入只用于学校，第四项把先后顺序颠倒，均与原文不符。",
+        "q8": "最后一句明确说Angoulême的漫画节自1974年起举办。1929、1934和1928分别对应Popeye、Mandrake或Mickey等人物或创作时间，不是该节庆的开始。",
+        "q9": "证据句说Mickey于1928年为电影创作，并在十年后成为漫画人物。第一项把电影创作时间当成漫画登场时间，第三项和第四项把Mickey与Superman或Mandrake的时间混在一起，因此第二项正确。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "18世纪，哪位作者发表了讲述故事的图画？",
+          "options": [
+            "Rodolphe Töpffer",
+            "Thomas Rowlandson",
+            "Hergé",
+            "William Hogarth"
+          ]
+        },
+        "q4": {
+          "prompt": "Mandrake何时出现？",
+          "options": [
+            "1929年",
+            "1933年",
+            "1934年",
+            "1928年"
+          ]
+        },
+        "q5": {
+          "prompt": "哪句话最能概括文章的主要观点？",
+          "options": [
+            "漫画是一种自古未变的古老艺术，从拉斯科以来一直如此。",
+            "漫画是一种大众艺术，其起源有争议，有现代历史，并在多个国家拥有著名作者。",
+            "美国漫画是唯一产生著名人物的漫画。",
+            "漫画只用于学校，其节庆只面向法国作者。"
+          ]
+        },
+        "q6": {
+          "prompt": "漫画迷如何把“第九艺术”与电影和电视相比？",
+          "options": [
+            "作为一种独立的艺术，他们将其排在电影和电视之后。",
+            "作为一种简单的消遣，不如电影和电视重要。",
+            "作为第一艺术，排在电影和电视之前。",
+            "作为一种与电影或电视无关的艺术。"
+          ]
+        },
+        "q7": {
+          "prompt": "1920年前后，美国漫画变成了什么？",
+          "options": [
+            "它们仍然是批评社会的滑稽故事。",
+            "它们放弃社会幽默，转而讲述冒险故事。",
+            "它们变成只用于学校的叙事。",
+            "它们先是冒险故事，然后才是滑稽故事。"
+          ]
+        },
+        "q8": {
+          "prompt": "昂古莱姆市从何时起有漫画节？",
+          "options": [
+            "自1929年起",
+            "自1934年起",
+            "自1974年起",
+            "自1928年起"
+          ]
+        },
+        "q9": {
+          "prompt": "米奇何时成为漫画人物？",
+          "options": [
+            "自1928年为电影创作时起",
+            "在为电影创作十年之后",
+            "1933年，与超人同时",
+            "1934年，与Mandrake一起"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Bande dessinée",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2581894&title=Bande%20dessin%C3%A9e",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "2581894"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

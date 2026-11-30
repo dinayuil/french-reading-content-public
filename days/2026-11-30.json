@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": "2026-11-30-cinema",
+      "title": "Le cinéma : art, technique et industrie",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-11-30",
+      "summary": "Le cinéma, désigné comme septième art, est à la fois une technique, une industrie et un média qui a transformé la représentation et la diffusion des récits depuis la fin du XIXe siècle.",
+      "path": "articles/2026-11-30-cinema.json",
+      "variants": [
+        {
+          "id": "2026-11-30-cinema-b1",
+          "title": "Le cinéma : un art populaire et une industrie",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-11-30",
+          "summary": "Le cinéma est un art et une industrie nés à la fin du XIXe siècle. Il a transformé le spectacle, la communication et les loisirs dans le monde.",
+          "path": "articles/2026-11-30-cinema-b1.json"
+        },
+        {
+          "id": "2026-11-30-cinema-a2",
+          "title": "Le cinéma : un art populaire",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-11-30",
+          "summary": "Le cinéma est un art populaire et une industrie. Il est né à la fin du XIXe siècle avec des inventeurs comme Edison, Reynaud et les frères Lumière.",
+          "path": "articles/2026-11-30-cinema-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-bande-dessinee",
+      "title": "La bande dessinée, un art populaire",
+      "level": "B1",
+      "theme": "culture",
+      "date": "2026-11-30",
+      "summary": "La bande dessinée raconte des histoires avec des dessins et du texte. Elle est devenue un art populaire, avec des auteurs célèbres, des comics américains et des mangas japonais.",
+      "path": "articles/2026-11-30-bande-dessinee.json",
+      "variants": [
+        {
+          "id": "2026-11-30-bande-dessinee-a2",
+          "title": "La bande dessinée, un art raconté en images",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-11-30",
+          "summary": "La bande dessinée raconte des histoires avec des dessins et peu de texte. Elle est devenue un art populaire dans le monde, avec des styles comme les comics et les mangas.",
+          "path": "articles/2026-11-30-bande-dessinee-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-anodyne",
+      "title": "Anodyne d’Uncle Tupelo : un dernier album entre rock et country",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-11-30",
+      "summary": "Anodyne, dernier album d’Uncle Tupelo, marque le passage du groupe chez Sire et précède sa séparation, tout en étant réédité et salué pour son équilibre entre rock et country.",
+      "path": "articles/2026-11-30-anodyne.json",
+      "variants": [
+        {
+          "id": "2026-11-30-anodyne-b1",
+          "title": "Anodyne, dernier album d’Uncle Tupelo",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-11-30",
+          "summary": "Anodyne est le quatrième et dernier album d’Uncle Tupelo, sorti en 1993. Il marque un équilibre entre rock et country, mais des tensions internes ont ensuite fait séparer le groupe.",
+          "path": "articles/2026-11-30-anodyne-b1.json"
+        }
+      ]
+    }
+  ]
+}

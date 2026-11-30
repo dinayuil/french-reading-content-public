@@ -1,0 +1,306 @@
+{
+  "id": "2026-11-30-anodyne-b1",
+  "title": "Anodyne, dernier album d’Uncle Tupelo",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Anodyne est le quatrième et dernier album d’Uncle Tupelo, sorti en 1993. Il marque un équilibre entre rock et country, mais des tensions internes ont ensuite fait séparer le groupe.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Anodyne est le quatrième et dernier album studio du groupe américain Uncle Tupelo, sorti le 5 octobre 1993.",
+        "Avant l’enregistrement, le batteur Mike Heidorn a quitté le groupe, et trois nouveaux membres sont arrivés.",
+        "John Stirratt joue de la basse, Ken Coomer de la batterie et Max Johnston de plusieurs instruments différents."
+      ]
+    },
+    {
+      "sentences": [
+        "Le groupe a signé avec Sire Records juste avant l’enregistrement, et Anodyne est donc son seul album sur un grand label.",
+        "Les chansons sont de Jay Farrar et Jeff Tweedy.",
+        "L’album contient aussi une reprise de Give Back the Key to My Heart de Doug Sahm, chantée par Doug Sahm lui-même."
+      ]
+    },
+    {
+      "sentences": [
+        "L’album est enregistré de mai à juin 1993 au studio Cedar Creek, à Austin, au Texas.",
+        "Brian Paulson le produit, le mixe et le réalise, et le groupe enregistre en direct avec une seule prise par chanson.",
+        "Les séances ne durent donc que deux semaines."
+      ]
+    },
+    {
+      "sentences": [
+        "Les paroles sont influencées par la musique country des années 1950 et 1960 et parlent des relations humaines.",
+        "Jeff Tweedy écrit des chansons sur l’industrie musicale, comme Acuff-Rose et We’ve Been Had, et Jay Farrar écrit six des onze chansons."
+      ]
+    },
+    {
+      "sentences": [
+        "L’album est bien reçu par les critiques nationaux et internationaux, et AllMusic parle d’un bon équilibre entre rock et country.",
+        "En 2003, Rhino Entertainment réédite Anodyne avec cinq pistes supplémentaires, mais quelques critiques restent moins positives."
+      ]
+    },
+    {
+      "sentences": [
+        "Après deux tournées, les tensions entre Jay Farrar et Jeff Tweedy font éclater le groupe, et Farrar annonce son départ en janvier 1994.",
+        "Le dernier concert a lieu le 1er mai 1994 au club Mississippi Nights de Saint-Louis, puis les autres membres forment Wilco quelques semaines plus tard."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "batteur"
+    },
+    {
+      "term": "basse"
+    },
+    {
+      "term": "label"
+    },
+    {
+      "term": "reprise"
+    },
+    {
+      "term": "mixe"
+    },
+    {
+      "term": "séances"
+    },
+    {
+      "term": "pistes"
+    },
+    {
+      "term": "tournées"
+    },
+    {
+      "term": "tensions"
+    },
+    {
+      "term": "éclater"
+    },
+    {
+      "term": "réédite"
+    },
+    {
+      "term": "réalise"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Anodyne est-il le seul album d’Uncle Tupelo sorti sur un grand label ?",
+      "options": [
+        "Parce que le groupe a signé avec Sire Records peu avant l’enregistrement.",
+        "Parce que le batteur Mike Heidorn a quitté le groupe avant l’enregistrement.",
+        "Parce que Brian Paulson a produit et mixé l’album au studio Cedar Creek.",
+        "Parce que Rhino Entertainment l’a réédité avec cinq pistes supplémentaires en 2003."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le groupe a signé avec Sire Records juste avant l’enregistrement, et Anodyne est donc son seul album sur un grand label.",
+      "explanation": "La signature avec Sire Records est présentée comme la raison pour laquelle l’album est le seul paru sur un grand label. Les autres options citent des faits de l’article qui n’expliquent pas cette situation."
+    },
+    {
+      "id": "q2",
+      "prompt": "Qui joue de la basse au moment de l’enregistrement d’Anodyne ?",
+      "options": [
+        "Ken Coomer",
+        "John Stirratt",
+        "Max Johnston",
+        "Mike Heidorn"
+      ],
+      "answerIndex": 1,
+      "evidence": "John Stirratt joue de la basse, Ken Coomer de la batterie et Max Johnston de plusieurs instruments différents.",
+      "explanation": "Le texte attribue clairement la basse à John Stirratt. Ken Coomer joue de la batterie, Max Johnston de plusieurs instruments et Mike Heidorn avait quitté le groupe avant l’enregistrement."
+    },
+    {
+      "id": "q3",
+      "prompt": "Qu’est-ce qui fait éclater Uncle Tupelo après deux tournées ?",
+      "options": [
+        "Le départ de Mike Heidorn avant l’enregistrement",
+        "La signature avec Sire Records juste avant l’enregistrement",
+        "Les tensions entre Jay Farrar et Jeff Tweedy",
+        "La réédition de l’album par Rhino Entertainment en 2003"
+      ],
+      "answerIndex": 2,
+      "evidence": "Après deux tournées, les tensions entre Jay Farrar et Jeff Tweedy font éclater le groupe, et Farrar annonce son départ en janvier 1994.",
+      "explanation": "L’article relie directement l’éclatement du groupe aux tensions entre Jay Farrar et Jeff Tweedy. Les autres éléments concernent d’autres moments ou d’autres aspects de l’histoire du groupe."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que décrit principalement le passage sur l’enregistrement de mai à juin 1993 ?",
+      "options": [
+        "Les raisons du départ de Mike Heidorn",
+        "Les thèmes des paroles des chansons",
+        "Les réactions des critiques à la sortie",
+        "Les conditions et la méthode d’enregistrement de l’album"
+      ],
+      "answerIndex": 3,
+      "evidence": "L’album est enregistré de mai à juin 1993 au studio Cedar Creek, à Austin, au Texas.",
+      "explanation": "Ce passage donne la période, le lieu, le producteur et la manière dont le groupe enregistre, notamment en direct avec une seule prise par chanson. Il ne traite ni du départ de Mike Heidorn, ni des paroles, ni des critiques."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle information sur les chansons d’Anodyne est exacte ?",
+      "options": [
+        "Jay Farrar a écrit six des onze chansons de l’album.",
+        "Jeff Tweedy a écrit toutes les chansons de l’album.",
+        "Doug Sahm a écrit Acuff-Rose et We’ve Been Had.",
+        "Les onze chansons sont des reprises de musique country des années 1950 et 1960."
+      ],
+      "answerIndex": 0,
+      "evidence": "Jeff Tweedy écrit des chansons sur l’industrie musicale, comme Acuff-Rose et We’ve Been Had, et Jay Farrar écrit six des onze chansons.",
+      "explanation": "Le texte indique que Jay Farrar a composé six des onze chansons. Jeff Tweedy n’a pas écrit toutes les chansons, Doug Sahm est lié à une reprise et l’album ne contient pas uniquement des reprises."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Anodyne，Uncle Tupelo 的最后一张专辑",
+      "summary": "《Anodyne》是 Uncle Tupelo 的第四张也是最后一张专辑，于1993年发行。它标志着摇滚与乡村音乐之间的平衡，但内部紧张后来导致乐队解散。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《Anodyne》是美国乐队 Uncle Tupelo 的第四张也是最后一张录音室专辑，于1993年10月5日发行。",
+            "在录音之前，鼓手 Mike Heidorn 离开了乐队，随后有三名新成员加入。",
+            "John Stirratt 弹贝斯，Ken Coomer 打鼓，Max Johnston 演奏多种不同乐器。"
+          ]
+        },
+        {
+          "sentences": [
+            "乐队在录音前不久与 Sire Records 签约，因此《Anodyne》是他们在大型厂牌上的唯一一张专辑。",
+            "歌曲由 Jay Farrar 和 Jeff Tweedy 创作。",
+            "专辑还收录了一首翻唱 Doug Sahm 的《Give Back the Key to My Heart》，由 Doug Sahm 本人演唱。"
+          ]
+        },
+        {
+          "sentences": [
+            "专辑于1993年5月至6月在得克萨斯州奥斯汀的 Cedar Creek 录音室录制。",
+            "Brian Paulson 担任制作人、混音并负责制作完成，乐队以每首歌一次录音的方式现场录制。",
+            "因此录音期只持续了两周。"
+          ]
+        },
+        {
+          "sentences": [
+            "歌词受到20世纪50年代和60年代乡村音乐的影响，并谈论人际关系。",
+            "Jeff Tweedy 创作了关于音乐产业的歌曲，如《Acuff-Rose》和《We’ve Been Had》，而 Jay Farrar 创作了十一首歌中的六首。"
+          ]
+        },
+        {
+          "sentences": [
+            "专辑受到国内外评论家的好评，AllMusic 称其在摇滚与乡村之间取得了良好平衡。",
+            "2003年，Rhino Entertainment 以五首附加曲目再版《Anodyne》，但一些评论仍不太正面。"
+          ]
+        },
+        {
+          "sentences": [
+            "经过两次巡演后，Jay Farrar 与 Jeff Tweedy 之间的紧张关系使乐队解散，Farrar 于1994年1月宣布离开。",
+            "最后一场演出于1994年5月1日在圣路易斯的 Mississippi Nights 俱乐部举行，随后其他成员在几周后组建了 Wilco。"
+          ]
+        }
+      ],
+      "glossary": {
+        "batteur": "演奏鼓的乐手，负责乐队的节奏。",
+        "basse": "低音吉他，通常由贝斯手演奏，提供低音声部。",
+        "label": "唱片厂牌，即制作和发行唱片的公司或品牌。",
+        "reprise": "翻唱或重新演绎他人已发表的歌曲。",
+        "mixe": "混音，把录制的各声部调整、平衡并合成最终音轨。",
+        "séances": "录音时段或录音场次，指在录音室进行录制的工作阶段。",
+        "pistes": "音轨或曲目；此处指专辑中的附加录音。",
+        "tournées": "巡演，指乐队到多地举行一连串演出。",
+        "tensions": "紧张关系或矛盾，指成员之间的不和。",
+        "éclater": "此处指乐队分裂、解散。",
+        "réédite": "再版，重新发行已出版的专辑。",
+        "réalise": "此处指负责录音的艺术和技术制作与完成。"
+      },
+      "questions": {
+        "q1": "文中明确说乐队在录音前刚与 Sire Records 签约，因此《Anodyne》成为他们在大型厂牌上的唯一专辑；签约正是这一情况的原因。鼓手离队只涉及成员变动，制作和混音只涉及录音过程，2003年再版则是后来的发行，都不能解释为何它是唯一在大型厂牌发行的专辑。",
+        "q2": "文中把贝斯明确归于 John Stirratt，因此录制《Anodyne》时弹贝斯的是他。Ken Coomer 是鼓手，Max Johnston 演奏多种乐器，Mike Heidorn 则在录音前已经离队。",
+        "q3": "文中直接说两次巡演后 Jay Farrar 与 Jeff Tweedy 之间的紧张关系使乐队分裂，Farrar 于1994年1月宣布离开；这正是解散的原因。Mike Heidorn 离队是录音前的成员变动，与 Sire Records 签约是发行厂牌的事，2003年再版是后来的事情，都不是解散原因。",
+        "q4": "这个段落给出录音的时间、地点、制作人，以及乐队以每首歌一次录音的方式现场录制，主要说明录音的条件和方法。它没有解释 Mike Heidorn 离队的原因，也不谈歌词主题或评论界的反应。",
+        "q5": "文中说 Jay Farrar 写了十一首歌中的六首，因此“Jay Farrar 创作了专辑十一首歌中的六首”是准确的。Jeff Tweedy 并非创作所有歌曲，Doug Sahm 与一首翻唱有关，而专辑也不是全部由20世纪50年代和60年代乡村音乐翻唱组成。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么《Anodyne》是 Uncle Tupelo 唯一一张在大型厂牌发行的专辑？",
+          "options": [
+            "因为乐队在录音前不久与 Sire Records 签约。",
+            "因为鼓手 Mike Heidorn 在录音前离开了乐队。",
+            "因为 Brian Paulson 在 Cedar Creek 录音室制作并混音了这张专辑。",
+            "因为 Rhino Entertainment 在2003年以五首附加曲目再版了它。"
+          ]
+        },
+        "q2": {
+          "prompt": "录制《Anodyne》时谁弹贝斯？",
+          "options": [
+            "Ken Coomer",
+            "John Stirratt",
+            "Max Johnston",
+            "Mike Heidorn"
+          ]
+        },
+        "q3": {
+          "prompt": "两次巡演后是什么导致 Uncle Tupelo 解散？",
+          "options": [
+            "Mike Heidorn 在录音前离开",
+            "乐队在录音前与 Sire Records 签约",
+            "Jay Farrar 与 Jeff Tweedy 之间的紧张关系",
+            "Rhino Entertainment 于2003年再版专辑"
+          ]
+        },
+        "q4": {
+          "prompt": "关于1993年5月至6月录音的段落主要描述什么？",
+          "options": [
+            "Mike Heidorn 离队的原因",
+            "歌曲歌词的主题",
+            "评论界对专辑发行的反应",
+            "专辑录音的条件和方法"
+          ]
+        },
+        "q5": {
+          "prompt": "关于《Anodyne》歌曲的哪项信息是准确的？",
+          "options": [
+            "Jay Farrar 创作了专辑十一首歌中的六首。",
+            "Jeff Tweedy 创作了专辑所有歌曲。",
+            "Doug Sahm 创作了《Acuff-Rose》和《We’ve Been Had》。",
+            "十一首歌都是20世纪50年代和60年代乡村音乐的翻唱。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Anodyne",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241712918",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241712918"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-anodyne-b1-ebc725cfe05e.jpg",
+    "alt": "Jeff Tweedy",
+    "author": "Alterna2 http:/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Tweedy-01.jpg?oldid=1199937790",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 149556,
+    "sha256": "ebc725cfe05e1196a07882fffd1bfb044d330173fd9640c36bb0c68021e08cbc",
+    "fileRevisionId": "1199937790",
+    "retrievedAt": "2026-11-30"
+  }
+}

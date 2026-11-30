@@ -1,0 +1,302 @@
+{
+  "id": "2026-11-30-cinema-b1",
+  "title": "Le cinéma : un art populaire et une industrie",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Le cinéma est un art et une industrie nés à la fin du XIXe siècle. Il a transformé le spectacle, la communication et les loisirs dans le monde.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma est un art du spectacle.",
+        "En français, on l’appelle aussi le « septième art », selon le critique Ricciotto Canudo dans les années 1920.",
+        "Le mot « cinéma » vient de « cinématographe », un terme formé avec les mots grecs qui veulent dire « mouvement » et « écriture »."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1891, l’Américain Thomas Edison et son assistant William Kennedy Laurie Dickson ont réalisé les premiers films.",
+        "Ils ont utilisé une caméra appelée Kinétographe et un appareil de visionnement appelé Kinétoscope.",
+        "Ils ont aussi construit un premier studio, le Black Maria, à West Orange.",
+        "Leurs films duraient moins d’une minute et se regardaient souvent seul."
+      ]
+    },
+    {
+      "sentences": [
+        "En France, Émile Reynaud a présenté en 1892 des dessins animés projetés sur grand écran au musée Grévin.",
+        "Il a utilisé son Théâtre optique et a accompagné les projections avec de la musique.",
+        "Puis, le 28 décembre 1895, les frères Lumière ont organisé une projection payante au Grand Café à Paris.",
+        "Leur Cinématographe a connu un grand succès et le cinéma est devenu un spectacle public."
+      ]
+    },
+    {
+      "sentences": [
+        "Georges Méliès a compris que le cinéma pouvait raconter des histoires et créer des illusions.",
+        "Il a utilisé des trucages et a réalisé Le Voyage dans la Lune en 1902.",
+        "D’autres cinéastes ont ensuite développé le montage et des récits plus longs.",
+        "Le cinéma est devenu à la fois un divertissement et une industrie."
+      ]
+    },
+    {
+      "sentences": [
+        "À la fin des années 1920, le cinéma parlant est arrivé avec Le Chanteur de jazz en 1927.",
+        "La couleur s’est aussi développée, notamment avec le Technicolor.",
+        "Aujourd’hui, le numérique remplace peu à peu la pellicule.",
+        "Le cinéma reste un art populaire et un média important dans le monde."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "septième art"
+    },
+    {
+      "term": "cinématographe"
+    },
+    {
+      "term": "Kinétographe"
+    },
+    {
+      "term": "Kinétoscope"
+    },
+    {
+      "term": "Théâtre optique"
+    },
+    {
+      "term": "projection payante"
+    },
+    {
+      "term": "trucages"
+    },
+    {
+      "term": "montage"
+    },
+    {
+      "term": "cinéma parlant"
+    },
+    {
+      "term": "Technicolor"
+    },
+    {
+      "term": "pellicule"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que peut-on dire des premiers films d’Edison et Dickson d’après le texte ?",
+      "options": [
+        "Ils duraient plus d’une heure et étaient projetés devant une foule.",
+        "Ils étaient colorisés et accompagnés de dialogues enregistrés.",
+        "Ils étaient très courts et souvent regardés par une seule personne.",
+        "Ils étaient présentés au Grand Café avec de la musique."
+      ],
+      "answerIndex": 2,
+      "evidence": "Leurs films duraient moins d’une minute et se regardaient souvent seul.",
+      "explanation": "Le passage indique une durée inférieure à une minute et un visionnage fréquemment solitaire ; l’option correcte traduit ces deux idées. Les autres ajoutent une durée longue, une couleur ou des dialogues, ou encore une séance au Grand Café qui ne concerne pas ces films."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel effet le Cinématographe des frères Lumière a-t-il eu selon l’article ?",
+      "options": [
+        "Il a fait du cinéma une séance payante ouverte au public.",
+        "Il a permis à Émile Reynaud de montrer ses dessins animés au musée Grévin.",
+        "Il a remplacé le Kinétoscope pour un visionnage individuel.",
+        "Il a introduit Le Chanteur de jazz et le cinéma parlant."
+      ],
+      "answerIndex": 0,
+      "evidence": "Leur Cinématographe a connu un grand succès et le cinéma est devenu un spectacle public.",
+      "explanation": "Le texte relie le succès du Cinématographe à la naissance d’un spectacle public, et la phrase précédente précise que la séance était payante. Les autres options attribuent l’événement à Reynaud, au Kinétoscope ou au cinéma parlant."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pourquoi Georges Méliès est-il important dans l’histoire du cinéma selon le texte ?",
+      "options": [
+        "Il a inventé un appareil de visionnement individuel et un studio américain.",
+        "Il a organisé la première projection payante au Grand Café.",
+        "Il a développé une technique de couleur appelée Technicolor.",
+        "Il a montré que le cinéma pouvait servir à raconter et à produire des effets visuels."
+      ],
+      "answerIndex": 3,
+      "evidence": "Georges Méliès a compris que le cinéma pouvait raconter des histoires et créer des illusions.",
+      "explanation": "L’article présente Méliès comme celui qui ouvre le cinéma au récit et aux effets visuels. Les autres options correspondent à Edison et Dickson, aux frères Lumière ou à une technique de couleur évoquée plus tard."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel changement technique est associé à la fin des années 1920 ?",
+      "options": [
+        "La couleur a remplacé définitivement le noir et blanc.",
+        "Les films ont commencé à comporter des paroles.",
+        "Le numérique a remplacé peu à peu la pellicule.",
+        "Les projections ont cessé d’être accompagnées par de la musique."
+      ],
+      "answerIndex": 1,
+      "evidence": "À la fin des années 1920, le cinéma parlant est arrivé avec Le Chanteur de jazz en 1927.",
+      "explanation": "L’expression « cinéma parlant » indique l’apparition de films avec des paroles. Les autres options concernent la couleur, le numérique ou la musique, mais ne décrivent pas le changement propre à cette période."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle idée générale l’article donne-t-il du cinéma ?",
+      "options": [
+        "C’est une invention française restée limitée au public parisien.",
+        "C’est d’abord une technique militaire devenue un loisir individuel.",
+        "C’est un art et une industrie qui se sont développés grâce à des innovations successives.",
+        "C’est un art qui a cessé d’être populaire avec le numérique."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le cinéma est devenu à la fois un divertissement et une industrie.",
+      "explanation": "L’article retrace plusieurs étapes, de l’invention à la couleur puis au numérique, et insiste sur un art populaire et un média important ; l’option correcte synthétise ce parcours. Les autres réduisent le cinéma à un public limité, à une technique militaire ou à une disparition de sa popularité."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "电影：一种大众艺术和一个产业",
+      "summary": "电影是一门艺术和一种产业，诞生于19世纪末。它改变了全世界的表演、传播和休闲方式。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影是一门表演艺术。",
+            "在法语中，人们也根据评论家里乔托·卡努多在20世纪20年代的说法，称它为“第七艺术”。",
+            "“电影”一词来自“cinématographe”，这个术语由分别表示“运动”和“书写”的希腊词构成。"
+          ]
+        },
+        {
+          "sentences": [
+            "1891年，美国人托马斯·爱迪生和他的助手威廉·肯尼迪·劳里·迪克森拍摄了最早的影片。",
+            "他们使用了一台名为“Kinétographe”的摄影机，以及一台名为“Kinétoscope”的观看设备。",
+            "他们还在西奥兰治建造了第一个摄影棚——黑玛丽亚摄影棚。",
+            "他们的影片时长不到一分钟，而且常常是一个人独自观看。"
+          ]
+        },
+        {
+          "sentences": [
+            "在法国，埃米尔·雷诺于1892年在格雷万博物馆放映了投射在大银幕上的动画片。",
+            "他使用了自己的“光学剧场”，并用音乐为放映伴奏。",
+            "随后，1895年12月28日，卢米埃尔兄弟在巴黎大咖啡馆组织了一场收费放映。",
+            "他们的电影放映机取得了巨大成功，电影也成为公众演出。"
+          ]
+        },
+        {
+          "sentences": [
+            "乔治·梅里爱明白电影可以讲故事并制造幻象。",
+            "他使用了特技，并于1902年拍摄了《月球旅行记》。",
+            "其他电影人随后发展了剪辑和更长的叙事。",
+            "电影既成为娱乐，也成为一门产业。"
+          ]
+        },
+        {
+          "sentences": [
+            "20世纪20年代末，随着1927年的《爵士歌手》，有声电影到来。",
+            "彩色技术也发展起来，尤其是用特艺彩色。",
+            "今天，数字技术逐渐取代胶片。",
+            "电影仍然是世界上一种大众艺术和重要媒体。"
+          ]
+        }
+      ],
+      "glossary": {
+        "septième art": "法语中对电影的称呼，源于评论家卡努多，把电影视为第七种艺术。",
+        "cinématographe": "卢米埃尔兄弟使用的电影摄影和放映设备；也指电影术，词源与“运动”和“书写”有关。",
+        "Kinétographe": "爱迪生和迪克森使用的早期电影摄影机。",
+        "Kinétoscope": "爱迪生团队使用的早期个人观看设备，通常一次由一人观看。",
+        "Théâtre optique": "埃米尔·雷诺用于放映动画的光学装置。",
+        "projection payante": "观众需购票入场观看的放映；文中指1895年卢米埃尔兄弟在巴黎大咖啡馆的放映。",
+        "trucages": "电影特效或特技手法，用于制造幻象或特殊视觉效果。",
+        "montage": "剪辑，把镜头组接起来以形成叙事和节奏。",
+        "cinéma parlant": "有声电影，指带有说话或对白声音的电影。",
+        "Technicolor": "早期彩色电影技术的名称。",
+        "pellicule": "胶片，传统电影拍摄和放映使用的感光材料。"
+      },
+      "questions": {
+        "q1": "文中说明这些影片不足一分钟，而且常由单人观看；第三项用“时长很短”和“只有一个人观看”概括这两点。第一项加入长时长和人群，第二项加入彩色和对白，第四项把大咖啡馆的音乐放映移用到这些影片上，均不符合。",
+        "q2": "文中把该放映机的巨大成功与电影成为公众演出联系起来，而前一句说明1895年那场放映是收费的；因此第一项概括为面向公众的收费场次。第二项把格雷万博物馆的动画放映归于雷诺，第三项把个人观看设备与活动电影窥视镜混淆，第四项属于后来有声电影的事件。",
+        "q3": "文中说梅里爱明白电影能讲故事、制造错觉，并使用了特技；第四项用“引向叙事”和“视觉幻象拓展表现手段”概括这一贡献。第一项对应爱迪生与迪克森，第二项对应卢米埃尔兄弟，第三项对应后来出现的特艺彩色。",
+        "q4": "“有声电影”表示影片中出现说话或对白，因此20世纪20年代末的变化是电影开始能让观众听到言语；第二项概括这一点。第一项说的是彩色，第三项说的是后来数字取代胶片，第四项涉及音乐伴奏，都不是该时期的有声化变化。",
+        "q5": "文章从19世纪末的发明讲到法国公开放映、梅里爱的叙事与特技、有声电影、彩色和数字技术，说明电影作为艺术与产业是在一系列创新中逐步发展的；第三项概括这一历程。第一项把它局限于巴黎观众，第二项把它说成军事技术，第四项说它因数字化不再大众，均与全文不符。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，关于爱迪生和迪克森最早的影片，可以说什么？",
+          "options": [
+            "它们长达一个多小时，并在人群前放映。",
+            "它们是彩色的，并配有录制的对白。",
+            "它们的时长很短，而且常常只有一个人观看。",
+            "它们在大咖啡馆配着音乐放映。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文章，卢米埃尔兄弟的电影放映机产生了什么影响？",
+          "options": [
+            "它使电影成为面向公众的收费场次。",
+            "它让埃米尔·雷诺得以在格雷万博物馆展示他的动画片。",
+            "它取代了活动电影窥视镜，用于个人观看。",
+            "它引进了《爵士歌手》和有声电影。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文本，为什么乔治·梅里爱在电影史上很重要？",
+          "options": [
+            "他发明了一种个人观看设备和一家美国摄影棚。",
+            "他在大咖啡馆组织了第一场收费放映。",
+            "他发展了一种名为特艺彩色的彩色技术。",
+            "他把电影引向叙事，并用视觉幻象拓展了表现手段。"
+          ]
+        },
+        "q4": {
+          "prompt": "20世纪20年代末与哪一项技术变化相关？",
+          "options": [
+            "彩色彻底取代了黑白。",
+            "电影开始能够让观众听到说话和对白。",
+            "数字技术逐渐取代了胶片。",
+            "放映不再配有音乐伴奏。"
+          ]
+        },
+        "q5": {
+          "prompt": "文章对电影给出了什么总体看法？",
+          "options": [
+            "它是一项局限于巴黎观众的法国发明。",
+            "它最初是一项军事技术，后来变成个人休闲。",
+            "它是一门艺术，也是一种产业，并在接连不断的技术创新中发展。",
+            "它是一种随着数字技术而不再大众化的艺术。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241512291",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241512291"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-cinema-b1-47045a96db33.jpg",
+    "alt": "A 35mm Debrie Parvo movie camera, Model L, made in 1927. Mounted on a Debrie Tripod. Seen at the Museum of the Moving Image, Astoria, New York.",
+    "author": "Fletcher6",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Debrie_Parvo_35mm_Movie_Camera.jpg?oldid=1269461473",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 232226,
+    "sha256": "47045a96db33d559c218f6ad69efe6d2064aecba45a5447dc8cecbfb00b720f1",
+    "fileRevisionId": "1269461473",
+    "retrievedAt": "2026-11-30"
+  }
+}

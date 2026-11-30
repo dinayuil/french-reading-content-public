@@ -1,0 +1,270 @@
+{
+  "id": "2026-11-30-bande-dessinee-a2",
+  "title": "La bande dessinée, un art raconté en images",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "La bande dessinée raconte des histoires avec des dessins et peu de texte. Elle est devenue un art populaire dans le monde, avec des styles comme les comics et les mangas.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Une bande dessinée raconte une histoire avec des dessins dans des cases.",
+        "Elle utilise peu de texte, parfois aucun.",
+        "Les personnages parlent souvent dans des bulles.",
+        "Pour ses fans, la bande dessinée est le « neuvième art »."
+      ]
+    },
+    {
+      "sentences": [
+        "Certains pensent que les ancêtres de la BD sont très anciens.",
+        "Ils citent les dessins de la grotte de Lascaux.",
+        "D'autres parlent des fresques égyptiennes ou de la tapisserie de Bayeux.",
+        "Au XVIIIe siècle, William Hogarth a publié des dessins qui racontent une histoire."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XIXe siècle, Rodolphe Töpffer a créé des dessins avec des légendes.",
+        "À la fin du XIXe siècle, les Américains ont inventé la BD moderne dans la presse.",
+        "Vers 1920, les comics sont devenus des histoires d'aventure.",
+        "En 1929, Popeye est apparu, et en 1933, Superman a été inventé."
+      ]
+    },
+    {
+      "sentences": [
+        "Au Japon, la bande dessinée s'appelle le manga.",
+        "Le mot vient d'Hokusai, un artiste du XVIIIe siècle.",
+        "Les mangas parlent souvent d'un univers fantastique.",
+        "Ils sont très populaires."
+      ]
+    },
+    {
+      "sentences": [
+        "La BD sert aussi à l'école pour apprendre à lire et à écrire.",
+        "Elle aide à analyser les images et le texte.",
+        "En France, le festival d'Angoulême a lieu chaque année en janvier depuis 1974.",
+        "C'est le principal festival de BD francophone."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "neuvième art"
+    },
+    {
+      "term": "ancêtres"
+    },
+    {
+      "term": "fresques"
+    },
+    {
+      "term": "tapisserie"
+    },
+    {
+      "term": "légendes"
+    },
+    {
+      "term": "comics"
+    },
+    {
+      "term": "fantastique"
+    },
+    {
+      "term": "analyser"
+    },
+    {
+      "term": "francophone"
+    },
+    {
+      "term": "bulles"
+    },
+    {
+      "term": "principal"
+    },
+    {
+      "term": "BD"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quelle phrase résume le mieux l'article ?",
+      "options": [
+        "La BD raconte des histoires en images et elle est utilisée dans différents domaines.",
+        "La BD est un art ancien qui n'a pas changé depuis Lascaux.",
+        "La BD sert uniquement à raconter des aventures de Superman.",
+        "La BD est surtout connue grâce au festival d'Angoulême."
+      ],
+      "answerIndex": 0,
+      "evidence": "Une bande dessinée raconte une histoire avec des dessins dans des cases.",
+      "explanation": "L'article présente la définition de la BD, puis parle de son histoire, du manga, de l'école et du festival d'Angoulême. Les autres options limitent la BD à un seul exemple ou à un seul événement."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la BD peut-elle être utilisée à l'école ?",
+      "options": [
+        "Parce qu'elle remplace les cours de dessin.",
+        "Parce qu'elle aide les élèves à travailler la lecture et l'écriture.",
+        "Parce qu'elle est le principal festival francophone.",
+        "Parce qu'elle raconte seulement des histoires d'aventure."
+      ],
+      "answerIndex": 1,
+      "evidence": "La BD sert aussi à l'école pour apprendre à lire et à écrire.",
+      "explanation": "Le texte indique que la BD a un usage scolaire lié à l'apprentissage de la lecture et de l'écriture. Les autres options confondent cet usage avec le dessin, le festival ou un genre d'histoire."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que font certains avec les dessins de la grotte de Lascaux ?",
+      "options": [
+        "Ils les utilisent pour apprendre à lire à l'école.",
+        "Ils les prennent pour des bulles de manga.",
+        "Ils les voient comme des ancêtres possibles de la BD.",
+        "Ils les associent au festival d'Angoulême."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ils citent les dessins de la grotte de Lascaux.",
+      "explanation": "Dans le passage sur les origines, ces dessins sont donnés comme un exemple ancien pouvant faire penser aux ancêtres de la BD. Les autres options les relient à des usages ou à des événements qui ne correspondent pas à ce passage."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que s'est-il passé en 1929 ?",
+      "options": [
+        "Superman a été inventé.",
+        "Le festival d'Angoulême a commencé.",
+        "Rodolphe Töpffer a créé des dessins avec des légendes.",
+        "Popeye est apparu."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1929, Popeye est apparu, et en 1933, Superman a été inventé.",
+      "explanation": "La phrase donne deux dates : 1929 pour Popeye et 1933 pour Superman. Les autres options correspondent à d’autres dates ou à d’autres événements du texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "漫画：一种用图像讲述的艺术",
+      "summary": "漫画用图画和少量文字讲述故事。它已成为世界性的流行艺术，拥有美式漫画（comics）和日本漫画（mangas）等风格。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "漫画用分格中的图画讲述故事。",
+            "它使用很少的文字，有时甚至没有文字。",
+            "人物常常在对话气泡中说话。",
+            "对其粉丝来说，漫画是“第九艺术”。"
+          ]
+        },
+        {
+          "sentences": [
+            "有些人认为漫画的祖先非常古老。",
+            "他们举出拉斯科洞穴的图画为例。",
+            "另一些人则谈到埃及壁画或贝叶挂毯。",
+            "18世纪，威廉·霍加斯发表了讲述故事的图画。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪，鲁道夫·托普费尔创作了带文字说明的图画。",
+            "19世纪末，美国人在报刊中发明了现代漫画。",
+            "约1920年，美式漫画变成了冒险故事。",
+            "1929年，大力水手出现了，1933年，超人被发明出来。"
+          ]
+        },
+        {
+          "sentences": [
+            "在日本，漫画被称为 manga。",
+            "这个词来自18世纪艺术家北斋。",
+            "日本漫画常常讲述奇幻世界。",
+            "它们非常受欢迎。"
+          ]
+        },
+        {
+          "sentences": [
+            "漫画在学校也用于学习阅读和写作。",
+            "它有助于分析图像和文字。",
+            "在法国，昂古莱姆节自1974年以来每年一月举办。",
+            "它是法语区最重要的漫画节。"
+          ]
+        }
+      ],
+      "glossary": {
+        "neuvième art": "“第九艺术”是对漫画的一种称呼，强调漫画是一种独立的艺术形式。",
+        "ancêtres": "祖先；这里指漫画可能的前身或早期源头。",
+        "fresques": "壁画，指画在墙壁上的大型绘画。",
+        "tapisserie": "挂毯，一种织物装饰画；文中指贝叶挂毯。",
+        "légendes": "文字说明、图注；这里指图画下方的简短文字。",
+        "comics": "美式漫画，尤其指美国报刊和超级英雄漫画传统。",
+        "fantastique": "奇幻的、幻想性的；指充满想象和非现实元素的世界。",
+        "analyser": "分析，指仔细观察并理解图像和文字的关系。",
+        "francophone": "法语区的、讲法语的；这里指以法语为主要语言的漫画节。",
+        "bulles": "（漫画中的）对话气泡，人物话语所在的图形框。",
+        "principal": "主要的、最重要的。",
+        "BD": "bande dessinée 的缩写，即漫画。"
+      },
+      "questions": {
+        "q1": "文章开头把漫画定义为用分格图画讲故事，后面又介绍历史、日本漫画、学校用途和昂古莱姆节，说明它既用图像叙事又在不同领域使用；正确选项概括了这两层。其余选项分别把漫画说成自拉斯科以来不变、只讲超人冒险或只靠一个节日闻名，都过窄或与全文不符。",
+        "q2": "文中说漫画在学校有一种与学习阅读和写作相关的用途，因此正确选项（第二项）把它概括为让学生练习读写。第一项说它取代绘画课，第三项把它与昂古莱姆节混为一谈，第四项把它缩窄为只讲冒险故事，均不符合该段。",
+        "q3": "在讲起源的段落里，拉斯科洞穴图画被举为可能让人联想到漫画祖先的古老例子，所以第三项正确。第一项把它与学校读写用途混淆，第二项把它说成漫画对话气泡，第四项把它和昂古莱姆节相连，都不符合该段。",
+        "q4": "同一句给出两个时间：1929年大力水手出现，1933年超人被发明，所以正确选项是第四项。第一项对应1933年，第二项对应1974年，第三项对应19世纪，都不属于1929年。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "哪句话最能概括文章？",
+          "options": [
+            "它主要用分成小格的图像讲故事，并在多种场合得到使用。",
+            "漫画是一门自拉斯科以来未曾改变的古老艺术。",
+            "漫画只用来讲述超人的冒险故事。",
+            "漫画尤其因昂古莱姆节而闻名。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么漫画可以在学校使用？",
+          "options": [
+            "因为漫画取代了绘画课。",
+            "因为漫画让学生练习阅读和写作。",
+            "因为漫画是法语区最重要的节日。",
+            "因为漫画只讲述冒险故事。"
+          ]
+        },
+        "q3": {
+          "prompt": "有些人对拉斯科洞穴的图画做了什么？",
+          "options": [
+            "他们用这些图画在学校教阅读。",
+            "他们把它们当成漫画的气泡。",
+            "他们把这些图画视为漫画可能的祖先。",
+            "他们把这些图画与昂古莱姆节联系起来。"
+          ]
+        },
+        "q4": {
+          "prompt": "1929年发生了什么？",
+          "options": [
+            "超人被发明出来。",
+            "昂古莱姆节开始了。",
+            "鲁道夫·托普费尔创作了带文字说明的图画。",
+            "大力水手出现了。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Bande dessinée",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2581894&title=Bande%20dessin%C3%A9e",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "2581894"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-11-30",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}
