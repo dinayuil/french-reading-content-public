@@ -1,0 +1,320 @@
+{
+  "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce",
+  "title": "Du statut d’autochtone à la citoyenneté mozambicaine",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "Sous l’Empire portugais, le statut d’« autochtone » a organisé des inégalités durables et limité les droits des Africains du Mozambique, avant l’abolition de 1961 et l’indépendance de 1975.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Pendant la période coloniale portugaise, qui s’étend approximativement de 1505 à 1974, le mot « autochtone » ne désignait pas seulement la population africaine du Mozambique.",
+        "Il formait une catégorie juridique qui déterminait les droits, les devoirs et les perspectives des communautés africaines, notamment les Ronga et les Changan."
+      ]
+    },
+    {
+      "sentences": [
+        "Le système colonial hiérarchisait la citoyenneté entre les « autochtones », les « assimilés » et les citoyens portugais, tandis que la majorité africaine restait classée parmi les autochtones.",
+        "L’accès à l’éducation formelle, aux emplois qualifiés et à la fonction publique était donc beaucoup plus limité pour ces populations.",
+        "Les enfants des colons bénéficiaient plus facilement de l’école formelle, alors que les Africains étaient surtout préparés à des postes subalternes."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans les campagnes, la vie des autochtones était soumise aux impôts, aux obligations de travail et aux besoins de l’économie coloniale.",
+        "Dans le sud du Mozambique, cette réalité était renforcée par la proximité de l’Afrique du Sud, où des milliers d’hommes travaillaient dans les mines.",
+        "Les revenus envoyés aux familles soutenaient l’économie locale, mais cette migration servait aussi un système régional lié à l’économie minière sud-africaine."
+      ]
+    },
+    {
+      "sentences": [
+        "Les inégalités coloniales concernaient également la terre et l’autorité.",
+        "Les communautés africaines avaient leurs propres formes d’organisation et d’utilisation des terres, mais celles-ci restaient subordonnées au pouvoir colonial.",
+        "L’État pouvait délimiter des territoires, remplacer les autorités locales et réorganiser l’espace selon les intérêts de l’administration coloniale."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1961, le Portugal a officiellement aboli le statut d’autochtone, et les habitants des colonies ont été considérés comme des citoyens portugais.",
+        "Toutefois, cette égalité juridique n’a pas immédiatement entraîné une égalité sociale, car des décennies d’exclusion ne disparaissent pas par une simple loi.",
+        "Pour de nombreux Africains, le quotidien est resté marqué par de profondes inégalités de pouvoir et d’opportunités."
+      ]
+    },
+    {
+      "sentences": [
+        "Le véritable changement est venu avec l’indépendance du Mozambique, le 25 juin 1975, lorsque la population africaine est devenue la majorité politique d’un État souverain.",
+        "La nouvelle loi sur la nationalité a cherché à définir qui était mozambicain à partir de la citoyenneté, et non des catégories coloniales.",
+        "Cependant, l’indépendance n’a pas effacé les conséquences du colonialisme, car le pays a hérité d’une population rurale, peu scolarisée et d’une économie dépendante.",
+        "Malgré ces difficultés, les communautés africaines ont préservé leurs langues et leurs cultures, et elles ont formé le noyau de la nouvelle citoyenneté mozambicaine."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autochtone"
+    },
+    {
+      "term": "juridique"
+    },
+    {
+      "term": "assimilés"
+    },
+    {
+      "term": "hiérarchisait"
+    },
+    {
+      "term": "subalternes"
+    },
+    {
+      "term": "subordonnées"
+    },
+    {
+      "term": "délimiter"
+    },
+    {
+      "term": "souverain"
+    },
+    {
+      "term": "scolarisée"
+    },
+    {
+      "term": "hérité"
+    },
+    {
+      "term": "noyau"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que désignait le mot « autochtone » pendant la période coloniale portugaise selon l’article ?",
+      "options": [
+        "uniquement la population africaine vivant au Mozambique",
+        "un statut réservé aux habitants des villes coloniales",
+        "une catégorie juridique qui fixait les droits et les perspectives des communautés africaines",
+        "une nationalité mozambicaine accordée après l’indépendance"
+      ],
+      "answerIndex": 2,
+      "evidence": "Il formait une catégorie juridique qui déterminait les droits, les devoirs et les perspectives des communautés africaines, notamment les Ronga et les Changan.",
+      "explanation": "Le texte précise que le terme ne se réduisait pas à la population africaine et qu’il constituait une catégorie juridique encadrant droits et perspectives ; les autres options contredisent cette portée ou projetent une réalité postérieure."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi l’accès à l’éducation formelle et aux emplois qualifiés était-il plus limité pour la majorité africaine ?",
+      "options": [
+        "Parce que le système colonial la classait parmi les autochtones dans une hiérarchie de citoyenneté.",
+        "Parce que les enfants des colons étaient plus nombreux dans les campagnes.",
+        "Parce que les migrations vers l’Afrique du Sud concernaient tous les travailleurs qualifiés.",
+        "Parce que l’abolition de 1961 avait supprimé les catégories coloniales."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le système colonial hiérarchisait la citoyenneté entre les « autochtones », les « assimilés » et les citoyens portugais, tandis que la majorité africaine restait classée parmi les autochtones.",
+      "explanation": "La limitation découle de la place assignée aux Africains dans la hiérarchie coloniale, et non du nombre de colons, des migrations qualifiées ou de la loi de 1961 ; l’article relie explicitement cette classification à l’accès réduit."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel rôle les revenus envoyés par les migrants du sud du Mozambique jouaient-ils selon l’article ?",
+      "options": [
+        "Ils remplaçaient les impôts exigés dans les campagnes.",
+        "Ils permettaient aux familles d’éviter les obligations de travail.",
+        "Ils finançaient directement la fonction publique coloniale.",
+        "Ils soutenaient l’économie locale tout en s’inscrivant dans un système régional lié aux mines."
+      ],
+      "answerIndex": 3,
+      "evidence": "Les revenus envoyés aux familles soutenaient l’économie locale, mais cette migration servait aussi un système régional lié à l’économie minière sud-africaine.",
+      "explanation": "L’article présente les transferts comme un soutien à l’économie locale, tout en les intégrant au système régional des mines ; les autres options ajoutent des effets que le texte n’attribue pas à ces revenus."
+    },
+    {
+      "id": "q4",
+      "prompt": "Comment les formes propres d’organisation et d’utilisation des terres des communautés africaines étaient-elles situées par rapport au pouvoir colonial ?",
+      "options": [
+        "Elles étaient reconnues sur un pied d’égalité par l’État colonial.",
+        "Elles existaient, mais restaient soumises au pouvoir colonial.",
+        "Elles permettaient aux communautés d’échapper aux impôts et aux obligations.",
+        "Elles ont été supprimées partout dès 1961."
+      ],
+      "answerIndex": 1,
+      "evidence": "Les communautés africaines avaient leurs propres formes d’organisation et d’utilisation des terres, mais celles-ci restaient subordonnées au pouvoir colonial.",
+      "explanation": "Le texte reconnaît l’existence de ces formes propres, mais les place sous l’autorité coloniale ; il ne dit ni qu’elles étaient égalitaires, ni qu’elles permettaient d’échapper aux obligations, ni qu’elles ont disparu en 1961."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que montre l’abolition officielle du statut d’autochtone en 1961 ?",
+      "options": [
+        "Elle a immédiatement supprimé les inégalités d’accès à l’éducation.",
+        "Elle a fait de la population africaine la majorité politique du Mozambique.",
+        "Elle n’a pas suffi à faire disparaître les inégalités sociales héritées.",
+        "Elle a mis fin aux migrations de travail vers l’Afrique du Sud."
+      ],
+      "answerIndex": 2,
+      "evidence": "Toutefois, cette égalité juridique n’a pas immédiatement entraîné une égalité sociale, car des décennies d’exclusion ne disparaissent pas par une simple loi.",
+      "explanation": "L’article oppose égalité juridique et égalité sociale et souligne la persistance des inégalités ; les autres options attribuent à la loi de 1961 des effets réservés à l’indépendance ou non mentionnés."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle idée principale le dernier paragraphe défend-il ?",
+      "options": [
+        "L’indépendance de 1975 a placé la population africaine au cœur de la citoyenneté mozambicaine, sans effacer les héritages coloniaux.",
+        "La loi sur la nationalité a surtout maintenu les catégories coloniales après 1975.",
+        "L’indépendance a résolu immédiatement les problèmes d’éducation et d’économie hérités.",
+        "La préservation des langues et des cultures a empêché la construction d’un État souverain."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le véritable changement est venu avec l’indépendance du Mozambique, le 25 juin 1975, lorsque la population africaine est devenue la majorité politique d’un État souverain.",
+      "explanation": "Le paragraphe fait de l’indépendance le vrai changement tout en rappelant les difficultés héritées ; les autres options contredisent ce bilan ou inventent un effet inverse de la préservation culturelle."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "从土著身份到莫桑比克公民身份",
+      "summary": "在葡萄牙帝国统治下，“土著”身份造成了持久的不平等，并限制了莫桑比克非洲人的权利，直至1961年废除该身份和1975年独立。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "在葡萄牙殖民时期（大致从1505年延续到1974年），“土著”一词并不只指莫桑比克的非洲人口。",
+            "它构成一个法律范畴，决定非洲社群——尤其是龙加人和尚甘人——的权利、义务与前景。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民制度在“土著”、“同化者”（assimilés）和葡萄牙公民之间对公民身份进行等级划分，而非洲多数人仍被归入土著之列。",
+            "因此，这些人口接受正规教育、获得技术工作和进入公职的机会要有限得多。",
+            "殖民者的子女更容易受益于正规学校，而非洲人主要被培养去担任从属职位。"
+          ]
+        },
+        {
+          "sentences": [
+            "在农村，土著的生活受税收、劳动义务和殖民经济需要的支配。",
+            "在莫桑比克南部，由于靠近南非，这一现实更为突出；那里有数千名男子在矿山工作。",
+            "寄回家庭的钱支撑了地方经济，但这种移徙也服务于一个与南非矿业经济相关的区域体系。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民不平等也涉及土地和权威。",
+            "非洲社群有自己的组织和土地使用形式，但这些形式仍从属于殖民权力。",
+            "国家可以划定领土、取代地方权威，并按照殖民行政当局的利益重新组织空间。"
+          ]
+        },
+        {
+          "sentences": [
+            "1961年，葡萄牙正式废除了土著身份，殖民地居民被视为葡萄牙公民。",
+            "然而，这种法律上的平等并未立即带来社会平等，因为数十年的排斥不会因一部简单的法律而消失。",
+            "对许多非洲人来说，日常生活仍然笼罩着权力和机会上的深刻不平等。"
+          ]
+        },
+        {
+          "sentences": [
+            "真正的变化随着1975年6月25日莫桑比克独立而来，当时非洲人口成为一个主权国家的政治多数。",
+            "新的国籍法试图从公民身份而非殖民类别来界定谁是莫桑比克人。",
+            "然而，独立并未抹去殖民主义的后果，因为该国继承了一个以农村人口为主、受教育程度低的人口，以及一个依赖型经济。",
+            "尽管有这些困难，非洲社群保存了自己的语言和文化，并构成了莫桑比克新公民身份的核心。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autochtone": "殖民法律中用来指非洲原住民或当地人的类别，带有等级和排斥含义。",
+        "juridique": "与法律、法规和权利资格有关的。",
+        "assimilés": "殖民制度中被认为已接受葡萄牙文化、语言或生活方式，因而与“土著”区分开的非洲人类别。",
+        "hiérarchisait": "按等级排列，使不同群体处于高低有序的地位。",
+        "subalternes": "地位较低、从属的，通常指低级职位。",
+        "subordonnées": "处于从属地位、受上级权力支配的。",
+        "délimiter": "划定边界或范围。",
+        "souverain": "拥有主权、独立自主的（国家）。",
+        "scolarisée": "接受过学校教育、有受教育经历的。",
+        "hérité": "继承、承接前代留下的状况。",
+        "noyau": "核心、中心部分。"
+      },
+      "questions": {
+        "q1": "文章指出，“土著”不只指莫桑比克的非洲人口，而是构成一个法律范畴，规定非洲社群的权利、义务与前景，因此第三项“规定非洲社群权利与前景的法律范畴”符合。第一项“仅指居住在莫桑比克的非洲人口”把范围缩小；第二项“保留给殖民城市居民的一种身份”在文中没有依据；第四项“独立后授予的莫桑比克国籍”混淆了殖民时期与独立后的国籍制度。",
+        "q2": "文章把非洲多数人受教育和技术工作机会受限，直接联系到殖民公民身份等级：他们被归为“土著”，而“同化者”和葡萄牙公民处于更高位置。因此第一项“因为殖民制度在公民身份等级中把他们归为土著”正确。第二项把原因说成殖民者子女在农村更多，第三项说前往南非的移徙涉及所有技术工人，第四项说1961年废除已取消殖民类别，均与文中因果链不符或颠倒时间。",
+        "q3": "文章说寄回家庭的钱支撑地方经济，同时这种移徙也服务于与南非矿业经济相关的区域体系，因此第四项“它们支撑了地方经济，同时属于一个与矿业相关的区域体系”准确。第一项说替代农村税收、第二项说使家庭避免劳动义务、第三项说直接资助殖民公共部门，文中都没有把这些效果归于汇款。",
+        "q4": "文章承认非洲社群有自己的组织和土地使用形式，但紧接着说这些形式仍从属于殖民权力，所以第二项“它们存在，但仍从属于殖民权力”正确。第一项“被殖民国家平等承认”与“从属”相反；第三项“使社群得以逃避税收和义务”文中未提；第四项“1961年起在所有地方被废除”也没有依据。",
+        "q5": "文章明确区分法律平等与社会平等：1961年的废除使殖民地居民成为葡萄牙公民，但作者说这并未立即带来社会平等，因为数十年的排斥不会因一部法律消失，因此第三项“它不足以使遗留的社会不平等消失”正确。第一项说立即消除教育不平等、第二项说使非洲人口成为政治多数、第四项说终止劳工移徙，分别与文中论述或时间线不符。",
+        "q6": "最后一段把独立称为“真正的变化”，因为非洲人口成为主权国家的政治多数，但同时指出独立没有抹去殖民后果，国家继承了农村人口为主、教育水平低和依赖型经济，因此第一项“1975年独立使非洲人口处于莫桑比克公民身份的核心，但未抹去殖民遗留”概括了主旨。第二项说国籍法主要维持殖民类别，与文中“从公民身份而非殖民类别界定”相反；第三项说独立立即解决问题，与“没有抹去后果”矛盾；第四项说文化保存阻碍国家建设，文中反而说文化保存构成新公民身份的核心。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文章，在葡萄牙殖民时期，“土著”一词指的是什么？",
+          "options": [
+            "仅指居住在莫桑比克的非洲人口",
+            "保留给殖民城市居民的一种身份",
+            "规定非洲社群权利与前景的法律范畴",
+            "独立后授予的莫桑比克国籍"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么多数非洲人接受正规教育和获得技术工作的机会更有限？",
+          "options": [
+            "因为殖民制度在公民身份等级中把他们归为土著。",
+            "因为殖民者的子女在农村地区人数更多。",
+            "因为前往南非的移徙涉及所有技术工人。",
+            "因为1961年的废除取消了殖民类别。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文章，莫桑比克南部移徙者寄回的收入起了什么作用？",
+          "options": [
+            "它们替代了农村征收的税。",
+            "它们使家庭得以避免劳动义务。",
+            "它们直接资助了殖民公共部门。",
+            "它们支撑了地方经济，同时属于一个与矿业相关的区域体系。"
+          ]
+        },
+        "q4": {
+          "prompt": "非洲社群自身的组织和土地使用形式相对于殖民权力处于什么位置？",
+          "options": [
+            "它们被殖民国家平等承认。",
+            "它们存在，但仍从属于殖民权力。",
+            "它们使社群得以逃避税收和义务。",
+            "它们在1961年起在所有地方被废除。"
+          ]
+        },
+        "q5": {
+          "prompt": "1961年正式废除土著身份说明了什么？",
+          "options": [
+            "它立即消除了教育机会的不平等。",
+            "它使非洲人口成为莫桑比克的政治多数。",
+            "它不足以使遗留的社会不平等消失。",
+            "它终止了前往南非的劳工移徙。"
+          ]
+        },
+        "q6": {
+          "prompt": "最后一段主张的主要观点是什么？",
+          "options": [
+            "1975年独立使非洲人口处于莫桑比克公民身份的核心，但未抹去殖民遗留。",
+            "国籍法在1975年后主要维持了殖民类别。",
+            "独立立即解决了继承来的教育和经济问题。",
+            "语言和文化的保存阻碍了主权国家的建设。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Mozambique : le périple du passage du statut d'« autochtone » à celui de citoyen",
+    "authors": [
+      "Tirso Sitoe"
+    ],
+    "translators": [
+      "Divine Sindjoun"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/01/303923/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

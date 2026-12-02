@@ -1,0 +1,258 @@
+{
+  "id": "2026-11-30-anodyne-a2",
+  "title": "Anodyne, le dernier album d'Uncle Tupelo",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-11-30",
+  "summary": "Anodyne est le dernier album du groupe Uncle Tupelo. Il sort en 1993 et le groupe se sépare après deux tournées.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Anodyne est le quatrième et dernier album d'Uncle Tupelo.",
+        "Il sort le 5 octobre 1993.",
+        "Avant l'enregistrement, le batteur Mike Heidorn quitte le groupe.",
+        "John Stirratt, Ken Coomer et Max Johnston arrivent alors."
+      ]
+    },
+    {
+      "sentences": [
+        "Le groupe signe avec Sire Records juste avant l'enregistrement.",
+        "C'est son seul album chez un grand label.",
+        "Anodyne est aussi le seul album du groupe dans le classement Heatseekers."
+      ]
+    },
+    {
+      "sentences": [
+        "Jay Farrar et Jeff Tweedy écrivent les chansons.",
+        "Doug Sahm chante sa chanson Give Back the Key to My Heart.",
+        "Les paroles parlent de la country et des relations humaines."
+      ]
+    },
+    {
+      "sentences": [
+        "L'album est enregistré de mai à juin 1993 à Austin.",
+        "Le groupe joue les chansons en direct.",
+        "Chaque chanson a une seule prise.",
+        "Brian Paulson produit l'album."
+      ]
+    },
+    {
+      "sentences": [
+        "Anodyne est bien reçu à sa sortie.",
+        "Après deux tournées, les deux chanteurs se disputent souvent.",
+        "Le groupe se sépare.",
+        "En 2003, Rhino sort une nouvelle version avec cinq chansons en plus."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "batteur"
+    },
+    {
+      "term": "enregistrement"
+    },
+    {
+      "term": "label"
+    },
+    {
+      "term": "classement"
+    },
+    {
+      "term": "relations humaines"
+    },
+    {
+      "term": "en direct"
+    },
+    {
+      "term": "prise"
+    },
+    {
+      "term": "produit"
+    },
+    {
+      "term": "bien reçu"
+    },
+    {
+      "term": "tournées"
+    },
+    {
+      "term": "se disputent"
+    },
+    {
+      "term": "se sépare"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Qui quitte le groupe avant l'enregistrement de l'album ?",
+      "options": [
+        "John Stirratt",
+        "Ken Coomer",
+        "Max Johnston",
+        "Mike Heidorn"
+      ],
+      "answerIndex": 3,
+      "evidence": "Avant l'enregistrement, le batteur Mike Heidorn quitte le groupe.",
+      "explanation": "Le texte nomme Mike Heidorn comme le batteur qui part avant l'enregistrement. John Stirratt, Ken Coomer et Max Johnston arrivent dans le groupe à ce moment-là, ils ne le quittent pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Anodyne est-il le seul album d'Uncle Tupelo chez un grand label ?",
+      "options": [
+        "Parce qu'il signe un contrat avec Sire Records avant d'enregistrer.",
+        "Parce que le batteur Mike Heidorn part avant l'enregistrement.",
+        "Parce que Brian Paulson produit l'album à Austin.",
+        "Parce que Rhino sort une nouvelle version en 2003."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le groupe signe avec Sire Records juste avant l'enregistrement.",
+      "explanation": "La signature avec Sire Records avant l'enregistrement est le fait qui explique le seul disque chez un grand label. Le départ du batteur, la production et la réédition ne concernent pas ce point."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel est le sujet principal de l'article ?",
+      "options": [
+        "La vie de Doug Sahm et sa chanson.",
+        "Le classement Heatseekers en 1993.",
+        "Le dernier album d'Uncle Tupelo et son histoire.",
+        "La production de Brian Paulson à Austin."
+      ],
+      "answerIndex": 2,
+      "evidence": "Anodyne est le quatrième et dernier album d'Uncle Tupelo.",
+      "explanation": "L'article présente Anodyne comme le dernier album du groupe, puis raconte sa sortie, son enregistrement et sa réception. Les autres options ne portent que sur un détail du texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Anodyne：Uncle Tupelo 的最后一张专辑",
+      "summary": "Anodyne 是 Uncle Tupelo 乐队的最后一张专辑。它于1993年发行，乐队在两次巡演后解散。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Anodyne 是 Uncle Tupelo 的第四张也是最后一张专辑。",
+            "它于1993年10月5日发行。",
+            "在录音之前，鼓手 Mike Heidorn 离开了乐队。",
+            "John Stirratt、Ken Coomer 和 Max Johnston 随后加入。"
+          ]
+        },
+        {
+          "sentences": [
+            "乐队在录音前不久与 Sire Records 签约。",
+            "这是他们唯一一张在大厂牌发行的专辑。",
+            "Anodyne 也是乐队唯一一张进入 Heatseekers 排行榜的专辑。"
+          ]
+        },
+        {
+          "sentences": [
+            "Jay Farrar 和 Jeff Tweedy 创作歌曲。",
+            "Doug Sahm 演唱他的歌曲《Give Back the Key to My Heart》。",
+            "歌词谈论乡村音乐和人际关系。"
+          ]
+        },
+        {
+          "sentences": [
+            "这张专辑于1993年5月至6月在 Austin 录制。",
+            "乐队现场演奏这些歌曲。",
+            "每首歌只录一次。",
+            "Brian Paulson 制作这张专辑。"
+          ]
+        },
+        {
+          "sentences": [
+            "Anodyne 发行后受到好评。",
+            "两次巡演之后，两位歌手经常争吵。",
+            "乐队解散。",
+            "2003年，Rhino 发行了包含五首额外歌曲的新版本。"
+          ]
+        }
+      ],
+      "glossary": {
+        "batteur": "鼓手，演奏鼓的乐队成员。",
+        "enregistrement": "录音，把音乐录制下来的过程。",
+        "label": "唱片厂牌，发行音乐的唱片公司。",
+        "classement": "排行榜，按销量或受欢迎程度排列的名单。",
+        "relations humaines": "人际关系，人与人之间的交往和情感联系。",
+        "en direct": "现场，不经过预先录制，当场演奏或演唱。",
+        "prise": "一次录制，指一次完整的录音尝试。",
+        "produit": "制作（动词），指担任专辑制作人并完成唱片制作。",
+        "bien reçu": "受到好评，得到积极评价。",
+        "tournées": "巡演，到多个地方进行的一系列演出。",
+        "se disputent": "争吵，发生口角。",
+        "se sépare": "解散，分开，指乐队停止活动。"
+      },
+      "questions": {
+        "q1": "文中说，在录音之前，鼓手 Mike Heidorn 离开了乐队。John Stirratt、Ken Coomer 和 Max Johnston 是在这个时候加入乐队，而不是离开，因此第四项 Mike Heidorn 正确，前三项与文意相反。",
+        "q2": "文中说乐队在录音前刚与 Sire Records 签约，而紧接着说这是他们唯一一张在大厂牌发行的专辑；签约大厂牌正是原因。鼓手离开、Brian Paulson 制作和2003年再版都不是成为大厂牌专辑的原因，所以第一项正确。",
+        "q4": "文章开篇说 Anodyne 是 Uncle Tupelo 的第四张也是最后一张专辑，随后介绍发行、录音和反响，所以主题是这张最后专辑及其经历，第三项正确。Doug Sahm 的歌曲、Heatseekers 排行榜和 Brian Paulson 的制作都只是文中细节，不能概括全文。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "谁在专辑录制前离开了乐队？",
+          "options": [
+            "John Stirratt",
+            "Ken Coomer",
+            "Max Johnston",
+            "Mike Heidorn"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么 Anodyne 是 Uncle Tupelo 唯一一张在大厂牌发行的专辑？",
+          "options": [
+            "因为乐队在录音前与 Sire Records 签订了合同。",
+            "因为鼓手 Mike Heidorn 在录音前离开。",
+            "因为 Brian Paulson 在 Austin 制作了这张专辑。",
+            "因为 Rhino 在2003年发行了新版本。"
+          ]
+        },
+        "q4": {
+          "prompt": "这篇文章的主题是什么？",
+          "options": [
+            "Doug Sahm 的生平和他的歌曲。",
+            "1993年的 Heatseekers 排行榜。",
+            "Uncle Tupelo 的最后一张专辑及其经历。",
+            "Brian Paulson 在 Austin 的制作工作。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Anodyne",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241712918",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-11-30",
+    "revisionId": "241712918"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-11-30-anodyne-a2-ebc725cfe05e.jpg",
+    "alt": "Jeff Tweedy",
+    "author": "Alterna2 http:/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Tweedy-01.jpg?oldid=1199937790",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 149556,
+    "sha256": "ebc725cfe05e1196a07882fffd1bfb044d330173fd9640c36bb0c68021e08cbc",
+    "fileRevisionId": "1199937790",
+    "retrievedAt": "2026-12-02"
+  }
+}

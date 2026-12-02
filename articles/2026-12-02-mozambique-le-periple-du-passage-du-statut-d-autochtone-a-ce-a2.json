@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-a2",
+  "title": "Du statut d’autochtone à la citoyenneté au Mozambique",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "Au Mozambique, le statut d’autochtone a limité les droits des Africains pendant la colonisation portugaise. En 1961, ce statut a disparu, mais l’indépendance de 1975 a vraiment changé la citoyenneté.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Sous l’Empire portugais, le mot « autochtone » était une règle de l’État.",
+        "Cette règle décidait des droits et des devoirs.",
+        "Les Africains du Mozambique, comme les Ronga et les Changan, n’avaient pas les mêmes droits qu’un Européen."
+      ]
+    },
+    {
+      "sentences": [
+        "Le pouvoir colonial divisait les gens en trois groupes.",
+        "La plupart des Africains restaient des « autochtones ».",
+        "Ils avaient peu accès à l’école et aux bons emplois.",
+        "L’école préparait surtout les Africains à de petits emplois."
+      ]
+    },
+    {
+      "sentences": [
+        "À la campagne, les impôts et le travail obligatoire marquaient la vie.",
+        "Beaucoup d’hommes partaient travailler dans les mines en Afrique du Sud.",
+        "Leur argent aidait les familles et l’économie locale."
+      ]
+    },
+    {
+      "sentences": [
+        "L’État colonial contrôlait aussi la terre.",
+        "Il pouvait changer les territoires et les chefs locaux.",
+        "Les communautés africaines gardaient leurs façons de s’organiser.",
+        "Mais elles restaient sous le pouvoir colonial."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1961, le Portugal a aboli le statut d’autochtone.",
+        "Les habitants sont devenus citoyens portugais sur le papier.",
+        "Mais les inégalités sont restées fortes.",
+        "Le 25 juin 1975, l’indépendance a fait des Africains la majorité politique du pays."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autochtone"
+    },
+    {
+      "term": "statut"
+    },
+    {
+      "term": "colonial"
+    },
+    {
+      "term": "impôts"
+    },
+    {
+      "term": "obligatoire"
+    },
+    {
+      "term": "mines"
+    },
+    {
+      "term": "territoires"
+    },
+    {
+      "term": "chefs locaux"
+    },
+    {
+      "term": "citoyens portugais"
+    },
+    {
+      "term": "indépendance"
+    },
+    {
+      "term": "majorité politique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Selon le texte, que décidait la règle du mot « autochtone » ?",
+      "options": [
+        "Les droits et les devoirs des personnes.",
+        "Les mines d’Afrique du Sud.",
+        "Les écoles des Européens.",
+        "Les noms des chefs locaux."
+      ],
+      "answerIndex": 0,
+      "evidence": "Cette règle décidait des droits et des devoirs.",
+      "explanation": "La phrase dit que cette règle décidait des droits et des devoirs. Les mines, les écoles et les chefs sont mentionnés ailleurs, mais ce n’est pas ce que la règle décidait."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que faisait l’argent des hommes qui travaillaient en Afrique du Sud ?",
+      "options": [
+        "Il servait à abolir le statut d’autochtone.",
+        "Il payait les impôts des Européens.",
+        "Il aidait les familles et l’économie locale.",
+        "Il donnait plus de droits aux Africains."
+      ],
+      "answerIndex": 2,
+      "evidence": "Leur argent aidait les familles et l’économie locale.",
+      "explanation": "Le texte dit que l’argent de ces hommes aidait les familles et l’économie locale. Les autres options parlent d’autres sujets du texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle est l’idée principale du texte ?",
+      "options": [
+        "Le Portugal a donné l’indépendance en 1961.",
+        "Les Africains ont toujours eu les mêmes droits.",
+        "Le travail dans les mines a créé la citoyenneté.",
+        "Le statut d’autochtone donnait moins de droits, et l’indépendance a changé la politique."
+      ],
+      "answerIndex": 3,
+      "evidence": "Le 25 juin 1975, l’indépendance a fait des Africains la majorité politique du pays.",
+      "explanation": "Le texte montre d’abord des droits inégaux sous le statut d’autochtone. Il montre ensuite que l’indépendance de 1975 a changé la place politique des Africains."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que s’est-il passé en 1961 ?",
+      "options": [
+        "Les Africains sont devenus la majorité politique.",
+        "Le Portugal a aboli le statut d’autochtone.",
+        "Les mines d’Afrique du Sud ont fermé.",
+        "Les chefs locaux ont pris le pouvoir."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1961, le Portugal a aboli le statut d’autochtone.",
+      "explanation": "La date de 1961 correspond à la fin du statut d’autochtone. La majorité politique arrive en 1975."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "从原住民身份到莫桑比克的公民身份",
+      "summary": "在莫桑比克，葡萄牙殖民时期，“原住民”身份限制了非洲人的权利。1961年，这一身份消失，但1975年的独立才真正改变了公民身份。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "在葡萄牙帝国统治下，“原住民”一词是一项国家规则。",
+            "这项规则决定权利和义务。",
+            "莫桑比克的非洲人，例如龙加人和昌甘人，与欧洲人没有同样的权利。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民权力把人们分成三个群体。",
+            "大多数非洲人仍然是“原住民”。",
+            "他们很少有机会上学和获得好工作。",
+            "学校主要让非洲人准备去做小工作。"
+          ]
+        },
+        {
+          "sentences": [
+            "在农村，税收和强制劳动影响着生活。",
+            "许多男人去南非的矿山工作。",
+            "他们的钱帮助家庭和当地经济。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民国家也控制土地。",
+            "它可以改变领土和地方首领。",
+            "非洲社群保留自己的组织方式。",
+            "但他们仍然处在殖民权力之下。"
+          ]
+        },
+        {
+          "sentences": [
+            "1961年，葡萄牙废除了原住民身份。",
+            "居民在纸面上成为葡萄牙公民。",
+            "但不平等仍然很严重。",
+            "1975年6月25日，独立使非洲人成为该国的政治多数。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autochtone": "指殖民时期被归为本地原住民的人；文中这一身份限制了非洲人的权利。",
+        "statut": "指法律或行政规定的身份类别；文中指“原住民”这一法定身份。",
+        "colonial": "指与殖民统治有关的；文中指葡萄牙在莫桑比克的殖民权力。",
+        "impôts": "指居民按规定向国家缴纳的钱或实物。",
+        "obligatoire": "指必须做、不能自由选择的；文中指强制劳动。",
+        "mines": "指开采矿产的地方；文中指南非的矿场。",
+        "territoires": "指土地和地区；文中指殖民国家可以调整的地域。",
+        "chefs locaux": "指地方社群中的传统首领或负责人。",
+        "citoyens portugais": "指拥有葡萄牙国籍、享有法律公民身份的人；文中说1961年后只在纸面上成为公民。",
+        "indépendance": "指国家脱离殖民统治、自己管理国家。",
+        "majorité politique": "指在政治生活中占多数、能主导国家方向的人群。"
+      },
+      "questions": {
+        "q1": "原文说“这条规则决定权利和义务”，所以正确选项是“人们的权利和义务”。南非矿山、欧洲人的学校和地方首领的名字分别在别处出现，并不是这条规则决定的内容。",
+        "q2": "原文直接说“他们的钱帮助家庭和当地经济”，因此应选“它帮助家庭和当地经济”。废除原住民身份发生在1961年，欧洲人缴税和给非洲人更多权利都不是这句证据所说的用途。",
+        "q3": "文本先说原住民身份下权利不平等，最后说1975年独立使非洲人成为国家政治多数，因此主要观点是“原住民身份给予更少权利，而独立改变了政治”。1961年不是独立，非洲人并非一直同权，矿山工作也没有创造公民身份。",
+        "q4": "原文说“1961年，葡萄牙废除了原住民身份”，所以正确选项是“葡萄牙废除了原住民身份”。非洲人成为政治多数是在1975年；南非矿山关闭和地方首领掌权都不是文中1961年的事件。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，“原住民”一词的规则决定了什么？",
+          "options": [
+            "人们的权利和义务。",
+            "南非的矿山。",
+            "欧洲人的学校。",
+            "地方首领的名字。"
+          ]
+        },
+        "q2": {
+          "prompt": "在南非工作的男人们的钱做了什么？",
+          "options": [
+            "它被用来废除原住民身份。",
+            "它支付欧洲人的税。",
+            "它帮助家庭和当地经济。",
+            "它给非洲人更多权利。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本的主要观点是什么？",
+          "options": [
+            "葡萄牙在1961年给予独立。",
+            "非洲人一直拥有同样的权利。",
+            "矿山工作创造了公民身份。",
+            "原住民身份给予更少权利，而独立改变了政治。"
+          ]
+        },
+        "q4": {
+          "prompt": "1961年发生了什么？",
+          "options": [
+            "非洲人成为政治多数。",
+            "葡萄牙废除了原住民身份。",
+            "南非矿山关闭了。",
+            "地方首领掌握了权力。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Mozambique : le périple du passage du statut d'« autochtone » à celui de citoyen",
+    "authors": [
+      "Tirso Sitoe"
+    ],
+    "translators": [
+      "Divine Sindjoun"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/01/303923/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

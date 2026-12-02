@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-02-bentley-6-litre-b1",
+  "title": "La Bentley 6½ Litre et la Speed Six",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "La Bentley 6½ Litre et sa version Speed Six sont des voitures de luxe des années 1920. La Speed Six a gagné deux fois aux 24 Heures du Mans et a rendu la marque célèbre.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La Bentley 6½ Litre est une voiture sportive de luxe britannique de la fin des années 1920.",
+        "Elle devait remplacer la Bentley 3 Litre, qui a gagné aux 24 Heures du Mans en 1924.",
+        "Bentley voulait rester compétitif, donc il a créé un moteur six cylindres de 6,6 litres et 147 ch.",
+        "Mais la 6½ Litre a eu des problèmes en course."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1928, Bentley a produit une version plus puissante, la Speed Six.",
+        "Elle avait un deuxième carburateur et plus de puissance.",
+        "Elle a gagné les 24 Heures du Mans en 1929 et 1930.",
+        "Cette version a rendu la 6½ Litre et Bentley célèbres."
+      ]
+    },
+    {
+      "sentences": [
+        "Les 24 Heures du Mans ont commencé en 1923, sur le circuit de la Sarthe.",
+        "En 1924, John Duff et Frank Clement ont gagné avec une Bentley 3 Litre.",
+        "Au début, W. O. Bentley ne voulait pas engager officiellement la marque.",
+        "Il avait peur d’un problème technique pendant une course si longue."
+      ]
+    },
+    {
+      "sentences": [
+        "La 6½ Litre avait un moteur six cylindres en ligne de 6 597 cm3.",
+        "Elle utilisait un carburateur et une boîte de vitesses à quatre rapports.",
+        "Sa vitesse et sa puissance étaient bonnes, mais ses pneus s’usaient trop vite en course.",
+        "Pour cette raison, Bentley a aussi développé la 4½ Litre en 1927."
+      ]
+    },
+    {
+      "sentences": [
+        "La Speed Six avait un taux de compression plus élevé et un carburateur en plus.",
+        "Sa puissance est passée à 180 ch, puis à 200 ch en 1929.",
+        "Elle pouvait atteindre 150 km/h.",
+        "Elle a gagné plusieurs courses importantes, dont Brooklands."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1930, Woolf Barnato a parié qu’il pouvait aller de Cannes à Londres plus vite que le Train bleu.",
+        "Il a gagné le pari avec seulement quatre minutes d’avance.",
+        "Mais Bentley a eu des problèmes financiers après la crise de 1929.",
+        "En 1931, Rolls-Royce a acheté l’entreprise."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "compétitif"
+    },
+    {
+      "term": "carburateur"
+    },
+    {
+      "term": "engager"
+    },
+    {
+      "term": "officiellement"
+    },
+    {
+      "term": "compression"
+    },
+    {
+      "term": "taux"
+    },
+    {
+      "term": "parié"
+    },
+    {
+      "term": "financiers"
+    },
+    {
+      "term": "célèbres"
+    },
+    {
+      "term": "technique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Bentley a-t-il aussi développé la 4½ Litre en 1927 ?",
+      "options": [
+        "Parce que la 6½ Litre manquait de puissance et de vitesse.",
+        "Parce que la Speed Six avait un carburateur en plus.",
+        "Parce que la 6½ Litre ne pouvait pas dépasser 150 km/h.",
+        "Parce que les pneus de la 6½ Litre s’usaient trop vite en course."
+      ],
+      "answerIndex": 3,
+      "evidence": "Sa vitesse et sa puissance étaient bonnes, mais ses pneus s’usaient trop vite en course.",
+      "explanation": "Le texte indique que la vitesse et la puissance étaient bonnes, mais que l’usure rapide des pneus en course a conduit Bentley à développer la 4½ Litre. Les autres options contredisent ce passage ou concernent la Speed Six."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que montre le passage sur les débuts des 24 Heures du Mans à propos de W. O. Bentley ?",
+      "options": [
+        "Il hésitait à engager officiellement la marque dans une course aussi longue.",
+        "Il a créé le circuit de la Sarthe pour y faire courir la Bentley 3 Litre.",
+        "Il a remporté l’édition 1924 avec John Duff et Frank Clement.",
+        "Il trouvait que la Bentley 3 Litre était trop puissante pour cette course."
+      ],
+      "answerIndex": 0,
+      "evidence": "Au début, W. O. Bentley ne voulait pas engager officiellement la marque.",
+      "explanation": "Le texte précise qu’il ne voulait pas engager officiellement la marque, car il craignait un problème technique pendant une course si longue. Les autres options lui attribuent des actions ou des opinions qui ne sont pas dans le texte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Qu’est-ce qui distingue la Speed Six de la 6½ Litre selon le texte ?",
+      "options": [
+        "Elle avait une boîte de vitesses à quatre rapports et un seul carburateur.",
+        "Elle utilisait un moteur six cylindres de 6 597 cm3 et 147 ch.",
+        "Elle avait un taux de compression plus élevé et un carburateur en plus.",
+        "Elle avait des pneus qui s’usaient moins vite en course."
+      ],
+      "answerIndex": 2,
+      "evidence": "La Speed Six avait un taux de compression plus élevé et un carburateur en plus.",
+      "explanation": "Le texte attribue à la Speed Six un taux de compression plus élevé et un carburateur supplémentaire. Les autres options reprennent des caractéristiques de la 6½ Litre ou ajoutent une information absente."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle conséquence les problèmes financiers de Bentley ont-ils eue en 1931 ?",
+      "options": [
+        "Bentley a arrêté la production de la Speed Six.",
+        "Rolls-Royce a acheté l’entreprise.",
+        "Woolf Barnato a gagné son pari contre le Train bleu.",
+        "Bentley a développé la 4½ Litre pour se redresser."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1931, Rolls-Royce a acheté l’entreprise.",
+      "explanation": "Après la crise de 1929, le texte mentionne des problèmes financiers, puis indique qu’en 1931 Rolls-Royce a acheté l’entreprise. Les autres options concernent d’autres moments ou ne sont pas dans le texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Bentley 6½ Litre与Speed Six",
+      "summary": "Bentley 6½ Litre及其Speed Six版本是1920年代的豪华汽车。Speed Six两次赢得勒芒24小时耐力赛，并使该品牌闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Bentley 6½ Litre是一款英国豪华运动汽车，产于1920年代末。",
+            "它本应取代Bentley 3 Litre，后者于1924年赢得勒芒24小时耐力赛。",
+            "Bentley希望保持竞争力，因此制造了一台6.6升、147马力的六缸发动机。",
+            "但6½ Litre在比赛中遇到了问题。"
+          ]
+        },
+        {
+          "sentences": [
+            "1928年，Bentley生产了更强大的版本Speed Six。",
+            "它配备了第二个化油器，功率也更大。",
+            "它在1929年和1930年赢得勒芒24小时耐力赛。",
+            "这个版本使6½ Litre和Bentley闻名。"
+          ]
+        },
+        {
+          "sentences": [
+            "勒芒24小时耐力赛始于1923年，在萨尔特赛道举行。",
+            "1924年，John Duff和Frank Clement驾驶Bentley 3 Litre获胜。",
+            "起初，W. O. Bentley不想正式让品牌参赛。",
+            "他担心在如此漫长的比赛中出现技术问题。"
+          ]
+        },
+        {
+          "sentences": [
+            "6½ Litre有一台6 597 cm3的直列六缸发动机。",
+            "它使用一个化油器和一台四速变速箱。",
+            "它的速度和功率都不错，但它的轮胎在比赛中磨损得太快。",
+            "因此，Bentley还在1927年开发了4½ Litre。"
+          ]
+        },
+        {
+          "sentences": [
+            "Speed Six有更高的压缩比和多一个化油器。",
+            "它的功率提高到180马力，然后在1929年提高到200马力。",
+            "它最高可达150公里/小时。",
+            "它赢得了包括Brooklands在内的多项重要比赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "1930年，Woolf Barnato打赌说他能从戛纳到伦敦比蓝色列车更快。",
+            "他仅以四分钟的优势赢得了赌约。",
+            "但Bentley在1929年危机后遇到了财务问题。",
+            "1931年，Rolls-Royce收购了这家公司。"
+          ]
+        }
+      ],
+      "glossary": {
+        "compétitif": "有竞争力的；在比赛中能与对手抗衡的。",
+        "carburateur": "化油器，发动机中把燃油与空气混合的部件。",
+        "engager": "使参赛；报名让某车辆或车队参加比赛。",
+        "officiellement": "正式地；以官方名义。",
+        "compression": "压缩；这里指发动机气缸内混合气的压缩程度。",
+        "taux": "比率；比值，这里指压缩比。",
+        "parié": "打赌；以某件事的结果为赌注。",
+        "financiers": "财务的；与资金和经济状况有关的。",
+        "célèbres": "著名的；有名气的。",
+        "technique": "技术的；与机械或工程有关的。"
+      },
+      "questions": {
+        "q2": "文本说6½ Litre的速度和功率都不错，但轮胎在比赛中磨损得太快，因此Bentley也开发了4½ Litre。这说明4½ Litre的开发与轮胎过快磨损有关。第一项选项说缺乏功率和速度，与文本“都不错”相反；第二项选项讲Speed Six多一个化油器，但这不是开发4½ Litre的原因；第三项选项说6½ Litre无法超过150公里/小时，文本没有这样说，而且150公里/小时是Speed Six的数据。",
+        "q3": "文本说“起初，W. O. Bentley不想正式让品牌参赛”，并解释他担心如此漫长的比赛中出现技术问题。因此这段文字显示他对正式参赛有所犹豫。第二项选项说他创建萨尔特赛道，文本只说比赛在萨尔特赛道举行；第三项选项把1924年获胜归给他本人，文本说是John Duff和Frank Clement获胜；第四项选项说他觉得3 Litre太强大，文本没有此意，反而提到担心技术问题。",
+        "q4": "文本明确指出Speed Six有更高的压缩比和多一个化油器，这是它与6½ Litre的区别。第一项选项中的四速变速箱和一个化油器是6½ Litre的特征；第二项选项的6 597 cm3六缸发动机和147马力也属于6½ Litre；第四项选项说轮胎磨损更慢，文本没有提供这一区别，反而说6½ Litre轮胎磨损太快。",
+        "q5": "文本在提到1929年危机后的财务问题后，紧接着说“1931年，Rolls-Royce收购了这家公司”，所以财务问题的后果是公司被Rolls-Royce收购。第一项选项说停止Speed Six生产，文本没有说；第三项选项的赌约发生在1930年，不是1931年财务问题的后果；第四项选项说开发4½ Litre以恢复经营，但4½ Litre是1927年开发的，时间不符。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "Bentley为什么还在1927年开发了4½ Litre？",
+          "options": [
+            "因为6½ Litre缺乏功率和速度。",
+            "因为Speed Six多了一个化油器。",
+            "因为6½ Litre无法超过150公里/小时。",
+            "因为6½ Litre的轮胎在比赛中磨损得太快。"
+          ]
+        },
+        "q3": {
+          "prompt": "关于24小时耐力赛开端的那段文字说明了W. O. Bentley的什么？",
+          "options": [
+            "他犹豫是否正式让品牌参加如此漫长的比赛。",
+            "他创建了萨尔特赛道，让Bentley 3 Litre在那里比赛。",
+            "他与John Duff和Frank Clement一起赢得了1924年的比赛。",
+            "他认为Bentley 3 Litre对于这场比赛来说太强大了。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文本，Speed Six与6½ Litre的区别是什么？",
+          "options": [
+            "它有一台四速变速箱和一个化油器。",
+            "它使用一台6 597 cm3的六缸发动机和147马力。",
+            "它有更高的压缩比和多一个化油器。",
+            "它的轮胎在比赛中磨损得更慢。"
+          ]
+        },
+        "q5": {
+          "prompt": "Bentley的财务问题在1931年带来了什么后果？",
+          "options": [
+            "Bentley停止了Speed Six的生产。",
+            "Rolls-Royce收购了这家公司。",
+            "Woolf Barnato赢得了对蓝色列车的赌约。",
+            "Bentley开发了4½ Litre以恢复经营。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Bentley 6½ Litre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=234469730",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "234469730"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

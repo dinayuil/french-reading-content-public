@@ -1,0 +1,313 @@
+{
+  "id": "2026-12-02-cathedrale-notre-dame-d-anvers",
+  "title": "La cathédrale Notre-Dame d’Anvers",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-12-02",
+  "summary": "La cathédrale gothique Notre-Dame d’Anvers, construite entre 1352 et 1521, est un monument culturel majeur dont l’histoire mouvementée accompagne des œuvres de Rubens.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cathédrale Notre-Dame d’Anvers, dédiée à la Vierge Marie, est un édifice gothique construit entre 1352 et 1521, dont le clocher est inscrit au patrimoine mondial de l’UNESCO.",
+        "Elle remplace une église romane de 1124 ; le sol étant marécageux, les architectes ont stabilisé les fondations grâce à des peaux de vache.",
+        "Le chœur et les cinq nefs datent de 1352, les tours ont été élevées entre 1508 et 1518, et l’église est achevée en 1521 après 170 ans de chantiers."
+      ]
+    },
+    {
+      "sentences": [
+        "À l’époque, c’était la plus grande cathédrale gothique des Pays-Bas ; Charles Quint envisageait de tripler sa taille, mais un incendie détruisit le plafond et le mobilier en 1533.",
+        "Cet incendie mit fin à ses projets et arrêta les travaux de la tour sud ; l’église devient cathédrale en 1599 après la création du diocèse.",
+        "Pillée par des calvinistes en 1566 et 1581, elle perd des sculptures et des peintures, puis elle est réaménagée en style baroque après 1585.",
+        "Les révolutionnaires français la pillent en 1794 ; en 1798, le Directoire veut la détruire, mais elle est sauvée et trois tableaux de Rubens ne seront rendus qu’en 2009."
+      ]
+    },
+    {
+      "sentences": [
+        "C’est une cathédrale gothique brabançonne en forme de croix latine ; sa façade ouest possède trois portails et deux tours inspirés de Bruxelles, mais pas de rosace.",
+        "La tour nord, de style gothique flamboyant, mesure 123 mètres et constitue la plus haute tour d’église du Benelux.",
+        "La tour sud, haute de 65 mètres, devait être symétrique, mais elle n’a jamais été achevée ; en 2010, la ville a lancé un concours pour imaginer sa finition.",
+        "Une tour-lanterne à trois étages de fenêtres se trouve à la croisée du transept et améliore l’éclairage du chœur et de la nef, qui possède sept vaisseaux."
+      ]
+    },
+    {
+      "sentences": [
+        "La cathédrale abrite de nombreuses sculptures, dont une Vierge à l’Enfant en marbre de Carrare attribuée au Maître des madones en marbre du pays mosan vers 1350.",
+        "On y trouve aussi un tabernacle décoré de bas-reliefs sur l’eucharistie et une Notre-Dame d’Anvers du XIVe siècle qui aurait échappé aux iconoclastes de 1568.",
+        "Trois chefs-d’œuvre de Rubens sont exposés : L’Érection de la Croix, L’Assomption de la Vierge et La Descente de la Croix, peinte en 1612.",
+        "La Résurrection du Christ, plus petite, fut commandée par les Plantin Moretus ; d’autres œuvres, comme la Dormition de la Vierge de 1633, enrichissent l’édifice."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "clocher"
+    },
+    {
+      "term": "marécageux"
+    },
+    {
+      "term": "chœur"
+    },
+    {
+      "term": "nefs"
+    },
+    {
+      "term": "diocèse"
+    },
+    {
+      "term": "calvinistes"
+    },
+    {
+      "term": "brabançonne"
+    },
+    {
+      "term": "transept"
+    },
+    {
+      "term": "tabernacle"
+    },
+    {
+      "term": "bas-reliefs"
+    },
+    {
+      "term": "eucharistie"
+    },
+    {
+      "term": "iconoclastes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi les architectes ont-ils eu recours à des peaux de vache lors de la construction ?",
+      "options": [
+        "Pour stabiliser les fondations sur un terrain marécageux.",
+        "Pour consolider les fondations après l’incendie de 1533.",
+        "Pour isoler le sol sous le chœur et les cinq nefs.",
+        "Pour permettre l’édification d’une église romane en 1124."
+      ],
+      "answerIndex": 0,
+      "evidence": "Elle remplace une église romane de 1124 ; le sol étant marécageux, les architectes ont stabilisé les fondations grâce à des peaux de vache.",
+      "explanation": "Le texte relie explicitement l’emploi des peaux de vache à la stabilisation des fondations, parce que le terrain était marécageux. Les autres options attribuent ce procédé à des causes ou à des périodes que le passage ne mentionne pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel effet l’incendie de 1533 a-t-il eu sur les projets de Charles Quint et sur le chantier ?",
+      "options": [
+        "Il a entraîné la création du diocèse et la transformation de l’église en cathédrale.",
+        "Il a détruit la tour nord, qui dut être reconstruite entre 1508 et 1518.",
+        "Il a provoqué un réaménagement baroque immédiat de tout l’édifice.",
+        "Il a mis fin à ses projets d’agrandissement et arrêté les travaux de la tour sud."
+      ],
+      "answerIndex": 3,
+      "evidence": "Cet incendie mit fin à ses projets et arrêta les travaux de la tour sud ; l’église devient cathédrale en 1599 après la création du diocèse.",
+      "explanation": "L’incendie interrompt l’agrandissement envisagé et le chantier de la tour sud ; la création du diocèse, mentionnée ensuite, est un événement distinct. Les autres options déplacent la cause ou la conséquence vers des faits postérieurs ou antérieurs."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que révèle le texte sur la tour sud ?",
+      "options": [
+        "Elle mesure 123 mètres et dépasse toutes les tours d’église du Benelux.",
+        "Elle devait être symétrique, mais elle n’a jamais été achevée.",
+        "Elle a été terminée en 2010 grâce à un concours de la ville.",
+        "Elle possède trois étages de fenêtres à la croisée du transept."
+      ],
+      "answerIndex": 1,
+      "evidence": "La tour sud, haute de 65 mètres, devait être symétrique, mais elle n’a jamais été achevée ; en 2010, la ville a lancé un concours pour imaginer sa finition.",
+      "explanation": "Le texte oppose le projet de symétrie à l’inachèvement de la tour sud ; le concours de 2010 concerne seulement une finition à imaginer, non une réalisation achevée. Les autres options reprennent des caractéristiques de la tour nord ou de la tour-lanterne."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel tableau de Rubens est daté de 1612 dans le texte ?",
+      "options": [
+        "L’Érection de la Croix",
+        "L’Assomption de la Vierge",
+        "La Descente de la Croix",
+        "La Résurrection du Christ"
+      ],
+      "answerIndex": 2,
+      "evidence": "Trois chefs-d’œuvre de Rubens sont exposés : L’Érection de la Croix, L’Assomption de la Vierge et La Descente de la Croix, peinte en 1612.",
+      "explanation": "La date de 1612 est attachée directement à La Descente de la Croix ; les autres titres sont cités dans la même phrase sans cette datation. La Résurrection du Christ est mentionnée ensuite comme une œuvre plus petite commandée par les Plantin Moretus."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La construction, l’histoire, l’architecture et le contenu artistique de la cathédrale Notre-Dame d’Anvers.",
+        "La vie et les commandes de Rubens à Anvers au XVIIe siècle.",
+        "Les concours municipaux destinés à achever les tours de la cathédrale.",
+        "L’histoire du diocèse d’Anvers depuis sa création en 1599."
+      ],
+      "answerIndex": 0,
+      "evidence": "La cathédrale Notre-Dame d’Anvers, dédiée à la Vierge Marie, est un édifice gothique construit entre 1352 et 1521, dont le clocher est inscrit au patrimoine mondial de l’UNESCO.",
+      "explanation": "Le texte présente d’abord le cadre général de l’édifice, puis développe sa chronologie, ses transformations, son architecture et ses œuvres ; les autres propositions ne couvrent qu’un aspect secondaire."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel élément architectural améliore l’éclairage du chœur et de la nef ?",
+      "options": [
+        "La tour nord, haute de 123 mètres et de style gothique flamboyant.",
+        "La façade ouest, avec ses trois portails et ses deux tours inspirés de Bruxelles.",
+        "La tour-lanterne à trois étages de fenêtres, située à la croisée du transept.",
+        "La tour sud, haute de 65 mètres, dont la finition reste à imaginer."
+      ],
+      "answerIndex": 2,
+      "evidence": "Une tour-lanterne à trois étages de fenêtres se trouve à la croisée du transept et améliore l’éclairage du chœur et de la nef, qui possède sept vaisseaux.",
+      "explanation": "C’est la tour-lanterne qui est associée à l’amélioration de l’éclairage ; les tours et la façade sont décrites pour d’autres caractéristiques. Les autres options correspondent à des éléments architecturaux réels du texte, mais sans ce rôle lumineux."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安特卫普圣母大教堂",
+      "summary": "安特卫普圣母大教堂是一座哥特式建筑，建于1352年至1521年，是重要的文化古迹，其动荡历史与鲁本斯的作品相伴。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "安特卫普圣母大教堂献给圣母玛利亚，是一座建于1352年至1521年的哥特式建筑，其钟楼被列入联合国教科文组织世界遗产。",
+            "它取代了一座1124年的罗曼式教堂；由于地面沼泽化，建筑师们用牛皮加固了地基。",
+            "唱诗班席和五个中殿始建于1352年，塔楼于1508年至1518年间建起，教堂在历经170年施工后于1521年完工。"
+          ]
+        },
+        {
+          "sentences": [
+            "当时，它是尼德兰最大的哥特式大教堂；查理五世曾设想将其规模扩大三倍，但1533年一场大火烧毁了天花板和家具。",
+            "这场大火终结了他的计划，并使南塔工程停工；1599年，在教区成立后，这座教堂成为大教堂。",
+            "它在1566年和1581年遭加尔文主义者劫掠，失去了一些雕塑和绘画，随后在1585年后以巴洛克风格重新布置。",
+            "法国革命者于1794年劫掠了它；1798年，督政府想拆毁它，但它被拯救下来，而鲁本斯的三幅画直到2009年才被归还。"
+          ]
+        },
+        {
+          "sentences": [
+            "这是一座呈拉丁十字形的布拉班特哥特式大教堂；其西立面有三座大门和两座受布鲁塞尔启发的塔楼，但没有玫瑰窗。",
+            "北塔为火焰哥特式风格，高123米，是比荷卢最高的教堂塔楼。",
+            "南塔高65米，本应与北塔对称，但从未完工；2010年，该市发起了一场竞赛，以设想其收尾方案。",
+            "一座带三层窗户的采光塔位于耳堂交叉处，改善了唱诗班席和中殿的采光，中殿有七个通廊。"
+          ]
+        },
+        {
+          "sentences": [
+            "大教堂内藏有许多雕塑，其中包括一尊卡拉拉大理石圣母子像，约1350年出自默兹地区大理石圣母像大师之手。",
+            "那里还有一座装饰着圣体圣事浅浮雕的圣龛，以及一尊14世纪的安特卫普圣母像，据说它躲过了1568年的圣像破坏者。",
+            "鲁本斯的三件杰作在此展出：《竖起十字架》、《圣母升天》和绘于1612年的《卸下十字架》。",
+            "较小的《基督复活》由普朗坦·莫雷图斯家族委托；其他作品，如1633年的《圣母安息》，也丰富了这座建筑。"
+          ]
+        }
+      ],
+      "glossary": {
+        "clocher": "教堂钟楼，通常指教堂的塔楼部分。",
+        "marécageux": "沼泽般的、泥泞湿软的。",
+        "chœur": "教堂中供神职人员举行礼仪的唱诗班席区域。",
+        "nefs": "教堂中殿及侧廊构成的长形空间，此处指教堂的多个通廊。",
+        "diocèse": "由主教管辖的教会行政区。",
+        "calvinistes": "加尔文宗信徒，16世纪宗教改革中的新教派别。",
+        "brabançonne": "布拉班特地区的，指布拉班特哥特式建筑风格。",
+        "transept": "教堂中与中殿交叉的横向耳堂。",
+        "tabernacle": "教堂中存放圣体的圣龛。",
+        "bas-reliefs": "浅浮雕，图像略微凸出背景的雕刻。",
+        "eucharistie": "圣体圣事，基督教纪念耶稣最后晚餐的礼仪。",
+        "iconoclastes": "圣像破坏者，反对并毁坏宗教图像的人。"
+      },
+      "questions": {
+        "q1": "证据句明确把使用牛皮与稳定地基联系起来，原因是地面沼泽化；因此正确项是第一项（为了在沼泽地上加固地基）。第二项把原因说成1533年大火后加固地基，第三项说是为了隔离唱诗班席和五条中殿下方的地面，第四项说是为了在1124年建造罗曼式教堂，这些在文中都没有依据。",
+        "q2": "证据句说大火终结了查理五世的计划，并使南塔工程停工；因此正确项是第四项（它终结了他扩建的计划，并使南塔工程停工）。第一项把教区建立说成火灾结果，第二项说北塔被毁并在1508年至1518年间重建，第三项说整座建筑立即进行巴洛克式重新布置，这些都与证据句所述的时间或因果关系不符。",
+        "q3": "证据句说南塔本应与北塔对称，却从未完工；2010年的竞赛只是设想其收尾方案，并非已经完成。因此正确项是第二项（它本应是对称的，但从未完工）。第一项描述的是北塔，第三项把“设想收尾”误说成2010年完工，第四项把三层窗户的采光塔特征移到了南塔上。",
+        "q4": "证据句把1612年直接附在《卸下十字架》之后，因此正确项是第三项（《卸下十字架》）。《竖起十字架》和《圣母升天》在同一句中提到但没有标注此日期；《基督复活》是后文提到的一件较小作品，由普朗坦·莫雷图斯家族委托。",
+        "q5": "证据句先给出大教堂的整体定位，后文继续展开其建造时间、历史变迁、建筑特征和艺术作品；因此正确项是第一项（安特卫普圣母大教堂的建造、历史、建筑和艺术藏品）。第二项只涉及鲁本斯，第三项只涉及市政竞赛，第四项只涉及教区历史，都是文章的次要方面。",
+        "q6": "证据句明确说带三层窗户的采光塔位于耳堂交叉处，并改善唱诗班席和中殿的采光；因此正确项是第三项（位于耳堂交叉处的带三层窗户的采光塔）。北塔、西立面和南塔虽都是文中真实描述的建筑元素，但证据句没有赋予它们改善采光的作用。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么建筑师在建造时使用了牛皮？",
+          "options": [
+            "为了在沼泽地上加固地基。",
+            "为了在1533年大火后加固地基。",
+            "为了隔离唱诗班席和五条中殿下方的地面。",
+            "为了能在1124年建造一座罗曼式教堂。"
+          ]
+        },
+        "q2": {
+          "prompt": "1533年的大火对查理五世的计划和工程产生了什么影响？",
+          "options": [
+            "它促成了教区的建立和教堂向大教堂的转变。",
+            "它摧毁了北塔，北塔不得不在1508年至1518年间重建。",
+            "它促使整座建筑立即进行巴洛克式重新布置。",
+            "它终结了他扩建的计划，并使南塔工程停工。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章揭示了关于南塔的什么信息？",
+          "options": [
+            "它高123米，超过比荷卢所有教堂塔楼。",
+            "它本应是对称的，但从未完工。",
+            "由于该市的一项竞赛，它于2010年完工。",
+            "它在耳堂交叉处有三层窗户。"
+          ]
+        },
+        "q4": {
+          "prompt": "文中哪幅鲁本斯的画作标注为1612年？",
+          "options": [
+            "《竖起十字架》",
+            "《圣母升天》",
+            "《卸下十字架》",
+            "《基督复活》"
+          ]
+        },
+        "q5": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "安特卫普圣母大教堂的建造、历史、建筑和艺术藏品。",
+            "鲁本斯17世纪在安特卫普的生活和委托创作。",
+            "旨在完成大教堂塔楼的市政竞赛。",
+            "安特卫普教区自1599年成立以来的历史。"
+          ]
+        },
+        "q6": {
+          "prompt": "哪个建筑元素改善了唱诗班席和中殿的采光？",
+          "options": [
+            "北塔，高123米，为火焰哥特式风格。",
+            "西立面，有三座大门和两座受布鲁塞尔启发的塔楼。",
+            "位于耳堂交叉处的带三层窗户的采光塔。",
+            "南塔，高65米，其收尾仍有待设想。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame d'Anvers",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2588314&title=Cath%C3%A9drale%20Notre-Dame%20d'Anvers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "2588314"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-02-cathedrale-notre-dame-d-anvers-d315600c5415.jpg",
+    "alt": "La Cathédrale Notre-Dame d'Anvers vue depuis la Grand Place.",
+    "author": "Velvet",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anvers_cathedrale.jpg?oldid=799627246",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×996 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 996,
+    "byteLength": 348572,
+    "sha256": "d315600c5415af80ada5bfdac74bc6cd5e88ae04ab7f0a3b837d56d864cf7298",
+    "fileRevisionId": "799627246",
+    "retrievedAt": "2026-12-02"
+  }
+}

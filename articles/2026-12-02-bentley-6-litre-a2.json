@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-02-bentley-6-litre-a2",
+  "title": "La Bentley 6½ Litre et la Speed Six",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "La Bentley 6½ Litre est une voiture de luxe des années 1920. Sa version Speed Six a gagné les 24 Heures du Mans en 1929 et 1930.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Dans les années 1920, Bentley crée la 6½ Litre.",
+        "C'est une voiture de sport de luxe britannique.",
+        "Elle doit remplacer la 3 Litre en compétition."
+      ]
+    },
+    {
+      "sentences": [
+        "La 6½ Litre a un moteur six cylindres de 6,6 litres.",
+        "Il donne 147 chevaux.",
+        "Mais la voiture gagne peu de courses.",
+        "Ses pneus s'usent trop vite."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1928, Bentley lance une version plus puissante : la Speed Six.",
+        "Elle a un second carburateur et plus de puissance.",
+        "Elle remporte les 24 Heures du Mans en 1929 et 1930.",
+        "Ces victoires rendent la marque célèbre."
+      ]
+    },
+    {
+      "sentences": [
+        "Bentley produit 363 exemplaires de la 6½ Litre entre 1926 et 1930.",
+        "La Speed Six est produite à 182 exemplaires entre 1928 et 1930.",
+        "Les voitures sont chères et la crise économique arrive."
+      ]
+    },
+    {
+      "sentences": [
+        "Bentley a des problèmes financiers.",
+        "En 1931, W. O. Bentley vend son entreprise à Rolls-Royce.",
+        "Les anciennes 6½ Litre et Speed Six sont aujourd'hui très recherchées."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "compétition"
+    },
+    {
+      "term": "cylindres"
+    },
+    {
+      "term": "carburateur"
+    },
+    {
+      "term": "exemplaires"
+    },
+    {
+      "term": "crise économique"
+    },
+    {
+      "term": "financiers"
+    },
+    {
+      "term": "recherchées"
+    },
+    {
+      "term": "luxe"
+    },
+    {
+      "term": "puissante"
+    },
+    {
+      "term": "6½ Litre"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Bentley crée-t-il la 6½ Litre ?",
+      "options": [
+        "Pour que la marque ait un nouveau modèle destiné aux courses.",
+        "Pour proposer une voiture moins chère que la 3 Litre.",
+        "Pour arrêter la production des voitures de sport.",
+        "Pour vendre plus rapidement l'entreprise à Rolls-Royce."
+      ],
+      "answerIndex": 0,
+      "evidence": "Elle doit remplacer la 3 Litre en compétition.",
+      "explanation": "Le texte présente la 6½ Litre comme le modèle qui doit prendre la place de la 3 Litre dans les courses. Les autres options concernent le prix, l'arrêt de la production ou la vente de l'entreprise, des idées qui ne sont pas liées à la création de ce modèle."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle conséquence les victoires de la Speed Six aux 24 Heures du Mans ont-elles eue ?",
+      "options": [
+        "Elles ont augmenté la production de la 6½ Litre.",
+        "Elles ont fait connaître la marque.",
+        "Elles ont causé l'usure rapide des pneus.",
+        "Elles ont obligé Bentley à vendre l'entreprise."
+      ],
+      "answerIndex": 1,
+      "evidence": "Ces victoires rendent la marque célèbre.",
+      "explanation": "Le texte indique que les succès au Mans ont rendu la marque célèbre, ce qui correspond au fait de la faire connaître. L'usure des pneus concerne la 6½ Litre, et la vente de l'entreprise est liée aux problèmes financiers de Bentley."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que raconte principalement le dernier paragraphe ?",
+      "options": [
+        "Les victoires de la Speed Six aux 24 Heures du Mans.",
+        "La production de la 6½ Litre entre 1926 et 1930.",
+        "La vente de l'entreprise de Bentley et l'intérêt pour ses anciennes voitures.",
+        "Les problèmes de pneus de la 6½ Litre en course."
+      ],
+      "answerIndex": 2,
+      "evidence": "En 1931, W. O. Bentley vend son entreprise à Rolls-Royce.",
+      "explanation": "Le dernier paragraphe parle des problèmes financiers, de la vente de l'entreprise à Rolls-Royce en 1931, puis de l'intérêt actuel pour les anciennes voitures. Les autres options décrivent des passages précédents de l'article."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "宾利6½ Litre与Speed Six",
+      "summary": "宾利6½ Litre是20世纪20年代的豪华汽车。其Speed Six版本在1929年和1930年赢得了勒芒24小时耐力赛。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "20世纪20年代，宾利推出了6½ Litre。",
+            "这是一款英国豪华跑车。",
+            "它要在比赛中取代3 Litre。"
+          ]
+        },
+        {
+          "sentences": [
+            "6½ Litre搭载一台6.6升六缸发动机。",
+            "它输出147马力。",
+            "但这辆车很少赢得比赛。",
+            "它的轮胎磨损得太快。"
+          ]
+        },
+        {
+          "sentences": [
+            "1928年，宾利推出动力更强的版本：Speed Six。",
+            "它配有第二个化油器，动力更强。",
+            "它在1929年和1930年赢得勒芒24小时耐力赛。",
+            "这些胜利让该品牌声名远扬。"
+          ]
+        },
+        {
+          "sentences": [
+            "1926年至1930年间，宾利生产了363辆6½ Litre。",
+            "1928年至1930年间，Speed Six生产了182辆。",
+            "这些车价格昂贵，而经济危机即将到来。"
+          ]
+        },
+        {
+          "sentences": [
+            "宾利面临财务问题。",
+            "1931年，W. O. 宾利将公司卖给劳斯莱斯。",
+            "如今，旧的6½ Litre和Speed Six非常受追捧。"
+          ]
+        }
+      ],
+      "glossary": {
+        "compétition": "比赛，尤指赛车运动。",
+        "cylindres": "发动机的气缸。",
+        "carburateur": "化油器，将燃料与空气混合供发动机燃烧的装置。",
+        "exemplaires": "辆或台，指生产的车辆数量。",
+        "crise économique": "经济危机，尤指1929年前后的大萧条。",
+        "financiers": "财务的，与资金有关。",
+        "recherchées": "受追捧的，指收藏者很想要。",
+        "luxe": "豪华，高档。",
+        "puissante": "动力更强的。",
+        "6½ Litre": "宾利车型名称，排量约6.5升。"
+      },
+      "questions": {
+        "q1": "文中说6½ Litre要接替3 Litre参加比赛，因此创建目的就是让品牌有一个用于赛事的新车型；第一项“让品牌有一个用于比赛的新车型”与此相符。第二项说比3 Litre便宜，文中没有此信息；第三项说停止生产跑车，与文章不符；第四项说为迅速把公司卖给劳斯莱斯，那是后来财务问题导致的结果，不是创建原因。",
+        "q2": "文中说这些胜利让品牌声名远扬，所以后果是让品牌广为人知；第二项“让品牌广为人知”正对应这一点。第一项说增加6½ Litre产量，文中没有说胜利带来增产；第三项轮胎快速磨损是6½ Litre自身的问题，不是胜利的后果；第四项迫使宾利出售公司来自财务问题，并非这些胜利直接造成。",
+        "q4": "最后一段先讲财务问题，再讲1931年把公司卖给劳斯莱斯，最后说旧车如今很受追捧，因此主要讲公司出售和人们对旧车的兴趣；第三项与此对应。第一项勒芒胜利在前文第三段；第二项产量在第四段；第四项轮胎问题在第二段。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "宾利为什么推出6½ Litre？",
+          "options": [
+            "为了让品牌有一个用于比赛的新车型。",
+            "为了推出一款比3 Litre更便宜的汽车。",
+            "为了停止生产跑车。",
+            "为了更快地把公司卖给劳斯莱斯。"
+          ]
+        },
+        "q2": {
+          "prompt": "Speed Six在勒芒24小时耐力赛中的胜利带来了什么后果？",
+          "options": [
+            "它们增加了6½ Litre的产量。",
+            "它们让品牌广为人知。",
+            "它们导致了轮胎快速磨损。",
+            "它们迫使宾利出售公司。"
+          ]
+        },
+        "q4": {
+          "prompt": "最后一段主要讲述了什么？",
+          "options": [
+            "Speed Six在勒芒24小时耐力赛中的胜利。",
+            "1926年至1930年间6½ Litre的生产。",
+            "宾利公司的出售以及人们对其旧车的兴趣。",
+            "6½ Litre在比赛中的轮胎问题。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Bentley 6½ Litre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=234469730",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "234469730"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

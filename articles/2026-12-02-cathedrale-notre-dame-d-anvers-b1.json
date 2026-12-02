@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-02-cathedrale-notre-dame-d-anvers-b1",
+  "title": "La cathédrale Notre-Dame d'Anvers",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-12-02",
+  "summary": "La cathédrale Notre-Dame d’Anvers est une importante église gothique construite entre 1352 et 1521. Elle est connue pour sa tour de 123 mètres et pour ses tableaux de Rubens.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cathédrale Notre-Dame est une grande église gothique à Anvers, en Belgique.",
+        "Elle est dédiée à la Vierge Marie et a été construite entre 1352 et 1521.",
+        "Son clocher est inscrit au patrimoine mondial de l'UNESCO."
+      ]
+    },
+    {
+      "sentences": [
+        "Elle remplace une ancienne église romane construite en 1124.",
+        "Le sol était marécageux, donc les architectes ont stabilisé les fondations avec des peaux de vache.",
+        "Le chœur et les cinq nefs datent de 1352, et les tours ont été construites entre 1508 et 1518."
+      ]
+    },
+    {
+      "sentences": [
+        "L'église est achevée en 1521 après 170 ans de travaux.",
+        "La tour sud n'a que trois étages et elle n'est pas terminée.",
+        "À cette époque, c'était la plus grande cathédrale gothique des Pays-Bas."
+      ]
+    },
+    {
+      "sentences": [
+        "Charles Quint voulait tripler la taille de l'église, mais un incendie en 1533 a détruit le plafond et le mobilier.",
+        "L'église devient une cathédrale en 1599 avec la création du diocèse d'Anvers.",
+        "En 1566 et 1581, des calvinistes la pillent et détruisent beaucoup de sculptures et de peintures."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1794, les révolutionnaires français pillent et endommagent la cathédrale.",
+        "En 1798, le Directoire veut la détruire, mais elle est sauvée.",
+        "De nombreuses peintures sont vendues, dont trois tableaux de Rubens, puis rendues plus tard."
+      ]
+    },
+    {
+      "sentences": [
+        "La tour nord mesure 123 mètres et c'est la plus haute tour d'église du Benelux.",
+        "La tour sud mesure 65 mètres et n'a jamais été achevée.",
+        "La cathédrale abrite trois chefs-d'œuvre de Rubens, comme L'Érection de la Croix et La Descente de la Croix."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "marécageux"
+    },
+    {
+      "term": "fondations"
+    },
+    {
+      "term": "chœur"
+    },
+    {
+      "term": "nefs"
+    },
+    {
+      "term": "diocèse"
+    },
+    {
+      "term": "calvinistes"
+    },
+    {
+      "term": "pillent"
+    },
+    {
+      "term": "Directoire"
+    },
+    {
+      "term": "Benelux"
+    },
+    {
+      "term": "chefs-d'œuvre"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi les architectes ont-ils stabilisé les fondations avec des peaux de vache ?",
+      "options": [
+        "Parce que le terrain était marécageux.",
+        "Parce que l'ancienne église était romane.",
+        "Parce que la tour sud n'était pas terminée.",
+        "Parce qu'un incendie avait détruit le plafond."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le sol était marécageux, donc les architectes ont stabilisé les fondations avec des peaux de vache.",
+      "explanation": "Le texte établit un lien direct entre la nature du sol et le choix des peaux de vache ; les autres options renvoient à l'ancienne église, à la tour sud ou à l'incendie."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle information est vraie sur le projet de Charles Quint ?",
+      "options": [
+        "Charles Quint a fait construire la tour sud en 1533.",
+        "Il voulait tripler la taille de l'église, mais un incendie a détruit le plafond et le mobilier en 1533.",
+        "Il a créé le diocèse d'Anvers en 1599.",
+        "Il a vendu trois tableaux de Rubens en 1794."
+      ],
+      "answerIndex": 1,
+      "evidence": "Charles Quint voulait tripler la taille de l'église, mais un incendie en 1533 a détruit le plafond et le mobilier.",
+      "explanation": "Le passage oppose le désir d'agrandissement de Charles Quint à l'incendie qui détruit le plafond et le mobilier en 1533 ; les autres dates et actions appartiennent à d'autres moments."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quand l'église devient-elle une cathédrale ?",
+      "options": [
+        "En 1521, après 170 ans de travaux.",
+        "En 1533, après un incendie.",
+        "En 1566, pendant le pillage des calvinistes.",
+        "En 1599, avec la création du diocèse d'Anvers."
+      ],
+      "answerIndex": 3,
+      "evidence": "L'église devient une cathédrale en 1599 avec la création du diocèse d'Anvers.",
+      "explanation": "Le texte associe la création du diocèse d'Anvers à l'année 1599 pour expliquer le changement de statut de l'église ; les autres dates correspondent à d'autres événements."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle affirmation est correcte sur les tours de la cathédrale ?",
+      "options": [
+        "La tour nord est plus haute que la tour sud et dépasse les autres tours d'église du Benelux.",
+        "La tour sud est plus haute que la tour nord et elle est terminée.",
+        "Les deux tours mesurent 123 mètres et sont inachevées.",
+        "La tour sud est la plus haute tour d'église du Benelux."
+      ],
+      "answerIndex": 0,
+      "evidence": "La tour nord mesure 123 mètres et c'est la plus haute tour d'église du Benelux.",
+      "explanation": "La hauteur de 123 mètres et le titre de plus haute tour d'église du Benelux concernent la tour nord ; le texte précise ensuite que la tour sud est plus basse et inachevée."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安特卫普圣母主教座堂",
+      "summary": "安特卫普圣母主教座堂是一座重要的哥特式教堂，建于1352年至1521年间。它以123米高的塔楼和鲁本斯的画作而闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "圣母主教座堂是比利时安特卫普的一座大型哥特式教堂。",
+            "它献给圣母玛利亚，建于1352年至1521年间。",
+            "它的钟楼被列入联合国教科文组织世界遗产。"
+          ]
+        },
+        {
+          "sentences": [
+            "它取代了一座建于1124年的古老罗曼式教堂。",
+            "地面是沼泽般的，因此建筑师用牛皮加固了地基。",
+            "唱诗班席和五个中殿建于1352年，塔楼则建于1508年至1518年间。"
+          ]
+        },
+        {
+          "sentences": [
+            "教堂在历经170年施工后于1521年完工。",
+            "南塔只有三层，而且没有完工。",
+            "在当时，它是尼德兰最大的哥特式主教座堂。"
+          ]
+        },
+        {
+          "sentences": [
+            "查理五世想将教堂的规模扩大三倍，但1533年的一场大火烧毁了天花板和室内陈设。",
+            "1599年安特卫普教区成立，教堂随之成为主教座堂。",
+            "1566年和1581年，加尔文宗信徒抢劫并毁坏了许多雕塑和绘画。"
+          ]
+        },
+        {
+          "sentences": [
+            "1794年，法国革命者抢劫并损坏了主教座堂。",
+            "1798年，督政府想拆毁它，但它被保全下来。",
+            "许多画作被出售，其中包括鲁本斯的三幅画，后来这些画又被归还。"
+          ]
+        },
+        {
+          "sentences": [
+            "北塔高123米，是比荷卢最高的教堂塔楼。",
+            "南塔高65米，从未完工。",
+            "主教座堂藏有鲁本斯的三件杰作，如《竖起十字架》和《下十字架》。"
+          ]
+        }
+      ],
+      "glossary": {
+        "marécageux": "沼泽般的、泥泞的，形容地面松软积水。",
+        "fondations": "建筑物的地基，文中指教堂底部承重结构。",
+        "chœur": "教堂中围绕祭坛的圣坛区或唱诗班席。",
+        "nefs": "教堂的中殿，即供信徒使用的主体空间；复数指多个中殿。",
+        "diocèse": "主教管辖的教区，安特卫普教区于1599年设立。",
+        "calvinistes": "加尔文宗信徒，16世纪宗教改革中的新教派别。",
+        "pillent": "抢劫、掠夺，文中指破坏教堂财物。",
+        "Directoire": "法国大革命时期的督政府，1795年至1799年的执政机构。",
+        "Benelux": "比荷卢，指比利时、荷兰和卢森堡。",
+        "chefs-d'œuvre": "杰作，指艺术上极为出色的作品。"
+      },
+      "questions": {
+        "q1": "证据句直接说明地面是沼泽般的，因此建筑师用牛皮加固地基，因果关系落在土质上。第二项提到旧教堂是罗曼式，只说明它取代的建筑；第三项说南塔未完工，与地基处理无关；第四项说大火烧毁天花板，那是后来1533年的事件。",
+        "q2": "证据句说查理五世想将教堂规模扩大三倍，但1533年大火烧毁天花板和室内陈设，这正好对应第二项。第一项把南塔建造归给他且时间错误；第三项创建安特卫普教区是1599年的事件，不是查理五世；第四项出售鲁本斯画作出现在1794年段落，也不是他的计划。",
+        "q4": "证据句把“成为主教座堂”与1599年安特卫普教区的创建直接联系起来，因此第四项正确。第一项1521年是完工年份；第二项1533年是火灾年份；第三项1566年是加尔文宗信徒抢劫时期，均不是身份改变的时间。",
+        "q5": "证据句给出北塔123米，并称它是比荷卢最高的教堂塔楼；后文又说南塔65米且从未完工，所以第一项正确。第二项把南塔说成更高且已完工，与65米和未完工矛盾；第三项说两塔都123米且都未完工，数字和事实不符；第四项把最高塔归给南塔，与证据相反。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么建筑师用牛皮加固地基？",
+          "options": [
+            "因为地面是沼泽般的。",
+            "因为旧教堂是罗曼式的。",
+            "因为南塔没有完工。",
+            "因为一场大火烧毁了天花板。"
+          ]
+        },
+        "q2": {
+          "prompt": "关于查理五世的计划，哪一项信息是真实的？",
+          "options": [
+            "查理五世让人在1533年建造了南塔。",
+            "他想将教堂的规模扩大三倍，但1533年一场大火烧毁了天花板和室内陈设。",
+            "他在1599年创建了安特卫普教区。",
+            "他在1794年出售了鲁本斯的三幅画。"
+          ]
+        },
+        "q4": {
+          "prompt": "教堂何时成为主教座堂？",
+          "options": [
+            "1521年，在170年施工之后。",
+            "1533年，在一场大火之后。",
+            "1566年，在加尔文宗信徒抢劫期间。",
+            "1599年，随着安特卫普教区的创建。"
+          ]
+        },
+        "q5": {
+          "prompt": "关于主教座堂的塔楼，哪一说法是正确的？",
+          "options": [
+            "北塔比南塔高，并且高过比荷卢其他教堂塔楼。",
+            "南塔比北塔高，而且已经完工。",
+            "两座塔都高123米，且都未完工。",
+            "南塔是比荷卢最高的教堂塔楼。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame d'Anvers",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2588314&title=Cath%C3%A9drale%20Notre-Dame%20d'Anvers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "2588314"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-02-cathedrale-notre-dame-d-anvers-b1-d315600c5415.jpg",
+    "alt": "La Cathédrale Notre-Dame d'Anvers vue depuis la Grand Place.",
+    "author": "Velvet",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anvers_cathedrale.jpg?oldid=799627246",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×996 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 996,
+    "byteLength": 348572,
+    "sha256": "d315600c5415af80ada5bfdac74bc6cd5e88ae04ab7f0a3b837d56d864cf7298",
+    "fileRevisionId": "799627246",
+    "retrievedAt": "2026-12-02"
+  }
+}

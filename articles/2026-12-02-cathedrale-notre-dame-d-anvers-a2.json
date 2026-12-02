@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-02-cathedrale-notre-dame-d-anvers-a2",
+  "title": "La cathédrale Notre-Dame d’Anvers",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-12-02",
+  "summary": "Cette cathédrale gothique d’Anvers est un monument important de Belgique. Elle est célèbre pour sa grande tour et ses œuvres d’art religieuses.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cathédrale Notre-Dame se trouve à Anvers, en Belgique.",
+        "C'est une grande église gothique dédiée à la Vierge Marie.",
+        "Elle a été construite entre 1352 et 1521.",
+        "Son clocher est au patrimoine mondial de l'UNESCO."
+      ]
+    },
+    {
+      "sentences": [
+        "Avant, une église romane se trouvait ici depuis 1124.",
+        "Le sol était marécageux.",
+        "Les architectes ont renforcé les fondations avec des peaux de vache.",
+        "Les pierres sont arrivées par la terre ou par l'Escaut."
+      ]
+    },
+    {
+      "sentences": [
+        "Le chœur et les cinq nefs datent de 1352.",
+        "Les tours ont été construites entre 1508 et 1518.",
+        "L'église est terminée en 1521, mais la tour sud reste inachevée.",
+        "À l'époque, c'était la plus grande cathédrale gothique des Pays-Bas."
+      ]
+    },
+    {
+      "sentences": [
+        "Charles Quint voulait agrandir l'église.",
+        "Un incendie détruit le plafond et le mobilier en 1533.",
+        "Ses projets s'arrêtent.",
+        "L'église devient une cathédrale en 1599."
+      ]
+    },
+    {
+      "sentences": [
+        "Des protestants pillent et endommagent la cathédrale en 1566 et en 1581.",
+        "Les catholiques la récupèrent en 1585.",
+        "Les révolutionnaires français la pillent en 1794.",
+        "En 1798, elle est sauvée de la destruction."
+      ]
+    },
+    {
+      "sentences": [
+        "La tour nord mesure 123 mètres.",
+        "C'est la plus haute tour d'église du Benelux.",
+        "La tour sud mesure 65 mètres.",
+        "La cathédrale garde des sculptures et des tableaux de Rubens."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "gothique"
+    },
+    {
+      "term": "dédiée"
+    },
+    {
+      "term": "clocher"
+    },
+    {
+      "term": "patrimoine"
+    },
+    {
+      "term": "romane"
+    },
+    {
+      "term": "marécageux"
+    },
+    {
+      "term": "fondations"
+    },
+    {
+      "term": "nefs"
+    },
+    {
+      "term": "inachevée"
+    },
+    {
+      "term": "mobilier"
+    },
+    {
+      "term": "protestants"
+    },
+    {
+      "term": "révolutionnaires"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quand la construction de la cathédrale commence-t-elle ?",
+      "options": [
+        "En 1124",
+        "En 1352",
+        "En 1508",
+        "En 1521"
+      ],
+      "answerIndex": 1,
+      "evidence": "Elle a été construite entre 1352 et 1521.",
+      "explanation": "Le texte indique que la construction se fait de 1352 à 1521 ; 1352 est donc le début. Les autres dates correspondent à l'ancienne église, aux tours ou à la fin de la construction."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi les architectes ont-ils renforcé les fondations avec des peaux de vache ?",
+      "options": [
+        "Parce que le sol était marécageux.",
+        "Parce que les pierres arrivaient par l'Escaut.",
+        "Parce que la tour sud était inachevée.",
+        "Parce qu'un incendie avait détruit le plafond."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le sol était marécageux.",
+      "explanation": "Le texte présente le terrain humide comme la raison du renforcement des fondations avec des peaux de vache. Les autres choix concernent le transport des pierres, la tour sud ou un incendie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l'article ?",
+      "options": [
+        "La vie de Rubens à Anvers.",
+        "La construction des églises romanes en Belgique.",
+        "L'histoire et les caractéristiques de la cathédrale Notre-Dame d'Anvers.",
+        "Le commerce sur l'Escaut au Moyen Âge."
+      ],
+      "answerIndex": 2,
+      "evidence": "La cathédrale Notre-Dame se trouve à Anvers, en Belgique.",
+      "explanation": "Le document présente surtout cette église : son emplacement, sa construction, son histoire et ses tours. Rubens n'est qu'un détail à la fin de l'article."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle est la conséquence de l'incendie de 1533 ?",
+      "options": [
+        "La tour sud est terminée.",
+        "L'église devient une cathédrale en 1599.",
+        "Les protestants pillent la cathédrale.",
+        "Les projets d'agrandissement de Charles Quint s'arrêtent."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ses projets s'arrêtent.",
+      "explanation": "Après l'incendie de 1533, le texte dit que les projets de Charles Quint s'arrêtent. Les autres événements arrivent plus tard ou ne sont pas présentés comme une conséquence de cet incendie."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安特卫普圣母大教堂",
+      "summary": "这座安特卫普的哥特式大教堂是比利时的重要古迹。它以其巨大的塔楼和宗教艺术品而闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "圣母大教堂位于比利时的安特卫普。",
+            "它是一座献给圣母玛利亚的宏伟哥特式教堂。",
+            "它建于1352年至1521年之间。",
+            "它的钟楼被列入联合国教科文组织世界遗产。"
+          ]
+        },
+        {
+          "sentences": [
+            "此前，自1124年起这里就有一座罗马式教堂。",
+            "地面是沼泽地。",
+            "建筑师用牛皮加固了地基。",
+            "石头通过陆路或斯海尔德河运来。"
+          ]
+        },
+        {
+          "sentences": [
+            "唱诗班席和五条中殿建于1352年。",
+            "塔楼建于1508年至1518年之间。",
+            "教堂于1521年完工，但南塔仍未完成。",
+            "当时，它是荷兰地区最大的哥特式大教堂。"
+          ]
+        },
+        {
+          "sentences": [
+            "查理五世想扩建教堂。",
+            "1533年，一场火灾烧毁了天花板和家具。",
+            "他的计划停止了。",
+            "教堂于1599年成为大教堂。"
+          ]
+        },
+        {
+          "sentences": [
+            "新教徒在1566年和1581年抢劫并损坏了大教堂。",
+            "天主教徒于1585年重新夺回它。",
+            "法国革命者在1794年抢劫了它。",
+            "1798年，它免于被毁。"
+          ]
+        },
+        {
+          "sentences": [
+            "北塔高123米。",
+            "它是比荷卢地区最高的教堂塔楼。",
+            "南塔高65米。",
+            "大教堂保存着鲁本斯的雕塑和画作。"
+          ]
+        }
+      ],
+      "glossary": {
+        "gothique": "哥特式：一种中世纪建筑风格，以尖拱、肋拱和飞扶壁为特征。",
+        "dédiée": "献给：指教堂以某位神圣人物为主保，此处是献给圣母玛利亚。",
+        "clocher": "钟楼：教堂中放置钟的塔楼。",
+        "patrimoine": "遗产：此处指联合国教科文组织认定的世界文化遗产。",
+        "romane": "罗马式：一种早于哥特式的建筑风格，以厚墙、圆拱和小窗为特征。",
+        "marécageux": "沼泽的：地面湿软、泥泞，容易下陷。",
+        "fondations": "地基：建筑物地下承重部分。",
+        "nefs": "中殿：教堂中供信徒使用的主要纵向空间，两侧可有侧廊。",
+        "inachevée": "未完成的：指工程没有按计划建成。",
+        "mobilier": "家具/陈设：教堂内的可移动设施和装饰物件。",
+        "protestants": "新教徒：16世纪宗教改革后脱离罗马天主教会的一系列基督徒。",
+        "révolutionnaires": "革命者：参与法国大革命的人。"
+      },
+      "questions": {
+        "q1": "文中说它建于1352年至1521年之间，因此开始时间是1352年，即第二项“1352年”。第一项“1124年”指此前罗马式教堂；第三项“1508年”是塔楼开始建造；第四项“1521年”是教堂完工。",
+        "q2": "文中说地面是沼泽地，所以建筑师用牛皮加固地基，因此第一项“因为地面是沼泽地。”正确。第二项“因为石头经斯海尔德河运来。”只是运输方式；第三项“因为南塔未完工。”和第四项“因为一场火灾烧毁了天花板。”都不是加固地基的原因。",
+        "q3": "文章主要介绍安特卫普圣母大教堂的位置、建造、历史和塔楼，因此第三项“安特卫普圣母大教堂的历史和特点。”正确。第一项“鲁本斯在安特卫普的生活。”只在结尾提到鲁本斯作品；第二项“比利时罗马式教堂的建造。”文章主角是哥特式大教堂；第四项“中世纪斯海尔德河上的贸易。”文中未展开。",
+        "q4": "1533年火灾后，文中紧接着说“他的计划停止了”，承接查理五世扩建教堂的计划，因此第四项“查理五世的扩建计划停止。”正确。第一项“南塔完工。”与文中南塔未完成相反；第二项“教堂于1599年成为大教堂。”是后来的事件，不是火灾后果；第三项“新教徒抢劫大教堂。”发生在1566年和1581年，也在火灾之后但并非火灾后果。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "大教堂的建造何时开始？",
+          "options": [
+            "1124年",
+            "1352年",
+            "1508年",
+            "1521年"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么建筑师用牛皮加固地基？",
+          "options": [
+            "因为地面是沼泽地。",
+            "因为石头经斯海尔德河运来。",
+            "因为南塔未完工。",
+            "因为一场火灾烧毁了天花板。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主题是什么？",
+          "options": [
+            "鲁本斯在安特卫普的生活。",
+            "比利时罗马式教堂的建造。",
+            "安特卫普圣母大教堂的历史和特点。",
+            "中世纪斯海尔德河上的贸易。"
+          ]
+        },
+        "q4": {
+          "prompt": "1533年火灾的后果是什么？",
+          "options": [
+            "南塔完工。",
+            "教堂于1599年成为大教堂。",
+            "新教徒抢劫大教堂。",
+            "查理五世的扩建计划停止。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame d'Anvers",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2588314&title=Cath%C3%A9drale%20Notre-Dame%20d'Anvers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "2588314"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-02-cathedrale-notre-dame-d-anvers-a2-d315600c5415.jpg",
+    "alt": "La Cathédrale Notre-Dame d'Anvers vue depuis la Grand Place.",
+    "author": "Velvet",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anvers_cathedrale.jpg?oldid=799627246",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×996 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 996,
+    "byteLength": 348572,
+    "sha256": "d315600c5415af80ada5bfdac74bc6cd5e88ae04ab7f0a3b837d56d864cf7298",
+    "fileRevisionId": "799627246",
+    "retrievedAt": "2026-12-02"
+  }
+}

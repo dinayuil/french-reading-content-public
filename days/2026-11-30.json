@@ -67,6 +67,15 @@
           "date": "2026-11-30",
           "summary": "Anodyne est le quatrième et dernier album d’Uncle Tupelo, sorti en 1993. Il marque un équilibre entre rock et country, mais des tensions internes ont ensuite fait séparer le groupe.",
           "path": "articles/2026-11-30-anodyne-b1.json"
+        },
+        {
+          "id": "2026-11-30-anodyne-a2",
+          "title": "Anodyne, le dernier album d'Uncle Tupelo",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-11-30",
+          "summary": "Anodyne est le dernier album du groupe Uncle Tupelo. Il sort en 1993 et le groupe se sépare après deux tournées.",
+          "path": "articles/2026-11-30-anodyne-a2.json"
         }
       ]
     }

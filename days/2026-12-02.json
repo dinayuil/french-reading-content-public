@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce",
+      "title": "Du statut d’autochtone à la citoyenneté mozambicaine",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-02",
+      "summary": "Sous l’Empire portugais, le statut d’« autochtone » a organisé des inégalités durables et limité les droits des Africains du Mozambique, avant l’abolition de 1961 et l’indépendance de 1975.",
+      "path": "articles/2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce.json",
+      "variants": [
+        {
+          "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-b1",
+          "title": "Du statut d’autochtone à la citoyenneté mozambicaine",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-02",
+          "summary": "Au Mozambique, le statut d’autochtone a longtemps limité les droits des Africains sous la domination portugaise. Malgré l’abolition de ce statut en 1961, l’indépendance de 1975 n’a pas supprimé toutes les inégalités.",
+          "path": "articles/2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-b1.json"
+        },
+        {
+          "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-a2",
+          "title": "Du statut d’autochtone à la citoyenneté au Mozambique",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-02",
+          "summary": "Au Mozambique, le statut d’autochtone a limité les droits des Africains pendant la colonisation portugaise. En 1961, ce statut a disparu, mais l’indépendance de 1975 a vraiment changé la citoyenneté.",
+          "path": "articles/2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-cathedrale-notre-dame-d-anvers",
+      "title": "La cathédrale Notre-Dame d’Anvers",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-12-02",
+      "summary": "La cathédrale gothique Notre-Dame d’Anvers, construite entre 1352 et 1521, est un monument culturel majeur dont l’histoire mouvementée accompagne des œuvres de Rubens.",
+      "path": "articles/2026-12-02-cathedrale-notre-dame-d-anvers.json",
+      "variants": [
+        {
+          "id": "2026-12-02-cathedrale-notre-dame-d-anvers-b1",
+          "title": "La cathédrale Notre-Dame d'Anvers",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-12-02",
+          "summary": "La cathédrale Notre-Dame d’Anvers est une importante église gothique construite entre 1352 et 1521. Elle est connue pour sa tour de 123 mètres et pour ses tableaux de Rubens.",
+          "path": "articles/2026-12-02-cathedrale-notre-dame-d-anvers-b1.json"
+        },
+        {
+          "id": "2026-12-02-cathedrale-notre-dame-d-anvers-a2",
+          "title": "La cathédrale Notre-Dame d’Anvers",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-12-02",
+          "summary": "Cette cathédrale gothique d’Anvers est un monument important de Belgique. Elle est célèbre pour sa grande tour et ses œuvres d’art religieuses.",
+          "path": "articles/2026-12-02-cathedrale-notre-dame-d-anvers-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-bentley-6-litre",
+      "title": "La Bentley 6½ Litre et la Speed Six : succès sportifs et rachat par Rolls-Royce",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-02",
+      "summary": "La Bentley 6½ Litre, puis la Speed Six, illustre les succès sportifs de Bentley aux 24 Heures du Mans dans les années 1920, avant que des difficultés financières ne conduisent à son rachat par Rolls-Royce.",
+      "path": "articles/2026-12-02-bentley-6-litre.json",
+      "variants": [
+        {
+          "id": "2026-12-02-bentley-6-litre-b1",
+          "title": "La Bentley 6½ Litre et la Speed Six",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-02",
+          "summary": "La Bentley 6½ Litre et sa version Speed Six sont des voitures de luxe des années 1920. La Speed Six a gagné deux fois aux 24 Heures du Mans et a rendu la marque célèbre.",
+          "path": "articles/2026-12-02-bentley-6-litre-b1.json"
+        },
+        {
+          "id": "2026-12-02-bentley-6-litre-a2",
+          "title": "La Bentley 6½ Litre et la Speed Six",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-02",
+          "summary": "La Bentley 6½ Litre est une voiture de luxe des années 1920. Sa version Speed Six a gagné les 24 Heures du Mans en 1929 et 1930.",
+          "path": "articles/2026-12-02-bentley-6-litre-a2.json"
+        }
+      ]
+    }
+  ]
+}

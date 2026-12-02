@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-02-mozambique-le-periple-du-passage-du-statut-d-autochtone-a-ce-b1",
+  "title": "Du statut d’autochtone à la citoyenneté mozambicaine",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "Au Mozambique, le statut d’autochtone a longtemps limité les droits des Africains sous la domination portugaise. Malgré l’abolition de ce statut en 1961, l’indépendance de 1975 n’a pas supprimé toutes les inégalités.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Sous l’Empire portugais, entre 1505 et 1974 environ, le mot « autochtone » n’était pas seulement descriptif.",
+        "Il désignait une catégorie juridique qui fixait les droits et les devoirs des Africains du Mozambique.",
+        "Les communautés africaines, comme les Ronga et les Changan, étaient donc traitées de façon inégale par l’État colonial."
+      ]
+    },
+    {
+      "sentences": [
+        "Le système colonial distinguait les « autochtones », les « assimilés » et les citoyens portugais.",
+        "La plupart des Africains restaient classés comme « autochtones ».",
+        "Ils avaient donc un accès très limité à l’éducation, aux emplois qualifiés et à la fonction publique.",
+        "L’école préparait souvent les Africains à des postes moins importants dans l’économie coloniale."
+      ]
+    },
+    {
+      "sentences": [
+        "À la campagne, les impôts, le travail obligatoire et l’économie coloniale réglaient la vie des autochtones.",
+        "Dans le sud du Mozambique, beaucoup d’hommes partaient travailler dans les mines d’Afrique du Sud.",
+        "L’argent envoyé aux familles aidait l’économie locale, mais la migration dépendait aussi d’un système régional."
+      ]
+    },
+    {
+      "sentences": [
+        "Le colonialisme contrôlait aussi la terre et les autorités locales.",
+        "L’État pouvait délimiter des territoires et remplacer des autorités selon ses intérêts.",
+        "En 1961, le Portugal a officiellement aboli le statut d’autochtone.",
+        "Mais l’égalité juridique n’a pas supprimé les inégalités sociales et économiques."
+      ]
+    },
+    {
+      "sentences": [
+        "Le vrai changement arrive avec l’indépendance du Mozambique, le 25 juin 1975.",
+        "Les Africains deviennent alors la majorité politique d’un État indépendant.",
+        "Pourtant, le pays hérite d’une population peu scolarisée et d’une économie dépendante.",
+        "La citoyenneté est obtenue, mais les inégalités restent fortes."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autochtone"
+    },
+    {
+      "term": "assimilés"
+    },
+    {
+      "term": "juridique"
+    },
+    {
+      "term": "fonction publique"
+    },
+    {
+      "term": "obligatoire"
+    },
+    {
+      "term": "migration"
+    },
+    {
+      "term": "délimiter"
+    },
+    {
+      "term": "scolarisée"
+    },
+    {
+      "term": "citoyenneté"
+    },
+    {
+      "term": "indépendance"
+    },
+    {
+      "term": "qualifiés"
+    },
+    {
+      "term": "colonial"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "D’après l’article, qu’impliquait le classement de la plupart des Africains comme « autochtones » ?",
+      "options": [
+        "Ils étaient dispensés d’impôts et de travail obligatoire.",
+        "Ils pouvaient difficilement étudier ou obtenir des emplois qualifiés et des postes dans l’administration.",
+        "Ils formaient la majorité des citoyens portugais avant 1961.",
+        "Ils dirigeaient les autorités locales et délimitaient les territoires."
+      ],
+      "answerIndex": 1,
+      "evidence": "Ils avaient donc un accès très limité à l’éducation, aux emplois qualifiés et à la fonction publique.",
+      "explanation": "Le passage indique que cette catégorie restreignait fortement l’école, les emplois qualifiés et l’administration ; les autres options inversent ce constat ou ajoutent des droits et des rôles non mentionnés."
+    },
+    {
+      "id": "q2",
+      "prompt": "En 1961, qu’est-ce que l’abolition officielle du statut d’autochtone a changé d’après l’article ?",
+      "options": [
+        "Elle a supprimé immédiatement toutes les inégalités sociales et économiques.",
+        "Elle a mis fin au système des autorités locales contrôlées par l’État.",
+        "Elle a établi l’égalité juridique, sans faire disparaître les inégalités sociales et économiques.",
+        "Elle a provoqué l’indépendance du Mozambique le 25 juin 1975."
+      ],
+      "answerIndex": 2,
+      "evidence": "Mais l’égalité juridique n’a pas supprimé les inégalités sociales et économiques.",
+      "explanation": "Le texte présente 1961 comme une abolition officielle qui ne suffit pas à effacer les écarts réels ; l’indépendance est présentée plus loin comme un changement distinct."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel rôle joue le passage sur l’indépendance de 1975 dans l’article ?",
+      "options": [
+        "Il montre que la citoyenneté politique est acquise, mais que des difficultés héritées du colonialisme demeurent.",
+        "Il explique que les impôts et le travail obligatoire ont cessé avant 1975.",
+        "Il prouve que l’économie mozambicaine est devenue indépendante et scolarisée après 1975.",
+        "Il décrit surtout le départ des hommes vers les mines d’Afrique du Sud."
+      ],
+      "answerIndex": 0,
+      "evidence": "La citoyenneté est obtenue, mais les inégalités restent fortes.",
+      "explanation": "La fin de l’article oppose un vrai changement politique à la persistance de problèmes hérités ; les autres options déplacent le propos vers l’économie, l’école ou la migration."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que dit l’article sur les hommes du sud du Mozambique partis travailler dans les mines d’Afrique du Sud ?",
+      "options": [
+        "Ils quittaient le sud principalement pour éviter les impôts et le travail obligatoire.",
+        "Les familles recevaient de l’argent, mais l’économie locale n’en profitait pas.",
+        "Leur départ a mis fin au système régional des mines.",
+        "Les transferts d’argent aidaient les proches et l’économie locale, mais la migration restait liée à un cadre régional."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’argent envoyé aux familles aidait l’économie locale, mais la migration dépendait aussi d’un système régional.",
+      "explanation": "Le texte associe l’argent envoyé au soutien des familles et à l’économie locale, tout en rattachant la migration à un cadre régional ; les autres réponses nient ce soutien ou ajoutent des motivations absentes."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "从原住民身份到莫桑比克公民身份",
+      "summary": "在莫桑比克，原住民身份在葡萄牙统治下长期限制非洲人的权利。尽管该身份于1961年被废除，1975年的独立并未消除所有不平等。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "在葡萄牙帝国统治下，约1505年至1974年间，“原住民”一词并不只是描述性的。",
+            "它指的是一种法律类别，规定莫桑比克非洲人的权利和义务。",
+            "因此，诸如龙加人和尚甘人等非洲社群受到殖民国家的不平等对待。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民制度区分“原住民”、“同化者”和葡萄牙公民。",
+            "大多数非洲人仍被归为“原住民”。",
+            "因此，他们接受教育、获得技术工作和进入公职的机会非常有限。",
+            "学校常常把非洲人培养为殖民经济中较次要的职位。"
+          ]
+        },
+        {
+          "sentences": [
+            "在农村，税收、强制劳动和殖民经济支配着原住民的生活。",
+            "在莫桑比克南部，许多男子前往南非的矿场工作。",
+            "寄给家里的钱帮助了当地经济，但迁移也依赖一个区域体系。"
+          ]
+        },
+        {
+          "sentences": [
+            "殖民主义还控制土地和地方当局。",
+            "国家可以根据自身利益划定领土并替换当局。",
+            "1961年，葡萄牙正式废除了原住民身份。",
+            "但法律上的平等并未消除社会和经济不平等。"
+          ]
+        },
+        {
+          "sentences": [
+            "真正的变化随着莫桑比克于1975年6月25日独立而到来。",
+            "非洲人随后成为一个独立国家的政治多数。",
+            "然而，该国继承的是受教育程度低的人口和依赖型经济。",
+            "公民身份获得了，但不平等仍然严重。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autochtone": "原住民；殖民法律中指被归为土著、权利受限的非洲人。",
+        "assimilés": "同化者；殖民制度中接受葡萄牙语言文化、法律地位介于原住民与葡萄牙公民之间的人。",
+        "juridique": "法律的；与法律地位、权利和义务相关。",
+        "fonction publique": "公职；政府行政部门的职位。",
+        "obligatoire": "强制的；必须履行的，如殖民时期的强制劳动。",
+        "migration": "迁移；人口为工作等原因从一个地区移动到另一地区。",
+        "délimiter": "划定；确定领土或区域的边界。",
+        "scolarisée": "受过学校教育的；有受教育经历的。",
+        "citoyenneté": "公民身份；作为国家成员享有权利并承担义务的资格。",
+        "indépendance": "独立；国家摆脱殖民统治而自主。",
+        "qualifiés": "有技能的；需要专业训练或资格的（如工作）。",
+        "colonial": "殖民的；与殖民统治和殖民地制度相关的。"
+      },
+      "questions": {
+        "q1": "原文在说明多数非洲人被列为“原住民”后指出，他们受教育、技术工种和公职的机会非常有限；第二项把这一限制概括为难以读书或获得技术工作和行政职位，因而正确。第一项说免税和免强制劳动，与原文描述的限制相反；第三项把“原住民”说成葡萄牙公民多数，混淆了殖民分类；第四项说他们领导地方当局并划定领土，而原文说殖民国家控制土地和地方当局。",
+        "q2": "原文明确说1961年的正式废除带来法律平等，却没有消除社会和经济不平等；第三项保留了“法律平等”和“不平等仍在”这两个要点。第一项说立即消除所有不平等，与原文相反；第二项说终结地方当局制度，文中没有把1961年与这一点相连；第四项把独立说成1961年废除的直接结果，但文章把1975年独立作为另一阶段。",
+        "q3": "结尾段把1975年独立称为真正的变化，同时指出国家继承受教育程度低的人口和依赖型经济，并总结“公民身份获得，但不平等仍强”；第一项正确表达政治公民身份已获得而殖民遗留困难仍在。第二项把税收和强制劳动停止说成1975年前，文中没有这一时间关系；第三项说经济已独立并普及教育，属于过度推断；第四项讲的是前一段的矿场迁移，不是独立段的作用。",
+        "q4": "原文说寄回家的钱帮助当地经济，但迁移也依赖区域体系；第四项用“汇款支持亲属、带动当地经济、与区域安排有关”概括，没有把原因简化为避税。第一项说主要为了逃避税收和强制劳动，文中未给出这一主要动机；第二项否认当地经济受益，与原文“帮助当地经济”相反；第三项说离开终结区域矿场体系，而原文说迁移依赖该区域体系。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文章，大多数非洲人被归为“原住民”意味着什么？",
+          "options": [
+            "他们被免除税收和强制劳动。",
+            "他们难以读书，或很难获得技术工作和行政职位。",
+            "他们在1961年前构成葡萄牙公民的大多数。",
+            "他们领导地方当局并划定领土。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文章，1961年正式废除原住民身份带来了什么改变？",
+          "options": [
+            "它立即消除了所有社会和经济不平等。",
+            "它终结了由国家控制的地方当局制度。",
+            "它确立了法律上的平等，但并未消除社会和经济不平等。",
+            "它导致了莫桑比克于1975年6月25日独立。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章中关于1975年独立的段落起什么作用？",
+          "options": [
+            "它表明政治公民身份已经获得，但殖民主义遗留的困难仍然存在。",
+            "它说明税收和强制劳动在1975年前已经停止。",
+            "它证明1975年后莫桑比克经济已独立并普及教育。",
+            "它主要描述男子前往南非矿场工作。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文章，应如何概括南部莫桑比克男子前往南非矿场工作的情况？",
+          "options": [
+            "他们离开南部主要是为了逃避税收和强制劳动。",
+            "家庭收到钱，但当地经济并未从中受益。",
+            "他们的离开终结了区域性的矿场体系。",
+            "汇款既支持留在家乡的亲属，也带动当地经济，而人口流动与区域性的安排有关。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Mozambique : le périple du passage du statut d'« autochtone » à celui de citoyen",
+    "authors": [
+      "Tirso Sitoe"
+    ],
+    "translators": [
+      "Divine Sindjoun"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/01/303923/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "id": "2026-12-02-bentley-6-litre",
+  "title": "La Bentley 6½ Litre et la Speed Six : succès sportifs et rachat par Rolls-Royce",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-02",
+  "summary": "La Bentley 6½ Litre, puis la Speed Six, illustre les succès sportifs de Bentley aux 24 Heures du Mans dans les années 1920, avant que des difficultés financières ne conduisent à son rachat par Rolls-Royce.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La Bentley 6½ Litre est une automobile sportive de luxe développée par le constructeur britannique Bentley dans la seconde moitié des années 1920.",
+        "Destinée à la compétition, elle doit remplacer la Bentley 3 Litre, première voiture de la marque, qui a remporté les 24 Heures du Mans en 1924.",
+        "Créée en 1923 sur le circuit de la Sarthe, cette course d’endurance attire rapidement de nombreuses équipes, et Bentley y engage officiellement des voitures dès 1925."
+      ]
+    },
+    {
+      "sentences": [
+        "Comme la concurrence devient plus vive et que les vitesses augmentent, Bentley développe son premier moteur six cylindres en ligne de 6,6 litres, capable de produire 147 ch.",
+        "Pourtant, la 6½ Litre connaît plusieurs déboires en course, notamment une usure alarmante des pneus, ce qui met l’entreprise dans une situation difficile."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1928, Bentley lance une version plus performante grâce à un second carburateur : la Speed Six.",
+        "Cette voiture redore l’image de la 6½ Litre grâce à deux victoires consécutives aux 24 Heures du Mans, en 1929 et 1930.",
+        "Elle succède ainsi à la 3 Litre, victorieuse en 1927, et à la 4½ Litre, victorieuse en 1928.",
+        "Ces résultats rendent la Speed Six célèbre et renforcent la réputation de Bentley au début du XXe siècle."
+      ]
+    },
+    {
+      "sentences": [
+        "Techniquement, la Speed Six se distingue par un taux de compression plus élevé et un carburateur supplémentaire, ce qui porte sa puissance à 180 ch, puis à 200 ch en 1929.",
+        "Sa vitesse maximale atteint environ 150 km/h.",
+        "La 6½ Litre est produite à 363 exemplaires entre 1926 et 1930, tandis que la Speed Six est fabriquée à 182 exemplaires de 1928 à 1930."
+      ]
+    },
+    {
+      "sentences": [
+        "En mars 1930, Woolf Barnato parie 200 livres qu’une Speed Six peut rejoindre Londres avant que le Train bleu n’atteigne Calais.",
+        "Avec Dale Bourne, il affronte la pluie et le brouillard, puis gagne le pari avec seulement quatre minutes d’avance.",
+        "Cependant, l’amende infligée en France pour avoir couru sur routes ouvertes dépasse ses gains."
+      ]
+    },
+    {
+      "sentences": [
+        "Au début des années 1930, la crise économique aggrave les difficultés financières de Bentley, dont les voitures très chères se vendent mal.",
+        "En 1931, W. O. Bentley doit vendre son entreprise, et Rolls-Royce l’achète en novembre pour 125 175 livres."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "constructeur"
+    },
+    {
+      "term": "endurance"
+    },
+    {
+      "term": "concurrence"
+    },
+    {
+      "term": "déboires"
+    },
+    {
+      "term": "alarmante"
+    },
+    {
+      "term": "carburateur"
+    },
+    {
+      "term": "taux de compression"
+    },
+    {
+      "term": "exemplaires"
+    },
+    {
+      "term": "infligée"
+    },
+    {
+      "term": "routes ouvertes"
+    },
+    {
+      "term": "crise économique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Bentley développe-t-il son premier moteur six cylindres en ligne ?",
+      "options": [
+        "Pour remplacer immédiatement la Bentley 3 Litre en compétition",
+        "Parce que la concurrence s’intensifie et que les vitesses augmentent",
+        "Pour corriger l’usure des pneus constatée sur la 6½ Litre",
+        "Pour respecter une nouvelle règle des 24 Heures du Mans"
+      ],
+      "answerIndex": 1,
+      "evidence": "Comme la concurrence devient plus vive et que les vitesses augmentent, Bentley développe son premier moteur six cylindres en ligne de 6,6 litres, capable de produire 147 ch.",
+      "explanation": "Le texte relie le développement du moteur six cylindres à la concurrence plus vive et à l’augmentation des vitesses, non à une règle nouvelle ni à l’usure des pneus."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle conséquence les déboires en course de la 6½ Litre ont-ils eue pour Bentley ?",
+      "options": [
+        "La marque a arrêté la production de la 6½ Litre dès 1926.",
+        "La 6½ Litre a perdu ses deux victoires au Mans.",
+        "L’entreprise s’est retrouvée dans une situation difficile.",
+        "Bentley a remplacé son moteur six cylindres par un moteur quatre cylindres."
+      ],
+      "answerIndex": 2,
+      "evidence": "Pourtant, la 6½ Litre connaît plusieurs déboires en course, notamment une usure alarmante des pneus, ce qui met l’entreprise dans une situation difficile.",
+      "explanation": "Le texte indique explicitement que ces déboires placent l’entreprise en difficulté ; il ne dit pas que la production s’arrête ni que les victoires sont perdues."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel effet les victoires de la Speed Six aux 24 Heures du Mans en 1929 et 1930 ont-elles sur la 6½ Litre ?",
+      "options": [
+        "Elles améliorent l’image de la 6½ Litre.",
+        "Elles rendent la 6½ Litre plus chère à produire.",
+        "Elles obligent Bentley à cesser la compétition.",
+        "Elles font de la 6½ Litre la première voiture de la marque."
+      ],
+      "answerIndex": 0,
+      "evidence": "Cette voiture redore l’image de la 6½ Litre grâce à deux victoires consécutives aux 24 Heures du Mans, en 1929 et 1930.",
+      "explanation": "Les victoires de la Speed Six servent à redorer l’image de la 6½ Litre ; le texte ne parle ni d’un coût de production accru ni d’un arrêt de la compétition."
+    },
+    {
+      "id": "q4",
+      "prompt": "Selon l’article, qu’est-ce qui distingue techniquement la Speed Six ?",
+      "options": [
+        "Un moteur six cylindres de 6,6 litres et une vitesse de 150 km/h",
+        "Un seul carburateur et une puissance de 147 ch",
+        "Une production limitée à 182 exemplaires entre 1928 et 1930",
+        "Un taux de compression plus élevé et un carburateur supplémentaire"
+      ],
+      "answerIndex": 3,
+      "evidence": "Techniquement, la Speed Six se distingue par un taux de compression plus élevé et un carburateur supplémentaire, ce qui porte sa puissance à 180 ch, puis à 200 ch en 1929.",
+      "explanation": "La distinction technique annoncée est le taux de compression plus élevé et le carburateur supplémentaire ; les autres éléments concernent la production, la vitesse ou une puissance incorrecte."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelles quantités de production l’article indique-t-il pour la 6½ Litre et la Speed Six ?",
+      "options": [
+        "182 exemplaires pour la 6½ Litre et 363 pour la Speed Six",
+        "363 exemplaires pour la 6½ Litre et 182 pour la Speed Six",
+        "363 exemplaires pour chacune des deux voitures",
+        "182 exemplaires pour la 6½ Litre et 200 pour la Speed Six"
+      ],
+      "answerIndex": 1,
+      "evidence": "La 6½ Litre est produite à 363 exemplaires entre 1926 et 1930, tandis que la Speed Six est fabriquée à 182 exemplaires de 1928 à 1930.",
+      "explanation": "Le texte attribue 363 exemplaires à la 6½ Litre et 182 à la Speed Six ; les options qui inversent ces chiffres ou les additionnent sont donc fausses."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel résultat inattendu le pari de Woolf Barnato a-t-il produit ?",
+      "options": [
+        "Il a perdu son pari de 200 livres face au Train bleu.",
+        "Le Train bleu est arrivé à Calais avec quatre minutes d’avance.",
+        "Il a gagné le pari, mais l’amende française a dépassé ses gains.",
+        "Il a été arrêté en France et n’a pas atteint Londres."
+      ],
+      "answerIndex": 2,
+      "evidence": "Cependant, l’amende infligée en France pour avoir couru sur routes ouvertes dépasse ses gains.",
+      "explanation": "Barnato gagne le pari, mais l’amende reçue en France pour avoir couru sur routes ouvertes est supérieure à ses gains ; il n’a donc pas perdu face au Train bleu."
+    },
+    {
+      "id": "q7",
+      "prompt": "Pourquoi Bentley doit-il vendre son entreprise en 1931 ?",
+      "options": [
+        "Parce que ses voitures très chères se vendent mal dans la crise économique",
+        "Parce que la Speed Six a échoué aux 24 Heures du Mans",
+        "Parce que Rolls-Royce refuse de lui vendre des moteurs",
+        "Parce que l’amende du pari de Barnato a ruiné la marque"
+      ],
+      "answerIndex": 0,
+      "evidence": "Au début des années 1930, la crise économique aggrave les difficultés financières de Bentley, dont les voitures très chères se vendent mal.",
+      "explanation": "La vente de l’entreprise s’explique par des difficultés financières aggravées par la crise et par la mauvaise vente de voitures très chères, non par un échec sportif ou l’amende du pari."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "宾利 6½ Litre 与 Speed Six：赛车成功与被劳斯莱斯收购",
+      "summary": "宾利 6½ Litre 以及后来的 Speed Six，体现了宾利在20世纪20年代勒芒24小时耐力赛中的赛车成功，之后财务困难导致其被劳斯莱斯收购。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "宾利 6½ Litre 是英国制造商宾利在20世纪20年代后半期开发的一款豪华跑车。",
+            "它专为竞赛而设计，旨在取代该品牌的第一款汽车——1924年赢得勒芒24小时耐力赛的宾利 3 Litre。",
+            "这项耐力赛于1923年在萨尔特赛道创办，很快吸引了许多车队，而宾利从1925年起正式派出赛车参赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "由于竞争变得更加激烈且速度不断提高，宾利开发了其首款6.6升直列六缸发动机，可输出147马力。",
+            "然而，6½ Litre 在比赛中遭遇了多次挫折，尤其是轮胎磨损令人担忧，这使公司陷入困境。"
+          ]
+        },
+        {
+          "sentences": [
+            "1928年，宾利借助第二个化油器推出了一款性能更强的版本：Speed Six。",
+            "这款车凭借1929年和1930年在勒芒24小时耐力赛上的连续两次胜利，挽回了6½ Litre的形象。",
+            "它由此接替了1927年获胜的3 Litre和1928年获胜的4½ Litre。",
+            "这些成绩使Speed Six声名鹊起，并在20世纪初增强了宾利的声誉。"
+          ]
+        },
+        {
+          "sentences": [
+            "在技术上，Speed Six 的显著特点是更高的压缩比和一个额外的化油器，这使其功率达到180马力，并在1929年提升至200马力。",
+            "其最高速度约为150公里/小时。",
+            "6½ Litre 在1926年至1930年间生产了363辆，而 Speed Six 在1928年至1930年间制造了182辆。"
+          ]
+        },
+        {
+          "sentences": [
+            "1930年3月，伍尔夫·巴纳托以200英镑打赌，一辆Speed Six能在蓝色列车到达加来之前抵达伦敦。",
+            "他与戴尔·伯恩一起面对雨雾，最终仅以四分钟的优势赢得赌局。",
+            "然而，因在开放道路上竞速而在法国被处以的罚款超过了他的收益。"
+          ]
+        },
+        {
+          "sentences": [
+            "20世纪30年代初，经济危机加剧了宾利的财务困难，其非常昂贵的汽车销路不佳。",
+            "1931年，W. O. 宾利不得不卖掉自己的公司，劳斯莱斯于11月以125 175英镑将其买下。"
+          ]
+        }
+      ],
+      "glossary": {
+        "constructeur": "制造商，指生产汽车的企业。",
+        "endurance": "耐力赛，指长时间持续行驶的赛车比赛。",
+        "concurrence": "竞争，指其他厂商或车队带来的对抗压力。",
+        "déboires": "挫折、失利，指比赛中遇到的不顺。",
+        "alarmante": "令人担忧的，表示程度严重到引起警觉。",
+        "carburateur": "化油器，发动机中用于混合燃油和空气的部件。",
+        "taux de compression": "压缩比，气缸内混合气被压缩的程度。",
+        "exemplaires": "辆/件，指生产出的汽车数量单位。",
+        "infligée": "被处以的，常用于罚款或处罚。",
+        "routes ouvertes": "开放道路，指未封闭、供公众通行的道路。",
+        "crise économique": "经济危机，指经济严重衰退的时期。"
+      },
+      "questions": {
+        "q1": "原文把开发首款6.6升直列六缸发动机直接归因于竞争更激烈和速度提高，因此正确选项是第二项“因为竞争加剧且速度提高”。第一项说立即取代3 Litre，文中3 Litre是首款车且用于竞赛，但开发动机的原因并非立即取代；第三项把轮胎磨损当成原因，实际轮胎磨损是6½ Litre后来的比赛挫折；第四项提到新规则，文中没有依据。",
+        "q2": "原文明确说6½ Litre在比赛中多次受挫，尤其轮胎磨损令人担忧，这使公司陷入困境，所以正确选项是第三项“公司陷入了困境”。第一项停产时间与后文1926至1930生产363辆不符；第二项说失去两次胜利，文中没有；第四项说换成四缸发动机，文中没有。",
+        "q3": "原文说Speed Six凭借1929年和1930年勒芒连续胜利“挽回了6½ Litre的形象”，因此正确选项是第一项“它们改善了6½ Litre的形象”。第二项生产成本、第三项停止竞赛文中均未提及；第四项与事实相反，品牌首款车是3 Litre。",
+        "q4": "原文说技术上的区别是更高的压缩比和额外化油器，所以正确选项是第四项“更高的压缩比和一个额外的化油器”。第一项把6.6升六缸和150公里/小时当作技术区别，但这是6½ Litre/Speed Six共同背景或最高速度，不是题干所问的显著技术区别；第二项说一个化油器和147马力，与Speed Six的额外化油器和180/200马力不符；第三项是产量，不是技术特征。",
+        "q5": "原文明确说6½ Litre在1926至1930年生产363辆，而Speed Six在1928至1930年生产182辆，所以正确选项是第二项“6½ Litre生产363辆，Speed Six生产182辆”。第一项把数字对调；第三项说两款各363辆；第四项把Speed Six的产量误写成200，均与原文不符。",
+        "q6": "原文先说他与戴尔·伯恩仅以四分钟优势赢得赌局，随后又说因在开放道路竞速而在法国被处的罚款超过收益，因此正确选项是第三项“他赢了赌局，但法国罚款超过了他的收益”。第一项说输掉赌局与原文相反；第二项把四分钟优势安到蓝色列车上，原文是巴纳托一方领先；第四项说被捕且未到伦敦，文中没有。",
+        "q7": "原文说20世纪30年代初经济危机加剧了宾利的财务困难，其非常昂贵的汽车销路不佳，随后1931年不得不卖公司，所以正确选项是第一项“因为其非常昂贵的汽车在经济危机中销路不佳”。第二项说Speed Six在勒芒失败，与它1929和1930年获胜相反；第三项说劳斯莱斯拒卖发动机，文中没有；第四项把巴纳托的罚款当成主因，原文只说罚款超过其个人收益，并未说毁掉品牌。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么宾利要开发其首款直列六缸发动机？",
+          "options": [
+            "为了在竞赛中立即取代宾利 3 Litre",
+            "因为竞争加剧且速度提高",
+            "为了纠正6½ Litre上发现的轮胎磨损",
+            "为了遵守勒芒24小时耐力赛的新规则"
+          ]
+        },
+        "q2": {
+          "prompt": "6½ Litre在比赛中的挫折给宾利带来了什么后果？",
+          "options": [
+            "该品牌从1926年起就停止了6½ Litre的生产。",
+            "6½ Litre失去了它在勒芒的两次胜利。",
+            "公司陷入了困境。",
+            "宾利将其六缸发动机替换为四缸发动机。"
+          ]
+        },
+        "q3": {
+          "prompt": "Speed Six在1929年和1930年勒芒24小时耐力赛上的胜利对6½ Litre有什么影响？",
+          "options": [
+            "它们改善了6½ Litre的形象。",
+            "它们使6½ Litre的生产成本更高。",
+            "它们迫使宾利停止竞赛。",
+            "它们使6½ Litre成为该品牌的第一款汽车。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文章，Speed Six在技术上有什么显著特点？",
+          "options": [
+            "一台6.6升六缸发动机和150公里/小时的速度",
+            "一个化油器和147马力的功率",
+            "1928年至1930年间限量生产182辆",
+            "更高的压缩比和一个额外的化油器"
+          ]
+        },
+        "q5": {
+          "prompt": "文章指出6½ Litre和Speed Six的产量分别是多少？",
+          "options": [
+            "6½ Litre生产182辆，Speed Six生产363辆",
+            "6½ Litre生产363辆，Speed Six生产182辆",
+            "两款车各生产363辆",
+            "6½ Litre生产182辆，Speed Six生产200辆"
+          ]
+        },
+        "q6": {
+          "prompt": "伍尔夫·巴纳托的打赌产生了什么意外结果？",
+          "options": [
+            "他在与蓝色列车的打赌中输掉了200英镑。",
+            "蓝色列车提前四分钟到达加来。",
+            "他赢了赌局，但法国罚款超过了他的收益。",
+            "他在法国被捕，没有到达伦敦。"
+          ]
+        },
+        "q7": {
+          "prompt": "为什么宾利在1931年必须卖掉自己的公司？",
+          "options": [
+            "因为其非常昂贵的汽车在经济危机中销路不佳",
+            "因为Speed Six在勒芒24小时耐力赛中失败",
+            "因为劳斯莱斯拒绝向其出售发动机",
+            "因为巴纳托打赌的罚款毁了该品牌"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Bentley 6½ Litre",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=234469730",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-02",
+    "revisionId": "234469730"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-02",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}
