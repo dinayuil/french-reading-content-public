@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person",
+      "title": "Chine-Afrique : une exemption de visa qui révèle une asymétrie",
+      "level": "B2",
+      "theme": "politique",
+      "date": "2026-12-03",
+      "summary": "La Chine prolonge jusqu’en 2028 son exemption unilatérale de visa pour 49 pays, dont 35 européens, sans inclure l’Afrique, ce qui révèle une asymétrie dans la coopération sino-africaine.",
+      "path": "articles/2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person.json",
+      "variants": [
+        {
+          "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-b1",
+          "title": "La Chine prolonge l’exemption de visa, mais l’Afrique reste absente",
+          "level": "B1",
+          "theme": "politique",
+          "date": "2026-12-03",
+          "summary": "La Chine prolonge l’exemption de visa pour 49 pays jusqu’en 2028, mais aucun pays africain ne figure sur la liste. Le texte analyse ce déséquilibre dans la coopération sino-africaine.",
+          "path": "articles/2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-b1.json"
+        },
+        {
+          "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-a2",
+          "title": "Visa : la Chine ouvre à 49 pays, pas à l’Afrique",
+          "level": "A2",
+          "theme": "politique",
+          "date": "2026-12-03",
+          "summary": "La Chine prolonge une exemption de visa pour 49 pays, dont 35 en Europe, mais aucun en Afrique. Cette décision montre que la mobilité africaine reste secondaire dans la coopération sino-africaine.",
+          "path": "articles/2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-clairegoutte",
+      "title": "Clairegoutte, une commune rurale des Vosges saônoises",
+      "level": "B2",
+      "theme": "géographie",
+      "date": "2026-12-03",
+      "summary": "Située en Haute-Saône, Clairegoutte est une commune rurale marquée par la forêt, un passé protestant et minier, ainsi qu’un patrimoine architectural préservé.",
+      "path": "articles/2026-12-03-clairegoutte.json",
+      "variants": [
+        {
+          "id": "2026-12-03-clairegoutte-b1",
+          "title": "Clairegoutte, un village rural de Haute-Saône",
+          "level": "B1",
+          "theme": "géographie",
+          "date": "2026-12-03",
+          "summary": "Clairegoutte est un village rural de Haute-Saône, entouré de forêts et marqué par le protestantisme et l’exploitation des houillères voisines.",
+          "path": "articles/2026-12-03-clairegoutte-b1.json"
+        },
+        {
+          "id": "2026-12-03-clairegoutte-a2",
+          "title": "Clairegoutte, un village rural de Haute-Saône",
+          "level": "A2",
+          "theme": "géographie",
+          "date": "2026-12-03",
+          "summary": "Clairegoutte est un petit village rural de Haute-Saône. Il est marqué par la forêt du Chérimont, le protestantisme et un patrimoine ancien.",
+          "path": "articles/2026-12-03-clairegoutte-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-anesthesie",
+      "title": "L’anesthésie : endormir pour soigner sans douleur",
+      "level": "B2",
+      "theme": "santé",
+      "date": "2026-12-03",
+      "summary": "L’anesthésie endort partiellement ou totalement un patient pour éviter la douleur, tandis que l’anesthésiste adapte les produits, surveille l’opération et prévient les risques.",
+      "path": "articles/2026-12-03-anesthesie.json",
+      "variants": [
+        {
+          "id": "2026-12-03-anesthesie-b1",
+          "title": "L’anesthésie : endormir pour soigner",
+          "level": "B1",
+          "theme": "santé",
+          "date": "2026-12-03",
+          "summary": "L’anesthésie permet d’endormir un patient pour qu’il ne souffre pas pendant une opération. Elle demande une préparation sérieuse et une surveillance constante.",
+          "path": "articles/2026-12-03-anesthesie-b1.json"
+        },
+        {
+          "id": "2026-12-03-anesthesie-a2",
+          "title": "L’anesthésie, pour ne pas avoir mal",
+          "level": "A2",
+          "theme": "santé",
+          "date": "2026-12-03",
+          "summary": "L’anesthésie endort le patient pendant une opération. Elle évite la douleur et demande des précautions avant et après.",
+          "path": "articles/2026-12-03-anesthesie-a2.json"
+        }
+      ]
+    }
+  ]
+}

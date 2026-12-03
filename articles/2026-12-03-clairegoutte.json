@@ -1,0 +1,315 @@
+{
+  "id": "2026-12-03-clairegoutte",
+  "title": "Clairegoutte, une commune rurale des Vosges saônoises",
+  "level": "B2",
+  "theme": "géographie",
+  "date": "2026-12-03",
+  "summary": "Située en Haute-Saône, Clairegoutte est une commune rurale marquée par la forêt, un passé protestant et minier, ainsi qu’un patrimoine architectural préservé.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Clairegoutte se trouve en Haute-Saône, dans la région Bourgogne-Franche-Comté, au sein des Vosges saônoises.",
+        "Cette commune rurale occupe un territoire vallonné dont l’altitude varie entre 305 et 590 mètres.",
+        "La forêt du Chérimont recouvre la majeure partie de son espace, tandis que des zones agricoles complètent le paysage."
+      ]
+    },
+    {
+      "sentences": [
+        "Fondée au Moyen Âge, la localité a été profondément influencée par le protestantisme, très présent dans le pays de Montbéliard.",
+        "Au XVIIIe siècle, l’exploitation des houillères voisines et l’artisanat ont favorisé la prospérité du village.",
+        "Plusieurs demeures anciennes témoignent encore de cette période, et le cœur historique conserve une architecture originale.",
+        "Deux ensembles y sont inscrits au patrimoine historique."
+      ]
+    },
+    {
+      "sentences": [
+        "Le temple protestant, reconstruit au XVIIIe siècle, constitue l’un des monuments remarquables de la commune.",
+        "L’ancien presbytère abrite aujourd’hui un gîte d’étape destiné notamment aux randonneurs.",
+        "De son côté, une ferme-clouterie restaurée grâce à Robert Altmann accueille des expositions et le festival Les Musicales de Clairegoutte."
+      ]
+    },
+    {
+      "sentences": [
+        "Clairegoutte dépend économiquement de Lure et de l’aire urbaine de Belfort-Montbéliard, où travaille une grande partie de ses habitants.",
+        "Malgré son caractère rural, la commune bénéficie d’un accès relativement rapide à ces pôles grâce à un réseau routier dense.",
+        "Les services de santé et les commerces importants se trouvent toutefois dans les communes voisines, notamment à Ronchamp ou à Lure."
+      ]
+    },
+    {
+      "sentences": [
+        "La commune est classée en zone de montagne depuis 2016 et son territoire présente une sensibilité sismique modérée.",
+        "Depuis 2018, un réseau de chaleur alimenté par une chaufferie bois énergie approvisionne des bâtiments communaux et quelques logements.",
+        "La station d’épuration, achevée en 2015, utilise des filtres plantés de roseaux afin de traiter les eaux usées."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "vallonné"
+    },
+    {
+      "term": "houillères"
+    },
+    {
+      "term": "prospérité"
+    },
+    {
+      "term": "presbytère"
+    },
+    {
+      "term": "ferme-clouterie"
+    },
+    {
+      "term": "sismique"
+    },
+    {
+      "term": "chaufferie"
+    },
+    {
+      "term": "épuration"
+    },
+    {
+      "term": "roseaux"
+    },
+    {
+      "term": "saônoises"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "D’après le premier paragraphe, comment se répartissent les différents espaces sur le territoire de Clairegoutte ?",
+      "options": [
+        "Les zones agricoles y sont majoritaires, la forêt n’occupant que quelques parcelles.",
+        "La forêt du Chérimont y domine, les zones agricoles venant s’y ajouter.",
+        "Le bâti y occupe l’essentiel de l’espace, devant la forêt et les cultures.",
+        "La forêt et les zones agricoles y couvrent des surfaces équivalentes."
+      ],
+      "answerIndex": 1,
+      "evidence": "La forêt du Chérimont recouvre la majeure partie de son espace, tandis que des zones agricoles complètent le paysage.",
+      "explanation": "Le texte indique que la forêt recouvre la plus grande partie du territoire et que les zones agricoles s’y ajoutent. Les options qui inversent cette répartition ou qui supposent des surfaces équivalentes ne sont pas soutenues."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pour quelle raison le village a-t-il connu la prospérité au XVIIIe siècle ?",
+      "options": [
+        "Grâce à la reconstruction du temple protestant à cette période.",
+        "Grâce à son classement en zone de montagne et à sa sensibilité sismique.",
+        "Grâce au développement des services de santé dans les communes voisines.",
+        "Grâce aux mines proches et aux activités artisanales."
+      ],
+      "answerIndex": 3,
+      "evidence": "Au XVIIIe siècle, l’exploitation des houillères voisines et l’artisanat ont favorisé la prospérité du village.",
+      "explanation": "La prospérité est rattachée explicitement aux houillères voisines et à l’artisanat. La reconstruction du temple appartient à la même époque, mais le texte ne la présente pas comme la cause de cet enrichissement."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel usage actuel est associé à chacun des deux lieux patrimoniaux ?",
+      "options": [
+        "L’ancien presbytère sert de gîte d’étape, tandis que la ferme-clouterie accueille des expositions et un festival.",
+        "L’ancien presbytère accueille les expositions et le festival, tandis que la ferme-clouterie sert de gîte d’étape.",
+        "La ferme-clouterie est utilisée comme gîte d’étape, et l’ancien presbytère accueille le festival.",
+        "L’ancien presbytère sert de gîte, et la ferme-clouterie est uniquement utilisée pour le festival, sans expositions."
+      ],
+      "answerIndex": 0,
+      "evidence": "De son côté, une ferme-clouterie restaurée grâce à Robert Altmann accueille des expositions et le festival Les Musicales de Clairegoutte.",
+      "explanation": "La phrase d’appui attribue les expositions et le festival à la ferme-clouterie ; le gîte d’étape est associé à l’ancien presbytère dans la phrase précédente. Les options qui inversent les deux lieux ou suppriment l’une des fonctions sont donc fausses."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que montre le quatrième paragraphe sur l’activité économique des habitants ?",
+      "options": [
+        "La commune dispose de commerces importants qui lui permettent de ne plus dépendre de Lure.",
+        "Les habitants travaillent principalement dans les services de santé de Ronchamp.",
+        "Une proportion importante des habitants travaille dans les pôles urbains voisins.",
+        "Le réseau routier dense a réduit la dépendance économique envers Belfort-Montbéliard."
+      ],
+      "answerIndex": 2,
+      "evidence": "Clairegoutte dépend économiquement de Lure et de l’aire urbaine de Belfort-Montbéliard, où travaille une grande partie de ses habitants.",
+      "explanation": "Le texte situe dans ces pôles urbains l’emploi d’une grande partie des habitants. Les commerces importants et les services de santé sont au contraire présentés comme situés dans les communes voisines."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment fonctionne l’équipement de chauffage installé depuis 2018 ?",
+      "options": [
+        "Il traite les eaux usées des bâtiments communaux grâce à des filtres plantés de roseaux.",
+        "Il chauffe des bâtiments communaux et quelques logements au moyen d’une chaufferie bois énergie.",
+        "Il fournit du bois énergie uniquement aux logements des randonneurs du gîte d’étape.",
+        "Il remplace la station d’épuration achevée en 2015 pour l’ensemble de la commune."
+      ],
+      "answerIndex": 1,
+      "evidence": "Depuis 2018, un réseau de chaleur alimenté par une chaufferie bois énergie approvisionne des bâtiments communaux et quelques logements.",
+      "explanation": "Le réseau de chaleur utilise une chaufferie bois énergie pour approvisionner des bâtiments communaux et quelques logements. Les autres options confondent cet équipement avec la station d’épuration ou restreignent à tort son usage."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle phrase résume le mieux le contenu général de l’article ?",
+      "options": [
+        "L’article compare surtout Clairegoutte aux communes de Ronchamp et de Lure pour expliquer leurs services.",
+        "L’article retrace uniquement l’histoire du protestantisme dans le pays de Montbéliard.",
+        "L’article décrit en détail le festival Les Musicales de Clairegoutte et son organisation.",
+        "L’article présente Clairegoutte à travers son milieu, son histoire, son patrimoine et ses équipements."
+      ],
+      "answerIndex": 3,
+      "evidence": "Clairegoutte se trouve en Haute-Saône, dans la région Bourgogne-Franche-Comté, au sein des Vosges saônoises.",
+      "explanation": "Le texte enchaîne la localisation, le passé protestant et houiller, les monuments, la dépendance économique et les infrastructures récentes. Les autres propositions réduisent l’article à un aspect secondaire ou à une comparaison qui n’en constitue pas le sujet principal."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "克莱尔古特：索恩地区孚日的一座乡村市镇",
+      "summary": "克莱尔古特位于上索恩省，是一座乡村市镇，以森林、新教和采矿历史以及保存完好的建筑遗产为特征。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "克莱尔古特位于上索恩省，属于勃艮第-弗朗什-孔泰大区，地处索恩地区孚日。",
+            "这座乡村市镇占据一片起伏的丘陵地带，海拔在305至590米之间。",
+            "谢里蒙森林覆盖其大部分空间，而农业区则补足景观。"
+          ]
+        },
+        {
+          "sentences": [
+            "该地建于中世纪，深受在蒙贝利亚尔地区非常盛行的新教影响。",
+            "18世纪，邻近煤矿的开采和手工业促进了村庄的繁荣。",
+            "若干古老宅邸至今仍见证这一时期，历史中心保留着独特的建筑。",
+            "其中有两组建筑被列入历史遗产。"
+          ]
+        },
+        {
+          "sentences": [
+            "新教教堂于18世纪重建，是该市镇引人注目的纪念碑之一。",
+            "旧长老会住宅如今设有一处中途客栈，主要面向徒步者。",
+            "另一方面，一座得益于罗贝尔·阿尔特曼而修复的农场-制钉工场接待展览和克莱尔古特音乐节。"
+          ]
+        },
+        {
+          "sentences": [
+            "克莱尔古特在经济上依赖吕尔和贝尔福-蒙贝利亚尔城市圈，其大部分居民在那里工作。",
+            "尽管具有乡村特点，该市镇仍借助密集的道路网相对快速地到达这些中心。",
+            "不过，卫生服务和重要商店位于邻近市镇，尤其是龙尚或吕尔。"
+          ]
+        },
+        {
+          "sentences": [
+            "该市镇自2016年起被列为山区，其境内具有中等地震敏感性。",
+            "自2018年起，一个由木质能源锅炉房供能的供热网为市政建筑和少量住宅供应能源。",
+            "2015年完工的污水处理站使用芦苇种植滤池来处理废水。"
+          ]
+        }
+      ],
+      "glossary": {
+        "vallonné": "地形起伏、有丘陵的。",
+        "houillères": "煤矿，指开采煤炭的矿井或煤田。",
+        "prospérité": "繁荣、兴旺的经济或社会状况。",
+        "presbytère": "长老会住宅，指新教牧师或神职人员的住所。",
+        "ferme-clouterie": "兼有制钉或金属钉制作活动的农庄或乡村建筑。",
+        "sismique": "与地震有关的；地震敏感性指受地震影响的程度。",
+        "chaufferie": "锅炉房，集中生产热能（供暖）的设施。",
+        "épuration": "净化，尤指废水的处理净化。",
+        "roseaux": "芦苇，常用于人工湿地或种植滤池的植物。",
+        "saônoises": "与索恩河或上索恩地区有关的（阴性复数形容词）。"
+      },
+      "questions": {
+        "q1": "第一段说谢里蒙森林覆盖“其空间的大部分”，农业区只是“补足景观”。因此，森林面积最大、农业区附加其间的说法最符合原文；把农业区说成多数或让森林与农业区面积相等，都与“大部分/补足”不符；建筑占主要空间在文中没有依据。",
+        "q2": "原文明确把18世纪的繁荣与“邻近煤矿的开采”和“手工业”联系起来。新教教堂重建虽发生在同一世纪，但文中没有把它说成繁荣原因；列为山区、地震敏感性以及邻镇卫生服务都属于其他段落或无关信息。",
+        "q3": "支持句把展览和音乐节归于农场-制钉工场；前一句则说旧长老会住宅设有中途客栈。因此正确关系是旧长老会住宅作客栈、农场-制钉工场办展览和音乐节。把两者对调、只保留节日而删去展览，都会与原文冲突。",
+        "q4": "第四段说克莱尔古特在经济上依赖吕尔和贝尔福-蒙贝利亚尔城市圈，并指出“大部分居民”在那里工作。因此第三项最准确；第一项与依赖关系相反，第二项把卫生服务所在处误作主要工作地，第四项把道路便利误解为减少经济依赖。",
+        "q5": "原文说自2018年起，供热网由木质能源锅炉房供能，为市政建筑和少量住宅供暖。第二项复述这一机制；第一项把它与污水处理站混淆，第三项把服务对象错误地限于中途客栈徒步者，第四项把供热设备说成取代污水处理站。",
+        "q6": "文章先讲地理位置和森林/农业景观，再讲新教与采矿历史、建筑遗产，随后讲经济依赖和近年基础设施。第四项覆盖这些方面；其余选项只抓住比较、宗教史或音乐节等次要或局部内容，不能概括全文。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据第一段，克莱尔古特境内的不同空间如何分布？",
+          "options": [
+            "农业区占多数，森林只覆盖少量地块。",
+            "谢里蒙森林占主导，农业区则补充其间。",
+            "建筑占据主要空间，超过森林和耕地。",
+            "森林和农业区覆盖面积相等。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么该村庄在18世纪经历繁荣？",
+          "options": [
+            "由于这一时期新教教堂的重建。",
+            "由于被列为山区及其地震敏感性。",
+            "由于邻近市镇卫生服务的发展。",
+            "由于附近煤矿和手工业活动。"
+          ]
+        },
+        "q3": {
+          "prompt": "两处遗产地各自与什么当前用途相关联？",
+          "options": [
+            "旧长老会住宅用作中途客栈，而农场-制钉工场接待展览和音乐节。",
+            "旧长老会住宅接待展览和音乐节，而农场-制钉工场用作中途客栈。",
+            "农场-制钉工场用作中途客栈，旧长老会住宅接待音乐节。",
+            "旧长老会住宅用作客栈，而农场-制钉工场仅用于音乐节，没有展览。"
+          ]
+        },
+        "q4": {
+          "prompt": "第四段说明了居民的什么经济活动？",
+          "options": [
+            "该市镇拥有重要商店，使其不再依赖吕尔。",
+            "居民主要在龙尚的卫生服务部门工作。",
+            "相当一部分居民在邻近城市中心工作。",
+            "密集的道路网减少了对贝尔福-蒙贝利亚尔的经济依赖。"
+          ]
+        },
+        "q5": {
+          "prompt": "自2018年起安装的供暖设备如何运作？",
+          "options": [
+            "它借助芦苇种植滤池处理市政建筑的废水。",
+            "它通过木质能源锅炉房为市政建筑和一些住宅供暖。",
+            "它只向中途客栈的徒步者住宅提供木质能源。",
+            "它取代2015年完工的污水处理站，服务于整个市镇。"
+          ]
+        },
+        "q6": {
+          "prompt": "哪句话最能概括文章的整体内容？",
+          "options": [
+            "文章主要将克莱尔古特与龙尚和吕尔市镇比较，以解释它们的服务。",
+            "文章只追溯蒙贝利亚尔地区新教的历史。",
+            "文章详细描述克莱尔古特音乐节及其组织。",
+            "文章通过环境、历史、遗产和设施介绍克莱尔古特。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Clairegoutte",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241312107",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "241312107"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-03-clairegoutte-e0dcf39c1adb.jpg",
+    "alt": "Clairegoutte.",
+    "author": "A.BourgeoisP",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-08_-_Clairegoutte_-_14.JPG?oldid=957819617",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 452354,
+    "sha256": "e0dcf39c1adb1d2d39e482888906bb51318511dc859c5f6f51e516d057dbf4d6",
+    "fileRevisionId": "957819617",
+    "retrievedAt": "2026-12-03"
+  }
+}

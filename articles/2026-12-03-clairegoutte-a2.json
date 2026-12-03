@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-03-clairegoutte-a2",
+  "title": "Clairegoutte, un village rural de Haute-Saône",
+  "level": "A2",
+  "theme": "géographie",
+  "date": "2026-12-03",
+  "summary": "Clairegoutte est un petit village rural de Haute-Saône. Il est marqué par la forêt du Chérimont, le protestantisme et un patrimoine ancien.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Clairegoutte est une commune française.",
+        "Elle se trouve dans la Haute-Saône, en Bourgogne-Franche-Comté.",
+        "Le village est dans une région vallonnée, près des Vosges saônoises."
+      ]
+    },
+    {
+      "sentences": [
+        "En 2023, la commune comptait 347 habitants.",
+        "La forêt du Chérimont couvre plus de la moitié du territoire.",
+        "Beaucoup d’habitants travaillent hors de la commune.",
+        "La commune est classée en zone de montagne depuis 2016."
+      ]
+    },
+    {
+      "sentences": [
+        "Clairegoutte est fondée au Moyen Âge.",
+        "Le protestantisme a marqué le village.",
+        "Au XIXe siècle, des mineurs travaillaient dans les houillères proches."
+      ]
+    },
+    {
+      "sentences": [
+        "Le village a un cœur historique préservé.",
+        "On trouve un temple protestant et une ancienne ferme classée.",
+        "Un incendie a détruit la mairie en 2019."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd’hui, Clairegoutte est un village rural.",
+        "Il dépend de Lure et de Montbéliard pour l’emploi et les commerces.",
+        "Un gîte accueille les randonneurs."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "vallonnée"
+    },
+    {
+      "term": "saônoises"
+    },
+    {
+      "term": "Chérimont"
+    },
+    {
+      "term": "territoire"
+    },
+    {
+      "term": "classée"
+    },
+    {
+      "term": "protestantisme"
+    },
+    {
+      "term": "houillères"
+    },
+    {
+      "term": "préservé"
+    },
+    {
+      "term": "incendie"
+    },
+    {
+      "term": "randonneurs"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Où se trouve Clairegoutte ?",
+      "options": [
+        "Dans la Haute-Saône, en Bourgogne-Franche-Comté.",
+        "Dans le Doubs, en Bourgogne-Franche-Comté.",
+        "Dans les Vosges, en Grand Est.",
+        "Dans la Haute-Saône, en Alsace."
+      ],
+      "answerIndex": 0,
+      "evidence": "Elle se trouve dans la Haute-Saône, en Bourgogne-Franche-Comté.",
+      "explanation": "Le texte indique la Haute-Saône et la Bourgogne-Franche-Comté. Les autres options changent de département ou de région."
+    },
+    {
+      "id": "q2",
+      "prompt": "Combien d’habitants la commune comptait-elle en 2023 ?",
+      "options": [
+        "374 habitants",
+        "437 habitants",
+        "347 habitants",
+        "473 habitants"
+      ],
+      "answerIndex": 2,
+      "evidence": "En 2023, la commune comptait 347 habitants.",
+      "explanation": "Le chiffre donné pour 2023 est 347. Les autres nombres modifient l’ordre des chiffres."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que s’est-il passé à la mairie en 2019 ?",
+      "options": [
+        "Elle a été classée monument historique.",
+        "Elle a été détruite par un incendie.",
+        "Elle a accueilli un temple protestant.",
+        "Elle a été transférée à Lure."
+      ],
+      "answerIndex": 1,
+      "evidence": "Un incendie a détruit la mairie en 2019.",
+      "explanation": "Le texte parle d’un incendie qui a détruit la mairie cette année-là. Les autres événements ne sont pas associés à la mairie en 2019."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle idée générale correspond le mieux à l’article ?",
+      "options": [
+        "Clairegoutte est une grande ville industrielle de Bourgogne-Franche-Comté.",
+        "Clairegoutte est un village de montagne sans habitants permanents.",
+        "Clairegoutte est une commune près de Paris connue pour ses commerces.",
+        "Clairegoutte est un village rural de Haute-Saône avec une histoire et des services pour les visiteurs."
+      ],
+      "answerIndex": 3,
+      "evidence": "Aujourd’hui, Clairegoutte est un village rural.",
+      "explanation": "L’article présente un village rural de Haute-Saône, avec un cœur historique et un gîte pour les randonneurs. Les autres options contredisent ces informations."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "克莱尔古特，上索恩省的一个乡村",
+      "summary": "克莱尔古特是上索恩省的一个小乡村。它带有谢里蒙森林、新教和古老遗产的印记。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "克莱尔古特是法国的一个市镇。",
+            "它位于勃艮第-弗朗什-孔泰大区的上索恩省。",
+            "这个村庄位于丘陵起伏的地区，靠近上索恩的孚日山地。"
+          ]
+        },
+        {
+          "sentences": [
+            "2023年，该市镇有347名居民。",
+            "谢里蒙森林覆盖了超过一半的市镇面积。",
+            "许多居民在市镇以外工作。",
+            "该市镇自2016年起被列为山区。"
+          ]
+        },
+        {
+          "sentences": [
+            "克莱尔古特建于中世纪。",
+            "新教给这个村庄留下了印记。",
+            "19世纪时，矿工们在附近的煤矿工作。"
+          ]
+        },
+        {
+          "sentences": [
+            "村庄有一个保存完好的历史中心。",
+            "那里有一座新教教堂和一座被列为保护建筑的古老农舍。",
+            "2019年，一场火灾摧毁了市政厅。"
+          ]
+        },
+        {
+          "sentences": [
+            "如今，克莱尔古特是一个乡村。",
+            "在就业和商业方面，它依赖吕尔和蒙贝利亚尔。",
+            "一家乡村民宿接待徒步者。"
+          ]
+        }
+      ],
+      "glossary": {
+        "vallonnée": "起伏的、丘陵起伏的；文中指地形多丘陵。",
+        "saônoises": "与索恩河地区有关的；Vosges saônoises 指上索恩省境内的孚日山地。",
+        "Chérimont": "谢里蒙，文中指上索恩省的一处森林。",
+        "territoire": "领土、辖区；这里指市镇所辖的地域范围。",
+        "classée": "被列为、被归入某一类别；文中指该市镇被列为山区。",
+        "protestantisme": "新教。",
+        "houillères": "煤矿。",
+        "préservé": "保存完好的、受保护的。",
+        "incendie": "火灾。",
+        "randonneurs": "徒步旅行者。"
+      },
+      "questions": {
+        "q1": "原文说它位于上索恩省、勃艮第-弗朗什-孔泰大区，因此第一项“在上索恩省，勃艮第-弗朗什-孔泰大区。”与证据一致。第二项把省改为杜省，第三项改为孚日省和大东部大区，第四项把大区改为阿尔萨斯大区，均与原文不符。",
+        "q2": "原文明确说2023年该市镇有347名居民，因此第三项“347名居民”与数字相符。第一项374、第二项437、第四项473都改动了数字或数字顺序，不能对应原文的347。",
+        "q3": "原文说2019年一场火灾摧毁了市政厅，因此第二项“它被一场火灾摧毁。”正确。第一项说列为历史古迹、第三项说接待新教教堂、第四项说迁到吕尔，都不是文中与2019年市政厅相关的事件。",
+        "q4": "原文以“如今，克莱尔古特是一个乡村”概括其现状，并提到历史中心和接待徒步者的民宿，因此第四项“克莱尔古特是上索恩省的一个乡村，拥有历史和游客服务。”最符合全文。第一项说大型工业城市，第二项说没有永久居民的山地村庄，第三项说巴黎附近以商业闻名的市镇，均与文章信息矛盾。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "克莱尔古特位于哪里？",
+          "options": [
+            "在上索恩省，勃艮第-弗朗什-孔泰大区。",
+            "在杜省，勃艮第-弗朗什-孔泰大区。",
+            "在孚日省，大东部大区。",
+            "在上索恩省，阿尔萨斯大区。"
+          ]
+        },
+        "q2": {
+          "prompt": "2023年该市镇有多少居民？",
+          "options": [
+            "374名居民",
+            "437名居民",
+            "347名居民",
+            "473名居民"
+          ]
+        },
+        "q3": {
+          "prompt": "2019年市政厅发生了什么？",
+          "options": [
+            "它被列为历史古迹。",
+            "它被一场火灾摧毁。",
+            "它曾设有一座新教教堂。",
+            "它被迁到了吕尔。"
+          ]
+        },
+        "q4": {
+          "prompt": "哪一总体观点最符合文章？",
+          "options": [
+            "克莱尔古特是勃艮第-弗朗什-孔泰大区的一座大型工业城市。",
+            "克莱尔古特是一个没有永久居民的山地村庄。",
+            "克莱尔古特是巴黎附近一个以商业闻名的市镇。",
+            "克莱尔古特是上索恩省的一个乡村，拥有历史和游客服务。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Clairegoutte",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241312107",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "241312107"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-03-clairegoutte-a2-e0dcf39c1adb.jpg",
+    "alt": "Clairegoutte.",
+    "author": "A.BourgeoisP",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-08_-_Clairegoutte_-_14.JPG?oldid=957819617",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 452354,
+    "sha256": "e0dcf39c1adb1d2d39e482888906bb51318511dc859c5f6f51e516d057dbf4d6",
+    "fileRevisionId": "957819617",
+    "retrievedAt": "2026-12-03"
+  }
+}

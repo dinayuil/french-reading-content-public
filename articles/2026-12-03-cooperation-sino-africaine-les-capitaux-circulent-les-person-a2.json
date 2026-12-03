@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-a2",
+  "title": "Visa : la Chine ouvre à 49 pays, pas à l’Afrique",
+  "level": "A2",
+  "theme": "politique",
+  "date": "2026-12-03",
+  "summary": "La Chine prolonge une exemption de visa pour 49 pays, dont 35 en Europe, mais aucun en Afrique. Cette décision montre que la mobilité africaine reste secondaire dans la coopération sino-africaine.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le 1er décembre 2026, la Chine a prolongé une exemption de visa.",
+        "Elle est unilatérale et dure jusqu’au 31 décembre 2028.",
+        "Elle concerne 49 pays, dont 35 européens, mais aucun pays africain."
+      ]
+    },
+    {
+      "sentences": [
+        "Le sommet du FOCAC de 2024 a parlé d’une « communauté de tous les temps ».",
+        "Pourtant, la mobilité des citoyens reste absente des accords concrets.",
+        "La Chine prévoit 30 projets de connectivité entre 2025 et 2027, et des formations sans objectif clair sur les visas."
+      ]
+    },
+    {
+      "sentences": [
+        "Pékin a lancé cette exemption fin 2023 et l’a renouvelée plusieurs fois.",
+        "La politique choisit des pays selon le tourisme, le pouvoir d’achat et les risques.",
+        "L’Afrique, avec 54 États, n’y figure pas."
+      ]
+    },
+    {
+      "sentences": [
+        "Pour les Africains, le problème ne concerne pas seulement l’entrée.",
+        "Une étude de 2014 sur Guangzhou montre des difficultés pour renouveler les visas.",
+        "Les accords avec l’Afrique concernent surtout les passeports diplomatiques, pas les étudiants ou les touristes."
+      ]
+    },
+    {
+      "sentences": [
+        "Plusieurs pays africains facilitent l’entrée des Chinois.",
+        "La Chine ne fait pas la même chose pour les Africains, ce qui montre une hiérarchie des priorités."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "exemption"
+    },
+    {
+      "term": "unilatérale"
+    },
+    {
+      "term": "FOCAC"
+    },
+    {
+      "term": "connectivité"
+    },
+    {
+      "term": "pouvoir d’achat"
+    },
+    {
+      "term": "passeports diplomatiques"
+    },
+    {
+      "term": "hiérarchie"
+    },
+    {
+      "term": "priorités"
+    },
+    {
+      "term": "mobilité"
+    },
+    {
+      "term": "renouveler"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que fait la Chine le 1er décembre 2026 ?",
+      "options": [
+        "Elle continue à permettre l’entrée sans visa à des personnes de certains pays.",
+        "Elle supprime l’entrée sans visa pour tous les pays européens.",
+        "Elle ajoute les 54 États africains à la liste des pays sans visa.",
+        "Elle réserve l’entrée sans visa aux personnes avec un passeport diplomatique."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le 1er décembre 2026, la Chine a prolongé une exemption de visa.",
+      "explanation": "À cette date, la mesure existante est prolongée : l’entrée sans visa reste possible pour les ressortissants de pays choisis. Le texte ne dit pas qu’elle est supprimée, étendue à l’Afrique ou limitée aux passeports diplomatiques."
+    },
+    {
+      "id": "q2",
+      "prompt": "Selon le texte, sur quoi la Chine se base-t-elle pour choisir les pays sans visa ?",
+      "options": [
+        "Sur la langue du pays, sa taille et sa religion.",
+        "Sur le nombre de touristes, l’argent des habitants et les dangers.",
+        "Sur les accords concernant les passeports diplomatiques.",
+        "Sur le nombre de projets de connectivité déjà finis."
+      ],
+      "answerIndex": 1,
+      "evidence": "La politique choisit des pays selon le tourisme, le pouvoir d’achat et les risques.",
+      "explanation": "La liste dépend de trois éléments : le tourisme, le pouvoir d’achat et les risques. Les autres options mentionnent des critères qui ne sont pas donnés pour cette sélection."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que montre l’étude de 2014 sur Guangzhou ?",
+      "options": [
+        "Les Africains peuvent avoir des difficultés à garder un visa valide.",
+        "Les Chinois doivent demander un visa pour aller en Afrique.",
+        "Tous les étudiants africains reçoivent un passeport diplomatique.",
+        "Les touristes européens vont rarement à Guangzhou."
+      ],
+      "answerIndex": 0,
+      "evidence": "Une étude de 2014 sur Guangzhou montre des difficultés pour renouveler les visas.",
+      "explanation": "L’étude parle de problèmes au moment de renouveler les visas, c’est-à-dire de prolonger le droit de rester. Les autres options ne sont pas liées à cette étude."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle idée générale le texte défend-il sur les visas ?",
+      "options": [
+        "La Chine ouvre son visa à tous les pays, y compris en Afrique.",
+        "La Chine et l’Afrique ont les mêmes règles pour les visas.",
+        "La Chine refuse les visas aux touristes européens.",
+        "La Chine ouvre son visa à certains pays, mais pas aux pays africains."
+      ],
+      "answerIndex": 3,
+      "evidence": "La Chine ne fait pas la même chose pour les Africains, ce qui montre une hiérarchie des priorités.",
+      "explanation": "Le texte insiste sur le fait que l’exemption concerne 49 pays, mais aucun pays africain. Les autres options contredisent cette différence ou donnent une information fausse sur les Européens."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "签证：中国向49个国家开放，但不包括非洲",
+      "summary": "中国把对49个国家的免签措施延长，其中35个在欧洲，但非洲国家一个也没有。这一决定表明，非洲人的流动在中非合作中仍属次要。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "2026年12月1日，中国延长了一项免签措施。",
+            "该措施是单方面的，持续到2028年12月31日。",
+            "它涉及49个国家，其中35个是欧洲国家，但没有任何非洲国家。"
+          ]
+        },
+        {
+          "sentences": [
+            "2024年的中非合作论坛峰会谈到了“全天候共同体”。",
+            "然而，公民的流动仍未出现在具体协议中。",
+            "中国计划在2025年至2027年间开展30个互联互通项目，并提供培训，但在签证方面没有明确目标。"
+          ]
+        },
+        {
+          "sentences": [
+            "北京于2023年底启动这项免签措施，并多次续延。",
+            "该政策根据旅游、购买力和风险来选择国家。",
+            "拥有54个国家的非洲不在其中。"
+          ]
+        },
+        {
+          "sentences": [
+            "对非洲人来说，问题不仅仅在于入境。",
+            "2014年一项关于广州的研究显示，续签签证存在困难。",
+            "与非洲的协议主要涉及外交护照，而不是学生或游客。"
+          ]
+        },
+        {
+          "sentences": [
+            "多个非洲国家为中国人的入境提供便利。",
+            "中国没有对非洲人采取同样做法，这显示出优先次序上的等级差别。"
+          ]
+        }
+      ],
+      "glossary": {
+        "exemption": "免除某项义务或限制；文中指免签，即某些国家的公民入境时无需事先申请签证。",
+        "unilatérale": "由一方单独决定并实施，不要求对方采取对等措施。",
+        "FOCAC": "中非合作论坛，中国与非洲国家开展集体对话与合作的平台。",
+        "connectivité": "交通、通信、基础设施等之间的连接与联通程度。",
+        "pouvoir d’achat": "个人或家庭用收入能够购买商品和服务的能力。",
+        "passeports diplomatiques": "发给外交人员等特定人员的护照，通常享有特定便利。",
+        "hiérarchie": "按重要性或优先程度排列的等级次序。",
+        "priorités": "被认为应优先处理或重视的事项。",
+        "mobilité": "人员在不同国家或地区之间往来、旅行或居住的流动性。",
+        "renouveler": "使到期或即将到期的证件、许可等继续有效；文中指续签签证。"
+      },
+      "questions": {
+        "q1": "原文说中国在这一天延长了已有的免签措施，因此是让选定国家的人员继续无需事先办签证入境。原文没有说取消欧洲免签、把非洲54国加入名单，或只限外交护照；第二项、第三项和第四项都与原文不符。",
+        "q2": "原文列出选择标准为旅游、购买力与风险，第二项只是用更具体的说法表达这三点：游客数量对应旅游，居民购买力对应购买力，各类风险对应风险。第一项、第三项和第四项提到的语言、面积、宗教、外交护照协议或已完成项目数量，都不是文中给出的筛选依据。",
+        "q3": "原文提到该研究显示续签签证有困难；续签就是延长居留或入境许可的有效期，因此第一项“难以让签证持续有效”是对这一意思的概括。第二项谈中国人赴非签证，第三项把外交护照泛化到所有非洲学生，第四项谈欧洲游客去广州，均不是该研究的内容。",
+        "q4": "原文强调免签涉及49国却没有一个非洲国家，并说中国没有对非洲人采取同样做法，显示优先次序上的等级差别，因此总体观点是开放只覆盖部分国家而不包括非洲。第一项说包括非洲、第二项说规则相同，都与这一差别相反；第三项说拒绝欧洲游客，也与文中35个欧洲国家在名单内不符。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "2026年12月1日，中国做了什么？",
+          "options": [
+            "它继续允许某些国家的人员免签入境。",
+            "它取消对所有欧洲国家的免签入境。",
+            "它把54个非洲国家加入免签名单。",
+            "它把免签入境保留给持外交护照的人员。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，中国选择免签国家时依据什么？",
+          "options": [
+            "国家的语言、面积和宗教。",
+            "游客数量、居民购买力以及各类风险。",
+            "有关外交护照的协议。",
+            "已经完成的互联互通项目数量。"
+          ]
+        },
+        "q3": {
+          "prompt": "2014年关于广州的研究显示了什么？",
+          "options": [
+            "非洲人可能难以让签证持续有效。",
+            "中国人去非洲必须申请签证。",
+            "所有非洲学生都获得外交护照。",
+            "欧洲游客很少去广州。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于签证，文本总体上主张什么观点？",
+          "options": [
+            "中国向所有国家开放签证，包括非洲国家。",
+            "中国和非洲对签证有相同规则。",
+            "中国拒绝给欧洲游客签证。",
+            "中国向一些国家开放签证，但不向非洲国家开放。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Coopération sino-africaine : les capitaux circulent, les personnes attendent",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/02/304438/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-03",
+    "publishedAt": "2026-12-02",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

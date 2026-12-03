@@ -1,0 +1,293 @@
+{
+  "id": "2026-12-03-anesthesie-b1",
+  "title": "L’anesthésie : endormir pour soigner",
+  "level": "B1",
+  "theme": "santé",
+  "date": "2026-12-03",
+  "summary": "L’anesthésie permet d’endormir un patient pour qu’il ne souffre pas pendant une opération. Elle demande une préparation sérieuse et une surveillance constante.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’anesthésie est un acte médical fait par un médecin spécialiste, l’anesthésiste.",
+        "Il endort un patient pour une intervention douloureuse, afin qu’il ne souffre pas.",
+        "Elle peut être partielle ou totale.",
+        "Le mot vient du grec et signifie « absence de sensations »."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant des milliers d’années, on a fait des opérations douloureuses sans anesthésie efficace.",
+        "Les médecins travaillaient vite pour réduire la douleur, et on essayait l’alcool ou la fumée de plantes.",
+        "La vraie révolution arrive avec l’éther en 1846 : on le mettait sur un mouchoir.",
+        "Plus tard, d’autres produits moins dangereux ont été découverts, et l’anesthésie présente presque plus de risques aujourd’hui."
+      ]
+    },
+    {
+      "sentences": [
+        "En Belgique et en France, l’anesthésiste parle avec le patient avant l’opération, sauf en cas d’urgence.",
+        "Il demande l’âge, le poids et les allergies pour choisir le produit et la dose.",
+        "Le patient doit venir à jeun : il ne doit pas boire, manger ou prendre un bonbon pendant six à douze heures.",
+        "Le danger principal est de vomir pendant l’opération, car le contenu de l’estomac peut entrer dans les poumons."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant l’opération, l’anesthésiste est toujours présent.",
+        "Il injecte un produit dans le sang pour endormir le patient, puis un gaz garde le sommeil avec un masque.",
+        "Il surveille le cœur et peut réanimer le patient en cas de problème.",
+        "La respiration ralentit, donc une machine force la respiration artificielle."
+      ]
+    },
+    {
+      "sentences": [
+        "Une anesthésie générale utilise souvent plusieurs produits, comme un myorelaxant, un curare et un hypnotique.",
+        "Après l’opération, le réveil est souvent rapide, mais le patient est surveillé dans une salle de réveil.",
+        "Pendant 24 heures, il ne doit pas conduire, dormir seul ou prendre des décisions importantes.",
+        "Une anesthésie locale est utilisée pour les dents, les piqûres ou certaines angines, et aussi pour les accouchements."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "anesthésiste"
+    },
+    {
+      "term": "intervention"
+    },
+    {
+      "term": "sensations"
+    },
+    {
+      "term": "efficace"
+    },
+    {
+      "term": "éther"
+    },
+    {
+      "term": "allergies"
+    },
+    {
+      "term": "jeun"
+    },
+    {
+      "term": "estomac"
+    },
+    {
+      "term": "poumons"
+    },
+    {
+      "term": "myorelaxant"
+    },
+    {
+      "term": "hypnotique"
+    },
+    {
+      "term": "accouchements"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que fait l’anesthésiste avant l’opération pour préparer l’anesthésie ?",
+      "options": [
+        "Il vérifie seulement le poids du patient pour décider de la durée de l’opération.",
+        "Il s’informe sur l’âge, le poids et les allergies du patient pour décider du produit et de la dose.",
+        "Il demande l’âge et les allergies, mais la dose est fixée sans tenir compte du poids.",
+        "Il note le poids et les allergies pour choisir la salle de réveil après l’opération."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il demande l’âge, le poids et les allergies pour choisir le produit et la dose.",
+      "explanation": "Le texte indique que l’anesthésiste recueille ces trois informations pour adapter le produit et la dose. Les autres options ajoutent une restriction ou un but absent."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi le patient doit-il venir à jeun avant l’opération ?",
+      "options": [
+        "Pour que l’anesthésiste puisse injecter le produit sans que le patient sente la douleur.",
+        "Pour empêcher la machine de forcer la respiration artificielle pendant l’opération.",
+        "Pour éviter que le patient ne vomisse et que le contenu de son estomac aille dans ses poumons.",
+        "Pour réduire le risque que le patient prenne une décision importante après le réveil."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le danger principal est de vomir pendant l’opération, car le contenu de l’estomac peut entrer dans les poumons.",
+      "explanation": "Le texte relie le jeûne au risque de vomissement et à la possible entrée du contenu gastrique dans les poumons. Les autres options parlent de douleur, de respiration artificielle ou de décisions après le réveil, qui ne sont pas la raison donnée."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que montre le deuxième paragraphe sur l’histoire de l’anesthésie ?",
+      "options": [
+        "Avant 1846, les médecins n’avaient pas de moyen vraiment efficace pour supprimer la douleur.",
+        "Dès l’Antiquité, l’éther était utilisé sur un mouchoir pour endormir les patients.",
+        "Après 1846, l’alcool et la fumée de plantes ont remplacé l’éther.",
+        "Les médecins travaillaient lentement pour rendre les opérations moins douloureuses."
+      ],
+      "answerIndex": 0,
+      "evidence": "La vraie révolution arrive avec l’éther en 1846 : on le mettait sur un mouchoir.",
+      "explanation": "Le passage oppose les opérations douloureuses d’avant à la révolution de 1846, ce qui montre l’absence de moyen vraiment efficace avant cette date. Les autres options inversent les dates ou les produits utilisés."
+    },
+    {
+      "id": "q4",
+      "prompt": "Comment l’anesthésiste endort-il puis maintient-il le sommeil pendant l’opération ?",
+      "options": [
+        "Il donne un bonbon au patient, puis utilise un gaz pour éviter qu’il vomisse.",
+        "Il met de l’éther sur un mouchoir, puis surveille le cœur du patient.",
+        "Il force la respiration avec une machine, sans injecter de produit dans le sang.",
+        "Il injecte d’abord un produit dans le sang, puis fait respirer un gaz avec un masque."
+      ],
+      "answerIndex": 3,
+      "evidence": "Il injecte un produit dans le sang pour endormir le patient, puis un gaz garde le sommeil avec un masque.",
+      "explanation": "Le texte décrit deux étapes : une injection dans le sang pour endormir, puis un gaz avec masque pour maintenir le sommeil. Les autres options reprennent des éléments historiques ou postopératoires mal placés."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que doit éviter le patient pendant 24 heures après l’opération ?",
+      "options": [
+        "Boire, manger ou prendre un bonbon avant de venir à l’opération.",
+        "Conduire, dormir sans surveillance ou prendre des décisions importantes.",
+        "Parler avec l’anesthésiste ou venir à jeun avant l’opération.",
+        "Respirer avec un masque ou être surveillé dans une salle de réveil."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pendant 24 heures, il ne doit pas conduire, dormir seul ou prendre des décisions importantes.",
+      "explanation": "Le texte énumère précisément ces trois activités à éviter pendant 24 heures après l’opération. Les autres options concernent l’avant-opération ou la surveillance habituelle, pas cette consigne."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "麻醉：使人入睡以进行治疗",
+      "summary": "麻醉能让患者在手术期间入睡，从而不感到疼痛。它需要认真的准备和持续的监测。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "麻醉是由专科医生——麻醉医生——进行的一项医疗行为。",
+            "他让患者入睡以进行有痛操作，从而使患者不感到疼痛。",
+            "麻醉可以是局部的，也可以是全身的。",
+            "这个词来自希腊语，意思是“感觉缺失”。"
+          ]
+        },
+        {
+          "sentences": [
+            "数千年来，人们在缺乏有效麻醉的情况下进行过有痛手术。",
+            "医生们为了减轻疼痛而快速操作，人们还尝试过酒精或植物烟雾。",
+            "真正的革命随着1846年的乙醚到来：人们把它放在手帕上。",
+            "后来，人们发现了其他危险性更低的产品，如今麻醉几乎不再有风险。"
+          ]
+        },
+        {
+          "sentences": [
+            "在比利时和法国，除非紧急情况，麻醉医生会在手术前与患者交谈。",
+            "他会询问年龄、体重和过敏情况，以选择产品和剂量。",
+            "患者必须空腹前来：在六到十二小时内不得喝水、进食或吃糖果。",
+            "主要危险是在手术期间呕吐，因为胃内容物可能进入肺部。"
+          ]
+        },
+        {
+          "sentences": [
+            "手术期间，麻醉医生始终在场。",
+            "他往血液中注射一种产品使患者入睡，然后用面罩让一种气体维持睡眠。",
+            "他监测心脏，并在出现问题时可以抢救患者。",
+            "呼吸会减慢，因此机器会强制进行人工呼吸。"
+          ]
+        },
+        {
+          "sentences": [
+            "全身麻醉通常使用多种产品，例如肌肉松弛剂、箭毒和催眠药。",
+            "手术后，苏醒往往很快，但患者会在苏醒室接受监测。",
+            "在24小时内，他不得开车、独自睡觉或做出重要决定。",
+            "局部麻醉用于牙齿、注射或某些咽峡炎，也用于分娩。"
+          ]
+        }
+      ],
+      "glossary": {
+        "anesthésiste": "专门负责麻醉的医生。",
+        "intervention": "此处指手术或有痛医疗操作。",
+        "sensations": "身体对疼痛、触觉等的感觉。",
+        "efficace": "能够达到预期效果。",
+        "éther": "早期用于全身麻醉的一种挥发性液体。",
+        "allergies": "身体对某些物质产生的异常反应。",
+        "jeun": "手术前一段时间不进食、不喝水。",
+        "estomac": "消化器官，食物暂时储存在这里。",
+        "poumons": "呼吸器官，气体交换在此进行。",
+        "myorelaxant": "使肌肉放松的药物。",
+        "hypnotique": "使人入睡或镇静的药物。",
+        "accouchements": "分娩的过程。"
+      },
+      "questions": {
+        "q1": "文中说明麻醉医生会询问年龄、体重和过敏情况，以便选择产品和剂量，因此正确选项是第二项（他了解患者的年龄、体重和过敏情况，以决定产品和剂量）。第一项说只检查体重且目的是决定手术时长，第三项说剂量不考虑体重，第四项说这些信息用于选择苏醒室，均与原文不符。",
+        "q2": "原文把空腹与手术中呕吐的风险联系起来：胃内容物可能进入肺部。因此正确选项是第三项（为了避免患者呕吐，并防止胃内容物进入肺部）。第一项谈注射时不痛，第二项谈人工呼吸，第四项谈苏醒后做决定，都不是文中给出的空腹理由。",
+        "q3": "该段先讲数千年来有痛手术没有有效麻醉，再说1846年乙醚带来真正革命，这说明1846年以前医生没有真正有效的方法消除疼痛，所以正确选项是第一项（1846年之前，医生没有真正有效的方法来消除疼痛）。第二项把乙醚的使用提前到古代，第三项把乙醚与酒精、植物烟雾的先后关系颠倒，第四项说医生工作缓慢，而原文说医生快速操作以减轻疼痛。",
+        "q4": "原文描述两个步骤：先向血液中注射产品使患者入睡，再用面罩让气体维持睡眠，因此正确选项是第四项（他先向血液中注射一种产品，然后让患者通过面罩吸入一种气体）。第一项把糖果和防呕吐混入，第二项是历史做法且未说明维持睡眠，第三项说不用注射且只讲强制呼吸，均不符合原文。",
+        "q5": "原文明确列出术后24小时内不得开车、独自睡觉或做出重要决定，所以正确选项是第二项（开车、无人看护地睡觉或做出重要决定）。第一项和第三项涉及术前空腹或与麻醉医生交谈，第四项涉及术中用面罩呼吸和苏醒室监测，都不是这条24小时内的禁令。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "手术前，麻醉医生为准备麻醉会做什么？",
+          "options": [
+            "他只检查患者的体重，以决定手术时长。",
+            "他了解患者的年龄、体重和过敏情况，以决定产品和剂量。",
+            "他询问年龄和过敏情况，但剂量是在不考虑体重的情况下固定的。",
+            "他记录体重和过敏情况，以选择手术后的苏醒室。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么患者手术前必须空腹前来？",
+          "options": [
+            "为了让麻醉医生注射产品时患者感觉不到疼痛。",
+            "为了防止机器在手术期间强制进行人工呼吸。",
+            "为了避免患者呕吐，并防止胃内容物进入肺部。",
+            "为了降低患者苏醒后做出重要决定的风险。"
+          ]
+        },
+        "q3": {
+          "prompt": "第二段关于麻醉史说明了什么？",
+          "options": [
+            "1846年之前，医生没有真正有效的方法来消除疼痛。",
+            "从古代起，人们就把乙醚放在手帕上使患者入睡。",
+            "1846年之后，酒精和植物烟雾取代了乙醚。",
+            "医生们工作缓慢，以使手术不那么疼痛。"
+          ]
+        },
+        "q4": {
+          "prompt": "手术期间，麻醉医生如何使患者入睡并维持睡眠？",
+          "options": [
+            "他给患者一颗糖果，然后用一种气体防止患者呕吐。",
+            "他把乙醚放在手帕上，然后监测患者的心脏。",
+            "他用机器强制呼吸，而不向血液中注射产品。",
+            "他先向血液中注射一种产品，然后让患者通过面罩吸入一种气体。"
+          ]
+        },
+        "q5": {
+          "prompt": "手术后24小时内，患者必须避免什么？",
+          "options": [
+            "在来手术前喝水、进食或吃糖果。",
+            "开车、无人看护地睡觉或做出重要决定。",
+            "与麻醉医生交谈或手术前空腹前来。",
+            "用面罩呼吸或在苏醒室接受监测。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Anesthésie",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1990454&title=Anesth%C3%A9sie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "1990454"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

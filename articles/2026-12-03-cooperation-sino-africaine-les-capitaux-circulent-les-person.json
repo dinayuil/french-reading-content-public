@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person",
+  "title": "Chine-Afrique : une exemption de visa qui révèle une asymétrie",
+  "level": "B2",
+  "theme": "politique",
+  "date": "2026-12-03",
+  "summary": "La Chine prolonge jusqu’en 2028 son exemption unilatérale de visa pour 49 pays, dont 35 européens, sans inclure l’Afrique, ce qui révèle une asymétrie dans la coopération sino-africaine.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le 1er décembre 2026, la Chine a annoncé la prolongation jusqu’au 31 décembre 2028 de son exemption unilatérale de visa pour 49 pays.",
+        "Selon Xinhua, Mao Ning, porte-parole du ministère des Affaires étrangères, a rendu publique cette décision; 35 pays sont européens et aucun État africain ne figure sur la liste.",
+        "Ce contraste est frappant, car la déclaration du FOCAC de 2024 présentait la relation sino-africaine comme une communauté de tous les temps, sans intégrer la mobilité des citoyens aux instruments concrets."
+      ]
+    },
+    {
+      "sentences": [
+        "Le partenariat a longtemps été associé aux infrastructures, mais Brookings relève que la Chine ne s’est engagée qu’à 30 projets de connectivité entre 2025 et 2027.",
+        "Le plan d’action de Beijing 2025-2027 prévoit des formations, sans faire de la facilitation des visas un objectif explicite.",
+        "Xi Jinping a promis de renforcer les échanges, avec 60 000 opportunités de formation, surtout pour les femmes et les jeunes, et une dizaine d’ateliers Luban."
+      ]
+    },
+    {
+      "sentences": [
+        "L’exemption, lancée fin 2023 et renouvelée plusieurs fois, reste un instrument politique discrétionnaire: Pékin peut l’accorder, l’étendre ou la retirer sans négociation formelle de réciprocité.",
+        "Les pays retenus semblent choisis selon le pouvoir d’achat, les flux touristiques vers la Chine et la maîtrise des risques liés au séjour irrégulier.",
+        "L’Europe représente 35 des 49 pays concernés, alors que l’Afrique, avec ses 54 États, n’y figure pas.",
+        "À Guangzhou, des études montrent que le séjour irrégulier pèse davantage que l’entrée et que le renouvellement des visas dépend de critères locaux."
+      ]
+    },
+    {
+      "sentences": [
+        "L’absence de l’Afrique dans la liste ne signifie pas que Pékin n’a conclu aucun accord avec le continent, mais ces accords concernent presque uniquement les élites officielles.",
+        "Plusieurs accords existent, mais ils sont limités aux passeports diplomatiques ou de service, par exemple avec la Guinée équatoriale depuis 2006 et l’Égypte depuis 2007.",
+        "Reuters cite le Gabon, le Maroc, le Mozambique, la Tunisie, la Zambie, l’Angola et le Bénin parmi les pays qui exemptent les passeports chinois.",
+        "Maurice et les Seychelles ont un accord réciproque pour les passeports ordinaires."
+      ]
+    },
+    {
+      "sentences": [
+        "Cette asymétrie ne semble pas venir d’un refus systématique de Pékin, mais d’une logique qui traite les Africains davantage comme des populations à contrôler que comme des partenaires.",
+        "L’absence de l’Afrique ne relève probablement pas d’un oubli technique: elle révèle une hiérarchie où les capitaux, les marchandises et les projets précèdent les personnes.",
+        "La mobilité humaine demeure donc un angle mort de la coopération sino-africaine, alors qu’elle conditionne les échanges universitaires, entrepreneuriaux et culturels."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "unilatérale"
+    },
+    {
+      "term": "porte-parole"
+    },
+    {
+      "term": "communauté"
+    },
+    {
+      "term": "connectivité"
+    },
+    {
+      "term": "facilitation"
+    },
+    {
+      "term": "discrétionnaire"
+    },
+    {
+      "term": "réciprocité"
+    },
+    {
+      "term": "irrégulier"
+    },
+    {
+      "term": "asymétrie"
+    },
+    {
+      "term": "hiérarchie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que précise l’article sur la liste des 49 pays bénéficiant de l’exemption de visa ?",
+      "options": [
+        "Elle comprend 35 pays européens et exclut les États africains.",
+        "Elle comprend 35 pays africains et exclut les États européens.",
+        "Elle inclut 49 pays européens et aucun État africain.",
+        "Elle inclut des États africains mais seulement 35 pays européens."
+      ],
+      "answerIndex": 0,
+      "evidence": "Selon Xinhua, Mao Ning, porte-parole du ministère des Affaires étrangères, a rendu publique cette décision; 35 pays sont européens et aucun État africain ne figure sur la liste.",
+      "explanation": "Le texte indique explicitement la présence de 35 pays européens et l’absence de tout État africain. Les autres options inversent le nombre de pays européens ou attribuent à l’Afrique une place que la liste ne lui donne pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi l’article qualifie-t-il le contraste de frappant ?",
+      "options": [
+        "Parce que la Chine a supprimé les visas pour 35 pays africains après le FOCAC de 2024.",
+        "Parce que le FOCAC de 2024 impose la réciprocité à tous les pays européens.",
+        "Parce que la déclaration du FOCAC de 2024 présente la relation comme une communauté de tous les temps sans intégrer la mobilité des citoyens aux instruments concrets.",
+        "Parce que la déclaration du FOCAC de 2024 fixe la facilitation des visas comme objectif explicite."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ce contraste est frappant, car la déclaration du FOCAC de 2024 présentait la relation sino-africaine comme une communauté de tous les temps, sans intégrer la mobilité des citoyens aux instruments concrets.",
+      "explanation": "L’article oppose un discours ambitieux sur la relation sino-africaine à l’absence de mesures concrètes sur la mobilité des citoyens. Les autres options attribuent au FOCAC des décisions ou des objectifs que le texte ne lui prête pas."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que dit l’article du plan d’action de Beijing 2025-2027 ?",
+      "options": [
+        "Il prévoit 30 projets de connectivité et supprime les visas pour les élites.",
+        "Il mentionne des formations mais ne fait pas de la facilitation des visas un objectif explicite.",
+        "Il rend la facilitation des visas obligatoire pour les pays africains.",
+        "Il limite les formations aux seuls passeports diplomatiques."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le plan d’action de Beijing 2025-2027 prévoit des formations, sans faire de la facilitation des visas un objectif explicite.",
+      "explanation": "Le texte reconnaît des formations dans ce plan, tout en soulignant que la facilitation des visas n’y est pas un objectif explicite. Les autres options confondent ce plan avec d’autres informations ou lui ajoutent une obligation absente."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que précise l’article sur les accords entre la Chine et des pays africains ?",
+      "options": [
+        "Ils couvrent tous les passeports ordinaires depuis 2006.",
+        "Ils sont réciproques pour les passeports ordinaires avec tous les États africains.",
+        "Ils concernent uniquement les passeports touristiques.",
+        "Ils existent, mais ils concernent presque uniquement les passeports diplomatiques ou de service."
+      ],
+      "answerIndex": 3,
+      "evidence": "Plusieurs accords existent, mais ils sont limités aux passeports diplomatiques ou de service, par exemple avec la Guinée équatoriale depuis 2006 et l’Égypte depuis 2007.",
+      "explanation": "L’article précise que ces accords ne sont pas inexistants, mais qu’ils restent limités aux passeports diplomatiques ou de service. Les autres options généralisent à tous les passeports ordinaires ou réduisent ces accords aux seuls passeports touristiques."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment l’article explique-t-il l’asymétrie observée ?",
+      "options": [
+        "Par un refus systématique de Pékin de négocier avec l’Afrique.",
+        "Par une préférence pour les pays africains à fort pouvoir d’achat.",
+        "Par une logique qui traite les Africains davantage comme des populations à contrôler que comme des partenaires.",
+        "Par l’absence de tout accord sino-africain."
+      ],
+      "answerIndex": 2,
+      "evidence": "Cette asymétrie ne semble pas venir d’un refus systématique de Pékin, mais d’une logique qui traite les Africains davantage comme des populations à contrôler que comme des partenaires.",
+      "explanation": "L’article écarte justement l’idée d’un refus systématique et rattache l’asymétrie à une logique de contrôle plutôt qu’à une logique de partenariat. Les autres options contredisent cette explication ou supposent une absence d’accords que le texte nuance."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle idée principale l’article défend-il ?",
+      "options": [
+        "L’absence de l’Afrique dans l’exemption de visa révèle une hiérarchie où les capitaux, les marchandises et les projets précèdent les personnes.",
+        "La Chine a simplement oublié d’inclure l’Afrique dans sa liste de pays exemptés.",
+        "L’Afrique bénéficie d’une exemption de visa plus large que celle de l’Europe.",
+        "La mobilité humaine est déjà au cœur des instruments concrets du FOCAC."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’absence de l’Afrique ne relève probablement pas d’un oubli technique: elle révèle une hiérarchie où les capitaux, les marchandises et les projets précèdent les personnes.",
+      "explanation": "La phrase d’ancrage interprète l’absence africaine comme le signe d’une priorité donnée aux flux économiques sur les personnes. Les autres options présentent cette absence comme un oubli, une faveur africaine ou une mobilité déjà intégrée, ce que le texte rejette."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "中非：一项揭示不对称的免签政策",
+      "summary": "中国将针对49个国家（其中35个欧洲国家）的单方面免签政策延长至2028年，却未包括非洲，这揭示出中非合作中的不对称。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "2026年12月1日，中国宣布将其对49个国家的单方面免签政策延长至2028年12月31日。",
+            "据新华社报道，外交部发言人毛宁公布了这一决定；其中有35个欧洲国家，名单上没有任何非洲国家。",
+            "这一对比十分鲜明，因为2024年中非合作论坛宣言将中非关系描述为一种全天候共同体，却没有把公民流动纳入具体工具。"
+          ]
+        },
+        {
+          "sentences": [
+            "这一伙伴关系长期与基础设施联系在一起，但布鲁金斯学会指出，中国在2025年至2027年间只承诺了30个互联互通项目。",
+            "北京2025—2027年行动计划规定了一些培训，却没有把签证便利化列为明确目标。",
+            "习近平承诺加强交流，提供6万个培训机会，尤其是面向妇女和青年，并建设约十个鲁班工坊。"
+          ]
+        },
+        {
+          "sentences": [
+            "这项免签政策于2023年底启动并多次续期，仍是一种可自由裁量的政治工具：北京可以在没有正式互惠谈判的情况下给予、扩大或取消它。",
+            "被选中的国家似乎是根据购买力、赴华旅游流量以及对非法居留相关风险的掌控来挑选的。",
+            "欧洲占所涉49个国家中的35个，而拥有54个国家的非洲却不在其中。",
+            "在广州，研究表明非法居留比入境问题更突出，而签证续签取决于地方标准。"
+          ]
+        },
+        {
+          "sentences": [
+            "非洲不在名单上并不意味着北京没有与非洲大陆达成任何协议，但这些协议几乎只涉及官方精英。",
+            "存在多项协议，但它们仅限于外交或公务护照，例如自2006年起与赤道几内亚、自2007年起与埃及的协议。",
+            "路透社提到加蓬、摩洛哥、莫桑比克、突尼斯、赞比亚、安哥拉和贝宁属于对中国护照免签的国家。",
+            "毛里求斯和塞舌尔对普通护照有互惠协议。"
+          ]
+        },
+        {
+          "sentences": [
+            "这种不对称似乎并非来自北京的系统性拒绝，而是来自一种逻辑：它更多把非洲人视为需要控制的人群，而不是合作伙伴。",
+            "非洲的缺席很可能不是技术性遗漏：它揭示了一种等级关系，其中资本、商品和项目优先于人。",
+            "因此，人员流动仍是中非合作的一个盲区，尽管它决定着大学、创业和文化交流。"
+          ]
+        }
+      ],
+      "glossary": {
+        "unilatérale": "单方面的；指一方单独采取、不要求对方对等行动的措施。文中指中国单方面给予免签。",
+        "porte-parole": "发言人；代表机构对外发布信息的人。文中指外交部发言人毛宁。",
+        "communauté": "共同体；因共同利益或关系被描述为紧密联系的整体。文中指中非关系被表述为“全天候共同体”。",
+        "connectivité": "互联互通；指交通、数字、物流等网络连接能力。文中指中国承诺的互联互通项目。",
+        "facilitation": "便利化；指简化手续、降低障碍以方便人员或货物流动。文中特指签证便利化。",
+        "discrétionnaire": "可自由裁量的；由一方自行判断决定、不受正式规则或谈判严格约束的。文中指免签政策可由北京自行给予、扩大或取消。",
+        "réciprocité": "互惠；双方以对等方式给予彼此相同待遇。文中指免签无需正式互惠谈判。",
+        "irrégulier": "不合规的、非法的；文中“séjour irrégulier”指非法居留或逾期居留。",
+        "asymétrie": "不对称；双方在待遇、权利或安排上不对等。文中指中国对欧洲多国免签而非洲不在名单中。",
+        "hiérarchie": "等级关系；按优先次序排列的层级。文中指资本、商品和项目优先于人员流动。"
+      },
+      "questions": {
+        "q1": "原文明确说名单中有35个欧洲国家，且没有任何非洲国家。第一项“包括35个欧洲国家并排除非洲国家”与这一表述完全对应；第二项把35个欧洲国家改成非洲国家，第三项把49个说成全是欧洲国家，第四项说包括非洲国家，都与原文数字和排除关系不符。",
+        "q2": "原文紧接着说这种对比“十分鲜明”，原因在于2024年中非合作论坛宣言把中非关系说成全天候共同体，却没有把公民流动纳入具体工具。也就是说，话语上的紧密关系与免签名单排除非洲形成落差。第三项准确复述这一因果；第一项说中国在论坛后取消35个非洲国家签证，第二项说论坛要求欧洲国家互惠，第四项说论坛把签证便利化列为明确目标，均与原文相反或无据。",
+        "q3": "原文说北京2025—2027年行动计划“规定了一些培训，却没有把签证便利化列为明确目标”。第二项正是这一内容：提到培训但不把签证便利化作为明确目标。第一项把30个互联互通项目与取消精英签证混在一起，第三项说该计划使签证便利化对非洲国家成为义务，第四项说培训只限于外交护照，原文都没有这样说。",
+        "q4": "原文先指出非洲不在免签名单不等于没有协议，随后说明这些协议“仅限于外交或公务护照”，并举赤道几内亚和埃及为例。因此第四项“协议存在，但几乎只涉及外交或公务护照”符合原文。第一项说自2006年起覆盖所有普通护照，第二项说对所有非洲国家普通护照互惠，第三项说只涉及旅游护照，都扩大了或改变了协议范围。",
+        "q5": "原文明确说这种不对称“似乎并非来自北京的系统性拒绝”，而是来自一种逻辑：把非洲人更多视为需要控制的人群，而非合作伙伴。第三项直接对应这一解释。第一项说北京系统性拒绝谈判，第二项说偏好高购买力非洲国家，第四项说没有任何中非协议，均与原文的限定和举例相矛盾。",
+        "q6": "原文的核心句说非洲缺席“很可能不是技术性遗漏”，而是揭示一种等级关系：资本、商品和项目优先于人。第一项正是这一主旨：免签名单排除非洲揭示出人排在资本和项目之后的等级。第二项把它说成单纯遗忘，第三项说非洲获得比欧洲更宽免签，第四项说人员流动已进入中非合作论坛具体工具，都与原文相反。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "关于49个享受免签国家的名单，文章具体说明了什么？",
+          "options": [
+            "名单包括35个欧洲国家，并排除非洲国家。",
+            "名单包括35个非洲国家，并排除欧洲国家。",
+            "名单包括49个欧洲国家，且没有任何非洲国家。",
+            "名单包括非洲国家，但只有35个欧洲国家。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么文章称这一对比十分鲜明？",
+          "options": [
+            "因为中国在2024年中非合作论坛后取消了35个非洲国家的签证。",
+            "因为2024年中非合作论坛要求所有欧洲国家实行互惠。",
+            "因为2024年中非合作论坛宣言把中非关系描述为全天候共同体，却没有把公民流动纳入具体工具。",
+            "因为2024年中非合作论坛宣言把签证便利化定为明确目标。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章如何说明北京2025—2027年行动计划？",
+          "options": [
+            "它规定30个互联互通项目，并取消精英签证。",
+            "它提到一些培训，但没有把签证便利化列为明确目标。",
+            "它使签证便利化对非洲国家成为义务。",
+            "它把培训仅限于外交护照。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于中国与非洲国家之间的协议，文章具体说明了什么？",
+          "options": [
+            "自2006年以来，它们覆盖所有普通护照。",
+            "它们对所有非洲国家的普通护照都是互惠的。",
+            "它们只涉及旅游护照。",
+            "它们存在，但几乎只涉及外交或公务护照。"
+          ]
+        },
+        "q5": {
+          "prompt": "文章如何解释所观察到的不对称？",
+          "options": [
+            "因为北京系统性地拒绝与非洲谈判。",
+            "因为偏好购买力强的非洲国家。",
+            "因为一种把非洲人更多视为需要控制的人群而非合作伙伴的逻辑。",
+            "因为不存在任何中非协议。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章主张的主要观点是什么？",
+          "options": [
+            "非洲不在免签范围内揭示了一种等级关系：资本、商品和项目优先于人。",
+            "中国只是忘记把非洲列入免签国家名单。",
+            "非洲获得的免签范围比欧洲更宽。",
+            "人员流动已经处于中非合作论坛具体工具的核心。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Coopération sino-africaine : les capitaux circulent, les personnes attendent",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/02/304438/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-03",
+    "publishedAt": "2026-12-02",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

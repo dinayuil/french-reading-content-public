@@ -1,0 +1,332 @@
+{
+  "id": "2026-12-03-anesthesie",
+  "title": "L’anesthésie : endormir pour soigner sans douleur",
+  "level": "B2",
+  "theme": "santé",
+  "date": "2026-12-03",
+  "summary": "L’anesthésie endort partiellement ou totalement un patient pour éviter la douleur, tandis que l’anesthésiste adapte les produits, surveille l’opération et prévient les risques.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’anesthésie est un acte médical réalisé par un médecin spécialiste, l’anesthésiste.",
+        "Il consiste à endormir un patient lors d’une intervention douloureuse ou désagréable afin qu’il ne souffre pas.",
+        "Elle peut être partielle ou totale.",
+        "Le mot vient du grec et signifie « absence de sensations »."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant des milliers d’années, des opérations douloureuses ont été pratiquées sans anesthésique efficace, comme l’arrachage de dents ou l’amputation.",
+        "On essayait de soulager le malade avec de l’alcool ou des fumées de plantes, mais les résultats restaient limités.",
+        "La véritable révolution est venue de l’éther, essayé pour la première fois en 1846.",
+        "Depuis, d’autres produits moins dangereux et plus efficaces ont été découverts, et l’anesthésie ne présente aujourd’hui presque plus de risques pour la santé."
+      ]
+    },
+    {
+      "sentences": [
+        "En Belgique comme en France, l’anesthésiste doit s’entretenir avec le patient avant l’opération, sauf en cas d’urgence.",
+        "Il se renseigne sur l’âge, le poids et les allergies afin de choisir la substance et la quantité adaptées.",
+        "Le patient doit venir à jeun, sans boire ni manger pendant au moins six à douze heures.",
+        "Ces consignes sont indispensables, car un vomissement pendant l’intervention pourrait faire passer le contenu de l’estomac dans les poumons."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant l’opération, l’anesthésiste reste constamment présent.",
+        "Il injecte d’abord un produit dans le sang pour endormir le malade, puis maintient souvent le sommeil grâce à un gaz administré par masque.",
+        "Il surveille le rythme cardiaque et peut réanimer le patient en cas de problème.",
+        "Comme l’anesthésie ralentit la respiration, une machine force l’air dans les poumons : c’est la respiration artificielle."
+      ]
+    },
+    {
+      "sentences": [
+        "Une anesthésie générale utilise souvent plusieurs produits.",
+        "Un myorelaxant relâche les muscles, tandis qu’un curare peut paralyser les intestins si le chirurgien doit opérer les viscères.",
+        "Un hypnotique puissant endort le patient, parfois complété par un gaz qui maintient le sommeil.",
+        "Après l’opération, le réveil est généralement rapide, mais le patient reste surveillé en salle de réveil ; pendant vingt-quatre heures, il doit éviter de dormir seul, de prendre des décisions importantes et de conduire."
+      ]
+    },
+    {
+      "sentences": [
+        "Une anesthésie locale est parfois utilisée pour une douleur très localisée, notamment chez le dentiste ou avant une piqûre.",
+        "Lorsqu’un acte est long, important ou risqué, le médecin peut recourir à une anesthésie générale.",
+        "Enfin, la péridurale, une technique locale particulière, réduit la douleur lors de certains accouchements.",
+        "Un cathéter placé dans le bas du dos permet d’injecter un anesthésique qui désensibilise les nerfs de la partie basse du corps."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "anesthésique"
+    },
+    {
+      "term": "éther"
+    },
+    {
+      "term": "à jeun"
+    },
+    {
+      "term": "vomissement"
+    },
+    {
+      "term": "poumons"
+    },
+    {
+      "term": "myorelaxant"
+    },
+    {
+      "term": "curare"
+    },
+    {
+      "term": "viscères"
+    },
+    {
+      "term": "hypnotique"
+    },
+    {
+      "term": "péridurale"
+    },
+    {
+      "term": "cathéter"
+    },
+    {
+      "term": "désensibilise"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi le patient doit-il venir à jeun avant une anesthésie ?",
+      "options": [
+        "Pour éviter que le contenu de l’estomac passe dans les poumons s’il vomit pendant l’intervention.",
+        "Pour permettre à l’anesthésiste de choisir la substance et la quantité adaptées.",
+        "Pour réduire la douleur lors de certains accouchements.",
+        "Pour empêcher le patient de dormir seul pendant vingt-quatre heures."
+      ],
+      "answerIndex": 0,
+      "evidence": "Ces consignes sont indispensables, car un vomissement pendant l’intervention pourrait faire passer le contenu de l’estomac dans les poumons.",
+      "explanation": "Le jeûne préopératoire vise à prévenir le passage du contenu gastrique dans les poumons en cas de vomissement. Les autres options concernent la consultation préanesthésique, la péridurale ou l’après-opératoire."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle place l’éther occupe-t-il dans l’histoire de l’anesthésie selon le texte ?",
+      "options": [
+        "Il a permis de remplacer immédiatement tous les autres produits moins dangereux.",
+        "Il a été utilisé pour la première fois en 1846 et a constitué une avancée majeure.",
+        "Il était réservé à l’arrachage de dents et à l’amputation.",
+        "Il a supprimé presque tous les risques pour la santé dès son essai."
+      ],
+      "answerIndex": 1,
+      "evidence": "La véritable révolution est venue de l’éther, essayé pour la première fois en 1846.",
+      "explanation": "Le texte présente l’essai de l’éther comme une « véritable révolution » après des moyens limités, ce qui en fait un tournant majeur. Les autres options exagèrent son effet immédiat ou le confondent avec d’autres usages."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que peut provoquer un curare lors d’une anesthésie générale ?",
+      "options": [
+        "Il relâche les muscles du patient pendant l’opération.",
+        "Il paralyse les intestins si le chirurgien doit opérer les viscères.",
+        "Il maintient le sommeil grâce à un masque.",
+        "Il désensibilise les nerfs de la partie basse du corps."
+      ],
+      "answerIndex": 1,
+      "evidence": "Un myorelaxant relâche les muscles, tandis qu’un curare peut paralyser les intestins si le chirurgien doit opérer les viscères.",
+      "explanation": "Le curare est distingué du myorelaxant : il peut paralyser les intestins quand le chirurgien opère les viscères. Les autres effets décrits correspondent au myorelaxant, au gaz ou à la péridurale."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que montre le passage sur le rôle de l’anesthésiste pendant l’opération ?",
+      "options": [
+        "Il se limite à injecter un produit avant le début de l’opération.",
+        "Il délègue la surveillance du rythme cardiaque à une machine.",
+        "Il doit rester présent et surveiller le patient tout au long de l’intervention.",
+        "Il intervient seulement après l’opération, en salle de réveil."
+      ],
+      "answerIndex": 2,
+      "evidence": "Pendant l’opération, l’anesthésiste reste constamment présent.",
+      "explanation": "Le paragraphe décrit une présence continue et des gestes de surveillance pendant toute l’opération, et non une intervention limitée au début ou à l’après-opératoire."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dans quel cas le médecin peut-il recourir à une anesthésie générale ?",
+      "options": [
+        "Lorsque la douleur est très localisée, par exemple chez le dentiste.",
+        "Lorsque l’on veut réduire la douleur pendant un accouchement.",
+        "Lorsque l’on place un cathéter dans le bas du dos.",
+        "Lorsque l’acte est long, important ou risqué."
+      ],
+      "answerIndex": 3,
+      "evidence": "Lorsqu’un acte est long, important ou risqué, le médecin peut recourir à une anesthésie générale.",
+      "explanation": "Le texte oppose l’anesthésie locale aux actes longs, importants ou risqués, pour lesquels une générale peut être choisie. Les autres situations renvoient à la locale ou à la péridurale."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que doit éviter le patient pendant vingt-quatre heures après l’opération ?",
+      "options": [
+        "Boire et manger pendant au moins six à douze heures.",
+        "Dormir seul, prendre des décisions importantes et conduire.",
+        "Rester surveillé en salle de réveil après le réveil.",
+        "Utiliser un masque à gaz pour maintenir le sommeil."
+      ],
+      "answerIndex": 1,
+      "evidence": "Après l’opération, le réveil est généralement rapide, mais le patient reste surveillé en salle de réveil ; pendant vingt-quatre heures, il doit éviter de dormir seul, de prendre des décisions importantes et de conduire.",
+      "explanation": "La phrase énumère trois activités à éviter durant vingt-quatre heures après l’opération. Les autres propositions concernent le jeûne préopératoire, la salle de réveil ou l’administration du gaz."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "麻醉：让人入睡以实现无痛治疗",
+      "summary": "麻醉可让患者部分或完全入睡以避免疼痛，而麻醉医生调整药物、监测手术并预防风险。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "麻醉是由专科医生——麻醉医生——实施的一种医疗行为。",
+            "它包括在疼痛或不愉快的手术过程中让患者入睡，以使其不感到痛苦。",
+            "它可以是局部麻醉或全身麻醉。",
+            "这个词来自希腊语，意思是“感觉缺失”。"
+          ]
+        },
+        {
+          "sentences": [
+            "数千年来，人们在缺乏有效麻醉药的情况下实施过疼痛的手术，例如拔牙或截肢。",
+            "人们曾尝试用酒精或植物烟雾来减轻病人的痛苦，但效果仍然有限。",
+            "真正的革命来自乙醚，它于1846年首次被试用。",
+            "此后，人们发现了其他危险性更低、更有效的产品，而如今麻醉几乎不再对健康构成风险。"
+          ]
+        },
+        {
+          "sentences": [
+            "在比利时和法国一样，除紧急情况外，麻醉医生必须在手术前与患者交谈。",
+            "他会了解年龄、体重和过敏情况，以便选择适合的药物和剂量。",
+            "患者必须空腹前来，至少六到十二小时不饮水、不进食。",
+            "这些指示必不可少，因为手术过程中呕吐可能使胃内容物进入肺部。"
+          ]
+        },
+        {
+          "sentences": [
+            "手术过程中，麻醉医生始终在场。",
+            "他首先向血液中注射一种药物使病人入睡，然后常常通过面罩给予的气体维持睡眠。",
+            "他监测心率，并在出现问题时可以抢救患者。",
+            "由于麻醉会减慢呼吸，一台机器将空气强制送入肺部：这就是人工呼吸。"
+          ]
+        },
+        {
+          "sentences": [
+            "全身麻醉常常使用多种药物。",
+            "肌肉松弛药会放松肌肉，而如果外科医生需要手术内脏，箭毒可能使肠道麻痹。",
+            "强效催眠药使患者入睡，有时辅以维持睡眠的气体。",
+            "手术后，患者通常很快苏醒，但仍会在苏醒室接受监护；在二十四小时内，患者必须避免独自睡觉、作出重要决定和开车。"
+          ]
+        },
+        {
+          "sentences": [
+            "局部麻醉有时用于非常局限的疼痛，尤其是在牙医处或打针前。",
+            "当操作时间长、重要或有风险时，医生可以采用全身麻醉。",
+            "最后，硬膜外麻醉是一种特殊的局部麻醉技术，可减轻某些分娩过程中的疼痛。",
+            "置于下背部的导管可注入麻醉药，使下半身神经失去感觉。"
+          ]
+        }
+      ],
+      "glossary": {
+        "anesthésique": "麻醉药，用于使身体局部或全部失去感觉、避免疼痛的物质。",
+        "éther": "乙醚，一种挥发性麻醉剂，1846年首次被试用。",
+        "à jeun": "空腹，术前至少六到十二小时不饮不食。",
+        "vomissement": "呕吐，胃内容物经口排出；术中呕吐可导致胃内容物进入肺部。",
+        "poumons": "肺，呼吸器官；此处指胃内容物误吸入肺的风险。",
+        "myorelaxant": "肌肉松弛药，使肌肉放松。",
+        "curare": "箭毒类药，可使肠道等麻痹，用于需要手术内脏时。",
+        "viscères": "内脏器官。",
+        "hypnotique": "催眠药，强效催眠药可使患者入睡。",
+        "péridurale": "硬膜外麻醉，一种局部麻醉技术，常用于减轻分娩疼痛。",
+        "cathéter": "导管，置于下背部以注入麻醉药。",
+        "désensibilise": "使失去感觉、使麻木；此处指麻醉药使下半身神经不敏感。"
+      },
+      "questions": {
+        "q1": "证据指出，术前空腹的指示必不可少，因为手术中呕吐可能让胃内容物进入肺部。因此，空腹是为了防止呕吐时发生这种误吸，对应第一项“为了避免患者在手术过程中呕吐时胃内容物进入肺部”。第二项是术前问诊中为选择适合药物和剂量而了解信息的目的；第三项涉及某些分娩时的硬膜外麻醉；第四项是术后二十四小时内应避免的事项。",
+        "q2": "证据把乙醚称为“真正的革命”，并说明它于1846年首次试用；在先前方法效果有限之后，这构成重大转折，对应第二项“它于1846年首次被使用，并构成了一项重大进步”。第一项说它立即取代所有其他危险性较低的产品，夸大了其即时作用；第三项把乙醚与过去在没有有效麻醉药时进行的拔牙或截肢混为一谈；第四项说它一试用就消除几乎所有健康风险，也不符合原文，原文说此后才发现其他更安全产品，且如今几乎不再有风险。",
+        "q3": "证据把肌肉松弛药与箭毒区分开：肌肉松弛药放松肌肉，而箭毒在医生需要手术内脏时可能使肠道麻痹。因此正确内容是第二项“如果外科医生需要手术内脏，它会使肠道麻痹”。第一项描述的是肌肉松弛药的作用；第三项描述的是通过面罩给予、维持睡眠的气体；第四项描述的是硬膜外麻醉使下半身神经失去感觉。",
+        "q4": "证据直接说“手术过程中，麻醉医生始终在场”，后文又列举他注射药物、维持睡眠、监测心率并可在出问题时抢救患者，说明其作用贯穿整个手术，对应第三项“他必须全程在场并监测患者”。第一项把作用缩减为手术开始前注射药物；第二项把心率监测交给机器，与原文不符；第四项说只在术后苏醒室介入，忽略了术中的持续监护。",
+        "q5": "证据明确说，当操作时间长、重要或有风险时，医生可以采用全身麻醉，对应第四项“当操作时间长、重要或有风险时”。第一项是疼痛非常局限时使用局部麻醉的情形；第二项是硬膜外麻醉减轻分娩疼痛的情形；第三项是放置下背部导管以实施硬膜外麻醉的技术描述。",
+        "q6": "证据说术后苏醒通常很快，但患者仍在苏醒室接受监护；在二十四小时内，患者必须避免独自睡觉、作出重要决定和开车，对应第二项“独自睡觉、作出重要决定和开车”。第一项是术前至少六到十二小时禁食禁饮的要求；第三项不是要避免，而是术后在苏醒室接受监护；第四项是麻醉过程中用气体面罩维持睡眠，并非术后二十四小时的禁忌。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么患者在麻醉前必须空腹？",
+          "options": [
+            "为了避免患者在手术过程中呕吐时胃内容物进入肺部。",
+            "为了让麻醉医生选择适合的药物和剂量。",
+            "为了减轻某些分娩过程中的疼痛。",
+            "为了防止患者在二十四小时内独自睡觉。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文章，乙醚在麻醉史上占有怎样的地位？",
+          "options": [
+            "它立即取代了所有其他危险性较低的产品。",
+            "它于1846年首次被使用，并构成了一项重大进步。",
+            "它只用于拔牙和截肢。",
+            "它一试用就消除了几乎所有健康风险。"
+          ]
+        },
+        "q3": {
+          "prompt": "全身麻醉时，箭毒可能引起什么？",
+          "options": [
+            "它会在手术过程中放松患者的肌肉。",
+            "如果外科医生需要手术内脏，它会使肠道麻痹。",
+            "它通过面罩维持睡眠。",
+            "它使下半身神经失去感觉。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于麻醉医生在手术中的作用，这段文字说明了什么？",
+          "options": [
+            "他只限于在手术开始前注射一种药物。",
+            "他把心率监测交给机器。",
+            "他必须全程在场并监测患者。",
+            "他只在手术后于苏醒室介入。"
+          ]
+        },
+        "q5": {
+          "prompt": "在什么情况下医生可以采用全身麻醉？",
+          "options": [
+            "当疼痛非常局限时，例如在牙医处。",
+            "当希望减轻分娩过程中的疼痛时。",
+            "当在下背部放置导管时。",
+            "当操作时间长、重要或有风险时。"
+          ]
+        },
+        "q6": {
+          "prompt": "手术后二十四小时内患者应避免什么？",
+          "options": [
+            "在至少六到十二小时内饮水和进食。",
+            "独自睡觉、作出重要决定和开车。",
+            "苏醒后在苏醒室接受监护。",
+            "使用气体面罩维持睡眠。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Anesthésie",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1990454&title=Anesth%C3%A9sie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "1990454"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

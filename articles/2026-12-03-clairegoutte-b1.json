@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-03-clairegoutte-b1",
+  "title": "Clairegoutte, un village rural de Haute-Saône",
+  "level": "B1",
+  "theme": "géographie",
+  "date": "2026-12-03",
+  "summary": "Clairegoutte est un village rural de Haute-Saône, entouré de forêts et marqué par le protestantisme et l’exploitation des houillères voisines.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Clairegoutte est une commune française de Haute-Saône, en Bourgogne-Franche-Comté.",
+        "Elle se trouve près de Lure, Belfort et Montbéliard.",
+        "En 2023, elle comptait 347 habitants."
+      ]
+    },
+    {
+      "sentences": [
+        "Le village est installé dans une région vallonnée, entre 305 et 590 mètres d’altitude.",
+        "La forêt du Chérimont couvre plus de la moitié du territoire.",
+        "Plus de 85 % des habitants travaillent hors de la commune.",
+        "Malgré son caractère rural, les routes permettent de rejoindre facilement les villes voisines."
+      ]
+    },
+    {
+      "sentences": [
+        "Clairegoutte a été fondée au Moyen Âge.",
+        "Le protestantisme a marqué le village, surtout après la conversion de 1620.",
+        "Aux XIXe et XXe siècles, les mines de charbon voisines ont soutenu l’artisanat local."
+      ]
+    },
+    {
+      "sentences": [
+        "Le cœur historique garde une architecture originale, avec des maisons en grès des Vosges.",
+        "Le temple protestant et la ferme-clouterie Hory sont inscrits aux monuments historiques.",
+        "Huit fontaines-lavoirs ont été construites entre 1875 et 1880."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Seconde Guerre mondiale, le village a été libéré le 27 septembre 1944.",
+        "En 2019, un incendie a ravagé la mairie, mais les archives ont été largement préservées.",
+        "Aujourd’hui, Clairegoutte reste un village rural, entouré de forêts et proche de la nature."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "commune"
+    },
+    {
+      "term": "vallonnée"
+    },
+    {
+      "term": "altitude"
+    },
+    {
+      "term": "territoire"
+    },
+    {
+      "term": "caractère"
+    },
+    {
+      "term": "conversion"
+    },
+    {
+      "term": "artisanat"
+    },
+    {
+      "term": "grès"
+    },
+    {
+      "term": "ferme-clouterie"
+    },
+    {
+      "term": "fontaines-lavoirs"
+    },
+    {
+      "term": "archives"
+    },
+    {
+      "term": "ravagé"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "En 2023, combien d’habitants Clairegoutte comptait-elle ?",
+      "options": [
+        "305 habitants",
+        "347 habitants",
+        "590 habitants",
+        "85 habitants"
+      ],
+      "answerIndex": 1,
+      "evidence": "En 2023, elle comptait 347 habitants.",
+      "explanation": "Le texte donne le chiffre de population pour 2023. Les autres nombres renvoient à l’altitude ou au pourcentage de personnes travaillant hors de la commune."
+    },
+    {
+      "id": "q3",
+      "prompt": "Selon le texte, à quelle période le protestantisme a-t-il surtout marqué le village ?",
+      "options": [
+        "Après la conversion de 1620",
+        "Dès la fondation au Moyen Âge",
+        "Aux XIXe et XXe siècles",
+        "Pendant la Seconde Guerre mondiale"
+      ],
+      "answerIndex": 0,
+      "evidence": "Le protestantisme a marqué le village, surtout après la conversion de 1620.",
+      "explanation": "L’article relie directement le protestantisme à la conversion de 1620. Les autres périodes correspondent à la fondation, aux mines ou à la guerre."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que sont devenues les archives après l’incendie de 2019 ?",
+      "options": [
+        "Elles ont été entièrement détruites.",
+        "Elles ont été largement préservées.",
+        "Elles ont été déplacées à Lure.",
+        "Elles ont été inscrites aux monuments historiques."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 2019, un incendie a ravagé la mairie, mais les archives ont été largement préservées.",
+      "explanation": "Le texte indique que l’incendie a touché la mairie, tout en précisant que les archives ont été largement préservées. Aucun déplacement ni inscription n’est mentionné pour elles."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle phrase résume le mieux la situation actuelle de Clairegoutte selon le texte ?",
+      "options": [
+        "C’est une commune très urbanisée grâce à ses routes.",
+        "C’est un ancien village minier encore en activité.",
+        "C’est un village sans lien avec les villes voisines.",
+        "C’est un village rural entouré de forêts et proche de la nature."
+      ],
+      "answerIndex": 3,
+      "evidence": "Aujourd’hui, Clairegoutte reste un village rural, entouré de forêts et proche de la nature.",
+      "explanation": "Cette phrase finale présente Clairegoutte comme un village rural proche de la nature. Les autres options contredisent le caractère rural ou les liens avec les villes décrits dans l’article."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Clairegoutte，上索恩省的一个乡村",
+      "summary": "Clairegoutte是上索恩省的一个乡村，四周环绕森林，以新教和邻近煤矿开采为特征。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Clairegoutte是法国上索恩省的一个市镇，位于勃艮第-弗朗什-孔泰大区。",
+            "它位于吕尔、贝尔福和蒙贝利亚尔附近。",
+            "2023年，它有347名居民。"
+          ]
+        },
+        {
+          "sentences": [
+            "该村坐落在一个起伏的丘陵地区，海拔在305至590米之间。",
+            "谢里蒙森林覆盖了超过一半的市镇辖域。",
+            "超过85%的居民在市镇以外工作。",
+            "尽管具有乡村特征，道路仍使人们能够轻松到达邻近城市。"
+          ]
+        },
+        {
+          "sentences": [
+            "Clairegoutte建于中世纪。",
+            "新教深刻影响了该村，尤其是在1620年改宗之后。",
+            "在19世纪和20世纪，邻近的煤矿支撑了当地手工业。"
+          ]
+        },
+        {
+          "sentences": [
+            "历史中心保留着独特的建筑，房屋由孚日砂岩建成。",
+            "新教教堂和Hory带围廊农庄被列入历史古迹。",
+            "八处喷泉-洗衣池建于1875年至1880年间。"
+          ]
+        },
+        {
+          "sentences": [
+            "第二次世界大战期间，该村于1944年9月27日获得解放。",
+            "2019年，一场火灾毁坏了市政厅，但档案大部分得以保存。",
+            "如今，Clairegoutte仍是一个被森林环绕、亲近自然的乡村。"
+          ]
+        }
+      ],
+      "glossary": {
+        "commune": "法国的基层行政区划，相当于市镇。",
+        "vallonnée": "形容地势起伏、丘陵连绵。",
+        "altitude": "某地相对于海平面的高度，即海拔。",
+        "territoire": "市镇管辖的地域范围。",
+        "caractère": "事物的性质或特征。",
+        "conversion": "宗教上的皈依、改宗。",
+        "artisanat": "以手工技能进行生产的手工业。",
+        "grès": "一种砂岩，常用作建筑材料。",
+        "ferme-clouterie": "带围合庭院或回廊式建筑的农庄；此处为Hory农庄的专名。",
+        "fontaines-lavoirs": "公共喷泉与洗衣池结合的设施。",
+        "archives": "保存下来的文件、记录等档案。",
+        "ravagé": "严重毁坏、肆虐。"
+      },
+      "questions": {
+        "q1": "文本明确给出2023年的人口数为347名居民。305和590这两个数字指的是海拔，85指的是在市镇以外工作居民所占的百分比，因此不能作为2023年居民人数。",
+        "q3": "原文直接说新教影响了该村，尤其是在1620年改宗之后。中世纪建村、19世纪和20世纪煤矿、第二次世界大战分别是其他事件的时间，并不对应新教影响的主要时期。",
+        "q5": "原文说2019年火灾毁坏了市政厅，但档案大部分得以保存。因此不是完全摧毁；也没有说转移到Lure或列入历史古迹。",
+        "q6": "最后一句把Clairegoutte概括为仍是一个被森林环绕、亲近自然的乡村。高度城市化、旧采矿村仍在运营、与邻近城市没有联系等说法，都与文中乡村特征、道路通达或煤矿仅曾支撑手工业的表述相矛盾。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "2023年，Clairegoutte有多少居民？",
+          "options": [
+            "305名居民",
+            "347名居民",
+            "590名居民",
+            "85名居民"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文本，新教主要在哪个时期深刻影响了该村？",
+          "options": [
+            "1620年改宗之后",
+            "自中世纪建村起",
+            "19世纪和20世纪",
+            "第二次世界大战期间"
+          ]
+        },
+        "q5": {
+          "prompt": "2019年火灾后，档案情况如何？",
+          "options": [
+            "它们被完全摧毁。",
+            "它们大部分得以保存。",
+            "它们被转移到Lure。",
+            "它们被列入历史古迹。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，哪句话最能概括Clairegoutte的现状？",
+          "options": [
+            "这是一个因其道路而高度城市化的市镇。",
+            "这是一个仍在使用中的旧采矿村。",
+            "这是一个与邻近城市没有联系的村庄。",
+            "这是一个被森林环绕、亲近自然的乡村。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Clairegoutte",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241312107",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "241312107"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-03-clairegoutte-b1-e0dcf39c1adb.jpg",
+    "alt": "Clairegoutte.",
+    "author": "A.BourgeoisP",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-08_-_Clairegoutte_-_14.JPG?oldid=957819617",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×853 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 853,
+    "byteLength": 452354,
+    "sha256": "e0dcf39c1adb1d2d39e482888906bb51318511dc859c5f6f51e516d057dbf4d6",
+    "fileRevisionId": "957819617",
+    "retrievedAt": "2026-12-03"
+  }
+}

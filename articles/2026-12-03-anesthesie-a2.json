@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-03-anesthesie-a2",
+  "title": "L’anesthésie, pour ne pas avoir mal",
+  "level": "A2",
+  "theme": "santé",
+  "date": "2026-12-03",
+  "summary": "L’anesthésie endort le patient pendant une opération. Elle évite la douleur et demande des précautions avant et après.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’anesthésie est un acte médical.",
+        "Un médecin spécialiste, l’anesthésiste, endort le patient.",
+        "Le patient ne souffre pas pendant une opération douloureuse."
+      ]
+    },
+    {
+      "sentences": [
+        "Elle peut être partielle ou totale.",
+        "Le mot vient du grec et veut dire « absence de sensations ».",
+        "Avant 1846, les opérations étaient douloureuses et on travaillait vite.",
+        "En 1846, l’éther sur un mouchoir endort un patient."
+      ]
+    },
+    {
+      "sentences": [
+        "En Belgique et en France, l’anesthésiste parle avec le patient avant l’opération.",
+        "Il demande l’âge, le poids et les allergies.",
+        "Le patient doit rester à jeun six à douze heures avant."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant l’opération, l’anesthésiste est toujours présent.",
+        "Il injecte un produit pour endormir le patient.",
+        "Il écoute le cœur et surveille la respiration.",
+        "Une machine aide le patient à respirer."
+      ]
+    },
+    {
+      "sentences": [
+        "Après l’opération, le patient se réveille dans une salle spéciale.",
+        "Pendant 24 heures, il ne conduit pas et ne prend pas de décisions importantes.",
+        "Il ne dort pas seul."
+      ]
+    },
+    {
+      "sentences": [
+        "Parfois, on utilise une anesthésie locale, par exemple chez le dentiste.",
+        "Pour une opération longue ou risquée, on utilise une anesthésie générale.",
+        "Pour un accouchement, une anesthésie locale spéciale réduit la douleur."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "anesthésiste"
+    },
+    {
+      "term": "douloureuse"
+    },
+    {
+      "term": "partielle"
+    },
+    {
+      "term": "sensations"
+    },
+    {
+      "term": "éther"
+    },
+    {
+      "term": "mouchoir"
+    },
+    {
+      "term": "allergies"
+    },
+    {
+      "term": "jeun"
+    },
+    {
+      "term": "injecte"
+    },
+    {
+      "term": "respiration"
+    },
+    {
+      "term": "accouchement"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi le patient ne souffre-t-il pas pendant une opération douloureuse ?",
+      "options": [
+        "Parce qu’il reste à jeun six à douze heures.",
+        "Parce qu’une machine l’aide à respirer.",
+        "Parce que l’anesthésiste l’endort.",
+        "Parce qu’il se réveille dans une salle spéciale."
+      ],
+      "answerIndex": 2,
+      "evidence": "Un médecin spécialiste, l’anesthésiste, endort le patient.",
+      "explanation": "C’est l’anesthésiste qui endort le patient, et c’est pour cela que le patient ne souffre pas. Le jeûne, la machine et la salle de réveil concernent d’autres étapes."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "Les études pour devenir anesthésiste.",
+        "Les produits utilisés par le dentiste.",
+        "La vie des patients en Belgique et en France.",
+        "L’anesthésie et son rôle pendant les opérations."
+      ],
+      "answerIndex": 3,
+      "evidence": "L’anesthésie est un acte médical.",
+      "explanation": "L’article présente d’abord l’anesthésie comme un acte médical, puis explique quand et comment elle est utilisée. Les autres options ne correspondent qu’à un détail ou à un sujet absent."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que veut connaître l’anesthésiste avant l’opération ?",
+      "options": [
+        "Des informations sur la santé et le corps du patient.",
+        "Le nombre de patients dans la salle de réveil.",
+        "Le temps que dure le trajet jusqu’à l’hôpital.",
+        "Les produits utilisés par un autre médecin."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il demande l’âge, le poids et les allergies.",
+      "explanation": "L’âge, le poids et les allergies sont des renseignements sur le patient et son corps. Les autres options ne sont pas demandées par l’anesthésiste dans le texte."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment étaient les opérations avant 1846 ?",
+      "options": [
+        "Elles étaient sans douleur et plus lentes.",
+        "Elles faisaient mal et devaient aller vite.",
+        "Elles se passaient surtout chez le dentiste.",
+        "Elles demandaient un jeûne de six à douze heures."
+      ],
+      "answerIndex": 1,
+      "evidence": "Avant 1846, les opérations étaient douloureuses et on travaillait vite.",
+      "explanation": "Le texte dit qu’avant 1846, les opérations étaient douloureuses et que l’on travaillait vite. Les autres options correspondent à d’autres moments ou à d’autres situations."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "麻醉，为了不感到疼痛",
+      "summary": "麻醉在手术期间让患者入睡。它避免疼痛，并且术前术后都需要采取预防措施。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "麻醉是一项医疗行为。",
+            "一位专科医生——麻醉医生——使患者入睡。",
+            "患者在接受疼痛的手术期间不会感到痛苦。"
+          ]
+        },
+        {
+          "sentences": [
+            "它可以是局部的或全身的。",
+            "这个词来自希腊语，意思是“感觉缺失”。",
+            "1846年以前，手术是疼痛的，而且人们操作得很快。",
+            "1846年，手帕上的乙醚使一名患者入睡。"
+          ]
+        },
+        {
+          "sentences": [
+            "在比利时和法国，麻醉医生会在手术前与患者交谈。",
+            "他询问年龄、体重和过敏情况。",
+            "患者必须在术前六到十二小时保持禁食。"
+          ]
+        },
+        {
+          "sentences": [
+            "手术期间，麻醉医生始终在场。",
+            "他注射一种药物以使患者入睡。",
+            "他听心脏并监测呼吸。",
+            "一台机器帮助患者呼吸。"
+          ]
+        },
+        {
+          "sentences": [
+            "手术后，患者在一间专门的房间醒来。",
+            "在24小时内，他不驾车，也不做重要决定。",
+            "他不会独自睡觉。"
+          ]
+        },
+        {
+          "sentences": [
+            "有时使用局部麻醉，例如在牙医那里。",
+            "对于长时间或有风险的手术，使用全身麻醉。",
+            "对于分娩，一种特殊的局部麻醉可以减轻疼痛。"
+          ]
+        }
+      ],
+      "glossary": {
+        "anesthésiste": "麻醉医生：专门实施麻醉的医生。",
+        "douloureuse": "疼痛的：会让人感到疼痛的。",
+        "partielle": "局部的/部分的：只作用于身体某一部分的。",
+        "sensations": "感觉：身体对疼痛、冷热等刺激的感受。",
+        "éther": "乙醚：早期用作麻醉剂的一种挥发性液体。",
+        "mouchoir": "手帕：一块布，文中用来承载乙醚。",
+        "allergies": "过敏：身体对某些物质产生异常反应。",
+        "jeun": "禁食：手术前一段时间不吃不喝。",
+        "injecte": "注射：用针把药液送入体内。",
+        "respiration": "呼吸：身体吸入和呼出空气的过程。",
+        "accouchement": "分娩：生孩子的过程。"
+      },
+      "questions": {
+        "q2": "证据说专科医生即麻醉医生使患者入睡；正因为患者被麻醉入睡，手术时才不会感到疼痛。禁食是术前准备，机器帮助呼吸，苏醒室是术后环节，都不能直接解释手术中不痛。",
+        "q3": "文章开篇把麻醉界定为一种医疗行为，随后说明麻醉在手术中的作用、不同情况和术前术后安排；因此主题是麻醉及其在手术中的作用。成为麻醉医生的学习、牙医使用的产品、比利时和法国患者的生活都只是细节或文中没有展开。",
+        "q4": "证据列举的是年龄、体重和过敏情况，这些都属于患者身体与健康信息，所以麻醉医生术前想了解的是这类信息；苏醒室人数、到医院路程、另一医生所用产品都不是文中麻醉医生询问的内容。",
+        "q5": "证据明确说1846年以前手术是疼痛的，而且操作很快，所以当时手术会让人疼且必须迅速进行。无痛且更慢、主要在牙医处发生、要求禁食六到十二小时，分别与文中其他时期或其他情形不符。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么患者在接受疼痛的手术期间不感到痛苦？",
+          "options": [
+            "因为他术前六到十二小时保持禁食。",
+            "因为一台机器帮助他呼吸。",
+            "因为麻醉医生使他入睡。",
+            "因为他在一间专门的房间醒来。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "成为麻醉医生所需的学习。",
+            "牙医使用的产品。",
+            "比利时和法国患者的生活。",
+            "麻醉及其在手术中的作用。"
+          ]
+        },
+        "q4": {
+          "prompt": "手术前麻醉医生想了解什么？",
+          "options": [
+            "关于患者健康和身体的信息。",
+            "苏醒室里的患者人数。",
+            "到医院路程所需的时间。",
+            "另一位医生使用的产品。"
+          ]
+        },
+        "q5": {
+          "prompt": "1846年以前的手术是怎样的？",
+          "options": [
+            "它们无痛而且更慢。",
+            "它们让人疼痛，而且必须很快进行。",
+            "它们主要发生在牙医那里。",
+            "它们要求六到十二小时的禁食。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Anesthésie",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1990454&title=Anesth%C3%A9sie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-03",
+    "revisionId": "1990454"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

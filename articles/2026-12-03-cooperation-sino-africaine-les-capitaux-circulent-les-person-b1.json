@@ -1,0 +1,298 @@
+{
+  "id": "2026-12-03-cooperation-sino-africaine-les-capitaux-circulent-les-person-b1",
+  "title": "La Chine prolonge l’exemption de visa, mais l’Afrique reste absente",
+  "level": "B1",
+  "theme": "politique",
+  "date": "2026-12-03",
+  "summary": "La Chine prolonge l’exemption de visa pour 49 pays jusqu’en 2028, mais aucun pays africain ne figure sur la liste. Le texte analyse ce déséquilibre dans la coopération sino-africaine.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le 1er décembre 2026, la Chine a annoncé une nouvelle prolongation.",
+        "L’exemption de visa décidée par la Chine seule vaut jusqu’au 31 décembre 2028 pour 49 pays.",
+        "Mao Ning, porte-parole du ministère des Affaires étrangères, a donné l’information, selon Xinhua.",
+        "Trente-cinq pays sont européens, mais aucun pays africain n’est sur la liste."
+      ]
+    },
+    {
+      "sentences": [
+        "Le sommet du FOCAC de 2024 a parlé d’une « communauté de tous les temps » entre la Chine et l’Afrique.",
+        "Pourtant, la mobilité des citoyens reste absente des accords concrets.",
+        "Selon Brookings, la Chine prévoit seulement 30 projets de connectivité entre 2025 et 2027.",
+        "Le plan d’action 2025-2027 propose des formations, mais pas la facilitation des visas comme objectif clair."
+      ]
+    },
+    {
+      "sentences": [
+        "Xi Jinping a dit que la Chine renforcerait les échanges humains et culturels avec l’Afrique.",
+        "Les engagements restent modestes : 60 000 formations, surtout pour les femmes et les jeunes, et une dizaine d’ateliers Luban.",
+        "Ces mesures concernent des Africains qui vont en Chine.",
+        "Elles ne règlent pas directement leur accès au territoire."
+      ]
+    },
+    {
+      "sentences": [
+        "Cette exemption a commencé fin 2023 et elle est renouvelée plusieurs fois.",
+        "Pour les passeports français, elle devait finir fin 2025, mais elle a été prolongée.",
+        "Pékin peut l’accorder, l’étendre ou la retirer sans négociation formelle.",
+        "La sélection semble viser les touristes, les partenaires économiques et les voyageurs avec un bon pouvoir d’achat."
+      ]
+    },
+    {
+      "sentences": [
+        "L’Afrique n’est pas oubliée par hasard.",
+        "Les accords avec le continent concernent surtout les passeports diplomatiques ou de service.",
+        "La Guinée équatoriale a un accord depuis 2006 et l’Égypte depuis 2007.",
+        "Ces accords ne concernent pas les étudiants, les entrepreneurs, les touristes ou les travailleurs ordinaires."
+      ]
+    },
+    {
+      "sentences": [
+        "Le texte conclut que la mobilité humaine reste un angle mort de la coopération sino-africaine.",
+        "Ce déséquilibre n’est pas forcément définitif, mais il montre une hiérarchie des priorités."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "exemption"
+    },
+    {
+      "term": "prolongation"
+    },
+    {
+      "term": "porte-parole"
+    },
+    {
+      "term": "connectivité"
+    },
+    {
+      "term": "facilitation"
+    },
+    {
+      "term": "renouvelée"
+    },
+    {
+      "term": "négociation"
+    },
+    {
+      "term": "diplomatiques"
+    },
+    {
+      "term": "déséquilibre"
+    },
+    {
+      "term": "hiérarchie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que dit l’article sur la portée de l’exemption de visa prolongée ?",
+      "options": [
+        "Elle concerne 35 pays et reste valable jusqu’à la fin de l’année 2026.",
+        "Elle concerne 49 pays et reste valable jusqu’au début de l’année 2027.",
+        "Elle concerne 49 pays et reste valable jusqu’à la fin de l’année 2028.",
+        "Elle concerne tous les pays africains et reste valable jusqu’à la fin de l’année 2028."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’exemption de visa décidée par la Chine seule vaut jusqu’au 31 décembre 2028 pour 49 pays.",
+      "explanation": "Le texte indique 49 pays et une fin au 31 décembre 2028 ; 35 correspond aux pays européens, et 2026 est la date de l’annonce. L’Afrique n’est pas concernée par cette exemption."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel contraste l’article souligne-t-il entre le sommet du FOCAC de 2024 et les accords concrets ?",
+      "options": [
+        "Le sommet a fixé des objectifs clairs pour les visas, mais les projets de connectivité sont rares.",
+        "Le sommet a évoqué une « communauté de tous les temps », mais les textes concrets ne prévoient rien pour la mobilité des citoyens.",
+        "Le sommet a annoncé la fin des accords sur les passeports, mais les textes concrets les maintiennent.",
+        "Le sommet a renoncé à la mobilité des citoyens, mais les textes concrets l’ont renforcée."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pourtant, la mobilité des citoyens reste absente des accords concrets.",
+      "explanation": "L’article oppose le discours du sommet à l’absence de la mobilité dans les accords concrets. Les autres options inventent des objectifs sur les visas ou des effets qui ne figurent pas dans le texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "À qui s’adressent principalement les mesures comme les 60 000 formations et les ateliers Luban ?",
+      "options": [
+        "Aux touristes européens qui profitent de l’exemption de visa.",
+        "Aux travailleurs ordinaires africains qui veulent s’installer en Chine.",
+        "Aux diplomates africains qui voyagent avec un passeport de service.",
+        "À des Africains qui se rendent en Chine pour ces programmes."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ces mesures concernent des Africains qui vont en Chine.",
+      "explanation": "Les mesures citées sont destinées à des Africains venant en Chine, et le texte précise qu’elles ne règlent pas directement l’accès au territoire. Les autres options visent des groupes que le texte exclut ou ne mentionne pas."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pourquoi l’Afrique n’est-elle pas incluse dans l’exemption de visa selon l’article ?",
+      "options": [
+        "Parce que les accords existants visent surtout les passeports officiels, pas les voyageurs ordinaires.",
+        "Parce que la Chine réserve l’exemption aux pays qui ont signé un accord après 2024.",
+        "Parce que les formations et les ateliers Luban remplacent les visas pour les Africains.",
+        "Parce que le FOCAC de 2024 a retiré la mobilité de ses priorités."
+      ],
+      "answerIndex": 0,
+      "evidence": "Les accords avec le continent concernent surtout les passeports diplomatiques ou de service.",
+      "explanation": "Le texte relie l’absence de l’Afrique à des accords qui couvrent surtout les passeports diplomatiques ou de service, et non les voyageurs ordinaires. Les autres causes ne sont pas présentées par l’article."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle idée principale se dégage de l’article ?",
+      "options": [
+        "La Chine prolonge son exemption de visa sans inclure l’Afrique, où la mobilité humaine reste un point faible de la coopération.",
+        "La Chine supprime les visas pour tous les pays africains après le FOCAC de 2024.",
+        "Les accords sino-africains facilitent surtout les voyages des touristes ordinaires.",
+        "La prolongation de l’exemption vise uniquement les passeports diplomatiques français."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le texte conclut que la mobilité humaine reste un angle mort de la coopération sino-africaine.",
+      "explanation": "L’article montre à la fois la prolongation pour 49 pays et l’absence des pays africains, puis conclut sur un déséquilibre de priorités. Les autres options contredisent le texte ou réduisent à tort la portée de la mesure."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "中国延长免签政策，但非洲仍不在名单上",
+      "summary": "中国将49个国家的免签政策延长至2028年，但名单上没有非洲国家。文章分析中非合作中的这一失衡。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "2026年12月1日，中国宣布了新一轮延长。",
+            "中国单方面决定的免签政策对49个国家有效，直至2028年12月31日。",
+            "据新华社报道，外交部发言人毛宁发布了这一消息。",
+            "其中35个国家是欧洲国家，但名单上没有非洲国家。"
+          ]
+        },
+        {
+          "sentences": [
+            "2024年中非合作论坛峰会谈到了中国与非洲之间的“永远共同体”。",
+            "然而，公民流动仍未出现在具体协议中。",
+            "据布鲁金斯学会称，中国在2025年至2027年间仅计划开展30个互联互通项目。",
+            "2025—2027年行动计划提出培训，但没有把签证便利化列为明确目标。"
+          ]
+        },
+        {
+          "sentences": [
+            "习近平表示，中国将加强与非洲的人文交流。",
+            "承诺仍然有限：6万项培训，主要面向妇女和青年，以及约十个鲁班工坊。",
+            "这些措施面向前往中国的非洲人。",
+            "它们并不直接解决非洲人入境的问题。"
+          ]
+        },
+        {
+          "sentences": [
+            "这项免签政策始于2023年底，并已多次续期。",
+            "对于法国护照，它本应在2025年底结束，但已被延长。",
+            "北京可以在没有正式谈判的情况下给予、扩大或取消该政策。",
+            "筛选似乎针对游客、经济伙伴和购买力较强的旅行者。"
+          ]
+        },
+        {
+          "sentences": [
+            "非洲并非被偶然遗忘。",
+            "与非洲大陆的协议主要涉及外交或公务护照。",
+            "赤道几内亚自2006年起有相关协议，埃及自2007年起有相关协议。",
+            "这些协议不涉及学生、企业家、游客或普通劳动者。"
+          ]
+        },
+        {
+          "sentences": [
+            "文章得出结论，人员流动仍是中非合作的盲区。",
+            "这种失衡未必是最终的，但它显示出优先事项的等级。"
+          ]
+        }
+      ],
+      "glossary": {
+        "exemption": "免除；本文指免签，即免去入境签证要求。",
+        "prolongation": "延长；本文指免签政策有效期的再次延长。",
+        "porte-parole": "发言人；文中指外交部发言人毛宁。",
+        "connectivité": "互联互通；文中指基础设施或交通联系项目。",
+        "facilitation": "便利化；文中指让签证办理更容易。",
+        "renouvelée": "被续期、被再次延长的；文中指免签政策多次续期。",
+        "négociation": "谈判；文中指正式协商。",
+        "diplomatiques": "外交的；文中指外交护照。",
+        "déséquilibre": "失衡；文中指政策覆盖范围的不平衡。",
+        "hiérarchie": "等级次序；文中指优先事项有高有低。"
+      },
+      "questions": {
+        "q1": "文中证据说中国单方面决定的免签对49个国家有效，直至2028年12月31日。第三个选项把49个国家与2028年年底对应起来，符合这一信息。第一个选项混淆了35个欧洲国家和2026年宣布日期；第二个选项把结束时间提前到2027年初；第四个选项错误地说包括所有非洲国家，而文中明确说没有非洲国家在名单上。",
+        "q2": "证据指出，尽管2024年中非合作论坛峰会谈到“永远共同体”，公民流动仍未出现在具体协议中。第二个选项准确表达这一反差：峰会有表述，但具体合作文本对公民流动没有安排。第一个选项虚构了峰会为签证设定明确目标；第三个选项说峰会宣布终止护照协议，与文中没有这类说法不符；第四个选项说峰会放弃公民流动而文本又强化它，也不符合原文。",
+        "q3": "证据说这些措施涉及前往中国的非洲人，前文也把它们列为6万项培训和鲁班工坊。第四个选项“为这些项目前往中国的非洲人”与此相符，强调人来中国参加项目。第一个选项说的是享受免签的欧洲游客；第二个选项说的是想定居中国的普通非洲劳动者；第三个选项说的是持公务护照的非洲外交人员，均不是文中这些措施的主要对象。",
+        "q4": "证据说与非洲大陆的协议主要涉及外交或公务护照。第一个选项把这一点解释为现有协议只覆盖官方护照，而不覆盖普通旅行者，因此能说明非洲未进入免签名单。第二个选项提出2024年后签约条件，文中没有；第三个选项说培训和鲁班工坊取代签证，文中反而说这些措施不直接解决入境；第四个选项说2024年中非合作论坛把人员流动移出优先事项，文中没有这样说。",
+        "q5": "文章先讲中国把免签延长到49国，又指出非洲不在名单上，最后说人员流动仍是中非合作的盲区。第一个选项概括了这两层意思：延长免签但不包括非洲，人员流动是合作弱点。第二个选项说中国对全部非洲国家取消签证，与文中“没有非洲国家”相反；第三个选项说中非协议主要便利普通游客，而文中说协议主要涉及外交或公务护照；第四个选项把延长说成只针对法国外交护照，缩小了范围。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章如何说明延长后的免签政策的适用范围？",
+          "options": [
+            "它涉及35个国家，并持续到2026年年底。",
+            "它涉及49个国家，并持续到2027年年初。",
+            "它涉及49个国家，并持续到2028年年底。",
+            "它涉及所有非洲国家，并持续到2028年年底。"
+          ]
+        },
+        "q2": {
+          "prompt": "文章在2024年中非合作论坛峰会与具体协议之间强调了什么对比？",
+          "options": [
+            "峰会为签证设定了明确目标，但互联互通项目很少。",
+            "峰会提到“永远共同体”，但具体合作文本对公民流动未作任何规定。",
+            "峰会宣布终止关于护照的协议，但具体文本仍维持这些协议。",
+            "峰会放弃公民流动，但具体文本又加强了公民流动。"
+          ]
+        },
+        "q3": {
+          "prompt": "6万项培训和鲁班工坊等措施主要面向谁？",
+          "options": [
+            "面向享受免签的欧洲游客。",
+            "面向想定居中国的普通非洲劳动者。",
+            "面向持公务护照旅行的非洲外交人员。",
+            "面向为这些项目前往中国的非洲人。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文章，为什么非洲没有被纳入免签政策？",
+          "options": [
+            "因为现有协议只涵盖官方护照，而不涵盖普通旅行者。",
+            "因为中国把免签保留给2024年后签署协议的国家。",
+            "因为培训和鲁班工坊取代了非洲人的签证。",
+            "因为2024年中非合作论坛把人员流动移出了优先事项。"
+          ]
+        },
+        "q5": {
+          "prompt": "文章的主要观点是什么？",
+          "options": [
+            "中国延长免签政策却不包括非洲，而人员流动仍是中非合作中的薄弱环节。",
+            "中国在2024年中非合作论坛后取消对所有非洲国家的签证。",
+            "中非协议主要便利普通游客的旅行。",
+            "免签延长只针对法国外交护照。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "Coopération sino-africaine : les capitaux circulent, les personnes attendent",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/02/304438/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-03",
+    "publishedAt": "2026-12-02",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-03",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}
