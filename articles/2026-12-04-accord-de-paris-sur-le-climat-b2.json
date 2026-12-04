@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-04-accord-de-paris-sur-le-climat-b2",
+  "title": "L’accord de Paris sur le climat : objectifs et limites",
+  "level": "B2",
+  "theme": "environnement",
+  "date": "2026-12-04",
+  "summary": "Adopté en 2015, l’accord de Paris fixe des objectifs mondiaux pour limiter le réchauffement, mais son caractère peu contraignant suscite des débats sur son efficacité.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’accord de Paris, adopté lors de la COP21 en décembre 2015, est un traité international qui vise à atténuer le changement climatique et à soutenir l’adaptation.",
+        "Ouvert à la signature à New York le 22 avril 2016, il est entré en vigueur le 4 novembre 2016 après la ratification de l’Union européenne.",
+        "En novembre 2021, 193 membres de la CCNUCC y étaient parties, tandis que les États-Unis se sont retirés en 2020, puis ont réintégré l’accord en 2021."
+      ]
+    },
+    {
+      "sentences": [
+        "Son objectif principal est de maintenir l’augmentation de la température moyenne bien en dessous de 2 °C par rapport aux niveaux préindustriels, et si possible sous +1,5 °C.",
+        "Pour y parvenir, les émissions devraient être réduites dès que possible et atteindre le niveau net zéro dans la seconde moitié du XXIe siècle.",
+        "Chaque pays détermine ses contributions nationales et doit les communiquer régulièrement, sans que l’accord impose des objectifs chiffrés contraignants."
+      ]
+    },
+    {
+      "sentences": [
+        "Contrairement au protocole de Kyoto, l’accord ne sépare pas nettement pays développés et pays en développement, car tous doivent soumettre des plans de réduction.",
+        "Les contributions déterminées au niveau national ne sont pas juridiquement contraignantes, mais les procédures de présentation et d’examen le sont.",
+        "Un bilan mondial doit permettre d’accroître progressivement l’ambition des États tous les cinq ans."
+      ]
+    },
+    {
+      "sentences": [
+        "L’accord a été salué par de nombreux dirigeants, mais certains analystes et environnementalistes le jugent insuffisamment contraignant.",
+        "Au début des années 2020, les énergies fossiles continuaient de dominer le système énergétique mondial, ce qui contredisait les objectifs de +1,5 °C et même de +2 °C.",
+        "Pour rester sous 1,5 °C en 2024, une large part du charbon, du gaz et du pétrole devrait rester imbrûlée."
+      ]
+    },
+    {
+      "sentences": [
+        "En 2025, Donald Trump a de nouveau signé un décret pour retirer les États-Unis de l’accord, ce retrait devant devenir effectif un an plus tard.",
+        "Malgré ces limites, l’accord de Paris a été utilisé dans des litiges climatiques, notamment pour obliger des États et une compagnie pétrolière à renforcer leur action.",
+        "Son efficacité reste débattue, car les engagements actuels ne permettent pas d’atteindre les objectifs de température fixés."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "atténuer"
+    },
+    {
+      "term": "ratification"
+    },
+    {
+      "term": "contraignants"
+    },
+    {
+      "term": "bilan mondial"
+    },
+    {
+      "term": "imbrûlée"
+    },
+    {
+      "term": "litiges climatiques"
+    },
+    {
+      "term": "net zéro"
+    },
+    {
+      "term": "CCNUCC"
+    },
+    {
+      "term": "protocole de Kyoto"
+    },
+    {
+      "term": "juridiquement contraignantes"
+    },
+    {
+      "term": "contributions déterminées au niveau national"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel changement par rapport au protocole de Kyoto le texte met-il en avant ?",
+      "options": [
+        "Les pays en développement sont désormais dispensés de présenter des plans de réduction.",
+        "L’exigence de plans de réduction concerne toutes les parties, sans clivage net entre pays riches et pauvres.",
+        "Les pays développés doivent seuls soumettre des plans, comme dans le protocole de Kyoto.",
+        "Le protocole de Kyoto impose désormais à tous les États des plans chiffrés."
+      ],
+      "answerIndex": 1,
+      "evidence": "Contrairement au protocole de Kyoto, l’accord ne sépare pas nettement pays développés et pays en développement, car tous doivent soumettre des plans de réduction.",
+      "explanation": "Le passage oppose l’accord de Paris à Kyoto précisément parce que tous les pays doivent présenter des plans, ce qui atténue la division entre développés et en développement. Les autres options contredisent cette universalité ou attribuent à Kyoto une obligation que le texte ne lui prête pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle caractéristique des contributions nationales ressort du texte ?",
+      "options": [
+        "Les États définissent eux-mêmes leurs engagements et les transmettent à intervalles réguliers, sans cible chiffrée obligatoire.",
+        "Les États reçoivent des objectifs chiffrés fixés par l’accord et doivent les respecter.",
+        "Seuls les pays développés présentent des plans de réduction, les autres en sont dispensés.",
+        "Les contributions sont établies par le secrétariat de la CCNUCC puis communiquées aux États."
+      ],
+      "answerIndex": 0,
+      "evidence": "Chaque pays détermine ses contributions nationales et doit les communiquer régulièrement, sans que l’accord impose des objectifs chiffrés contraignants.",
+      "explanation": "Le passage indique que chaque pays choisit lui-même ses engagements et doit les communiquer régulièrement, tandis que l’accord n’impose pas de chiffres obligatoires. Les autres options inversent qui fixe les objectifs, restreignent les obligations à certains pays ou attribuent un rôle décisionnel au secrétariat."
+    },
+    {
+      "id": "q3",
+      "prompt": "Comment le texte caractérise-t-il la portée juridique des engagements nationaux ?",
+      "options": [
+        "Le niveau des promesses est contraignant, mais les procédures de suivi ne le sont pas.",
+        "Ni les engagements nationaux ni leur présentation ne sont juridiquement obligatoires.",
+        "Les États ne sont pas tenus par le contenu de leurs engagements, mais doivent respecter les étapes de dépôt et d’examen.",
+        "Seule la présentation des engagements est contraignante, l’examen étant laissé aux États."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les contributions déterminées au niveau national ne sont pas juridiquement contraignantes, mais les procédures de présentation et d’examen le sont.",
+      "explanation": "Le texte distingue nettement le contenu des promesses, non obligatoire, et les procédures de présentation et d’examen, obligatoires. Les autres options inversent cette distinction, nient toute obligation procédurale ou limitent celle-ci à une seule étape."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pourquoi le texte présente-t-il les objectifs de température comme difficiles à concrétiser au début des années 2020 ?",
+      "options": [
+        "Parce que les procédures d’examen n’étaient pas encore entrées en vigueur.",
+        "Parce que les États-Unis avaient quitté l’accord en 2020.",
+        "Parce que les pays en développement refusaient de transmettre leurs plans.",
+        "Parce que la place dominante des énergies fossiles rendait improbable le respect des seuils visés."
+      ],
+      "answerIndex": 3,
+      "evidence": "Au début des années 2020, les énergies fossiles continuaient de dominer le système énergétique mondial, ce qui contredisait les objectifs de +1,5 °C et même de +2 °C.",
+      "explanation": "Le texte relie la domination persistante des énergies fossiles à une contradiction avec les seuils de +1,5 °C et +2 °C. Les autres options ne sont pas présentées comme la cause de cette difficulté."
+    },
+    {
+      "id": "q6",
+      "prompt": "De quelle manière l’accord de Paris a-t-il été utilisé en dépit de ses limites ?",
+      "options": [
+        "Il a fourni un appui dans des contentieux climatiques pour inciter des États et une entreprise pétrolière à agir plus fortement.",
+        "Il a permis de fixer des quotas contraignants à chaque État signataire.",
+        "Il a servi à officialiser le retrait des États-Unis décidé en 2025.",
+        "Il a remplacé les plans nationaux par des décisions prises lors du bilan mondial."
+      ],
+      "answerIndex": 0,
+      "evidence": "Malgré ces limites, l’accord de Paris a été utilisé dans des litiges climatiques, notamment pour obliger des États et une compagnie pétrolière à renforcer leur action.",
+      "explanation": "Le passage montre que l’accord a été mobilisé devant des tribunaux pour renforcer l’action d’États et d’une compagnie pétrolière. Les autres options ajoutent des quotas, un rôle officiel dans le retrait américain ou une substitution des plans nationaux que le texte ne soutient pas."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "巴黎气候协定：目标与局限",
+      "summary": "《巴黎协定》于2015年通过，设定了限制全球变暖的全球目标，但其约束力较弱，引发对其有效性的争论。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《巴黎协定》于2015年12月在COP21上通过，是一项旨在减缓气候变化并支持适应的国际条约。",
+            "它于2016年4月22日在纽约开放签署，并在欧洲联盟批准后于2016年11月4日生效。",
+            "2021年11月，193个《联合国气候变化框架公约》成员方成为缔约方，而美国于2020年退出，随后于2021年重新加入该协定。"
+          ]
+        },
+        {
+          "sentences": [
+            "其主要目标是将全球平均气温较工业化前水平的升幅保持在远低于2°C，并尽可能控制在+1.5°C以下。",
+            "为此，排放应尽快减少，并在21世纪下半叶达到净零水平。",
+            "每个国家自行确定其国家自主贡献，并必须定期通报，但协定并不强加具有约束力的量化目标。"
+          ]
+        },
+        {
+          "sentences": [
+            "与《京都议定书》不同，该协定不明确区分发达国家与发展中国家，因为所有国家都必须提交减排计划。",
+            "国家自主贡献不具有法律约束力，但提交和审议程序具有法律约束力。",
+            "全球盘点应使各国的雄心每五年逐步提高。"
+          ]
+        },
+        {
+          "sentences": [
+            "该协定受到许多领导人欢迎，但一些分析人士和环保主义者认为其约束力不足。",
+            "在2020年代初，化石能源仍主导世界能源体系，这与+1.5°C甚至+2°C的目标相矛盾。",
+            "为了在2024年仍将升温控制在1.5°C以下，很大一部分煤炭、天然气和石油应保持未燃烧状态。"
+          ]
+        },
+        {
+          "sentences": [
+            "2025年，唐纳德·特朗普再次签署法令使美国退出该协定，这一退出应于一年后生效。",
+            "尽管存在这些局限，《巴黎协定》仍被用于气候诉讼，尤其是迫使一些国家和一家石油公司加强行动。",
+            "其有效性仍有争议，因为当前的承诺不足以实现既定的温度目标。"
+          ]
+        }
+      ],
+      "glossary": {
+        "atténuer": "减轻、缓和；文中指减缓气候变化及其影响。",
+        "ratification": "批准，指国家按国内程序正式确认国际条约，使其对本国产生效力。",
+        "contraignants": "有约束力的、强制性的；指各方必须遵守的法律义务。",
+        "bilan mondial": "全球盘点，指定期评估各国气候行动的整体进展，以推动提高减排雄心。",
+        "imbrûlée": "未燃烧的；文中指化石燃料留在地下而不被开采和燃烧。",
+        "litiges climatiques": "气候诉讼，指围绕气候变化责任、政策或减排义务产生的法律争端。",
+        "net zéro": "净零，指温室气体排放量与吸收量达到平衡。",
+        "CCNUCC": "《联合国气候变化框架公约》，是国际气候谈判的基础性公约。",
+        "protocole de Kyoto": "《京都议定书》，1997年通过的气候条约，主要规定发达国家的减排义务。",
+        "juridiquement contraignantes": "具有法律约束力的；指在法律上必须履行并可被追究的义务。",
+        "contributions déterminées au niveau national": "国家自主贡献，指各国自行确定并通报的减排承诺与行动。"
+      },
+      "questions": {
+        "q1": "证据句说，与《京都议定书》不同，巴黎协定不明确区分发达国家与发展中国家，因为所有国家都必须提交减排计划；正确项正是把这种普遍提交计划的义务概括出来。第一项说发展中国家被免除提交计划，与“所有国家都必须提交”相反；第三项说只有发达国家提交，也违背普遍义务；第四项把《京都议定书》说成要求所有国家提交量化计划，原文并未这样表述。",
+        "q2": "证据句说，每个国家自行确定国家自主贡献并必须定期通报，而协定不施加具有约束力的量化目标；因此正确项强调各国自定承诺、定期提交且无强制数字目标。第二项说目标由协定设定并必须遵守，颠倒了由谁确定目标；第三项把义务只限于发达国家，与原文不符；第四项说由秘书处制定贡献，也把决定主体说错了。",
+        "q3": "证据句明确区分：国家自主贡献的内容不具法律约束力，但提交和审议程序具有法律约束力；正确项正是这一区分。第一项把承诺内容说成有约束力而程序没有，正好颠倒；第二项否认任何法律约束，忽略了程序义务；第四项说只有提交有约束力而审议留给各国，缩小了程序约束的范围。",
+        "q4": "证据句把2020年代初化石能源继续主导世界能源体系，与+1.5°C乃至+2°C目标之间的矛盾联系起来；正确项据此说明，化石能源的主导地位使达到温度阈值变得不太可能。第一项说审议程序尚未生效，第二项说美国退出，第三项说发展中国家拒绝提交计划，这些都不是原文用来解释温度目标难以落实的原因。",
+        "q6": "证据句说，尽管存在局限，巴黎协定仍被用于气候诉讼，尤其迫使一些国家和一家石油公司加强行动；正确项直接概括这一用途。第二项说有约束力配额，第三项说用于正式确认美国退出，第四项说全球盘点决定取代国家计划，这些内容都不是原文对协定在局限之外如何被使用的说明。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "与《京都议定书》相比，文本强调了什么变化？",
+          "options": [
+            "发展中国家现在被免除提交减排计划。",
+            "与京都不同，它要求所有缔约方，无论发达国家还是发展中国家，都承担提交减排计划的义务。",
+            "只有发达国家必须提交计划，如同《京都议定书》那样。",
+            "《京都议定书》现在要求所有国家提交量化计划。"
+          ]
+        },
+        "q2": {
+          "prompt": "文本突出了国家自主贡献的哪一特征？",
+          "options": [
+            "各国自行确定其承诺并定期提交，没有强制性的量化目标。",
+            "各国接受协定设定的量化目标并必须遵守。",
+            "只有发达国家提交减排计划，其他国家被免除。",
+            "贡献由《联合国气候变化框架公约》秘书处制定后通报各国。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本如何描述国家承诺的法律效力？",
+          "options": [
+            "承诺水平具有约束力，但后续程序没有约束力。",
+            "国家承诺及其提交都不具有法律约束力。",
+            "各国不受其承诺内容的约束，但必须遵守提交和审议步骤。",
+            "只有承诺的提交具有约束力，审议则留给各国。"
+          ]
+        },
+        "q4": {
+          "prompt": "为什么文本将2020年代初的温度目标说成难以落实？",
+          "options": [
+            "因为审议程序尚未生效。",
+            "因为美国于2020年退出了协定。",
+            "因为发展中国家拒绝提交其计划。",
+            "因为化石能源的主导地位使达到所设阈值变得不太可能。"
+          ]
+        },
+        "q6": {
+          "prompt": "尽管存在局限，《巴黎协定》是如何被使用的？",
+          "options": [
+            "它在气候诉讼中提供支持，促使一些国家和一家石油公司加大行动力度。",
+            "它使每个签署国都设定了有约束力的配额。",
+            "它被用来正式确认美国2025年决定的退出。",
+            "它用全球盘点作出的决定取代了国家计划。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Accord de Paris sur le climat",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240731225",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240731225"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

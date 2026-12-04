@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-04-accord-de-paris-sur-le-climat-a2",
+  "title": "L’accord de Paris sur le climat",
+  "level": "A2",
+  "theme": "environnement",
+  "date": "2026-12-04",
+  "summary": "L’accord de Paris est un traité international pour lutter contre le changement climatique. Les pays veulent limiter le réchauffement et présenter leurs propres plans d’action.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’accord de Paris est un traité sur le climat.",
+        "Il a été adopté en 2015, à Paris.",
+        "Les pays ont négocié cet accord pendant la COP21.",
+        "Il est entré en vigueur le 4 novembre 2016."
+      ]
+    },
+    {
+      "sentences": [
+        "Son but est de limiter le réchauffement de la planète.",
+        "Les pays veulent rester bien sous 2 °C.",
+        "Ils préfèrent ne pas dépasser 1,5 °C.",
+        "Pour cela, ils doivent réduire leurs émissions de gaz à effet de serre."
+      ]
+    },
+    {
+      "sentences": [
+        "Chaque pays prépare ses propres plans d’action.",
+        "Ces plans s’appellent les contributions nationales pour le climat.",
+        "Les pays doivent les présenter tous les cinq ans.",
+        "Chaque nouveau plan doit être plus ambitieux que le précédent."
+      ]
+    },
+    {
+      "sentences": [
+        "Les États-Unis ont quitté l’accord en 2020.",
+        "Ils sont revenus en 2021.",
+        "Donald Trump a décidé de les retirer encore en 2025.",
+        "Ce retrait prendra effet un an plus tard."
+      ]
+    },
+    {
+      "sentences": [
+        "Beaucoup de pays ont ratifié l’accord.",
+        "En novembre 2021, 193 membres de la CCNUCC étaient parties.",
+        "L’accord a reçu des critiques.",
+        "Certains experts pensent qu’il n’est pas assez contraignant."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "traité"
+    },
+    {
+      "term": "négocié"
+    },
+    {
+      "term": "en vigueur"
+    },
+    {
+      "term": "réchauffement"
+    },
+    {
+      "term": "émissions"
+    },
+    {
+      "term": "gaz à effet de serre"
+    },
+    {
+      "term": "contributions nationales pour le climat"
+    },
+    {
+      "term": "ambitieux"
+    },
+    {
+      "term": "ratifié"
+    },
+    {
+      "term": "contraignant"
+    },
+    {
+      "term": "CCNUCC"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quand l’accord de Paris est-il entré en vigueur ?",
+      "options": [
+        "En 2015",
+        "Le 4 novembre 2020",
+        "Le 4 novembre 2016",
+        "En 2021"
+      ],
+      "answerIndex": 2,
+      "evidence": "Il est entré en vigueur le 4 novembre 2016.",
+      "explanation": "La phrase donne la date d’entrée en vigueur de l’accord. Les autres dates ne correspondent pas à cette information dans le texte."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel est le but principal de l’accord de Paris ?",
+      "options": [
+        "Faire baisser la température de la Terre",
+        "Éviter que la planète se réchauffe trop",
+        "Créer des plans d’action pour les États-Unis",
+        "Empêcher les pays de quitter l’accord"
+      ],
+      "answerIndex": 1,
+      "evidence": "Son but est de limiter le réchauffement de la planète.",
+      "explanation": "Le texte présente cet objectif comme le but de l’accord. Les autres options parlent de moyens ou de cas particuliers, pas du but général."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que doivent présenter les pays tous les cinq ans ?",
+      "options": [
+        "Leurs émissions de gaz à effet de serre",
+        "Leurs critiques de l’accord",
+        "Leur retrait de l’accord",
+        "Leurs contributions nationales pour le climat"
+      ],
+      "answerIndex": 3,
+      "evidence": "Les pays doivent les présenter tous les cinq ans.",
+      "explanation": "Le pronom « les » renvoie aux contributions nationales, c’est-à-dire aux plans d’action que les pays présentent régulièrement."
+    },
+    {
+      "id": "q4",
+      "prompt": "Après le retour des États-Unis en 2021, que décide Donald Trump en 2025 ?",
+      "options": [
+        "De les retirer de nouveau de l’accord",
+        "De les faire revenir dans l’accord",
+        "De présenter leur plan tous les cinq ans",
+        "De faire ratifier l’accord par 193 pays"
+      ],
+      "answerIndex": 0,
+      "evidence": "Donald Trump a décidé de les retirer encore en 2025.",
+      "explanation": "Le texte situe cette décision après le retour de 2021. Les autres choix concernent d’autres actions ou d’autres pays."
+    },
+    {
+      "id": "q5",
+      "prompt": "Pour atteindre leur objectif sur le climat, que doivent faire les pays ?",
+      "options": [
+        "Présenter leurs plans tous les ans",
+        "Quitter l’accord après 2025",
+        "Attendre que la température monte à 2 °C",
+        "Envoyer moins de gaz polluants dans l’air"
+      ],
+      "answerIndex": 3,
+      "evidence": "Pour cela, ils doivent réduire leurs émissions de gaz à effet de serre.",
+      "explanation": "« Pour cela » renvoie à l’objectif de limiter le réchauffement ; réduire les émissions veut dire envoyer moins de gaz polluants dans l’air. Les autres options ne correspondent pas au moyen indiqué."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "关于气候的《巴黎协定》",
+      "summary": "《巴黎协定》是一项应对气候变化的国际条约。各国希望限制变暖并提交自己的行动计划。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《巴黎协定》是一项关于气候的条约。",
+            "它于2015年在巴黎通过。",
+            "各国在COP21期间谈判达成了该协定。",
+            "它于2016年11月4日生效。"
+          ]
+        },
+        {
+          "sentences": [
+            "其目的是限制地球变暖。",
+            "各国希望将升温保持在远低于2°C的水平。",
+            "他们更希望不超过1.5°C。",
+            "为此，他们必须减少温室气体排放。"
+          ]
+        },
+        {
+          "sentences": [
+            "每个国家都制定自己的行动计划。",
+            "这些计划被称为国家气候贡献。",
+            "各国必须每五年提交这些计划。",
+            "每个新计划都必须比前一个更有雄心。"
+          ]
+        },
+        {
+          "sentences": [
+            "美国于2020年退出了该协定。",
+            "美国于2021年回归。",
+            "唐纳德·特朗普决定在2025年让美国再次退出。",
+            "这次退出将在一年后生效。"
+          ]
+        },
+        {
+          "sentences": [
+            "许多国家批准了该协定。",
+            "2021年11月，《联合国气候变化框架公约》（CCNUCC）的193个成员是缔约方。",
+            "该协定受到了批评。",
+            "一些专家认为它不够有约束力。"
+          ]
+        }
+      ],
+      "glossary": {
+        "traité": "条约：国家之间正式签署并受约束的国际法律文件。",
+        "négocié": "谈判：各方就条件进行讨论和协商，以达成协议。",
+        "en vigueur": "生效：法律或协定正式开始具有约束力并实施。",
+        "réchauffement": "变暖：气温长期上升，尤其指全球气候变暖。",
+        "émissions": "排放：气体或物质被释放到空气等环境中的量或行为。",
+        "gaz à effet de serre": "温室气体：会吸收并保留热量、使地球升温的气体，如二氧化碳。",
+        "contributions nationales pour le climat": "国家气候贡献：各国为应对气候变化而提交的国家行动计划。",
+        "ambitieux": "雄心勃勃的：目标或计划要求高、力度大。",
+        "ratifié": "批准：国家正式确认并接受条约，使其在本国具有法律效力。",
+        "contraignant": "有约束力的：必须遵守，违反会带来法律或正式后果。",
+        "CCNUCC": "《联合国气候变化框架公约》：联合国应对气候变化的基础性国际公约。"
+      },
+      "questions": {
+        "q1": "文中说《巴黎协定》于2016年11月4日生效，因此正确选项是第三个“2016年11月4日”；2015年是它通过的年份，2021年是美国回归的年份，2020年11月4日不是文中的生效日期。",
+        "q2": "文中把“限制地球变暖”作为协定的目的，因此正确选项是第二个“避免地球过度变暖”；降低地球温度不是文中目标，为美国制定行动计划只是具体国家计划，阻止各国退出也不是协定目的。",
+        "q3": "证据中的代词“les”指前文的“国家气候贡献”，也就是各国自己的行动计划；因此正确选项是第四个“其国家气候贡献”。每五年提交的不是排放量本身，也不是对协定的批评或退出协定。",
+        "q4": "文中说唐纳德·特朗普在2025年决定让美国再次退出协定，这发生在2021年美国回归之后；因此正确选项是第一个“再次让美国退出该协定”。让美国重新加入、每五年提交计划、让193个国家批准都不是2025年特朗普的决定。",
+        "q5": "“为此”指前一句的限制变暖目标；文中说各国必须减少温室气体排放，意思就是少向空气中排放污染气体，因此正确选项是第四个“向空气中排放更少的污染气体”。每年提交计划、2025年后退出、等到温度升至2°C都不是文中说明的实现目标方式。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "《巴黎协定》何时生效？",
+          "options": [
+            "2015年",
+            "2020年11月4日",
+            "2016年11月4日",
+            "2021年"
+          ]
+        },
+        "q2": {
+          "prompt": "《巴黎协定》的主要目的是什么？",
+          "options": [
+            "降低地球温度",
+            "避免地球过度变暖",
+            "为美国制定行动计划",
+            "阻止各国退出该协定"
+          ]
+        },
+        "q3": {
+          "prompt": "各国必须每五年提交什么？",
+          "options": [
+            "其温室气体排放量",
+            "他们对协定的批评",
+            "他们退出该协定",
+            "其国家气候贡献"
+          ]
+        },
+        "q4": {
+          "prompt": "在美国于2021年回归后，唐纳德·特朗普在2025年决定什么？",
+          "options": [
+            "再次让美国退出该协定",
+            "让美国重新加入该协定",
+            "每五年提交美国的计划",
+            "让193个国家批准该协定"
+          ]
+        },
+        "q5": {
+          "prompt": "为实现其气候目标，各国必须做什么？",
+          "options": [
+            "每年提交其计划",
+            "在2025年后退出该协定",
+            "等待温度升至2°C",
+            "向空气中排放更少的污染气体"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Accord de Paris sur le climat",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240731225",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240731225"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

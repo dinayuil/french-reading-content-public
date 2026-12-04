@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-04-monastere-d-arkadi",
+  "title": "Le monastère d’Arkadi, forteresse de la résistance crétoise",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le monastère orthodoxe d’Arkadi, situé en Crète, est devenu un symbole de la résistance crétoise après le sacrifice de ses occupants lors du siège ottoman de 1866.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le monastère orthodoxe d’Arkadi se trouve sur un plateau fertile, à environ 23 km au sud-est de Réthymnon, en Crète.",
+        "L’église actuelle, construite au XVIe siècle lorsque l’île était vénitienne, mélange des éléments romans et baroques.",
+        "Entouré de hautes murailles, le monastère ressemble à une forteresse et abritait autrefois une école ainsi qu’une bibliothèque riche en livres anciens."
+      ]
+    },
+    {
+      "sentences": [
+        "La date exacte de sa fondation reste incertaine : la tradition évoque parfois l’empereur Héraclius, parfois Arcadius, mais l’hypothèse d’un moine nommé Arkadios est aujourd’hui privilégiée.",
+        "La plus ancienne preuve d’existence date du XIVe siècle, grâce à une inscription publiée en 1951.",
+        "À la fin du XVIe siècle, l’higoumène Klimis Hortatsis lança des restaurations et fit construire l’église à deux nefs, dont le clocher porte une inscription de 1587."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la révolte crétoise de 1866, Arkadi devint un refuge pour 943 Grecs, dont une majorité de femmes et d’enfants, tandis que les Ottomans occupaient l’île.",
+        "Après trois jours de combats, sur l’ordre de l’higoumène Gabriel, les Crétois firent exploser les barils de poudre plutôt que de se rendre.",
+        "Presque tous les réfugiés périrent, et environ 1 500 Turcs et Égyptiens furent également tués lors de l’assaut."
+      ]
+    },
+    {
+      "sentences": [
+        "Le monastère occupe un quadrilatère d’environ 5 200 m², protégé par des murs épais d’environ 1,20 mètre et percé de meurtrières.",
+        "Son plateau, situé à environ 500 mètres d’altitude, est entouré de collines et de gorges riches en plantes endémiques.",
+        "La région fertile porte des vignes, des oliveraies et des forêts de pins, de chênes et de cyprès."
+      ]
+    },
+    {
+      "sentences": [
+        "Depuis 1866, Arkadi est devenu un sanctuaire national, et le 8 novembre donne lieu à des commémorations à Arkadi et à Réthymnon.",
+        "L’explosion n’arrêta pas immédiatement l’insurrection, mais elle attira l’attention de l’Europe sur la lutte des Crétois pour leur indépendance.",
+        "Des philhellènes comme Victor Hugo, Giuseppe Garibaldi ou Gustave Flourens soutinrent cette cause, sans que les grandes puissances n’accordent toutefois l’indépendance à la Crète."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "baroques"
+    },
+    {
+      "term": "clocher"
+    },
+    {
+      "term": "commémorations"
+    },
+    {
+      "term": "endémiques"
+    },
+    {
+      "term": "higoumène"
+    },
+    {
+      "term": "insurrection"
+    },
+    {
+      "term": "meurtrières"
+    },
+    {
+      "term": "nefs"
+    },
+    {
+      "term": "philhellènes"
+    },
+    {
+      "term": "quadrilatère"
+    },
+    {
+      "term": "vénitienne"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi les Crétois d’Arkadi ont-ils fait exploser les barils de poudre en 1866 ?",
+      "options": [
+        "Pour ouvrir une brèche dans les murailles et permettre aux Ottomans d’entrer.",
+        "Pour éviter de capituler devant les assaillants, sur l’ordre de l’higoumène Gabriel.",
+        "Pour détruire une réserve de poudre devenue inutile après trois jours de combats.",
+        "Pour répondre à un ordre donné par les autorités ottomanes."
+      ],
+      "answerIndex": 1,
+      "evidence": "Après trois jours de combats, sur l’ordre de l’higoumène Gabriel, les Crétois firent exploser les barils de poudre plutôt que de se rendre.",
+      "explanation": "Le texte précise que l’explosion a eu lieu plutôt que de se rendre et sur l’ordre de Gabriel ; il ne s’agit donc ni d’une brèche ni d’un ordre ottoman."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel a été l’effet de l’explosion d’Arkadi selon le dernier paragraphe ?",
+      "options": [
+        "Elle a mis fin immédiatement à l’insurrection crétoise.",
+        "Elle a conduit les grandes puissances à accorder l’indépendance à la Crète.",
+        "Elle a attiré l’attention de l’Europe sur la lutte des Crétois sans arrêter aussitôt la révolte.",
+        "Elle a poussé Victor Hugo à organiser les commémorations du 8 novembre."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’explosion n’arrêta pas immédiatement l’insurrection, mais elle attira l’attention de l’Europe sur la lutte des Crétois pour leur indépendance.",
+      "explanation": "Le texte oppose l’absence d’arrêt immédiat de l’insurrection à l’attention européenne suscitée ; il précise aussi que les grandes puissances n’ont pas accordé l’indépendance."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle est la plus ancienne preuve d’existence du monastère mentionnée dans l’article ?",
+      "options": [
+        "Une inscription du XIVe siècle publiée en 1951.",
+        "Le clocher de l’église portant une inscription de 1587.",
+        "Les restaurations lancées par l’higoumène Klimis Hortatsis.",
+        "La tradition liée à l’empereur Héraclius ou à Arcadius."
+      ],
+      "answerIndex": 0,
+      "evidence": "La plus ancienne preuve d’existence date du XIVe siècle, grâce à une inscription publiée en 1951.",
+      "explanation": "L’article distingue les traditions sur la fondation de cette preuve matérielle, qu’il situe au XIVe siècle et dont la publication date de 1951."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que décrit principalement le passage sur le quadrilatère, les murs et le plateau ?",
+      "options": [
+        "Les causes de la révolte crétoise de 1866.",
+        "Les légendes concernant la fondation du monastère.",
+        "Les caractéristiques matérielles et géographiques du site d’Arkadi.",
+        "Une comparaison avec d’autres monastères crétois."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le monastère occupe un quadrilatère d’environ 5 200 m², protégé par des murs épais d’environ 1,20 mètre et percé de meurtrières.",
+      "explanation": "Ce passage donne des dimensions, l’épaisseur des murs, l’altitude et la végétation : il présente donc le cadre physique du monastère, non son histoire événementielle."
+    },
+    {
+      "id": "q5",
+      "prompt": "En 1866, quelle partie des 943 Grecs réfugiés à Arkadi était majoritaire ?",
+      "options": [
+        "Les moines et les soldats.",
+        "Les philhellènes européens.",
+        "Les Turcs et les Égyptiens.",
+        "Les femmes et les enfants."
+      ],
+      "answerIndex": 3,
+      "evidence": "Pendant la révolte crétoise de 1866, Arkadi devint un refuge pour 943 Grecs, dont une majorité de femmes et d’enfants, tandis que les Ottomans occupaient l’île.",
+      "explanation": "Le texte indique que les réfugiés grecs comprenaient une majorité de femmes et d’enfants ; les autres groupes cités ne correspondent pas à cette population réfugiée."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que peut-on déduire du soutien des philhellènes à la cause crétoise ?",
+      "options": [
+        "Il a permis aux grandes puissances d’accorder rapidement l’indépendance à la Crète.",
+        "Il s’est limité à l’organisation des commémorations du 8 novembre.",
+        "Il a contribué à attirer l’attention sur cette cause, mais n’a pas suffi à obtenir l’indépendance.",
+        "Il a conduit Victor Hugo, Garibaldi et Flourens à combattre aux côtés des Ottomans."
+      ],
+      "answerIndex": 2,
+      "evidence": "Des philhellènes comme Victor Hugo, Giuseppe Garibaldi ou Gustave Flourens soutinrent cette cause, sans que les grandes puissances n’accordent toutefois l’indépendance à la Crète.",
+      "explanation": "Le texte mentionne leur soutien tout en précisant que les grandes puissances n’ont pas accordé l’indépendance ; on ne peut donc pas en faire les artisans d’un résultat qu’elles n’ont pas obtenu."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿卡迪修道院：克里特抵抗运动的堡垒",
+      "summary": "位于克里特的阿卡迪东正教修道院，在1866年奥斯曼围城期间其居住者牺牲后，成为克里特抵抗运动的象征。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿卡迪东正教修道院位于克里特岛雷西姆农东南约23公里处的一片肥沃高原上。",
+            "现在的教堂建于该岛处于威尼斯统治下的16世纪，融合了罗马式和巴洛克式元素。",
+            "修道院被高墙环绕，看起来像一座堡垒，过去曾设有一所学校以及一座藏书丰富的古籍图书馆。"
+          ]
+        },
+        {
+          "sentences": [
+            "其确切建院日期仍不确定：传统有时提到希拉克略皇帝，有时提到阿卡狄乌斯，但如今更倾向于认为它由一位名叫阿卡迪奥斯的修士创建。",
+            "现存最古老的存在证据可追溯到14世纪，依据是一块1951年发表的铭文。",
+            "16世纪末，院长克利米斯·霍尔塔齐斯启动了修复工程，并修建了双中殿教堂，其钟楼上带有1587年的铭文。"
+          ]
+        },
+        {
+          "sentences": [
+            "在1866年克里特起义期间，阿卡迪成为943名希腊人的避难所，其中大多数是妇女和儿童，而奥斯曼人当时占领着该岛。",
+            "经过三天战斗，按照院长加布里埃尔的命令，克里特人炸毁了火药桶，而不是投降。",
+            "几乎所有难民都丧生，约1500名土耳其人和埃及人也在这次进攻中被打死。"
+          ]
+        },
+        {
+          "sentences": [
+            "修道院占地约5200平方米，呈四边形，由厚约1.20米的墙壁保护，墙上开有射击孔。",
+            "其高原位于海拔约500米处，四周环绕着丘陵和盛产特有植物的峡谷。",
+            "这片肥沃地区有葡萄园、橄榄园以及松树、橡树和柏树林。"
+          ]
+        },
+        {
+          "sentences": [
+            "自1866年以来，阿卡迪已成为国家圣地，每年11月8日阿卡迪和雷西姆农都会举行纪念活动。",
+            "爆炸并未立即阻止起义，但它让欧洲注意到克里特人争取独立的斗争。",
+            "像维克多·雨果、朱塞佩·加里波第或古斯塔夫·弗卢朗斯这样的亲希腊人士支持这一事业，然而列强并未因此给予克里特独立。"
+          ]
+        }
+      ],
+      "glossary": {
+        "baroques": "巴洛克式的；指17世纪欧洲一种强调曲线、装饰和动感的艺术风格，文中形容教堂混合了罗马式与巴洛克式元素。",
+        "clocher": "钟楼；教堂上通常存放钟的塔楼，文中说其上有1587年的铭文。",
+        "commémorations": "纪念活动；为纪念事件或人物而举行的仪式，文中指每年11月8日在阿卡迪和雷西姆农举行的纪念。",
+        "endémiques": "特有的、地方性的；指仅自然分布于某一地区的动植物，文中说峡谷里多特有植物。",
+        "higoumène": "修院院长；东正教修道院的院长，文中指加布里埃尔院长和克利米斯·霍尔塔齐斯院长。",
+        "insurrection": "起义；武装反抗现政权的行动，文中指1866年克里特人反抗奥斯曼统治的起义。",
+        "meurtrières": "射击孔；城墙上用于射击和防御的窄孔，文中说修道院墙上有射击孔。",
+        "nefs": "教堂中殿；教堂内供信徒聚集的长形空间，文中说教堂有两座中殿。",
+        "philhellènes": "亲希腊者、希腊之友；支持希腊独立事业的外国人士，文中举维克多·雨果、加里波第和弗卢朗斯。",
+        "quadrilatère": "四边形；有四个边的平面图形，文中指修道院建筑群大致呈四边形，面积约5200平方米。",
+        "vénitienne": "威尼斯的；指与威尼斯共和国有关，文中说16世纪克里特岛处于威尼斯统治下。"
+      },
+      "questions": {
+        "q1": "文中说爆炸发生在“而不是投降”的情况下，并且是奉加布里埃尔院长的命令；因此第二项“为避免向进攻者投降，奉院长加布里埃尔的命令”符合。第一项说为了在城墙打开缺口让奥斯曼人进入，与文中抵抗语境相反；第三项说销毁经过三天战斗后已无用的火药储备，文中并未把火药说成无用；第四项说奉奥斯曼当局命令，与院长下令矛盾。",
+        "q2": "最后一段把“没有立即阻止起义”和“吸引欧洲注意”并列，并补充列强没有给予独立；因此第三项“吸引欧洲注意但未立即停止起义”正确。第一项“立即结束”与原文相反；第二项“导致列强给予独立”与原文“未给予”相反；第四项把雨果说成组织11月8日纪念，原文只说他支持事业。",
+        "q3": "文章把关于建院的各种传统与最古老的存在证据区分开；证据是14世纪铭文，且该铭文于1951年发表，所以第一项正确。第二项钟楼铭文是1587年，不是最古老证据；第三项修复工程在16世纪末；第四项只是传统说法，不是证据。",
+        "q4": "该段给出面积约5200平方米、墙厚约1.20米、射击孔、海拔约500米和植被，都是在描述遗址的物质和地理特征，所以第三项正确。第一项讲1866年起义原因，第二项讲建院传说，第四项与其他修道院比较，均不是该段主要内容。",
+        "q5": "文中说阿卡迪收容943名希腊人，其中大多数是妇女和儿童，因此第四项正确。第一项修士和士兵、第二项欧洲亲希腊者、第三项土耳其人和埃及人，都不是文中所述难民中的多数群体；土耳其人和埃及人是进攻方死亡者。",
+        "q6": "最后一句说亲希腊者支持这一事业，但紧接着指出列强没有给予克里特独立，因此他们的支持帮助引起关注却不足以取得独立，第三项正确。第一项说使列强迅速给予独立，与原文相反；第二项说仅限于组织11月8日纪念，原文未这样说；第四项说雨果、加里波第和弗卢朗斯与奥斯曼人并肩作战，与“支持克里特事业”相反。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么阿卡迪的克里特人于1866年炸毁火药桶？",
+          "options": [
+            "为了在城墙上打开缺口，让奥斯曼人进入。",
+            "为了避免向进攻者投降，奉院长加布里埃尔的命令。",
+            "为了销毁经过三天战斗后已变得无用的火药储备。",
+            "为了响应奥斯曼当局下达的命令。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据最后一段，阿卡迪爆炸产生了什么影响？",
+          "options": [
+            "它立即结束了克里特起义。",
+            "它促使列强给予克里特独立。",
+            "它吸引了欧洲对克里特人斗争的注意，却没有立即阻止起义。",
+            "它促使维克多·雨果组织11月8日的纪念活动。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章中提到的修道院存在的最古老证据是什么？",
+          "options": [
+            "一块1951年发表的14世纪铭文。",
+            "教堂钟楼上带有1587年的铭文。",
+            "院长克利米斯·霍尔塔齐斯启动的修复工程。",
+            "与希拉克略皇帝或阿卡狄乌斯有关的传统说法。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于四边形、墙壁和高原的段落主要描述了什么？",
+          "options": [
+            "1866年克里特起义的原因。",
+            "关于修道院创建的传说。",
+            "阿卡迪遗址的物质和地理特征。",
+            "与其他克里特修道院的比较。"
+          ]
+        },
+        "q5": {
+          "prompt": "1866年，避难到阿卡迪的943名希腊人中哪一部分占多数？",
+          "options": [
+            "修士和士兵。",
+            "欧洲亲希腊人士。",
+            "土耳其人和埃及人。",
+            "妇女和儿童。"
+          ]
+        },
+        "q6": {
+          "prompt": "从亲希腊人士对克里特事业的支持中可以推断出什么？",
+          "options": [
+            "它使列强迅速给予克里特独立。",
+            "它仅限于组织11月8日的纪念活动。",
+            "它有助于吸引人们关注这一事业，但不足以获得独立。",
+            "它导致维克多·雨果、加里波第和弗卢朗斯与奥斯曼人并肩作战。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Monastère d'Arkadi",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240956502",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240956502"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-monastere-d-arkadi-48d82f1ad62a.jpg",
+    "alt": "Plain of Arkadi (Crete, Greece)",
+    "author": "Aeleftherios",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkadi.JPG?oldid=1251596876",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 186900,
+    "sha256": "48d82f1ad62a8a8a5f0a97b4a30e765665980ab5f0f57671d0c44cb3d8c123c8",
+    "fileRevisionId": "1251596876",
+    "retrievedAt": "2026-12-04"
+  }
+}

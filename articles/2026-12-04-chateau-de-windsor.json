@@ -1,0 +1,315 @@
+{
+  "id": "2026-12-04-chateau-de-windsor",
+  "title": "Le château de Windsor, témoin de l’histoire britannique",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le château de Windsor, ancienne forteresse normande devenue résidence royale, accompagne l’histoire de la monarchie britannique depuis près de mille ans. Il conserve aujourd’hui un rôle cérémoniel et touristique majeur.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le château de Windsor, situé dans le Berkshire près de Londres, est une ancienne forteresse médiévale devenue résidence royale britannique.",
+        "Son histoire est étroitement liée à celle de la monarchie anglaise, même si son apparence médiévale actuelle résulte surtout de travaux dirigés par Jeffry Wyatville dans les années 1820.",
+        "Aujourd’hui, ce lieu peut être visité."
+      ]
+    },
+    {
+      "sentences": [
+        "Construit à la fin du XIe siècle après la conquête normande de Guillaume le Conquérant, il servait d’abord à contrôler Londres et la Tamise.",
+        "Henri Ier décida dès 1110 d’en faire une résidence protégée, et il s’y maria avec Adélaïde de Louvain en 1121.",
+        "Sous Henri II, à partir de 1154, les palissades furent remplacées par des murs en pierre capables de résister aux guerres."
+      ]
+    },
+    {
+      "sentences": [
+        "Au cours des siècles, le château fut transformé par plusieurs souverains et connut des épisodes mouvementés.",
+        "Édouard III, né à Windsor en 1312, y créa l’ordre de la Jarretière et fit construire de nouveaux logements luxueux.",
+        "Pendant la première révolution anglaise, les armées parlementaires s’en servirent comme quartier général, puis comme prison pour Charles Ier.",
+        "La chapelle Saint-Georges, liée à cet ordre, abrite aussi les tombes de nombreux rois et reines."
+      ]
+    },
+    {
+      "sentences": [
+        "Lors de la Seconde Guerre mondiale, la famille royale quitta Londres pour s’installer à Windsor, car le château était réputé résistant.",
+        "En 1992, un incendie détruisit neuf salles principales et endommagea une centaine d’autres pièces, ce qui affecta profondément Élisabeth II.",
+        "Le bâtiment fut ensuite rénové pendant de nombreuses années afin de retrouver son état d’origine."
+      ]
+    },
+    {
+      "sentences": [
+        "Avec plus de 1 000 pièces et une superficie de 52 000 m², Windsor est aujourd’hui la résidence royale la plus habitée au monde et celle occupée depuis le plus longtemps.",
+        "La famille royale y reçoit souvent des dirigeants étrangers et y organise des cérémonies, comme celles de l’ordre de la Jarretière.",
+        "Le château reste aussi un site touristique majeur, où les visiteurs peuvent découvrir la collection royale."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "forteresse"
+    },
+    {
+      "term": "monarchie"
+    },
+    {
+      "term": "apparence"
+    },
+    {
+      "term": "conquête"
+    },
+    {
+      "term": "palissades"
+    },
+    {
+      "term": "mouvementés"
+    },
+    {
+      "term": "parlementaires"
+    },
+    {
+      "term": "abrite"
+    },
+    {
+      "term": "incendie"
+    },
+    {
+      "term": "superficie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que précise le texte sur l’apparence médiévale actuelle du château ?",
+      "options": [
+        "Elle est due principalement à des travaux menés dans les années 1820.",
+        "Elle a été conservée sans modification depuis le XIe siècle.",
+        "Elle résulte des constructions réalisées sous Henri II à partir de 1154.",
+        "Elle a été restaurée après l’incendie de 1992."
+      ],
+      "answerIndex": 0,
+      "evidence": "Son histoire est étroitement liée à celle de la monarchie anglaise, même si son apparence médiévale actuelle résulte surtout de travaux dirigés par Jeffry Wyatville dans les années 1820.",
+      "explanation": "Le texte attribue l’aspect médiéval visible aujourd’hui aux transformations dirigées par Wyatville dans les années 1820, alors que les autres options renvoient à d’autres périodes ou événements."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la famille royale s’est-elle installée à Windsor pendant la Seconde Guerre mondiale ?",
+      "options": [
+        "Parce qu’elle voulait y organiser des cérémonies de l’ordre de la Jarretière.",
+        "Parce que Windsor était devenu la résidence la plus habitée au monde.",
+        "Parce que le château était considéré comme capable de résister.",
+        "Parce que le château avait été rénové après un incendie."
+      ],
+      "answerIndex": 2,
+      "evidence": "Lors de la Seconde Guerre mondiale, la famille royale quitta Londres pour s’installer à Windsor, car le château était réputé résistant.",
+      "explanation": "La raison donnée est la réputation de résistance du château, et non l’organisation de cérémonies, son statut actuel ou une rénovation postérieure."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que fit Henri Ier à Windsor dès 1110 ?",
+      "options": [
+        "Il y créa l’ordre de la Jarretière.",
+        "Il décida d’en faire une résidence protégée.",
+        "Il remplaça les palissades par des murs en pierre.",
+        "Il y fit construire de nouveaux logements luxueux."
+      ],
+      "answerIndex": 1,
+      "evidence": "Henri Ier décida dès 1110 d’en faire une résidence protégée, et il s’y maria avec Adélaïde de Louvain en 1121.",
+      "explanation": "Le texte associe explicitement Henri Ier à la décision de faire de Windsor une résidence protégée ; les autres transformations sont attribuées à d’autres souverains ou périodes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle a été la conséquence de l’incendie de 1992 selon le texte ?",
+      "options": [
+        "Le château a été utilisé comme prison pour Charles Ier.",
+        "La chapelle Saint-Georges a été construite pour l’ordre de la Jarretière.",
+        "Le bâtiment a ensuite été rénové pendant de nombreuses années.",
+        "La famille royale a quitté Londres pour Windsor."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le bâtiment fut ensuite rénové pendant de nombreuses années afin de retrouver son état d’origine.",
+      "explanation": "Après la destruction de salles et des dégâts dans de nombreuses pièces, le château a fait l’objet d’une longue rénovation ; les autres options concernent des épisodes antérieurs ou différents."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle description correspond le mieux au rôle actuel du château dans le dernier paragraphe ?",
+      "options": [
+        "C’est uniquement un musée consacré à la collection royale.",
+        "C’est à la fois une résidence royale active et un lieu ouvert au tourisme.",
+        "C’est surtout une forteresse médiévale utilisée par l’armée parlementaire.",
+        "C’est une résidence secondaire réservée aux dirigeants étrangers."
+      ],
+      "answerIndex": 1,
+      "evidence": "Avec plus de 1 000 pièces et une superficie de 52 000 m², Windsor est aujourd’hui la résidence royale la plus habitée au monde et celle occupée depuis le plus longtemps.",
+      "explanation": "Le dernier paragraphe présente Windsor comme une résidence toujours occupée, qui accueille aussi des cérémonies et des visiteurs ; il ne la réduit donc ni à un musée ni à un site militaire."
+    },
+    {
+      "id": "q6",
+      "prompt": "Qu’est-ce que le texte attribue à Édouard III ?",
+      "options": [
+        "Il a créé l’ordre de la Jarretière et fait bâtir des logements luxueux.",
+        "Il a remplacé les palissades par des murs en pierre.",
+        "Il a utilisé le château comme prison pour Charles Ier.",
+        "Il a fait rénover le château après l’incendie de 1992."
+      ],
+      "answerIndex": 0,
+      "evidence": "Édouard III, né à Windsor en 1312, y créa l’ordre de la Jarretière et fit construire de nouveaux logements luxueux.",
+      "explanation": "Le texte lie directement Édouard III à la création de l’ordre de la Jarretière et à la construction de logements luxueux ; les autres actions sont associées à d’autres moments ou acteurs."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "温莎城堡，英国历史的见证者",
+      "summary": "温莎城堡由诺曼式堡垒变为皇家住所，近千年来伴随英国君主制的历史。如今它仍具有重要的礼仪和旅游作用。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "温莎城堡位于伦敦附近的伯克郡，是一座古老的中世纪堡垒，后来成为英国皇家住所。",
+            "它的历史与英国君主制的历史紧密相连，尽管其目前的中世纪外观主要源于杰弗里·怀亚特维尔在1820年代主持的工程。",
+            "如今，这个地方可供参观。"
+          ]
+        },
+        {
+          "sentences": [
+            "它建于11世纪末，即征服者威廉进行诺曼征服之后，最初用于控制伦敦和泰晤士河。",
+            "亨利一世从1110年起决定把它变成一座受保护的住所，并于1121年在此与鲁汶的阿德莱德结婚。",
+            "在亨利二世统治下，从1154年起，栅栏被能够抵御战争的石墙取代。"
+          ]
+        },
+        {
+          "sentences": [
+            "在几个世纪中，城堡被多位君主改造，并经历了动荡的时期。",
+            "爱德华三世于1312年出生在温莎，他在那里创立了嘉德勋章，并下令建造新的豪华住所。",
+            "在第一次英国革命期间，议会军队曾把它用作总部，后来又用作关押查理一世的监狱。",
+            "与这一勋章相关的圣乔治礼拜堂还安放着许多国王和王后的陵墓。"
+          ]
+        },
+        {
+          "sentences": [
+            "第二次世界大战期间，王室离开伦敦迁往温莎，因为这座城堡被认为具有抵抗能力。",
+            "1992年，一场火灾摧毁了九个主要厅堂，并损坏了另外约一百个房间，这深深影响了伊丽莎白二世。",
+            "此后，该建筑经过多年翻修，以恢复原状。"
+          ]
+        },
+        {
+          "sentences": [
+            "温莎拥有1000多个房间，面积达52000平方米，如今是世界上居住人数最多的皇家住所，也是被占用时间最长的皇家住所。",
+            "王室常在那里接待外国领导人，并举行仪式，例如嘉德勋章仪式。",
+            "城堡仍是重要的旅游景点，游客可以在那里参观皇家收藏。"
+          ]
+        }
+      ],
+      "glossary": {
+        "forteresse": "堡垒，指防御坚固的军事建筑或要塞。",
+        "monarchie": "君主制，即由国王或女王等君主作为国家元首的制度。",
+        "apparence": "外观、外表，指事物呈现出来的样子。",
+        "conquête": "征服，指通过武力夺取土地或政权。",
+        "palissades": "木栅栏或围栏，用作防御设施。",
+        "mouvementés": "动荡的、波折多的，形容经历许多变故。",
+        "parlementaires": "议会的；文中指属于议会一方的军队。",
+        "abrite": "容纳、庇护；文中指安放或保存陵墓。",
+        "incendie": "火灾，指造成破坏的失火事件。",
+        "superficie": "面积，指平面范围的大小。"
+      },
+      "questions": {
+        "q1": "证据句指出，今天可见的中世纪外观主要来自杰弗里·怀亚特维尔在1820年代主持的工程，所以第一项“它主要源于1820年代进行的工程”正确。第二项说自11世纪以来未经改动一直保存，与原文所说的后来改造相矛盾；第三项把外观归于亨利二世自1154年起进行的建造，但原文只把石墙取代栅栏归于亨利二世；第四项说它在1992年火灾后得到修复，这是后来的修复事件，不是当前中世纪外观的主要来源。",
+        "q2": "证据句说明王室离开伦敦迁往温莎，是因为城堡“被认为具有抵抗能力”，因此第三项“因为城堡被认为能够抵御攻击”正确。第一项把嘉德勋章仪式当作迁居原因，但仪式是后文所述的现今用途；第二项“世界上居住人数最多的住所”是今天的状态，不是二战迁居原因；第四项“火灾后翻修”发生在1992年之后，与二战原因无关。",
+        "q3": "证据句明确说亨利一世从1110年起决定把温莎变成“受保护的住所”，所以第二项“他决定把它变成一座受保护的住所”正确。第一项创立嘉德勋章和第四项建造豪华住所都归于爱德华三世；第三项用石墙取代栅栏发生在亨利二世时期、从1154年起，不是亨利一世在1110年的行动。",
+        "q4": "证据句说火灾之后，建筑经过多年翻修以恢复原状，因此第三项“该建筑随后经过多年翻修”正确。第一项把城堡用作关押查理一世的监狱发生在第一次英国革命期间；第二项圣乔治礼拜堂与嘉德勋章相关，并非1992年火灾的后果；第四项王室离开伦敦迁往温莎发生在第二次世界大战期间。",
+        "q5": "最后一段把温莎称为今天“居住人数最多”“被占用时间最长”的皇家住所，并说王室在此接待外国领导人、举行仪式，同时它仍是重要旅游景点，因此第二项“它既是仍在使用的王室住所，也是对旅游业开放的地方”最符合。第一项说它只是专门展示皇家收藏的博物馆，忽略了它仍是活跃的王室住所；第三项说它主要是供议会军队使用的中世纪堡垒，这是过去的内战情形；第四项说它是专供外国领导人使用的第二住所，原文只说王室在此接待外国领导人，并未说它专供他们使用。",
+        "q6": "证据句直接说爱德华三世在温莎创立嘉德勋章并建造新的豪华住所，因此第一项“他创立了嘉德勋章并下令建造豪华住所”正确。第二项用石墙取代栅栏归于亨利二世；第三项把城堡用作关押查理一世的监狱是议会军队在第一次英国革命期间所为；第四项在1992年火灾后翻修城堡是后来发生的修复，不是爱德华三世的行为。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "关于城堡目前的中世纪外观，文本具体说明了什么？",
+          "options": [
+            "它主要源于1820年代进行的工程。",
+            "自11世纪以来它一直被保存且未经改动。",
+            "它源于亨利二世自1154年起进行的建造工程。",
+            "它在1992年火灾后得到修复。"
+          ]
+        },
+        "q2": {
+          "prompt": "第二次世界大战期间，王室为什么迁居温莎？",
+          "options": [
+            "因为她想在那里举行嘉德勋章的仪式。",
+            "因为温莎已成为世界上居住人数最多的王室住所。",
+            "因为城堡被认为能够抵御攻击。",
+            "因为城堡在一场火灾后得到了翻修。"
+          ]
+        },
+        "q3": {
+          "prompt": "亨利一世从1110年起在温莎做了什么？",
+          "options": [
+            "他在那里创立了嘉德勋章。",
+            "他决定把它变成一座受保护的住所。",
+            "他用石墙取代了栅栏。",
+            "他下令在那里建造新的豪华住所。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文本，1992年火灾的后果是什么？",
+          "options": [
+            "城堡被用作关押查理一世的监狱。",
+            "圣乔治礼拜堂是为嘉德勋章而建。",
+            "该建筑随后经过多年翻修。",
+            "王室离开伦敦前往温莎。"
+          ]
+        },
+        "q5": {
+          "prompt": "哪种描述最符合最后一段中城堡目前的作用？",
+          "options": [
+            "它只是一个专门展示皇家收藏的博物馆。",
+            "它既是仍在使用的王室住所，也是对旅游业开放的地方。",
+            "它主要是一座由议会军队使用的中世纪堡垒。",
+            "它是专供外国领导人使用的第二住所。"
+          ]
+        },
+        "q6": {
+          "prompt": "文本把什么归功于爱德华三世？",
+          "options": [
+            "他创立了嘉德勋章并下令建造豪华住所。",
+            "他用石墙取代了栅栏。",
+            "他把城堡用作关押查理一世的监狱。",
+            "他下令在1992年火灾后翻修城堡。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Château de Windsor",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2382979&title=Ch%C3%A2teau%20de%20Windsor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "2382979"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-chateau-de-windsor-c50d8bf31e6a.jpg",
+    "alt": "Windsor Castle .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.",
+    "author": "Chaxzakak",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Windsor_castle_from_the_park.jpg?oldid=1177608432",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1599,
+    "height": 973,
+    "byteLength": 927548,
+    "sha256": "c50d8bf31e6abcc2b62e95fc913e62f80675fd1938d724222b214308771c2a2b",
+    "fileRevisionId": "1177608432",
+    "retrievedAt": "2026-12-04"
+  }
+}

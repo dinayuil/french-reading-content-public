@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-04-chateau-de-windsor-b1",
+  "title": "Le château de Windsor, une résidence royale à travers l'histoire",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le château de Windsor est une ancienne forteresse médiévale devenue résidence royale. Il a traversé de nombreux événements, des guerres à un incendie, et reste aujourd'hui un lieu important pour la monarchie britannique.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le château de Windsor est une ancienne forteresse médiévale.",
+        "Il se trouve à Windsor, dans le Berkshire, près de Londres, en Angleterre.",
+        "Aujourd'hui, c'est une résidence de la famille royale britannique.",
+        "Le château peut être visité."
+      ]
+    },
+    {
+      "sentences": [
+        "Le château a été construit vers la fin du XIe siècle, après la conquête normande de Guillaume le Conquérant.",
+        "Au début, c'était une forteresse avec des palissades et une motte castrale.",
+        "À partir de 1110, Henri Ier en a fait une résidence, et il s'y est marié avec Adélaïde de Louvain en 1121."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XVe siècle, la chapelle Saint-Georges a été construite.",
+        "Édouard III est né au château en 1312 et y a créé l'ordre de la Jarretière.",
+        "Plus tard, le château est devenu une résidence royale au XIXe siècle.",
+        "Pendant la première révolution anglaise, les parlementaires l'ont utilisé comme quartier général et prison pour Charles Ier."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Seconde Guerre mondiale, la famille royale a quitté Londres et s'est installée au château.",
+        "En 1992, un incendie a détruit neuf salles principales et environ cent autres salles.",
+        "La reine Élisabeth II aimait beaucoup ce château, où elle avait passé son enfance.",
+        "Le château a ensuite été rénové pendant de nombreuses années."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd'hui, le château de Windsor est la résidence royale la plus habitée au monde.",
+        "Il s'étend sur 52 000 m2 et possède plus de 1 000 pièces.",
+        "Élisabeth II y vivait souvent, surtout le week-end, puis de plus en plus comme résidence principale.",
+        "En 2011, deux turbines hydrauliques ont été installées pour produire de l'électricité de façon plus écologique."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "forteresse"
+    },
+    {
+      "term": "palissades"
+    },
+    {
+      "term": "motte castrale"
+    },
+    {
+      "term": "parlementaires"
+    },
+    {
+      "term": "quartier général"
+    },
+    {
+      "term": "conquête normande"
+    },
+    {
+      "term": "ordre de la Jarretière"
+    },
+    {
+      "term": "turbines hydrauliques"
+    },
+    {
+      "term": "écologique"
+    },
+    {
+      "term": "rénové"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que peut-on dire de l'emplacement du château de Windsor ?",
+      "options": [
+        "Il est situé dans le centre de Londres, tout près du palais royal.",
+        "Il est implanté dans le Berkshire, non loin de la capitale britannique.",
+        "Il se dresse dans une région du nord de l'Angleterre, loin de Londres.",
+        "Il occupe un site en Normandie, sur l'ancien domaine de Guillaume."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il se trouve à Windsor, dans le Berkshire, près de Londres, en Angleterre.",
+      "explanation": "Le passage situe le château dans le Berkshire, à proximité de Londres. Les autres options déplacent le château vers le centre de Londres, le nord de l'Angleterre ou la Normandie, ce que le texte ne dit pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "À quel moment la construction du château de Windsor a-t-elle commencé ?",
+      "options": [
+        "Avant que Guillaume le Conquérant ne mène sa conquête en Angleterre.",
+        "Pendant le règne d'Henri Ier, au début du XIIe siècle.",
+        "Une fois la conquête normande achevée, vers la fin du XIe siècle.",
+        "Au XVe siècle, au moment où la chapelle Saint-Georges est bâtie."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le château a été construit vers la fin du XIe siècle, après la conquête normande de Guillaume le Conquérant.",
+      "explanation": "La construction est placée après la conquête normande et vers la fin du XIe siècle. Les autres options renvoient à une période antérieure, au début du XIIe siècle ou au XVe siècle, qui ne correspondent pas au début des travaux."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel rôle les parlementaires ont-ils donné au château pendant la première révolution anglaise ?",
+      "options": [
+        "Ils l'ont aménagé en centrale hydraulique pour alimenter la région.",
+        "Ils en ont fait un centre de commandement et un lieu de détention pour Charles Ier.",
+        "Ils l'ont transformé en résidence principale d'Élisabeth II.",
+        "Ils l'ont reconstruit comme forteresse médiévale après la conquête normande."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pendant la première révolution anglaise, les parlementaires l'ont utilisé comme quartier général et prison pour Charles Ier.",
+      "explanation": "Le texte indique que les parlementaires se sont servis du château comme base de commandement et pour enfermer Charles Ier. Les autres options attribuent au château des usages liés à d'autres époques ou absents du passage."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que s'est-il passé au château en 1992 ?",
+      "options": [
+        "Un sinistre a endommagé un grand nombre de salles, dont neuf principales.",
+        "Deux turbines ont été mises en service pour améliorer l'approvisionnement énergétique.",
+        "La famille royale s'y est installée pour échapper aux bombardements de Londres.",
+        "Les parlementaires y ont enfermé Charles Ier pendant la révolution."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 1992, un incendie a détruit neuf salles principales et environ cent autres salles.",
+      "explanation": "L'année 1992 est associée à un incendie qui a touché neuf salles principales et une centaine d'autres. Les autres options concernent l'installation de turbines en 2011, la Seconde Guerre mondiale ou la révolution anglaise."
+    },
+    {
+      "id": "q5",
+      "prompt": "Pourquoi des turbines hydrauliques ont-elles été installées au château en 2011 ?",
+      "options": [
+        "Afin de chauffer les plus de mille pièces du château en hiver.",
+        "Pour produire de l'énergie d'une manière moins nuisible à l'environnement.",
+        "Pour alimenter en eau les jardins et les salles de réception.",
+        "Pour remplacer le système de défense de l'ancienne forteresse."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 2011, deux turbines hydrauliques ont été installées pour produire de l'électricité de façon plus écologique.",
+      "explanation": "Le texte relie l'installation des turbines à une production d'électricité plus respectueuse de l'environnement. Les autres options évoquent le chauffage, l'alimentation en eau ou la défense, qui ne sont pas les raisons données dans le passage."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle est l'idée principale de l'article ?",
+      "options": [
+        "Le château de Windsor est surtout un monument ouvert aux visites touristiques.",
+        "Le château de Windsor a été construit uniquement pour Élisabeth II.",
+        "Le château de Windsor a évolué d'une forteresse médiévale à une résidence royale importante.",
+        "Le château de Windsor est aujourd'hui un musée sans lien avec la famille royale."
+      ],
+      "answerIndex": 2,
+      "evidence": "Aujourd'hui, c'est une résidence de la famille royale britannique.",
+      "explanation": "L'article retrace les transformations du château depuis l'époque médiévale jusqu'à son rôle actuel de résidence royale. Les autres options réduisent à tort le sujet au tourisme, à Élisabeth II seule ou à un musée sans lien avec la famille royale."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "温莎城堡：穿越历史的王室住所",
+      "summary": "温莎城堡是一座由中世纪堡垒转变而来的王室住所。它历经从战争到火灾的许多事件，如今仍是英国君主制的重要场所。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "温莎城堡是一座古老的中世纪堡垒。",
+            "它位于英格兰伦敦附近的伯克郡温莎。",
+            "如今，它是英国王室的住所。",
+            "这座城堡可供参观。"
+          ]
+        },
+        {
+          "sentences": [
+            "这座城堡建于11世纪末，是在征服者威廉完成诺曼征服之后。",
+            "起初，它是一座带有栅栏和土丘城堡的堡垒。",
+            "从1110年起，亨利一世把它变成住所，并于1121年在此与鲁汶的阿德莱德结婚。"
+          ]
+        },
+        {
+          "sentences": [
+            "15世纪，圣乔治礼拜堂建成。",
+            "爱德华三世于1312年出生在这座城堡，并在此创立了嘉德骑士团。",
+            "后来，这座城堡在19世纪成为王室住所。",
+            "在第一次英国内战期间，议员们把它用作总部和关押查理一世的监狱。"
+          ]
+        },
+        {
+          "sentences": [
+            "第二次世界大战期间，王室离开伦敦，入住这座城堡。",
+            "1992年，一场火灾烧毁了九个主要厅室和大约一百个其他厅室。",
+            "伊丽莎白二世女王非常喜欢这座城堡，她曾在那里度过童年。",
+            "随后，这座城堡经过多年修缮。"
+          ]
+        },
+        {
+          "sentences": [
+            "如今，温莎城堡是世界上有人居住最多的王室住所。",
+            "它占地52 000平方米，拥有1 000多个房间。",
+            "伊丽莎白二世经常住在那里，尤其是在周末，后来越来越多地把它作为主要住所。",
+            "2011年，安装了两台水轮机，以更环保的方式发电。"
+          ]
+        }
+      ],
+      "glossary": {
+        "forteresse": "坚固的防御性城堡或要塞，通常用于军事防御。",
+        "palissades": "用木桩等围成的防御性栅栏。",
+        "motte castrale": "中世纪城堡中人工堆筑的土丘，常在顶部建塔楼或防御设施。",
+        "parlementaires": "这里指英国内战时期支持议会一方的人士。",
+        "quartier général": "军队或组织的指挥中心、总部。",
+        "conquête normande": "诺曼底公爵威廉于1066年征服英格兰的事件。",
+        "ordre de la Jarretière": "英国的一种骑士勋位，由爱德华三世创立。",
+        "turbines hydrauliques": "利用水流带动旋转以发电的机械装置。",
+        "écologique": "对环境友好、污染较少的。",
+        "rénové": "经过修复和整修，使之恢复或改善状态。"
+      },
+      "questions": {
+        "q1": "证据句说明城堡位于温莎，在伯克郡，靠近伦敦，在英格兰；因此第二项“它位于伯克郡，靠近伦敦”符合文意。第一项把城堡说成在伦敦市中心，第三项说在英格兰北部且远离伦敦，第四项说在诺曼底，这些都与证据句不符。",
+        "q2": "证据句把建造时间定在11世纪末，并说明是在诺曼征服之后；第三项“在诺曼征服结束后，约11世纪末”与此相符。第一项说在征服之前，第二项说在12世纪初亨利一世时期，第四项说在15世纪建礼拜堂时，都不是开始建造的时间。",
+        "q3": "证据句说议员们把城堡用作总部和关押查理一世的监狱；第二项“指挥中心和关押查理一世的地方”正是对这一用途的概括。第一项说改成水力发电站，第三项说变成伊丽莎白二世的主要住所，第四项说重建成中世纪堡垒，均与第一次英国内战时期议员们的做法不符。",
+        "q4": "证据句将1992年与火灾联系起来，火灾烧毁九个主要厅室和约一百个其他厅室；第一项“一场灾难损坏了许多厅室，包括九个主要厅室”符合这一事件。第二项讲2011年安装水轮机，第三项讲二战期间王室入住，第四项讲革命中关押查理一世，都不是1992年发生的事。",
+        "q5": "证据句说安装水轮机是为了更环保地发电；第二项“以对环境影响较小的方式生产能源”与此相符。第一项说为冬季供暖，第三项说为花园和接待厅供水，第四项说取代旧堡垒的防御系统，都不是文中给出的安装原因。",
+        "q6": "文章从城堡作为中世纪堡垒讲起，叙述其成为王室住所、经历战争与火灾，并说明今天仍是英国王室住所；证据句“如今，它是英国王室的住所”支持第三项“从军事堡垒演变为重要的王室住所”这一主旨。第一项只强调旅游，第二项说只为伊丽莎白二世而建，第四项说成了与王室无关的博物馆，都缩小或歪曲了文章主旨。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "下面哪一项描述符合温莎城堡的位置？",
+          "options": [
+            "它坐落在伦敦市中心，紧邻王宫。",
+            "它位于伯克郡，离伦敦不远。",
+            "它建在英格兰北部，远离首都。",
+            "它占据诺曼底的一处地点，位于威廉旧日的领地上。"
+          ]
+        },
+        "q2": {
+          "prompt": "温莎城堡的建造何时开始？",
+          "options": [
+            "在威廉征服者进攻英格兰之前。",
+            "在12世纪初亨利一世统治时期。",
+            "在诺曼征服结束之后，约11世纪末。",
+            "在15世纪圣乔治礼拜堂修建之时。"
+          ]
+        },
+        "q3": {
+          "prompt": "第一次英国内战期间，议员们赋予城堡什么用途？",
+          "options": [
+            "他们把它改造成地区水力发电站。",
+            "他们把它作为指挥中心并用来关押查理一世。",
+            "他们把它变成伊丽莎白二世的主要住所。",
+            "他们在诺曼征服后把它重建为中世纪堡垒。"
+          ]
+        },
+        "q4": {
+          "prompt": "1992年城堡发生了什么？",
+          "options": [
+            "一场灾难损坏了许多厅室，其中包括九个主要厅室。",
+            "两台水轮机投入使用，以改善能源供应。",
+            "王室为躲避伦敦轰炸而入住那里。",
+            "议员们在革命期间把查理一世关押在那里。"
+          ]
+        },
+        "q5": {
+          "prompt": "为什么2011年城堡安装了水轮机？",
+          "options": [
+            "为了在冬季给城堡的一千多个房间供暖。",
+            "为了以对环境影响较小的方式生产能源。",
+            "为了给花园和接待厅供水。",
+            "为了取代旧堡垒的防御系统。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章的主要观点是什么？",
+          "options": [
+            "温莎城堡主要是一座向游客开放的纪念性建筑。",
+            "温莎城堡只是为伊丽莎白二世而建。",
+            "温莎城堡从中世纪堡垒演变为重要的王室住所。",
+            "温莎城堡如今是一座与王室无关的博物馆。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Château de Windsor",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2382979&title=Ch%C3%A2teau%20de%20Windsor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "2382979"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-chateau-de-windsor-b1-c50d8bf31e6a.jpg",
+    "alt": "Windsor Castle .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.",
+    "author": "Chaxzakak",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Windsor_castle_from_the_park.jpg?oldid=1177608432",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1599,
+    "height": 973,
+    "byteLength": 927548,
+    "sha256": "c50d8bf31e6abcc2b62e95fc913e62f80675fd1938d724222b214308771c2a2b",
+    "fileRevisionId": "1177608432",
+    "retrievedAt": "2026-12-04"
+  }
+}

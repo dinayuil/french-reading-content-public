@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-04-monastere-d-arkadi-b1",
+  "title": "Le monastère d’Arkadi, un lieu de mémoire en Crète",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le monastère d’Arkadi, situé en Crète, est un ancien centre religieux et culturel. Il est devenu célèbre pour le sacrifice de ses habitants pendant la révolte de 1866.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le monastère orthodoxe d’Arkadi se trouve en Crète, à environ 23 km au sud-est de Réthymnon.",
+        "Il occupe un plateau fertile, à environ 500 mètres d’altitude, près du mont Psiloritis.",
+        "La région possède des vignes, des oliveraies et des forêts de pins, de chênes et de cyprès."
+      ]
+    },
+    {
+      "sentences": [
+        "L’église actuelle date du XVIe siècle et montre une influence de la Renaissance.",
+        "Elle a deux nefs et mélange des éléments romans et baroques.",
+        "Les Turcs l’ont détruite en 1866, puis elle a été reconstruite.",
+        "Dès le XVIe siècle, le monastère avait une école et une bibliothèque."
+      ]
+    },
+    {
+      "sentences": [
+        "Entouré de hauts murs, le monastère ressemble à une forteresse difficile à atteindre.",
+        "Il a été un centre actif de résistance contre l’occupation ottomane.",
+        "Pendant la révolte crétoise de 1866, 943 Grecs y ont trouvé refuge, surtout des femmes et des enfants."
+      ]
+    },
+    {
+      "sentences": [
+        "Après trois jours de combat, l’higoumène Gabriel a ordonné de faire sauter les barils de poudre.",
+        "Les Crétois ont préféré se sacrifier plutôt que de se rendre.",
+        "Presque tous sont morts, et environ 1 500 Turcs et Égyptiens ont aussi péri."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd’hui, Arkadi est un sanctuaire national qui honore la résistance crétoise.",
+        "Le 8 novembre, des fêtes commémoratives ont lieu à Arkadi et à Réthymnon.",
+        "L’explosion n’a pas arrêté l’insurrection, mais elle a attiré l’attention de l’Europe sur la Crète."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "orthodoxe"
+    },
+    {
+      "term": "plateau"
+    },
+    {
+      "term": "oliveraies"
+    },
+    {
+      "term": "cyprès"
+    },
+    {
+      "term": "Renaissance"
+    },
+    {
+      "term": "nefs"
+    },
+    {
+      "term": "romans"
+    },
+    {
+      "term": "baroques"
+    },
+    {
+      "term": "higoumène"
+    },
+    {
+      "term": "barils"
+    },
+    {
+      "term": "sanctuaire"
+    },
+    {
+      "term": "commémoratives"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Où se situe le monastère d’Arkadi selon le texte ?",
+      "options": [
+        "Il se trouve dans une plaine humide, loin du mont Psiloritis.",
+        "Il est installé en hauteur, sur un terrain fertile, près du mont Psiloritis.",
+        "Il domine la mer, à environ 23 km au sud-est de Réthymnon.",
+        "Il est construit au bord d’une forêt de cyprès, à 1 500 mètres d’altitude."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il occupe un plateau fertile, à environ 500 mètres d’altitude, près du mont Psiloritis.",
+      "explanation": "Le texte décrit un plateau fertile à environ 500 mètres, près du Psiloritis ; il ne parle ni de plaine humide, ni de bord de mer, ni de 1 500 mètres."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que sait-on de l’église après sa destruction en 1866 ?",
+      "options": [
+        "Elle est restée en ruines jusqu’à aujourd’hui.",
+        "Elle a été agrandie avant le XVIe siècle.",
+        "Elle a été rebâtie après sa destruction.",
+        "Elle a été transformée en école et en bibliothèque."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les Turcs l’ont détruite en 1866, puis elle a été reconstruite.",
+      "explanation": "Le texte indique qu’après la destruction de 1866, l’église a été reconstruite ; il ne dit pas qu’elle est restée en ruines ni qu’elle est devenue l’école ou la bibliothèque."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pourquoi le texte compare-t-il le monastère à une forteresse ?",
+      "options": [
+        "Parce qu’il possède une école et une bibliothèque.",
+        "Parce qu’il se trouve à 23 km de Réthymnon.",
+        "Parce qu’il est entouré de hauts murs et difficile à atteindre.",
+        "Parce qu’il a deux nefs et des éléments baroques."
+      ],
+      "answerIndex": 2,
+      "evidence": "Entouré de hauts murs, le monastère ressemble à une forteresse difficile à atteindre.",
+      "explanation": "La comparaison avec une forteresse vient des hauts murs et de l’accès difficile ; les autres éléments décrivent l’église ou l’histoire, pas cette image."
+    },
+    {
+      "id": "q4",
+      "prompt": "Selon le texte, qu’a ordonné l’higoumène Gabriel après trois jours de combat ?",
+      "options": [
+        "De se rendre aux Turcs.",
+        "De reconstruire l’église détruite.",
+        "D’organiser des fêtes commémoratives.",
+        "De faire sauter les barils de poudre."
+      ],
+      "answerIndex": 3,
+      "evidence": "Après trois jours de combat, l’higoumène Gabriel a ordonné de faire sauter les barils de poudre.",
+      "explanation": "L’ordre de Gabriel concerne la poudre, pas la reddition ; le texte précise même que les Crétois refusent de se rendre."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel effet de l’explosion le texte souligne-t-il ?",
+      "options": [
+        "Elle a attiré l’attention de l’Europe sur la Crète.",
+        "Elle a arrêté immédiatement l’insurrection.",
+        "Elle a détruit définitivement le monastère.",
+        "Elle a provoqué la construction d’une école et d’une bibliothèque."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’explosion n’a pas arrêté l’insurrection, mais elle a attiré l’attention de l’Europe sur la Crète.",
+      "explanation": "Le texte oppose l’échec immédiat de l’explosion à son effet en Europe ; il ne dit pas qu’elle a arrêté l’insurrection."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿卡迪修道院：克里特岛的记忆之所",
+      "summary": "阿卡迪修道院位于克里特岛，是一个古老的宗教和文化中心。它因1866年起义期间居民的牺牲而闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿卡迪东正教修道院位于克里特岛，在雷西姆农东南约23公里处。",
+            "它占据一片肥沃的高原，海拔约500米，靠近普西洛里蒂斯山。",
+            "该地区有葡萄园、橄榄园以及松树、橡树和柏树林。"
+          ]
+        },
+        {
+          "sentences": [
+            "现在的教堂可追溯到16世纪，显示出文艺复兴的影响。",
+            "它有两个中殿，并混合了罗曼式和巴洛克式元素。",
+            "土耳其人于1866年将其摧毁，随后它被重建。",
+            "从16世纪起，修道院就有一所学校和一座图书馆。"
+          ]
+        },
+        {
+          "sentences": [
+            "修道院被高墙环绕，像一座难以到达的堡垒。",
+            "它曾是抵抗奥斯曼占领的活跃中心。",
+            "在1866年克里特起义期间，943名希腊人在那里避难，其中主要是妇女和儿童。"
+          ]
+        },
+        {
+          "sentences": [
+            "经过三天战斗，修道院院长加布里埃尔下令炸毁火药桶。",
+            "克里特人宁愿牺牲也不愿投降。",
+            "几乎所有人都死了，约1500名土耳其人和埃及人也丧生。"
+          ]
+        },
+        {
+          "sentences": [
+            "今天，阿卡迪是一个纪念克里特抵抗的民族圣地。",
+            "11月8日，阿卡迪和雷西姆农会举行纪念庆典。",
+            "爆炸没有阻止起义，但引起了欧洲对克里特的关注。"
+          ]
+        }
+      ],
+      "glossary": {
+        "orthodoxe": "东正教的；指属于东正教会的。",
+        "plateau": "高原；海拔较高、顶部较平坦的地形。",
+        "oliveraies": "橄榄园；种植橄榄树的园地。",
+        "cyprès": "柏树；一种常绿针叶树。",
+        "Renaissance": "文艺复兴；14至16世纪欧洲文化和艺术运动。",
+        "nefs": "中殿；教堂中供信徒使用的主要纵向空间，可有多条。",
+        "romans": "罗曼式的；指中世纪罗曼建筑艺术风格，不是“罗马人”。",
+        "baroques": "巴洛克式的；17世纪前后强调动感与装饰的艺术风格。",
+        "higoumène": "修道院院长；东正教修道院的负责人。",
+        "barils": "桶；这里指装火药的桶。",
+        "sanctuaire": "圣地；具有宗教或纪念意义的神圣场所。",
+        "commémoratives": "纪念性的；用于缅怀历史事件或人物的。"
+      },
+      "questions": {
+        "q1": "文中说修道院占据“肥沃的高原，海拔约500米，靠近普西洛里蒂斯山”。正确项用“高处、适合农业的沃土、山脚下”概括这些特征，因此与原文相符。第一项说潮湿平原且远离该山，与“高原、靠近山”不符；第三项说俯瞰大海，原文没有；第四项说海拔1500米且在柏树林边，与约500米不符。",
+        "q2": "文中说土耳其人1866年毁掉教堂，随后“它被重建”。正确项“后来人们把它重新建了起来”正是对这一后续结果的理解，而不是只抓某个词。第一项说一直废墟，与重建相反；第二项说16世纪前扩建，时间不符；第四项说改成学校和图书馆，原文只说修道院从16世纪起有学校图书馆，并非教堂被改作此用。",
+        "q3": "原文用“被高墙环绕……像一座难以到达的堡垒”说明比喻来自围墙和难以进入。正确项概括了高墙和难到达。第一项学校图书馆、第二项距雷西姆农23公里、第四项两个中殿和巴洛克元素，都不是形成堡垒比喻的原因。",
+        "q4": "原文明确说三天战斗后院长加布里埃尔下令“炸毁火药桶”。正确项与此一致。第一项说向土耳其人投降，与后文“宁愿牺牲也不投降”相反；第二项重建教堂、第三项组织纪念庆典都不是他当时的命令。",
+        "q5": "原文说爆炸“没有阻止起义，但引起了欧洲对克里特的关注”。正确项抓住后一半效果。第二项说立即停止起义，与“没有阻止”矛盾；第三项说永久摧毁修道院、第四项说促成学校和图书馆建造，原文均无此意。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，阿卡迪修道院位于哪里？",
+          "options": [
+            "它位于潮湿的平原上，远离普西洛里蒂斯山。",
+            "它位于高处，在一片适合农业的沃土上，在普西洛里蒂斯山脚下。",
+            "它俯瞰大海，在雷西姆农东南约23公里处。",
+            "它建在柏树林边，海拔1500米。"
+          ]
+        },
+        "q2": {
+          "prompt": "关于1866年被毁后的教堂，我们知道什么？",
+          "options": [
+            "它一直处于废墟状态直到今天。",
+            "它在16世纪之前被扩建。",
+            "后来人们把它重新建了起来。",
+            "它被改造成了学校和图书馆。"
+          ]
+        },
+        "q3": {
+          "prompt": "为什么文本把修道院比作堡垒？",
+          "options": [
+            "因为它有一所学校和一座图书馆。",
+            "因为它位于距雷西姆农23公里处。",
+            "因为它被高墙环绕，难以到达。",
+            "因为它有两个中殿和巴洛克元素。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文本，经过三天战斗后，修道院院长加布里埃尔命令了什么？",
+          "options": [
+            "向土耳其人投降。",
+            "重建被毁的教堂。",
+            "组织纪念庆典。",
+            "炸毁火药桶。"
+          ]
+        },
+        "q5": {
+          "prompt": "文本强调了爆炸的什么效果？",
+          "options": [
+            "它引起了欧洲对克里特的关注。",
+            "它立即停止了起义。",
+            "它永久摧毁了修道院。",
+            "它促成了一所学校和一座图书馆的建造。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Monastère d'Arkadi",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240956502",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240956502"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-monastere-d-arkadi-b1-48d82f1ad62a.jpg",
+    "alt": "Plain of Arkadi (Crete, Greece)",
+    "author": "Aeleftherios",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkadi.JPG?oldid=1251596876",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 186900,
+    "sha256": "48d82f1ad62a8a8a5f0a97b4a30e765665980ab5f0f57671d0c44cb3d8c123c8",
+    "fileRevisionId": "1251596876",
+    "retrievedAt": "2026-12-04"
+  }
+}

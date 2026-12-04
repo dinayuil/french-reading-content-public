@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "id": "2026-12-04-monastere-d-arkadi",
+      "title": "Le monastère d’Arkadi, forteresse de la résistance crétoise",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-04",
+      "summary": "Le monastère orthodoxe d’Arkadi, situé en Crète, est devenu un symbole de la résistance crétoise après le sacrifice de ses occupants lors du siège ottoman de 1866.",
+      "path": "articles/2026-12-04-monastere-d-arkadi.json",
+      "variants": [
+        {
+          "id": "2026-12-04-monastere-d-arkadi-b1",
+          "title": "Le monastère d’Arkadi, un lieu de mémoire en Crète",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-04",
+          "summary": "Le monastère d’Arkadi, situé en Crète, est un ancien centre religieux et culturel. Il est devenu célèbre pour le sacrifice de ses habitants pendant la révolte de 1866.",
+          "path": "articles/2026-12-04-monastere-d-arkadi-b1.json"
+        },
+        {
+          "id": "2026-12-04-monastere-d-arkadi-a2",
+          "title": "Le monastère d’Arkadi en Crète",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-04",
+          "summary": "Le monastère d’Arkadi est un lieu orthodoxe en Crète. Il est célèbre pour le sacrifice de Crétois en 1866 contre les Ottomans.",
+          "path": "articles/2026-12-04-monastere-d-arkadi-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-chateau-de-windsor",
+      "title": "Le château de Windsor, témoin de l’histoire britannique",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-04",
+      "summary": "Le château de Windsor, ancienne forteresse normande devenue résidence royale, accompagne l’histoire de la monarchie britannique depuis près de mille ans. Il conserve aujourd’hui un rôle cérémoniel et touristique majeur.",
+      "path": "articles/2026-12-04-chateau-de-windsor.json",
+      "variants": [
+        {
+          "id": "2026-12-04-chateau-de-windsor-b1",
+          "title": "Le château de Windsor, une résidence royale à travers l'histoire",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-04",
+          "summary": "Le château de Windsor est une ancienne forteresse médiévale devenue résidence royale. Il a traversé de nombreux événements, des guerres à un incendie, et reste aujourd'hui un lieu important pour la monarchie britannique.",
+          "path": "articles/2026-12-04-chateau-de-windsor-b1.json"
+        },
+        {
+          "id": "2026-12-04-chateau-de-windsor-a2",
+          "title": "Le château de Windsor, une résidence royale chargée d’histoire",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-04",
+          "summary": "Le château de Windsor est une ancienne forteresse près de Londres. Il est devenu une résidence royale et il a traversé beaucoup d’événements importants.",
+          "path": "articles/2026-12-04-chateau-de-windsor-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-accord-de-paris-sur-le-climat",
+      "title": "L'accord de Paris sur le climat",
+      "level": "B1",
+      "theme": "environnement",
+      "date": "2026-12-04",
+      "summary": "L'accord de Paris est un traité climatique de 2015. Il vise à limiter le réchauffement sous 2 °C, mais ses engagements volontaires sont jugés insuffisants par de nombreux experts.",
+      "path": "articles/2026-12-04-accord-de-paris-sur-le-climat.json",
+      "variants": [
+        {
+          "id": "2026-12-04-accord-de-paris-sur-le-climat-a2",
+          "title": "L’accord de Paris sur le climat",
+          "level": "A2",
+          "theme": "environnement",
+          "date": "2026-12-04",
+          "summary": "L’accord de Paris est un traité international pour lutter contre le changement climatique. Les pays veulent limiter le réchauffement et présenter leurs propres plans d’action.",
+          "path": "articles/2026-12-04-accord-de-paris-sur-le-climat-a2.json"
+        },
+        {
+          "id": "2026-12-04-accord-de-paris-sur-le-climat-b2",
+          "title": "L’accord de Paris sur le climat : objectifs et limites",
+          "level": "B2",
+          "theme": "environnement",
+          "date": "2026-12-04",
+          "summary": "Adopté en 2015, l’accord de Paris fixe des objectifs mondiaux pour limiter le réchauffement, mais son caractère peu contraignant suscite des débats sur son efficacité.",
+          "path": "articles/2026-12-04-accord-de-paris-sur-le-climat-b2.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-04-accord-de-paris-sur-le-climat",
+  "title": "L'accord de Paris sur le climat",
+  "level": "B1",
+  "theme": "environnement",
+  "date": "2026-12-04",
+  "summary": "L'accord de Paris est un traité climatique de 2015. Il vise à limiter le réchauffement sous 2 °C, mais ses engagements volontaires sont jugés insuffisants par de nombreux experts.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'accord de Paris est un traité international sur le climat.",
+        "Il a été adopté en 2015, lors de la conférence de Paris sur le climat.",
+        "Il est ouvert à la signature le 22 avril 2016 et entre en vigueur le 4 novembre 2016."
+      ]
+    },
+    {
+      "sentences": [
+        "Son but est de limiter la hausse de la température moyenne de la planète.",
+        "Les pays veulent rester bien en dessous de 2 °C par rapport à l'époque préindustrielle.",
+        "Ils préfèrent ne pas dépasser 1,5 °C pour réduire les conséquences du changement climatique."
+      ]
+    },
+    {
+      "sentences": [
+        "Chaque pays prépare ses propres plans pour réduire ses émissions.",
+        "Ces plans nationaux pour le climat sont présentés à l'ONU.",
+        "Les pays doivent les mettre à jour tous les cinq ans et expliquer leurs progrès.",
+        "Aucun mécanisme ne force un pays à fixer un objectif précis."
+      ]
+    },
+    {
+      "sentences": [
+        "Contrairement au protocole de Kyoto, l'accord ne sépare pas les pays développés et les pays en développement.",
+        "Les pays en développement doivent aussi proposer des plans de réduction.",
+        "Les États-Unis se sont retirés en 2020, puis sont revenus en 2021.",
+        "Ils ont décidé de se retirer de nouveau en 2025."
+      ]
+    },
+    {
+      "sentences": [
+        "Les dirigeants ont salué l'accord, mais certains experts le jugent insuffisant.",
+        "Les énergies fossiles restent très importantes dans le monde.",
+        "Les engagements actuels ne permettent pas d'atteindre les objectifs de température.",
+        "L'accord a cependant servi dans des procès climatiques contre des États et une compagnie pétrolière."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "traité"
+    },
+    {
+      "term": "adopté"
+    },
+    {
+      "term": "conférence"
+    },
+    {
+      "term": "signature"
+    },
+    {
+      "term": "en vigueur"
+    },
+    {
+      "term": "hausse"
+    },
+    {
+      "term": "préindustrielle"
+    },
+    {
+      "term": "émissions"
+    },
+    {
+      "term": "mécanisme"
+    },
+    {
+      "term": "engagements"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quelle idée générale l'article donne-t-il de l'accord de Paris ?",
+      "options": [
+        "C'est un traité qui fixe des objectifs contraignants pour chaque pays.",
+        "C'est un accord international qui vise à limiter le réchauffement, même si ses résultats sont jugés limités.",
+        "C'est un protocole qui sépare les pays riches des pays pauvres.",
+        "C'est une conférence qui a lieu tous les cinq ans pour présenter des plans."
+      ],
+      "answerIndex": 1,
+      "evidence": "Son but est de limiter la hausse de la température moyenne de la planète.",
+      "explanation": "L'article présente d'abord un traité dont le but est de limiter le réchauffement, puis indique que des experts le trouvent insuffisant. Les autres options confondent l'accord avec un mécanisme contraignant, avec le protocole de Kyoto ou avec une conférence périodique."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quand l'accord de Paris entre-t-il en vigueur ?",
+      "options": [
+        "En 2015, lors de la conférence de Paris.",
+        "Le 22 avril 2016, à l'ouverture à la signature.",
+        "Le 4 novembre 2016.",
+        "En 2021, après le retour des États-Unis."
+      ],
+      "answerIndex": 2,
+      "evidence": "Il est ouvert à la signature le 22 avril 2016 et entre en vigueur le 4 novembre 2016.",
+      "explanation": "La phrase distingue l'ouverture à la signature en avril 2016 et l'entrée en vigueur en novembre 2016. Les autres dates correspondent à l'adoption de l'accord ou à des événements liés aux États-Unis."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pourquoi l'article mentionne-t-il le seuil de 1,5 °C ?",
+      "options": [
+        "Parce que ce seuil est obligatoire pour tous les pays.",
+        "Parce qu'il correspond à la température de l'époque préindustrielle.",
+        "Parce qu'un réchauffement plus faible réduirait les effets du changement climatique.",
+        "Parce que les États-Unis ont demandé ce seuil en 2021."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ils préfèrent ne pas dépasser 1,5 °C pour réduire les conséquences du changement climatique.",
+      "explanation": "Le texte relie ce seuil à la volonté de limiter les conséquences du réchauffement. Il ne dit pas que ce seuil est obligatoire, qu'il correspond à l'époque préindustrielle ou qu'il vient d'une demande américaine."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que doivent faire les pays pour leurs plans nationaux après les avoir présentés ?",
+      "options": [
+        "Ils doivent les supprimer si les objectifs ne sont pas atteints.",
+        "Ils doivent les réviser périodiquement et rendre compte de leurs avancées.",
+        "Ils doivent les faire approuver par un mécanisme contraignant.",
+        "Ils doivent les présenter uniquement lors de la conférence de Paris."
+      ],
+      "answerIndex": 1,
+      "evidence": "Les pays doivent les mettre à jour tous les cinq ans et expliquer leurs progrès.",
+      "explanation": "Le texte indique une mise à jour régulière et l'explication des progrès réalisés. Il ne prévoit ni suppression, ni approbation contraignante, ni présentation limitée à la conférence de Paris."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que s'est-il passé avec les États-Unis selon le texte ?",
+      "options": [
+        "Ils ont signé l'accord en 2020 et l'ont quitté en 2021.",
+        "Ils sont restés dans l'accord jusqu'en 2025.",
+        "Ils ont proposé un plan commun avec les pays en développement.",
+        "Ils ont quitté l'accord en 2020 avant d'y revenir l'année suivante."
+      ],
+      "answerIndex": 3,
+      "evidence": "Les États-Unis se sont retirés en 2020, puis sont revenus en 2021.",
+      "explanation": "Le texte décrit un retrait en 2020 suivi d'un retour en 2021, puis une nouvelle décision de retrait en 2025. Les autres options inversent les dates ou ajoutent une information absente."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "巴黎气候协定",
+      "summary": "《巴黎协定》是2015年的一项气候条约。它旨在将全球变暖控制在2°C以下，但许多专家认为其自愿承诺不足。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《巴黎协定》是一项关于气候的国际条约。",
+            "它于2015年在巴黎气候大会上获得通过。",
+            "它于2016年4月22日开放签署，并于2016年11月4日生效。"
+          ]
+        },
+        {
+          "sentences": [
+            "其目标是限制地球平均气温的上升。",
+            "各国希望相对于前工业化时期保持在远低于2°C的水平。",
+            "他们倾向于不超过1.5°C，以减少气候变化带来的后果。"
+          ]
+        },
+        {
+          "sentences": [
+            "每个国家都制定自己的减排计划。",
+            "这些国家气候计划提交给联合国。",
+            "各国必须每五年更新这些计划并说明进展情况。",
+            "没有任何机制强迫一个国家设定具体目标。"
+          ]
+        },
+        {
+          "sentences": [
+            "与《京都议定书》不同，该协定不把发达国家和发展中国家分开。",
+            "发展中国家也必须提出减排计划。",
+            "美国于2020年退出，随后于2021年回归。",
+            "他们决定在2025年再次退出。"
+          ]
+        },
+        {
+          "sentences": [
+            "领导人欢迎该协定，但一些专家认为它不够充分。",
+            "化石能源在世界范围内仍然非常重要。",
+            "当前的承诺无法实现温度目标。",
+            "然而，该协定已被用于针对国家和一家石油公司的气候诉讼。"
+          ]
+        }
+      ],
+      "glossary": {
+        "traité": "条约；国家间具有法律约束力的正式国际协议。",
+        "adopté": "通过；指文本经正式程序被接受。",
+        "conférence": "会议；这里指巴黎气候大会。",
+        "signature": "签署；表示国家同意条约文本并准备受其约束的正式步骤。",
+        "en vigueur": "生效；指条约开始具有法律效力。",
+        "hausse": "上升；指温度升高。",
+        "préindustrielle": "前工业化的；指工业化大规模开始之前的时期。",
+        "émissions": "排放；这里指温室气体排放。",
+        "mécanisme": "机制；指一套强制或自动运作的制度安排。",
+        "engagements": "承诺；指各国自愿提出的气候行动目标。"
+      },
+      "questions": {
+        "q1": "文章先介绍这是一项旨在限制全球变暖的条约，随后指出专家认为其力度不足；因此总体看法是国际协定目标明确但结果被认为有限。第一项说对每国都有约束力目标，与文中“没有任何机制强迫一国设定具体目标”不符；第三项把它说成区分富国穷国的议定书，与它和《京都议定书》不同的说明相反；第四项把协定误说成每五年开一次会来提交计划，文中会议只是通过场合，五年一次是更新计划。",
+        "q2": "文中把2016年4月22日开放签署与2016年11月4日生效区分开；因此生效日期是2016年11月4日。2015年是通过协定的年份，4月22日是开放签署日，2021年是美国回归年份，都不是生效日。",
+        "q4": "文中说各国希望不超过1.5°C，是为了减少气候变化带来的后果，所以提到该门槛是因为更小升温可减轻影响。它并非对所有国家强制，也不等于前工业化时期温度，更不是美国2021年提出的要求。",
+        "q5": "文中要求各国每五年更新计划并说明进展，也就是定期修订并汇报进展；并没有规定未达标就删除计划，也没有有约束力的批准机制，也不是只在巴黎会议上提交。因此正确选项是定期修订并说明进展情况。",
+        "q6": "文中说美国2020年退出、2021年回归，并决定2025年再次退出；因此正确描述是2020年退出、次年回归。第一项把签署和退出年份颠倒；第二项说一直留到2025年，与2020年退出不符；第三项文中没有说美国与发展中国家共同提出计划；第四项正确概括了退出后次年回归。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章对《巴黎协定》给出了怎样的总体看法？",
+          "options": [
+            "这是一项为每个国家规定有约束力目标的条约。",
+            "这是一项旨在限制变暖的国际协定，尽管其结果被认为有限。",
+            "这是一项将富国与穷国分开的议定书。",
+            "这是一个每五年举行一次以提交计划的会议。"
+          ]
+        },
+        "q2": {
+          "prompt": "《巴黎协定》何时生效？",
+          "options": [
+            "2015年，在巴黎会议期间。",
+            "2016年4月22日，开放签署时。",
+            "2016年11月4日。",
+            "2021年，美国回归后。"
+          ]
+        },
+        "q4": {
+          "prompt": "文章为什么提到1.5°C的门槛？",
+          "options": [
+            "因为这个门槛对所有国家都是强制性的。",
+            "因为它对应前工业化时期的温度。",
+            "因为更小幅度的变暖会减少气候变化的影响。",
+            "因为美国在2021年要求了这个门槛。"
+          ]
+        },
+        "q5": {
+          "prompt": "各国在提交国家计划后必须对这些计划做什么？",
+          "options": [
+            "如果目标未达成，他们必须删除这些计划。",
+            "他们必须定期修订这些计划并说明进展情况。",
+            "他们必须让一项有约束力的机制批准这些计划。",
+            "他们必须只在巴黎会议上提交这些计划。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，美国发生了什么？",
+          "options": [
+            "他们于2020年签署协定，并于2021年退出。",
+            "他们一直留在协定中直到2025年。",
+            "他们与发展中国家共同提出了一项计划。",
+            "他们于2020年退出协定，次年又回归。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Accord de Paris sur le climat",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240731225",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240731225"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

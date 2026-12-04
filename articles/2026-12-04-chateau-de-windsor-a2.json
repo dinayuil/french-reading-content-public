@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-04-chateau-de-windsor-a2",
+  "title": "Le château de Windsor, une résidence royale chargée d’histoire",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le château de Windsor est une ancienne forteresse près de Londres. Il est devenu une résidence royale et il a traversé beaucoup d’événements importants.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le château de Windsor est une ancienne forteresse médiévale.",
+        "Il se trouve près de Londres, en Angleterre.",
+        "Aujourd’hui, c’est une résidence de la famille royale britannique."
+      ]
+    },
+    {
+      "sentences": [
+        "Le château a été construit à la fin du XIe siècle.",
+        "Guillaume le Conquérant a conquis l’Angleterre.",
+        "En 1110, Henri Ier a décidé d’en faire une résidence.",
+        "Il s’est marié au château en 1121."
+      ]
+    },
+    {
+      "sentences": [
+        "Édouard III est né au château en 1312.",
+        "Il y a créé l’ordre de la Jarretière.",
+        "Pendant la première révolution anglaise, les parlementaires ont pris le château.",
+        "Ils ont utilisé le château comme prison pour Charles Ier."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Seconde Guerre mondiale, la famille royale est venue vivre au château.",
+        "En 1992, un grand incendie a détruit plusieurs salles.",
+        "Le château a été rénové pendant plusieurs années."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd’hui, le château est très visité.",
+        "Il fait 52 000 mètres carrés et il a plus de 1 000 pièces.",
+        "La famille royale reçoit parfois des dirigeants étrangers au château."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "forteresse"
+    },
+    {
+      "term": "médiévale"
+    },
+    {
+      "term": "résidence"
+    },
+    {
+      "term": "britannique"
+    },
+    {
+      "term": "conquis"
+    },
+    {
+      "term": "parlementaires"
+    },
+    {
+      "term": "prison"
+    },
+    {
+      "term": "incendie"
+    },
+    {
+      "term": "rénové"
+    },
+    {
+      "term": "dirigeants"
+    },
+    {
+      "term": "étrangers"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Que décide Henri Ier en 1110 ?",
+      "options": [
+        "Il décide de faire du château une résidence.",
+        "Il décide de construire le château à la fin du XIe siècle.",
+        "Il décide de créer l’ordre de la Jarretière.",
+        "Il décide d’utiliser le château comme prison pour Charles Ier."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 1110, Henri Ier a décidé d’en faire une résidence.",
+      "explanation": "C’est Henri Ier qui prend cette décision en 1110. Les autres actions sont attribuées à d’autres personnes ou à d’autres dates."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pendant la première révolution anglaise, que font les parlementaires avec le château ?",
+      "options": [
+        "Ils le rénovent pendant plusieurs années.",
+        "Ils y reçoivent des dirigeants étrangers.",
+        "Ils y créent l’ordre de la Jarretière.",
+        "Ils l’utilisent comme prison pour Charles Ier."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ils ont utilisé le château comme prison pour Charles Ier.",
+      "explanation": "Les parlementaires transforment le château en lieu de détention pour Charles Ier. La rénovation, l’accueil de dirigeants et la création de l’ordre ne sont pas liés à cet épisode."
+    },
+    {
+      "id": "q4",
+      "prompt": "Combien de pièces le château a-t-il aujourd’hui ?",
+      "options": [
+        "Plus de 1 000 pièces.",
+        "52 000 pièces.",
+        "1 110 pièces.",
+        "1992 pièces."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il fait 52 000 mètres carrés et il a plus de 1 000 pièces.",
+      "explanation": "Le texte donne deux nombres : la surface est de 52 000 mètres carrés et le nombre de pièces dépasse 1 000. Les autres options mélangent ces nombres avec des dates."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La vie de Guillaume le Conquérant en Angleterre.",
+        "Les dirigeants étrangers reçus par la famille royale.",
+        "L’histoire et l’utilisation actuelle du château de Windsor.",
+        "La construction de Londres au XIe siècle."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le château de Windsor est une ancienne forteresse médiévale.",
+      "explanation": "L’article présente le château, puis des événements de son histoire et enfin son usage actuel. Les autres propositions ne correspondent qu’à un détail ou ne sont pas le sujet du texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "温莎城堡：一座承载历史的皇家住所",
+      "summary": "温莎城堡是伦敦附近的一座古老堡垒。它成为皇家住所，并经历了许多重要事件。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "温莎城堡是一座古老的中世纪堡垒。",
+            "它位于英格兰伦敦附近。",
+            "如今，它是英国王室的住所。"
+          ]
+        },
+        {
+          "sentences": [
+            "这座城堡建于11世纪末。",
+            "征服者威廉征服了英格兰。",
+            "1110年，亨利一世决定把它变成住所。",
+            "1121年，他在城堡里结婚。"
+          ]
+        },
+        {
+          "sentences": [
+            "爱德华三世于1312年出生在城堡里。",
+            "他在那里创立了嘉德骑士团。",
+            "在第一次英国革命期间，议会派占领了城堡。",
+            "他们把城堡用作关押查理一世的监狱。"
+          ]
+        },
+        {
+          "sentences": [
+            "第二次世界大战期间，王室来到城堡居住。",
+            "1992年，一场大火烧毁了好几个厅室。",
+            "城堡经过了好几年的修缮。"
+          ]
+        },
+        {
+          "sentences": [
+            "如今，这座城堡参观者众多。",
+            "它占地52 000平方米，有1 000多个房间。",
+            "王室有时在城堡接待外国领导人。"
+          ]
+        }
+      ],
+      "glossary": {
+        "forteresse": "用于防御的坚固城堡或军事建筑。",
+        "médiévale": "中世纪的，指与欧洲中世纪有关的。",
+        "résidence": "居住的地方，这里指王室居住和使用的场所。",
+        "britannique": "英国的，指与英国有关的。",
+        "conquis": "征服了，指通过武力取得土地或国家。",
+        "parlementaires": "议会派成员，指英国内战中支持议会的一方。",
+        "prison": "监狱，关押囚犯的地方。",
+        "incendie": "火灾，指烧毁东西的大火。",
+        "rénové": "修缮过的，指经过修复或翻新。",
+        "dirigeants": "领导人，指国家或组织的负责人。",
+        "étrangers": "外国的，指来自其他国家的。"
+      },
+      "questions": {
+        "q2": "文中说“1110年，亨利一世决定把它变成住所”，这对应第一项“他决定把城堡变成住所”。第二项把建造时间说成亨利一世在1110年的决定；第三项创立嘉德骑士团的是爱德华三世；第四项把城堡用作监狱的是议会派。",
+        "q3": "文中说“他们把城堡用作关押查理一世的监狱”，这对应第四项“他们把它用作关押查理一世的监狱”。第一项修缮城堡是1992年大火之后的事；第二项接待外国领导人是今天的情况；第三项创立嘉德骑士团的是爱德华三世。",
+        "q4": "文中说城堡占地52 000平方米，并且有1 000多个房间，所以对应第一项“1 000多个房间”。第二项把面积数字当成房间数；第三项把1110与房间数混合；第四项把1992年当成房间数。",
+        "q5": "文章开头把温莎城堡界定为古老的中世纪堡垒，随后叙述其历史事件，最后说明今天的参观和接待用途，因此主线是温莎城堡的历史及当前用途，即第三项。第一项只涉及一个历史人物；第二项只是结尾细节；第四项文中没有讲伦敦的建造。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "1110年亨利一世决定了什么？",
+          "options": [
+            "他决定把城堡变成住所。",
+            "他决定在11世纪末建造城堡。",
+            "他决定创立嘉德骑士团。",
+            "他决定把城堡用作关押查理一世的监狱。"
+          ]
+        },
+        "q3": {
+          "prompt": "在第一次英国革命期间，议会派拿城堡做什么？",
+          "options": [
+            "他们修缮城堡好几年。",
+            "他们在那里接待外国领导人。",
+            "他们在那里创立嘉德骑士团。",
+            "他们把它用作关押查理一世的监狱。"
+          ]
+        },
+        "q4": {
+          "prompt": "今天城堡有多少个房间？",
+          "options": [
+            "1 000多个房间。",
+            "52 000个房间。",
+            "1 110个房间。",
+            "1992个房间。"
+          ]
+        },
+        "q5": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "征服者威廉在英格兰的生活。",
+            "王室接待的外国领导人。",
+            "温莎城堡的历史及其当前用途。",
+            "11世纪伦敦的建造。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Château de Windsor",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2382979&title=Ch%C3%A2teau%20de%20Windsor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "2382979"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-chateau-de-windsor-a2-c50d8bf31e6a.jpg",
+    "alt": "Windsor Castle .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.",
+    "author": "Chaxzakak",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Windsor_castle_from_the_park.jpg?oldid=1177608432",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1599,
+    "height": 973,
+    "byteLength": 927548,
+    "sha256": "c50d8bf31e6abcc2b62e95fc913e62f80675fd1938d724222b214308771c2a2b",
+    "fileRevisionId": "1177608432",
+    "retrievedAt": "2026-12-04"
+  }
+}

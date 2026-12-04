@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-04-monastere-d-arkadi-a2",
+  "title": "Le monastère d’Arkadi en Crète",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-04",
+  "summary": "Le monastère d’Arkadi est un lieu orthodoxe en Crète. Il est célèbre pour le sacrifice de Crétois en 1866 contre les Ottomans.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le monastère d’Arkadi se trouve en Crète, près de Réthymnon.",
+        "Il est sur un plateau fertile, à environ 500 mètres d’altitude.",
+        "L’église actuelle date du XVIe siècle et montre l’influence de la Renaissance.",
+        "Il est entouré de hauts murs et ressemble à une forteresse."
+      ]
+    },
+    {
+      "sentences": [
+        "Dès le XVIe siècle, le monastère est un lieu de science et d’art.",
+        "Il a une école et une grande bibliothèque avec des livres anciens.",
+        "Les moines copient des manuscrits et le monastère devient important."
+      ]
+    },
+    {
+      "sentences": [
+        "Arkadi est aussi un haut lieu de la résistance contre les Ottomans.",
+        "En 1866, beaucoup de Crétois cherchent refuge dans le monastère.",
+        "Il y a des résistants, mais aussi des femmes et des enfants.",
+        "Après trois jours de combat, les Crétois font exploser la poudrière."
+      ]
+    },
+    {
+      "sentences": [
+        "Ils préfèrent mourir plutôt que de se rendre.",
+        "Sur 964 personnes, 864 sont tuées pendant les combats ou l’explosion.",
+        "Environ 1 500 Turcs et Égyptiens meurent aussi."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd’hui, Arkadi est un sanctuaire national de Crète.",
+        "Le 8 novembre, des fêtes commémorent la résistance crétoise à Arkadi et à Réthymnon.",
+        "La tragédie a attiré l’attention de l’Europe sur la lutte des Crétois."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "altitude"
+    },
+    {
+      "term": "fertile"
+    },
+    {
+      "term": "Renaissance"
+    },
+    {
+      "term": "forteresse"
+    },
+    {
+      "term": "manuscrits"
+    },
+    {
+      "term": "refuge"
+    },
+    {
+      "term": "poudrière"
+    },
+    {
+      "term": "sanctuaire"
+    },
+    {
+      "term": "commémorent"
+    },
+    {
+      "term": "tragédie"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Au XVIe siècle, qu’est-ce qui rend le monastère important ?",
+      "options": [
+        "Les moines copient des manuscrits.",
+        "Les Crétois font exploser la poudrière.",
+        "Les Ottomans construisent une école.",
+        "Les fêtes du 8 novembre attirent l’Europe."
+      ],
+      "answerIndex": 0,
+      "evidence": "Les moines copient des manuscrits et le monastère devient important.",
+      "explanation": "Le texte relie le travail de copie des moines à l’importance du monastère. L’explosion et les fêtes arrivent plus tard, et ce ne sont pas les Ottomans qui construisent l’école."
+    },
+    {
+      "id": "q3",
+      "prompt": "Aujourd’hui, qu’est-ce qu’Arkadi ?",
+      "options": [
+        "Un lieu de science et d’art.",
+        "Une forteresse ottomane.",
+        "Un musée de la Renaissance.",
+        "Un sanctuaire national de Crète."
+      ],
+      "answerIndex": 3,
+      "evidence": "Aujourd’hui, Arkadi est un sanctuaire national de Crète.",
+      "explanation": "La phrase sur aujourd’hui donne le rôle actuel d’Arkadi. Les autres choix correspondent à des éléments passés ou ne sont pas dans le texte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pendant les combats de 1866, qui se trouve dans le monastère ?",
+      "options": [
+        "Seulement des soldats ottomans.",
+        "Des résistants, des femmes et des enfants.",
+        "Des moines et des Égyptiens.",
+        "Des familles de Réthymnon et des Turcs."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il y a des résistants, mais aussi des femmes et des enfants.",
+      "explanation": "Le texte présente les personnes réfugiées dans le monastère : des résistants, des femmes et des enfants. Les autres options ajoutent ou remplacent des groupes qui ne sont pas donnés ainsi."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "克里特岛的阿卡迪修道院",
+      "summary": "阿卡迪修道院是克里特岛的一处东正教场所。它因1866年克里特人反抗奥斯曼人的牺牲而闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿卡迪修道院位于克里特岛，靠近雷西姆农。",
+            "它坐落在一片肥沃的高原上，海拔约500米。",
+            "现在的教堂建于16世纪，显示出文艺复兴的影响。",
+            "它被高墙环绕，看起来像一座堡垒。"
+          ]
+        },
+        {
+          "sentences": [
+            "从16世纪起，修道院就是科学与艺术之地。",
+            "它有一所学校和一个藏有古籍的大图书馆。",
+            "修士们抄写手稿，修道院变得重要。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿卡迪也是反抗奥斯曼人的重要据点。",
+            "1866年，许多克里特人到修道院寻求庇护。",
+            "那里有抵抗者，也有妇女和儿童。",
+            "经过三天的战斗，克里特人炸毁了火药库。"
+          ]
+        },
+        {
+          "sentences": [
+            "他们宁愿死也不愿投降。",
+            "在964人中，有864人在战斗或爆炸中丧生。",
+            "约1500名土耳其人和埃及人也死亡。"
+          ]
+        },
+        {
+          "sentences": [
+            "今天，阿卡迪是克里特岛的国家圣地。",
+            "11月8日，节庆纪念克里特人在阿卡迪和雷西姆农的抵抗。",
+            "这场悲剧让欧洲注意到克里特人的斗争。"
+          ]
+        }
+      ],
+      "glossary": {
+        "altitude": "海拔；某地相对于海平面的高度。文中指修道院所在高原约500米的高度。",
+        "fertile": "肥沃的；适合植物生长。文中形容高原土地肥沃。",
+        "Renaissance": "文艺复兴；欧洲14至16世纪的文化艺术运动。文中说教堂显示其影响。",
+        "forteresse": "堡垒；防御坚固的军事建筑。文中说修道院像堡垒。",
+        "manuscrits": "手稿；手工书写的文本。文中指修士抄写的古代文本。",
+        "refuge": "避难所、庇护；为躲避危险而寻求保护的地方。文中指克里特人到修道院寻求庇护。",
+        "poudrière": "火药库；存放火药的场所。文中指克里特人炸毁的火药库。",
+        "sanctuaire": "圣地；具有宗教或纪念意义的神圣场所。文中指国家圣地。",
+        "commémorent": "纪念；通过仪式追忆重要事件或人物。文中指节庆纪念抵抗。",
+        "tragédie": "悲剧；造成重大苦难的不幸事件。文中指1866年的事件。"
+      },
+      "questions": {
+        "q2": "16世纪的段落明确把修士抄写手稿与修道院变得重要联系起来；因此正确选项是第一项“修士们抄写手稿”。第二项炸毁火药库发生在1866年；第三项说奥斯曼人建学校，原文没有；第四项11月8日的节庆是后来的纪念活动，不是16世纪使修道院重要的原因。",
+        "q3": "原文直接说“今天，阿卡迪是克里特岛的国家圣地”；因此正确选项是第四项“克里特岛的国家圣地”。第一项“科学与艺术之地”对应较早时期；第二项“奥斯曼堡垒”和第三项“文艺复兴博物馆”都不是原文对今天阿卡迪的说明。",
+        "q4": "原文列举修道院内的人为“抵抗者，也有妇女和儿童”；因此正确选项是第二项“抵抗者、妇女和儿童”。第一项“只有奥斯曼士兵”与原文相反；第三项“修士和埃及人”不是原文所列的避难人群；第四项“雷西姆农的家庭和土耳其人”也不是原文对该处人群的表述。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "在16世纪，是什么使修道院变得重要？",
+          "options": [
+            "修士们抄写手稿。",
+            "克里特人炸毁火药库。",
+            "奥斯曼人建造一所学校。",
+            "11月8日的节庆吸引欧洲。"
+          ]
+        },
+        "q3": {
+          "prompt": "今天，阿卡迪是什么？",
+          "options": [
+            "一个科学与艺术之地。",
+            "一座奥斯曼堡垒。",
+            "一座文艺复兴博物馆。",
+            "克里特岛的国家圣地。"
+          ]
+        },
+        "q4": {
+          "prompt": "在1866年的战斗中，谁在修道院里？",
+          "options": [
+            "只有奥斯曼士兵。",
+            "抵抗者、妇女和儿童。",
+            "修士和埃及人。",
+            "雷西姆农的家庭和土耳其人。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Monastère d'Arkadi",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=240956502",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-04",
+    "revisionId": "240956502"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-04",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-04-monastere-d-arkadi-a2-48d82f1ad62a.jpg",
+    "alt": "Plain of Arkadi (Crete, Greece)",
+    "author": "Aeleftherios",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkadi.JPG?oldid=1251596876",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 186900,
+    "sha256": "48d82f1ad62a8a8a5f0a97b4a30e765665980ab5f0f57671d0c44cb3d8c123c8",
+    "fileRevisionId": "1251596876",
+    "retrievedAt": "2026-12-04"
+  }
+}
