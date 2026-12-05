@@ -1,0 +1,309 @@
+{
+  "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales-b1",
+  "title": "La Compagnie néerlandaise des Indes orientales (VOC)",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-05",
+  "summary": "Créée en 1602 aux Pays-Bas, la VOC est une grande compagnie de commerce qui contrôle le commerce avec l’Asie. Elle devient une entreprise puissante avant d’être dissoute en 1799.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La VOC est créée le 20 mars 1602 par les Provinces-Unies.",
+        "Elle reçoit le monopole du commerce avec les Indes orientales pendant 21 ans.",
+        "L’État veut aussi une compagnie forte pour faire la guerre à l’Espagne et au Portugal."
+      ]
+    },
+    {
+      "sentences": [
+        "La compagnie est organisée en six chambres, à Amsterdam, Delft, Rotterdam, Hoorn, Enkhuizen et Middelbourg.",
+        "Un conseil des Dix-Sept dirige les grandes décisions.",
+        "Amsterdam finance la moitié des dépenses et nomme huit représentants."
+      ]
+    },
+    {
+      "sentences": [
+        "La VOC dispose d’un capital de 6,5 millions de florins.",
+        "Ce capital est divisé en actions de 3 000 florins.",
+        "La compagnie est ainsi une des premières grandes sociétés anonymes de l’histoire."
+      ]
+    },
+    {
+      "sentences": [
+        "En Asie, la VOC combat les Portugais et les Anglais.",
+        "Elle installe son centre à Batavia, aujourd’hui Jakarta, à partir de 1619.",
+        "Elle contrôle des comptoirs, une flotte et une armée."
+      ]
+    },
+    {
+      "sentences": [
+        "La compagnie commerce aussi avec la Chine et le Japon.",
+        "Elle fonde une colonie au Cap en 1652 pour ravitailler ses navires.",
+        "Elle échange des épices, du textile, du thé et du café."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XVIIIe siècle, la VOC connaît des difficultés.",
+        "La corruption, les dettes et les changements du commerce affaiblissent la compagnie.",
+        "Elle est dissoute en 1799, après la création de la République batave."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Provinces-Unies"
+    },
+    {
+      "term": "monopole"
+    },
+    {
+      "term": "conseil des Dix-Sept"
+    },
+    {
+      "term": "florins"
+    },
+    {
+      "term": "anonymes"
+    },
+    {
+      "term": "comptoirs"
+    },
+    {
+      "term": "ravitailler"
+    },
+    {
+      "term": "affaiblissent"
+    },
+    {
+      "term": "dissoute"
+    },
+    {
+      "term": "République batave"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi l’État veut-il une compagnie forte ?",
+      "options": [
+        "Pour recevoir le monopole du commerce avec les Indes orientales.",
+        "Pour faire la guerre à l’Espagne et au Portugal.",
+        "Pour financer la moitié des dépenses de la compagnie.",
+        "Pour installer son centre à Batavia à partir de 1619."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’État veut aussi une compagnie forte pour faire la guerre à l’Espagne et au Portugal.",
+      "explanation": "Le texte indique que l’État souhaite une compagnie puissante dans le but de combattre deux puissances ennemies. Les autres options concernent le monopole, le financement d’Amsterdam ou l’installation à Batavia."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel rôle Amsterdam joue-t-il dans la VOC, d’après le texte ?",
+      "options": [
+        "Il dirige les grandes décisions à la place du conseil des Dix-Sept.",
+        "Il reçoit le monopole du commerce avec les Indes orientales.",
+        "Il installe le centre de la compagnie à Batavia.",
+        "Il finance la moitié des dépenses et nomme huit représentants."
+      ],
+      "answerIndex": 3,
+      "evidence": "Amsterdam finance la moitié des dépenses et nomme huit représentants.",
+      "explanation": "D’après le texte, la ville d’Amsterdam apporte la moitié des fonds et désigne huit représentants. Elle ne dirige pas seule et n’installe pas Batavia."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que met en évidence le passage sur le capital et les actions ?",
+      "options": [
+        "La VOC répartit ses actions entre les six chambres.",
+        "La VOC reçoit un monopole de vingt et un ans grâce à ses actions.",
+        "La VOC compte parmi les premières grandes sociétés anonymes.",
+        "La VOC doit verser 3 000 florins à chaque représentant."
+      ],
+      "answerIndex": 2,
+      "evidence": "La compagnie est ainsi une des premières grandes sociétés anonymes de l’histoire.",
+      "explanation": "Le passage relie le capital divisé en actions à la qualification de société anonyme. Les autres options portent sur des éléments d’autres paragraphes ou inventent un lien avec le monopole."
+    },
+    {
+      "id": "q5",
+      "prompt": "Qu’est-ce qui affaiblit la VOC au XVIIIe siècle ?",
+      "options": [
+        "Les guerres contre l’Espagne et le Portugal.",
+        "La corruption, les dettes et les changements du commerce.",
+        "La fondation d’une colonie au Cap en 1652.",
+        "La création du conseil des Dix-Sept."
+      ],
+      "answerIndex": 1,
+      "evidence": "La corruption, les dettes et les changements du commerce affaiblissent la compagnie.",
+      "explanation": "Le texte énumère trois problèmes qui affaiblissent la compagnie au XVIIIe siècle. Les guerres anciennes, le Cap et le conseil ne sont pas présentés comme les causes de ce déclin."
+    },
+    {
+      "id": "q6",
+      "prompt": "Pourquoi la VOC fonde-t-elle une colonie au Cap en 1652 ?",
+      "options": [
+        "Pour ravitailler ses navires.",
+        "Pour combattre les Portugais et les Anglais.",
+        "Pour installer son centre à Batavia.",
+        "Pour échanger des épices et du textile."
+      ],
+      "answerIndex": 0,
+      "evidence": "Elle fonde une colonie au Cap en 1652 pour ravitailler ses navires.",
+      "explanation": "La colonie du Cap est créée pour approvisionner les bateaux. Les autres buts correspondent à d’autres actions de la VOC mentionnées dans le texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "荷兰东印度公司（VOC）",
+      "summary": "VOC于1602年在荷兰成立，是一家控制与亚洲贸易的大型贸易公司。它成为一家强大的企业，后于1799年解散。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "VOC由荷兰联省共和国于1602年3月20日创建。",
+            "它获得为期21年的东印度贸易垄断权。",
+            "国家也希望有一家强大的公司来与西班牙和葡萄牙作战。"
+          ]
+        },
+        {
+          "sentences": [
+            "该公司在阿姆斯特丹、代尔夫特、鹿特丹、霍伦、恩克赫伊曾和米德尔堡设有六个商会。",
+            "一个十七人理事会负责重大决策。",
+            "阿姆斯特丹资助一半开支，并任命八名代表。"
+          ]
+        },
+        {
+          "sentences": [
+            "VOC拥有650万弗罗林的资本。",
+            "这笔资本被分成每份3000弗罗林的股份。",
+            "因此，该公司是历史上最早的大型股份公司之一。"
+          ]
+        },
+        {
+          "sentences": [
+            "在亚洲，VOC与葡萄牙人和英国人作战。",
+            "从1619年起，它把中心设在巴达维亚，即今天的雅加达。",
+            "它控制着商站、一支舰队和一支军队。"
+          ]
+        },
+        {
+          "sentences": [
+            "该公司也与中国和日本进行贸易。",
+            "它于1652年在开普建立殖民地，以便为其船只补给。",
+            "它交换香料、纺织品、茶叶和咖啡。"
+          ]
+        },
+        {
+          "sentences": [
+            "18世纪，VOC遭遇困难。",
+            "腐败、债务和贸易变化削弱了该公司。",
+            "它于1799年在巴达维亚共和国成立后解散。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Provinces-Unies": "荷兰联省共和国，又称荷兰共和国，是1602年时VOC成立所在的尼德兰政治实体。",
+        "monopole": "垄断权，指某一主体独家经营某类贸易的权利。",
+        "conseil des Dix-Sept": "十七人理事会，VOC中负责重大决策的领导机构。",
+        "florins": "弗罗林，荷兰历史货币单位。",
+        "anonymes": "匿名／股份公司：此处指VOC资本分为股份，是早期大型股份公司之一。",
+        "comptoirs": "商站，设在海外的贸易据点。",
+        "ravitailler": "补给，为船只提供食物、水等物资。",
+        "affaiblissent": "削弱，使力量或地位变弱。",
+        "dissoute": "解散，指公司被终止存在。",
+        "République batave": "巴达维亚共和国，1795—1806年存在于荷兰地区的共和国。"
+      },
+      "questions": {
+        "q1": "证据句说国家希望有一家强大的公司来与西班牙和葡萄牙作战，因此正确选项是第二个选项“为了与西班牙和葡萄牙作战”。获得垄断权是公司得到的权利，资助一半开支是阿姆斯特丹的角色，迁中心到巴达维亚是公司后来的行动，都不是国家希望公司强大的目的。",
+        "q2": "证据句直接说阿姆斯特丹资助一半开支并任命八名代表，所以正确选项是第四个选项“它资助一半开支并任命八名代表”。重大决策由十七人理事会负责，垄断权是公司获得的权利，巴达维亚是公司在亚洲的中心，均非阿姆斯特丹的角色。",
+        "q4": "该段先说明资本被分成股份，随后用“因此”指出VOC是历史上最早的大型股份公司之一，所以正确选项是第三个选项“VOC是最早的大型股份公司之一”。股份分给六个商会、股份带来垄断权、向代表支付3000弗罗林都不是该段说明的内容。",
+        "q5": "证据句列出腐败、债务和贸易变化削弱了公司，所以正确选项是第二个选项“腐败、债务和贸易变化”。与西班牙和葡萄牙的战争发生在更早时期，开普殖民地建立于1652年，十七人理事会属于组织安排，文本没有把它们说成18世纪衰落的原因。",
+        "q6": "证据句说它在1652年于开普建立殖民地是为了给船只补给，因此正确选项是第一个选项“为了给它的船只补给”。与葡萄牙人和英国人作战、把中心设在巴达维亚、交换香料和纺织品都是文本提到的其他行动，不是建立开普殖民地的目的。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "国家为什么希望有一家强大的公司？",
+          "options": [
+            "为了获得东印度贸易的垄断权。",
+            "为了与西班牙和葡萄牙作战。",
+            "为了资助公司一半的开支。",
+            "为了从1619年起把中心设在巴达维亚。"
+          ],
+          "answerIndex": 1
+        },
+        "q2": {
+          "prompt": "根据文本，阿姆斯特丹在VOC中扮演什么角色？",
+          "options": [
+            "它代替十七人理事会负责重大决策。",
+            "它获得东印度贸易的垄断权。",
+            "它把公司中心设在巴达维亚。",
+            "它资助一半开支并任命八名代表。"
+          ],
+          "answerIndex": 3
+        },
+        "q4": {
+          "prompt": "关于资本和股份的段落突出了什么？",
+          "options": [
+            "VOC把股份分给六个商会。",
+            "VOC凭借股份获得21年垄断权。",
+            "VOC是最早的大型股份公司之一。",
+            "VOC必须向每位代表支付3000弗罗林。"
+          ],
+          "answerIndex": 2
+        },
+        "q5": {
+          "prompt": "18世纪是什么削弱了VOC？",
+          "options": [
+            "与西班牙和葡萄牙的战争。",
+            "腐败、债务和贸易变化。",
+            "1652年在开普建立殖民地。",
+            "十七人理事会的创立。"
+          ],
+          "answerIndex": 1
+        },
+        "q6": {
+          "prompt": "VOC为什么于1652年在开普建立殖民地？",
+          "options": [
+            "为了给它的船只补给。",
+            "为了与葡萄牙人和英国人作战。",
+            "为了把中心设在巴达维亚。",
+            "为了交换香料和纺织品。"
+          ],
+          "answerIndex": 0
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Compagnie néerlandaise des Indes orientales",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241200909",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241200909"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-compagnie-neerlandaise-des-indes-orientales-b1-b554267e2a7e.jpg",
+    "alt": "Plat à décor de personnages dans un paysage. Dynastie Qing, début de la période Qianlong (1736-1795) vers 1736-1738. Bleu de cobalt, rouge de fer et rehauts d'or.Pièce de commande pour la Compagnie des Indes hollandaises. Musée Guimet, Paris.",
+    "author": "Vassil",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porcelaine_chinoise_Guimet_291106.jpg?oldid=712039304",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 1280×1032 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 1032,
+    "byteLength": 365374,
+    "sha256": "b554267e2a7e7718e50cc45caccff7518682d08ff918772a8a0432900c55b7c5",
+    "fileRevisionId": "712039304",
+    "retrievedAt": "2026-12-05"
+  }
+}

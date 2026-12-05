@@ -1,0 +1,333 @@
+{
+  "id": "2026-12-05-association-de-la-jeunesse-auxerroise-b1",
+  "title": "L'histoire de l'AJ Auxerre",
+  "level": "B1",
+  "theme": "sport",
+  "date": "2026-12-05",
+  "summary": "L'AJ Auxerre est un club de football fondé en 1905. Avec Guy Roux, il a connu de grands succès, puis il est passé par la Ligue 2 avant de revenir en Ligue 1.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'Association de la jeunesse auxerroise, ou AJ Auxerre, est un club de football français.",
+        "Il a été fondé en 1905 à Auxerre, dans l'Yonne, par l'abbé Ernest Deschamps.",
+        "Pendant ses premières années, le club joue dans les divisions régionales de Bourgogne."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1962, Guy Roux devient entraîneur et le club commence une période faste.",
+        "L'AJA monte en troisième division en 1970, puis en deuxième division en 1974.",
+        "En 1979, elle atteint la finale de la Coupe de France, et en 1980, elle accède à la première division."
+      ]
+    },
+    {
+      "sentences": [
+        "L'AJ Auxerre reste ensuite trente-deux saisons de suite en première division, de 1980-1981 à 2011-2012.",
+        "Le club réalise le doublé Coupe-Championnat en 1996.",
+        "Il gagne aussi la Coupe de France en 1994, 2003 et 2005, année où Guy Roux prend sa retraite.",
+        "En Europe, il atteint les demi-finales de la Coupe UEFA en 1993 et les quarts de la Ligue des champions en 1997."
+      ]
+    },
+    {
+      "sentences": [
+        "Le centre de formation du club a formé de grands joueurs, comme Eric Cantona, Basile Boli, Lionel Charbonnier, Bernard Diomède et Djibril Cissé.",
+        "Jean-Claude Hamel a présidé le club de 1963 à 2009.",
+        "Le mécène Gérard Bourgoin a aussi aidé le club à se stabiliser en Ligue 1."
+      ]
+    },
+    {
+      "sentences": [
+        "Après plusieurs entraîneurs, l'AJ Auxerre est reléguée en Ligue 2 en 2012.",
+        "Le club passe alors dix saisons consécutives dans cette division.",
+        "Il retrouve l'élite en 2022-2023, mais redescend aussitôt.",
+        "En 2024, il est champion de Ligue 2 et remonte en Ligue 1."
+      ]
+    },
+    {
+      "sentences": [
+        "Depuis octobre 2016, le club appartient au groupe chinois ORG Packaging, dirigé par James Zhou.",
+        "Baptiste Malherbe est président depuis août 2022."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "auxerroise"
+    },
+    {
+      "term": "abbé"
+    },
+    {
+      "term": "divisions régionales"
+    },
+    {
+      "term": "faste"
+    },
+    {
+      "term": "accède"
+    },
+    {
+      "term": "doublé"
+    },
+    {
+      "term": "mécène"
+    },
+    {
+      "term": "reléguée"
+    },
+    {
+      "term": "élite"
+    },
+    {
+      "term": "consécutives"
+    },
+    {
+      "term": "stabiliser"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Qui a fondé l'AJ Auxerre en 1905 ?",
+      "options": [
+        "Guy Roux",
+        "Jean-Claude Hamel",
+        "L'abbé Ernest Deschamps",
+        "James Zhou"
+      ],
+      "answerIndex": 2,
+      "evidence": "Il a été fondé en 1905 à Auxerre, dans l'Yonne, par l'abbé Ernest Deschamps.",
+      "explanation": "Le texte nomme l'abbé Ernest Deschamps comme fondateur ; les autres personnes citées ont des rôles différents, comme entraîneur, président ou propriétaire."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle étape le texte place-t-il juste avant l'accession à la première division en 1980 ?",
+      "options": [
+        "La montée en troisième division en 1970",
+        "La finale de la Coupe de France en 1979",
+        "La montée en deuxième division en 1974",
+        "Le doublé Coupe-Championnat en 1996"
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1979, elle atteint la finale de la Coupe de France, et en 1980, elle accède à la première division.",
+      "explanation": "Le texte situe la finale de la Coupe de France en 1979, puis l'accession en première division en 1980 ; les montées de 1970 et 1974 sont plus anciennes, et le doublé de 1996 est postérieur."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle idée résume le troisième paragraphe ?",
+      "options": [
+        "Une longue période en première division marquée par des titres et des résultats européens.",
+        "La création du centre de formation et la liste des grands joueurs formés.",
+        "Le changement de propriétaire et la nomination d'un nouveau président.",
+        "La relégation en Ligue 2 et le retour en Ligue 1 après dix saisons."
+      ],
+      "answerIndex": 0,
+      "evidence": "L'AJ Auxerre reste ensuite trente-deux saisons de suite en première division, de 1980-1981 à 2011-2012.",
+      "explanation": "Ce passage décrit une période longue et réussie en première division, avec des trophées et des performances européennes ; il ne traite ni du centre de formation, ni du changement de propriétaire, ni de la relégation."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel rôle le texte attribue-t-il à Gérard Bourgoin ?",
+      "options": [
+        "Il a présidé le club de 1963 à 2009.",
+        "Il a formé plusieurs grands joueurs du club.",
+        "Il a entraîné l'équipe lors du doublé de 1996.",
+        "Il a aidé le club à se stabiliser en Ligue 1."
+      ],
+      "answerIndex": 3,
+      "evidence": "Le mécène Gérard Bourgoin a aussi aidé le club à se stabiliser en Ligue 1.",
+      "explanation": "Le texte présente Gérard Bourgoin comme un mécène ayant contribué à la stabilisation du club en Ligue 1 ; la présidence de 1963 à 2009 revient à Jean-Claude Hamel."
+    },
+    {
+      "id": "q5",
+      "prompt": "Après sa relégation en 2012, combien de saisons consécutives l'AJ Auxerre passe-t-elle en Ligue 2 selon le texte ?",
+      "options": [
+        "Trois saisons",
+        "Douze saisons",
+        "Dix saisons",
+        "Trente-deux saisons"
+      ],
+      "answerIndex": 2,
+      "evidence": "Le club passe alors dix saisons consécutives dans cette division.",
+      "explanation": "Le texte précise que, après la relégation de 2012, le club reste dix saisons de suite en Ligue 2 ; les autres nombres renvoient à d'autres durées ou dates."
+    },
+    {
+      "id": "q6",
+      "prompt": "À qui appartient l'AJ Auxerre depuis octobre 2016 ?",
+      "options": [
+        "À Jean-Claude Hamel",
+        "Au groupe chinois ORG Packaging",
+        "À Baptiste Malherbe",
+        "À Gérard Bourgoin"
+      ],
+      "answerIndex": 1,
+      "evidence": "Depuis octobre 2016, le club appartient au groupe chinois ORG Packaging, dirigé par James Zhou.",
+      "explanation": "Le texte attribue la propriété du club au groupe ORG Packaging depuis octobre 2016 ; Baptiste Malherbe est président, et les autres noms correspondent à des rôles ou périodes différentes."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "AJ欧塞尔的历史",
+      "summary": "AJ欧塞尔是一家成立于1905年的足球俱乐部。在居伊·鲁的带领下，它取得了巨大成功，随后经历了法乙，之后重返法甲。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "欧塞尔青年协会，即AJ欧塞尔，是一家法国足球俱乐部。",
+            "它于1905年在约讷省的欧塞尔由埃尔内斯特·德尚神父创立。",
+            "在最初的几年里，俱乐部参加勃艮第的地区联赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "1962年，居伊·鲁成为主教练，俱乐部开始一段辉煌时期。",
+            "AJA于1970年升入第三级别联赛，随后于1974年升入第二级别联赛。",
+            "1979年，它闯入法国杯决赛；1980年，它升入甲级联赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "随后，AJ欧塞尔从1980-1981赛季到2011-2012赛季连续三十二个赛季留在甲级联赛。",
+            "俱乐部在1996年实现杯赛-联赛双冠。",
+            "它还在1994年、2003年和2005年赢得法国杯，居伊·鲁于2005年退休。",
+            "在欧洲赛场，它于1993年闯入欧洲联盟杯半决赛，并于1997年闯入欧洲冠军联赛四分之一决赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "俱乐部的青训中心培养出许多伟大球员，如埃里克·坎通纳、巴西勒·博利、利昂内尔·沙博尼耶、贝尔纳·迪奥梅德和吉布里尔·西塞。",
+            "让-克洛德·阿梅尔从1963年至2009年担任俱乐部主席。",
+            "赞助人热拉尔·布尔甘也帮助俱乐部在法甲站稳脚跟。"
+          ]
+        },
+        {
+          "sentences": [
+            "在经历多位主教练后，AJ欧塞尔于2012年降入法乙。",
+            "俱乐部随后在该级别联赛连续度过十个赛季。",
+            "它在2022-2023赛季重返顶级联赛，但随即再次降级。",
+            "2024年，它夺得法乙冠军并重返法甲。"
+          ]
+        },
+        {
+          "sentences": [
+            "自2016年10月起，俱乐部属于由詹姆斯·周领导的中国ORG Packaging集团。",
+            "巴蒂斯特·马莱尔布自2022年8月起担任主席。"
+          ]
+        }
+      ],
+      "glossary": {
+        "auxerroise": "欧塞尔的；与欧塞尔相关的（此处 Association de la jeunesse auxerroise 指欧塞尔青年协会）。",
+        "abbé": "神父；天主教中的教士称号。",
+        "divisions régionales": "地区级联赛；法国足球体系中的地区级别赛事。",
+        "faste": "辉煌的、繁荣的；用于 période faste 表示成功时期。",
+        "accède": "升入、进入；此处指升入更高一级联赛。",
+        "doublé": "双冠王；同一赛季赢得两项重要冠军，此处指法国杯和联赛冠军。",
+        "mécène": "赞助人、资助者；为俱乐部提供资金支持的人。",
+        "reléguée": "降级的；指球队被降到较低级别联赛。",
+        "élite": "精英；此处指顶级联赛（法甲）。",
+        "consécutives": "连续的；一个接一个的。",
+        "stabiliser": "使稳定；此处指让俱乐部在法甲保持稳定地位。"
+      },
+      "questions": {
+        "q1": "证据句明确指出俱乐部于1905年由埃尔内斯特·德尚神父创立，因此正确选项是“埃尔内斯特·德尚神父”。居伊·鲁是后来成为主教练的人，让-克洛德·阿梅尔曾任主席，詹姆斯·周是后来的所有者，这些角色都与“创立者”不符。",
+        "q2": "证据句把1979年法国杯决赛放在1980年升入甲级之前，因此紧接在升甲前的是“1979年法国杯决赛”。1970年升入第三级别和1974年升入第二级别都早于1979年，1996年双冠则远晚于1980年升甲。",
+        "q3": "第三段以“连续三十二个赛季留在甲级联赛”为核心，随后列举1996年双冠、多次法国杯冠军以及欧战半决赛和四分之一决赛，概括的是长期处于甲级并取得荣誉和欧战成绩的时期。青训中心、所有者变更和降级分别属于后文其他段落，不能概括本段。",
+        "q4": "证据句称“赞助人热拉尔·布尔甘也帮助俱乐部在法甲站稳脚跟”，所以他的角色是帮助俱乐部稳定在法甲。1963年至2009年担任主席的是让-克洛德·阿梅尔；培养球员属于青训中心；1996年双冠时的主教练不是热拉尔·布尔甘。",
+        "q5": "证据句说俱乐部在降级后“连续十个赛季”留在该级别联赛，因此答案是“十个赛季”。三个赛季、十二个赛季并非文中给出的连续法乙时长；三十二个赛季指的是此前连续留在法甲的赛季数。",
+        "q6": "证据句明确指出自2016年10月起俱乐部属于“由詹姆斯·周领导的中国ORG Packaging集团”。巴蒂斯特·马莱尔布是主席，让-克洛德·阿梅尔是前主席，热拉尔·布尔甘是赞助人，都不是2016年10月以来的所有者。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "谁于1905年创立了AJ欧塞尔？",
+          "options": [
+            "居伊·鲁",
+            "让-克洛德·阿梅尔",
+            "埃尔内斯特·德尚神父",
+            "詹姆斯·周"
+          ]
+        },
+        "q2": {
+          "prompt": "文本把哪一步放在1980年升入甲级联赛之前？",
+          "options": [
+            "1970年升入第三级别联赛",
+            "1979年法国杯决赛",
+            "1974年升入第二级别联赛",
+            "1996年杯赛-联赛双冠"
+          ]
+        },
+        "q3": {
+          "prompt": "哪一种说法概括了第三段？",
+          "options": [
+            "在甲级联赛的漫长时期，以冠军和欧战成绩为标志。",
+            "青训中心的创建以及培养出的伟大球员名单。",
+            "所有者变更和新主席任命。",
+            "降入法乙并在十个赛季后重返法甲。"
+          ]
+        },
+        "q4": {
+          "prompt": "文本赋予热拉尔·布尔甘什么角色？",
+          "options": [
+            "他于1963年至2009年担任俱乐部主席。",
+            "他培养了俱乐部的多名伟大球员。",
+            "他在1996年双冠期间执教球队。",
+            "他帮助俱乐部在法甲站稳脚跟。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，2012年降级后，AJ欧塞尔在法乙连续度过了多少个赛季？",
+          "options": [
+            "三个赛季",
+            "十二个赛季",
+            "十个赛季",
+            "三十二个赛季"
+          ]
+        },
+        "q6": {
+          "prompt": "自2016年10月起，AJ欧塞尔属于谁？",
+          "options": [
+            "让-克洛德·阿梅尔",
+            "中国ORG Packaging集团",
+            "巴蒂斯特·马莱尔布",
+            "热拉尔·布尔甘"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Association de la jeunesse auxerroise",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241647901",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241647901"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-association-de-la-jeunesse-auxerroise-b1-d50f82b106a6.jpg",
+    "alt": "Plaque commémorative de la fondation de l'AJA en 1905 par l'Abbé Deschamps (octobre 2020, de nuit).",
+    "author": "Benoît Prieur",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_de_la_fondation_de_l'AJA_en_1905_par_l'Abb%C3%A9_Deschamps_(octobre_2020%2C_de_nuit)_-_2.jpg?oldid=1209280917",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Réduite à 1280×929 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 929,
+    "byteLength": 355068,
+    "sha256": "d50f82b106a678ecaeaa134a8f5397443c74360864026781439158637ffab1c8",
+    "fileRevisionId": "1209280917",
+    "retrievedAt": "2026-12-05"
+  }
+}

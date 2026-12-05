@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales-a2",
+  "title": "La Compagnie néerlandaise des Indes orientales",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-05",
+  "summary": "La VOC était une grande compagnie de commerce néerlandaise. Elle a fait du commerce en Asie et a aidé les Pays-Bas à devenir une puissance coloniale.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La Compagnie néerlandaise des Indes orientales s'appelle VOC et les Pays-Bas l'ont créée en 1602.",
+        "Elle avait le monopole du commerce avec les Indes orientales.",
+        "Elle est dissoute en 1799, après la Révolution française."
+      ]
+    },
+    {
+      "sentences": [
+        "La VOC vend des épices, du poivre, du textile, du thé et du café entre l'Asie et l'Europe.",
+        "Elle installe son centre à Batavia, qui s'appelle aujourd'hui Jakarta.",
+        "Elle fait aussi du commerce avec la Chine et le Japon."
+      ]
+    },
+    {
+      "sentences": [
+        "En Asie, la VOC se bat contre le Portugal et prend Malacca en 1641.",
+        "Elle prend Ceylan en 1656 et combat aussi les Anglais et les Français.",
+        "Elle veut garder son monopole commercial dans cette région."
+      ]
+    },
+    {
+      "sentences": [
+        "La VOC est une entreprise très puissante avec des navires, des soldats et des employés.",
+        "Elle ressemble à une multinationale moderne et émet des actions et des obligations.",
+        "Elle aide les Pays-Bas à devenir une grande puissance coloniale."
+      ]
+    },
+    {
+      "sentences": [
+        "À la fin du 18e siècle, la compagnie a des problèmes d'argent.",
+        "La France envahit les Pays-Bas en 1795 et la VOC est dissoute en 1799.",
+        "Ses archives sont classées par l'Unesco depuis 2003."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "monopole"
+    },
+    {
+      "term": "dissoute"
+    },
+    {
+      "term": "Révolution française"
+    },
+    {
+      "term": "épices"
+    },
+    {
+      "term": "textile"
+    },
+    {
+      "term": "Batavia"
+    },
+    {
+      "term": "multinationale"
+    },
+    {
+      "term": "obligations"
+    },
+    {
+      "term": "puissance coloniale"
+    },
+    {
+      "term": "archives"
+    },
+    {
+      "term": "Unesco"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Parmi ces listes, laquelle correspond aux marchandises que la VOC vend entre l’Asie et l’Europe ?",
+      "options": [
+        "Du sucre, du poivre, des tissus, du thé et du café.",
+        "Des épices, du poivre, des tissus, du cacao et du café.",
+        "Des épices, du poivre, des tissus, du thé et du café.",
+        "Des épices, du sel, des tissus, du thé et du café."
+      ],
+      "answerIndex": 2,
+      "evidence": "La VOC vend des épices, du poivre, du textile, du thé et du café entre l'Asie et l'Europe.",
+      "explanation": "Le texte cite les épices, le poivre, le textile, le thé et le café ; « tissus » reprend « textile ». Les autres listes ajoutent un produit absent, comme le sucre, le cacao ou le sel."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quelle suite d’événements le texte donne-t-il pour la fin de la VOC ?",
+      "options": [
+        "La VOC est dissoute en 1795, puis la France envahit les Pays-Bas en 1799.",
+        "La France envahit les Pays-Bas en 1795, puis la VOC est dissoute en 1799.",
+        "La France envahit les Pays-Bas en 1799, puis la VOC est dissoute en 1795.",
+        "La VOC est dissoute en 1795 parce qu’elle a des problèmes d’argent en 1799."
+      ],
+      "answerIndex": 1,
+      "evidence": "La France envahit les Pays-Bas en 1795 et la VOC est dissoute en 1799.",
+      "explanation": "La phrase indique d’abord l’invasion française en 1795, ensuite la dissolution de la VOC en 1799. Les autres options inversent les dates ou présentent une cause que le texte ne formule pas ainsi."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle phrase résume le mieux le rôle de la VOC dans l’article ?",
+      "options": [
+        "C’est une petite société de transport qui reste limitée à l’Europe.",
+        "C’est une organisation religieuse qui dirige seulement Batavia.",
+        "C’est une banque moderne qui prête surtout de l’argent à la France.",
+        "C’est une société commerciale puissante qui renforce la puissance coloniale des Pays-Bas."
+      ],
+      "answerIndex": 3,
+      "evidence": "Elle aide les Pays-Bas à devenir une grande puissance coloniale.",
+      "explanation": "L’article présente la VOC comme une entreprise puissante qui commerce, se bat et aide les Pays-Bas à devenir une grande puissance coloniale. Les autres options réduisent son rôle ou lui donnent une activité absente du texte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que fait la VOC face au Portugal en Asie ?",
+      "options": [
+        "Elle se bat contre lui.",
+        "Elle commerce avec lui.",
+        "Elle s’allie avec lui.",
+        "Elle lui cède Batavia."
+      ],
+      "answerIndex": 0,
+      "evidence": "En Asie, la VOC se bat contre le Portugal et prend Malacca en 1641.",
+      "explanation": "Le texte dit que la VOC se bat contre le Portugal en Asie ; les autres options contredisent cette information ou ajoutent une action absente."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "荷兰东印度公司",
+      "summary": "VOC是一家大型荷兰贸易公司。它在亚洲进行贸易，并帮助荷兰成为殖民强国。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "荷兰东印度公司称为VOC，荷兰于1602年创建了它。",
+            "它拥有与东印度贸易的垄断权。",
+            "它在1799年法国大革命之后被解散。"
+          ]
+        },
+        {
+          "sentences": [
+            "VOC在亚洲和欧洲之间出售香料、胡椒、纺织品、茶和咖啡。",
+            "它把中心设在巴达维亚，也就是今天的雅加达。",
+            "它也与中国和日本进行贸易。"
+          ]
+        },
+        {
+          "sentences": [
+            "在亚洲，VOC与葡萄牙作战，并于1641年夺取马六甲。",
+            "它于1656年夺取锡兰，也与英国人和法国人作战。",
+            "它想保住自己在该地区的贸易垄断权。"
+          ]
+        },
+        {
+          "sentences": [
+            "VOC是一家非常强大的企业，拥有船只、士兵和雇员。",
+            "它像一家现代跨国公司，并发行股票和债券。",
+            "它帮助荷兰成为一大殖民强国。"
+          ]
+        },
+        {
+          "sentences": [
+            "18世纪末，公司出现资金问题。",
+            "法国于1795年入侵荷兰，VOC于1799年被解散。",
+            "它的档案自2003年起被联合国教科文组织列入名录。"
+          ]
+        }
+      ],
+      "glossary": {
+        "monopole": "垄断，指一家公司或组织独家控制某项贸易或市场。",
+        "dissoute": "被解散，指公司或组织正式终止存在。",
+        "Révolution française": "法国大革命，1789年开始的法国政治和社会大变革。",
+        "épices": "香料，用于调味或保存食物的芳香植物产品。",
+        "textile": "纺织品，用纤维织成或制成的布料及产品。",
+        "Batavia": "巴达维亚，荷兰殖民时期在爪哇岛上的城市，即今天的雅加达。",
+        "multinationale": "跨国公司，在多个国家经营业务的大型企业。",
+        "obligations": "债券，一种借款凭证，投资者借钱给发行者并收取利息。",
+        "puissance coloniale": "殖民强国，拥有海外殖民地并在国际上具有强大影响力的国家。",
+        "archives": "档案，保存下来的文件、记录等历史资料。",
+        "Unesco": "联合国教科文组织，负责教育、科学、文化等国际合作的联合国机构。"
+      },
+      "questions": {
+        "q1": "原文说VOC在亚洲和欧洲之间出售香料、胡椒、纺织品、茶和咖啡，因此第三项清单正确；第一项多出糖，第二项多出可可，第四项多出盐，这些商品不在该句列举中。",
+        "q2": "原文把法国1795年入侵荷兰和VOC1799年解散连在一起，所以正确顺序是第二项：法国先于1795年入侵，VOC随后于1799年解散；其他项颠倒日期，或把解散说成1795年并另加1799年资金问题这一原文未如此表述的原因。",
+        "q3": "文章把VOC描述为拥有船只、士兵和雇员，发行股票和债券，并帮助荷兰成为殖民强国的强大贸易公司，所以第四项最准确；第一项把它缩小为局限于欧洲的小运输公司，第二项说成只管理巴达维亚的宗教组织，第三项说成主要借钱给法国的现代银行，均与文章不符。",
+        "q4": "原文说在亚洲VOC与葡萄牙作战并于1641年夺取马六甲，所以第一项“它与之作战”正确，其中“之”指葡萄牙；第二项通商、第三项结盟、第四项把巴达维亚让给葡萄牙都不符合原文。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "下列哪一份清单对应VOC的商品？",
+          "options": [
+            "糖、胡椒、织物、茶和咖啡。",
+            "香料、胡椒、织物、可可和咖啡。",
+            "香料、胡椒、纺织品、茶和咖啡。",
+            "香料、盐、织物、茶和咖啡。"
+          ]
+        },
+        "q2": {
+          "prompt": "原文为VOC的结局给出了哪一串事件？",
+          "options": [
+            "VOC于1795年解散，随后法国于1799年入侵荷兰。",
+            "法国于1795年入侵荷兰，随后VOC于1799年解散。",
+            "法国于1799年入侵荷兰，随后VOC于1795年解散。",
+            "VOC于1795年解散，因为它在1799年出现资金问题。"
+          ]
+        },
+        "q3": {
+          "prompt": "哪句话最能概括VOC在文章中的作用？",
+          "options": [
+            "这是一家小型运输公司，局限于欧洲。",
+            "这是一个宗教组织，只管理巴达维亚。",
+            "这是一家现代银行，主要借钱给法国。",
+            "这是一家强大的贸易公司，增强了荷兰的殖民强国地位。"
+          ]
+        },
+        "q4": {
+          "prompt": "VOC在亚洲面对葡萄牙时做了什么？",
+          "options": [
+            "它与之作战。",
+            "它与葡萄牙通商。",
+            "它与葡萄牙结盟。",
+            "它把巴达维亚让给葡萄牙。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Compagnie néerlandaise des Indes orientales",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241200909",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241200909"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-compagnie-neerlandaise-des-indes-orientales-a2-b554267e2a7e.jpg",
+    "alt": "Plat à décor de personnages dans un paysage. Dynastie Qing, début de la période Qianlong (1736-1795) vers 1736-1738. Bleu de cobalt, rouge de fer et rehauts d'or.Pièce de commande pour la Compagnie des Indes hollandaises. Musée Guimet, Paris.",
+    "author": "Vassil",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porcelaine_chinoise_Guimet_291106.jpg?oldid=712039304",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 1280×1032 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 1032,
+    "byteLength": 365374,
+    "sha256": "b554267e2a7e7718e50cc45caccff7518682d08ff918772a8a0432900c55b7c5",
+    "fileRevisionId": "712039304",
+    "retrievedAt": "2026-12-05"
+  }
+}

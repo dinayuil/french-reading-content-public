@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales",
+      "title": "La Compagnie néerlandaise des Indes orientales : une puissance commerciale",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-05",
+      "summary": "Cet article retrace l’histoire de la Compagnie néerlandaise des Indes orientales, de sa création en 1602 à sa dissolution en 1799, en montrant son rôle majeur dans le commerce et le capitalisme.",
+      "path": "articles/2026-12-05-compagnie-neerlandaise-des-indes-orientales.json",
+      "variants": [
+        {
+          "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales-a2",
+          "title": "La Compagnie néerlandaise des Indes orientales",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-05",
+          "summary": "La VOC était une grande compagnie de commerce néerlandaise. Elle a fait du commerce en Asie et a aidé les Pays-Bas à devenir une puissance coloniale.",
+          "path": "articles/2026-12-05-compagnie-neerlandaise-des-indes-orientales-a2.json"
+        },
+        {
+          "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales-b1",
+          "title": "La Compagnie néerlandaise des Indes orientales (VOC)",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-05",
+          "summary": "Créée en 1602 aux Pays-Bas, la VOC est une grande compagnie de commerce qui contrôle le commerce avec l’Asie. Elle devient une entreprise puissante avant d’être dissoute en 1799.",
+          "path": "articles/2026-12-05-compagnie-neerlandaise-des-indes-orientales-b1.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-carnivore-aquatique",
+      "title": "Les stratégies de chasse des carnivores aquatiques",
+      "level": "B2",
+      "theme": "science",
+      "date": "2026-12-05",
+      "summary": "Dans les milieux aquatiques, de nombreux carnivores ont développé des techniques variées pour capturer et avaler des proies adaptées à leur taille.",
+      "path": "articles/2026-12-05-carnivore-aquatique.json",
+      "variants": [
+        {
+          "id": "2026-12-05-carnivore-aquatique-b1",
+          "title": "Les carnivores aquatiques et leurs techniques de chasse",
+          "level": "B1",
+          "theme": "science",
+          "date": "2026-12-05",
+          "summary": "Dans l’eau, de nombreux animaux sont carnivores. Ils ont des techniques variées pour attraper et manger leurs proies, des petits insectes aux grands mammifères.",
+          "path": "articles/2026-12-05-carnivore-aquatique-b1.json"
+        },
+        {
+          "id": "2026-12-05-carnivore-aquatique-a2",
+          "title": "Les carnivores aquatiques",
+          "level": "A2",
+          "theme": "science",
+          "date": "2026-12-05",
+          "summary": "Dans l’eau, beaucoup d’animaux sont carnivores. Ils ont des techniques différentes pour attraper et manger leurs proies.",
+          "path": "articles/2026-12-05-carnivore-aquatique-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-association-de-la-jeunesse-auxerroise",
+      "title": "L’AJ Auxerre, un club historique entre tradition et renouveau",
+      "level": "B2",
+      "theme": "sport",
+      "date": "2026-12-05",
+      "summary": "Fondé en 1905 par l’abbé Deschamps, l’AJ Auxerre est un club de football français qui s’est développé sous Guy Roux avant d’alterner entre Ligue 1 et Ligue 2.",
+      "path": "articles/2026-12-05-association-de-la-jeunesse-auxerroise.json",
+      "variants": [
+        {
+          "id": "2026-12-05-association-de-la-jeunesse-auxerroise-b1",
+          "title": "L'histoire de l'AJ Auxerre",
+          "level": "B1",
+          "theme": "sport",
+          "date": "2026-12-05",
+          "summary": "L'AJ Auxerre est un club de football fondé en 1905. Avec Guy Roux, il a connu de grands succès, puis il est passé par la Ligue 2 avant de revenir en Ligue 1.",
+          "path": "articles/2026-12-05-association-de-la-jeunesse-auxerroise-b1.json"
+        },
+        {
+          "id": "2026-12-05-association-de-la-jeunesse-auxerroise-a2",
+          "title": "L'AJ Auxerre, un club de football français",
+          "level": "A2",
+          "theme": "sport",
+          "date": "2026-12-05",
+          "summary": "L'AJ Auxerre est un club français fondé en 1905. Il a connu de grands succès, dont un doublé en 1996, et il est revenu en Ligue 1 en 2024.",
+          "path": "articles/2026-12-05-association-de-la-jeunesse-auxerroise-a2.json"
+        }
+      ]
+    }
+  ]
+}

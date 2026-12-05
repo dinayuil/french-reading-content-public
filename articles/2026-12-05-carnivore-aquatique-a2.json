@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-05-carnivore-aquatique-a2",
+  "title": "Les carnivores aquatiques",
+  "level": "A2",
+  "theme": "science",
+  "date": "2026-12-05",
+  "summary": "Dans l’eau, beaucoup d’animaux sont carnivores. Ils ont des techniques différentes pour attraper et manger leurs proies.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Un carnivore aquatique vit dans l’eau et mange d’autres animaux.",
+        "La larve de libellule attrape des insectes, des têtards ou de petits poissons.",
+        "Le dytique et sa larve sucent leurs proies avec deux crochets."
+      ]
+    },
+    {
+      "sentences": [
+        "La méduse a des filaments venimeux sous son corps transparent.",
+        "Ils attrapent de petites proies.",
+        "L’anémone de mer ressemble à une fleur avec des tentacules venimeux.",
+        "Le poisson-clown peut vivre près d’elle sans être piqué."
+      ]
+    },
+    {
+      "sentences": [
+        "La pieuvre saisit ses proies avec ses bras et ses ventouses.",
+        "Sa bouche cornée broie et avale les poissons ou les crustacés.",
+        "L’étoile de mer ouvre les coquilles avec ses bras.",
+        "Elle met son estomac dans la coquille pour digérer le mollusque."
+      ]
+    },
+    {
+      "sentences": [
+        "Certains poissons produisent des décharges électriques.",
+        "La torpille, le gymnote et l’anguille électrique paralysent leurs proies.",
+        "D’autres poissons vivent dans le noir et ont des points lumineux.",
+        "Cette lumière attire de petites proies."
+      ]
+    },
+    {
+      "sentences": [
+        "Les crustacés et les poissons sont souvent carnivores ou omnivores.",
+        "Leurs petites dents ne coupent pas toujours la nourriture.",
+        "Alors ils avalent ce qui entre dans leur bouche.",
+        "Les piranhas chassent en bande et les requins encerclent leurs proies."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "carnivore"
+    },
+    {
+      "term": "aquatique"
+    },
+    {
+      "term": "larve"
+    },
+    {
+      "term": "têtards"
+    },
+    {
+      "term": "dytique"
+    },
+    {
+      "term": "crochets"
+    },
+    {
+      "term": "venimeux"
+    },
+    {
+      "term": "tentacules"
+    },
+    {
+      "term": "ventouses"
+    },
+    {
+      "term": "cornée"
+    },
+    {
+      "term": "omnivores"
+    },
+    {
+      "term": "encerclent"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que fait la larve de libellule ?",
+      "options": [
+        "Elle suce ses proies avec deux crochets.",
+        "Elle met son estomac dans une coquille.",
+        "Elle prend des insectes, des têtards ou de petits poissons.",
+        "Elle paralyse ses proies avec une décharge électrique."
+      ],
+      "answerIndex": 2,
+      "evidence": "La larve de libellule attrape des insectes, des têtards ou de petits poissons.",
+      "explanation": "D’après la première partie, la larve de libellule se nourrit de petits animaux comme les insectes et les têtards ; l’option correcte le dit avec « prend ». Les autres options concernent le dytique, l’étoile de mer ou des poissons électriques."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi certains poissons ont-ils des points lumineux ?",
+      "options": [
+        "Pour paralyser leurs proies avec une décharge électrique.",
+        "Pour que d’autres petits animaux viennent vers eux.",
+        "Pour ouvrir les coquilles avec leurs bras.",
+        "Pour piquer les animaux qui passent près d’eux."
+      ],
+      "answerIndex": 1,
+      "evidence": "Cette lumière attire de petites proies.",
+      "explanation": "Le texte dit que la lumière des points lumineux attire de petites proies : elle sert donc à faire venir d’autres petits animaux. Les décharges électriques, l’ouverture des coquilles et les tentacules venimeux concernent d’autres animaux du texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal du texte ?",
+      "options": [
+        "Les animaux qui vivent dans l’eau et mangent d’autres animaux.",
+        "Les poissons qui produisent de la lumière dans le noir.",
+        "Les animaux qui ont des tentacules venimeux.",
+        "Les crustacés qui avalent leur nourriture sans couper."
+      ],
+      "answerIndex": 0,
+      "evidence": "Un carnivore aquatique vit dans l’eau et mange d’autres animaux.",
+      "explanation": "Le début du texte donne la définition générale du carnivore aquatique, et les paragraphes suivants présentent plusieurs animaux qui correspondent à cette définition. Les autres options ne décrivent qu’un exemple particulier."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "水生食肉动物",
+      "summary": "在水中，很多动物是食肉动物。它们用不同的技巧捕捉并吃掉猎物。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "水生食肉动物生活在水里，吃其他动物。",
+            "蜻蜓幼虫捕捉昆虫、蝌蚪或小鱼。",
+            "龙虱及其幼虫用两个钩子吸食猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "水母透明的身体下方有带毒的丝状结构。",
+            "它们捕捉小猎物。",
+            "海葵像一朵花，长着带毒的触手。",
+            "小丑鱼可以生活在它附近而不被蜇。"
+          ]
+        },
+        {
+          "sentences": [
+            "章鱼用腕和吸盘抓住猎物。",
+            "它角质的嘴磨碎并吞下鱼或甲壳动物。",
+            "海星用腕打开贝壳。",
+            "它把胃放进贝壳里来消化软体动物。"
+          ]
+        },
+        {
+          "sentences": [
+            "有些鱼会产生放电。",
+            "电鳐、裸背电鳗和电鳗使猎物麻痹。",
+            "其他鱼生活在黑暗中，身上有发光点。",
+            "这种光吸引小猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "甲壳动物和鱼常常是食肉动物或杂食动物。",
+            "它们的小牙齿并不总能切断食物。",
+            "于是它们吞下进入嘴里的东西。",
+            "食人鱼成群捕猎，鲨鱼包围猎物。"
+          ]
+        }
+      ],
+      "glossary": {
+        "carnivore": "食肉动物，以其他动物为食。",
+        "aquatique": "生活在水中的。",
+        "larve": "昆虫等动物发育过程中的幼体阶段。",
+        "têtards": "青蛙或蟾蜍的幼体，生活在水里。",
+        "dytique": "一种水生甲虫，即龙虱。",
+        "crochets": "钩状结构。",
+        "venimeux": "能分泌毒液伤害其他动物的。",
+        "tentacules": "某些无脊椎动物身体上的细长柔软附肢。",
+        "ventouses": "吸盘。",
+        "cornée": "这里指像角质一样坚硬的。",
+        "omnivores": "杂食动物，既吃植物也吃动物。",
+        "encerclent": "包围，从四周接近。"
+      },
+      "questions": {
+        "q1": "证据说蜻蜓幼虫捕捉昆虫、蝌蚪或小鱼，这直接对应第三项“它捕捉昆虫、蝌蚪或小鱼”。第一项是龙虱及其幼虫的做法，第二项是海星的做法，第四项是电鱼的做法，均不属于蜻蜓幼虫。",
+        "q2": "证据说这种光吸引小猎物，也就是让其他小动物靠近；因此第二项“为了让其他小动物来到它们身边”正确。第一项讲放电麻痹，第三项讲用臂打开贝壳，第四项讲蜇附近动物，分别对应文中其他动物，不能解释发光点的作用。",
+        "q3": "文章开头用“水生食肉动物生活在水里，吃其他动物”给出总定义，后文列举蜻蜓幼虫、水母、章鱼、电鱼等例子，因此主题是生活在水里并吃其他动物的动物，即第一项。第二、第三、第四项只是文中某个具体例子，不能概括全文。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "蜻蜓幼虫做什么？",
+          "options": [
+            "它用两个钩子吸食猎物。",
+            "它把胃放进壳里。",
+            "它捕捉昆虫、蝌蚪或小鱼。",
+            "它用电击麻痹猎物。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么有些鱼有发光点？",
+          "options": [
+            "为了用电击麻痹猎物。",
+            "为了让其他小动物来到它们身边。",
+            "为了用它们的臂打开贝壳。",
+            "为了蜇从它们附近经过的动物。"
+          ]
+        },
+        "q3": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "生活在水里并吃其他动物的动物。",
+            "在黑暗中发光的鱼。",
+            "有带毒触手的动物。",
+            "不切割就吞下食物的甲壳动物。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Carnivore aquatique",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1791956&title=Carnivore%20aquatique",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "1791956"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

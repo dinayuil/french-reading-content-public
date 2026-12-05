@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-05-carnivore-aquatique",
+  "title": "Les stratégies de chasse des carnivores aquatiques",
+  "level": "B2",
+  "theme": "science",
+  "date": "2026-12-05",
+  "summary": "Dans les milieux aquatiques, de nombreux carnivores ont développé des techniques variées pour capturer et avaler des proies adaptées à leur taille.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Un carnivore aquatique est un animal qui se nourrit dans l’eau, où les petits prédateurs sont nombreux.",
+        "La larve de libellule projette sa mâchoire vers l’avant pour saisir d’autres insectes, des têtards ou de petits poissons.",
+        "Le dytique et sa larve aspirent leurs proies grâce à deux crochets situés sur leur tête."
+      ]
+    },
+    {
+      "sentences": [
+        "La méduse laisse flotter sous son ombrelle transparente des filaments venimeux qui capturent et digèrent rapidement de petites proies.",
+        "L’anémone referme ses tentacules venimeux sur l’imprudent, mais le poisson-clown, qui porte la même odeur, reste indemne et mange des restes.",
+        "La pieuvre saisit ses proies avec ses bras munis de ventouses, puis les broie grâce à sa bouche cornée.",
+        "L’astérie entrouvre les coquilles avec ses bras, introduit son estomac et digère le mollusque sans y pénétrer entièrement."
+      ]
+    },
+    {
+      "sentences": [
+        "Certains mollusques, comme le cône, percent la coquille d’autres espèces pour absorber leur chair et peuvent tuer des poissons avec leur dard venimeux.",
+        "La torpille, le gymnote et l’anguille électrique produisent des décharges qui paralysent leurs proies.",
+        "Dans les profondeurs obscures, certains poissons portent des points lumineux destinés à attirer leurs proies."
+      ]
+    },
+    {
+      "sentences": [
+        "Chez les crustacés et les poissons, la taille des proies avalées dépend souvent de la bouche, aidée par les pattes mâchoires, les mandibules ou les pinces.",
+        "La plupart des poissons ont de petites dents et avalent ce qui correspond à leur bouche, parfois dépliable comme chez le brochet.",
+        "Les piranhas vivent en bandes nombreuses et leurs dents coupantes leur permettent de dépecer un gros animal, tandis que certains requins chassent en groupe et encerclent leurs proies."
+      ]
+    },
+    {
+      "sentences": [
+        "La baleine filtre avec ses fanons d’énormes quantités d’eau pour retenir le krill, tandis que la truite gobe les insectes proches de la surface.",
+        "Le poisson-archer crache des jets d’eau sur les insectes volants, et le crocodile noie les proies qu’il saisit après les avoir guettées sous la surface.",
+        "La loutre poursuit les poissons, le grizzli fait sauter les saumons sur la berge, et les orques encerclent les phoques en chassant en bandes.",
+        "Le léopard de mer se cache sous la glace pour attraper les manchots, alors que l’ours polaire défonce le plafond de la chambre d’un jeune phoque."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ombrelle"
+    },
+    {
+      "term": "indemne"
+    },
+    {
+      "term": "ventouses"
+    },
+    {
+      "term": "cornée"
+    },
+    {
+      "term": "entrouvre"
+    },
+    {
+      "term": "dard"
+    },
+    {
+      "term": "décharges"
+    },
+    {
+      "term": "mandibules"
+    },
+    {
+      "term": "fanons"
+    },
+    {
+      "term": "krill"
+    },
+    {
+      "term": "guettées"
+    },
+    {
+      "term": "dépecer"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi le poisson-clown n’est-il pas blessé par les tentacules de l’anémone ?",
+      "options": [
+        "Parce qu’il se nourrit des filaments venimeux de l’anémone.",
+        "Parce qu’il referme lui-même les tentacules avant de s’approcher.",
+        "Parce qu’il porte la même odeur que l’anémone.",
+        "Parce qu’il est protégé par une coquille cornée."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’anémone referme ses tentacules venimeux sur l’imprudent, mais le poisson-clown, qui porte la même odeur, reste indemne et mange des restes.",
+      "explanation": "Le texte attribue son immunité à l’odeur identique ; il mange des restes, non les filaments, et aucune coquille n’est mentionnée."
+    },
+    {
+      "id": "q3",
+      "prompt": "De quelle manière l’astérie digère-t-elle le mollusque dont elle ouvre la coquille ?",
+      "options": [
+        "Elle introduit son estomac dans la coquille sans y pénétrer entièrement.",
+        "Elle projette sa mâchoire vers l’avant pour broyer le mollusque.",
+        "Elle aspire la chair du mollusque grâce à deux crochets.",
+        "Elle paralyse le mollusque avec des décharges avant de l’avaler."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’astérie entrouvre les coquilles avec ses bras, introduit son estomac et digère le mollusque sans y pénétrer entièrement.",
+      "explanation": "La phrase indique clairement l’introduction de l’estomac dans la coquille ; les autres procédés appartiennent à la larve de libellule, au dytique ou aux poissons électriques."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel effet les décharges de la torpille, du gymnote et de l’anguille électrique ont-elles sur leurs proies ?",
+      "options": [
+        "Elles les attirent grâce à des points lumineux.",
+        "Elles les digèrent directement dans leur coquille.",
+        "Elles les font flotter sous une ombrelle transparente.",
+        "Elles les paralysent."
+      ],
+      "answerIndex": 3,
+      "evidence": "La torpille, le gymnote et l’anguille électrique produisent des décharges qui paralysent leurs proies.",
+      "explanation": "Le verbe « paralysent » est explicite ; les points lumineux concernent des poissons des profondeurs, et les autres options reprennent des modes de capture d’autres animaux."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que détermine souvent la bouche chez les crustacés et les poissons, selon le texte ?",
+      "options": [
+        "La vitesse à laquelle ils nagent pour échapper aux prédateurs.",
+        "La taille des proies qu’ils peuvent avaler.",
+        "La couleur des proies qu’ils peuvent attirer.",
+        "La profondeur à laquelle ils peuvent chasser."
+      ],
+      "answerIndex": 1,
+      "evidence": "Chez les crustacés et les poissons, la taille des proies avalées dépend souvent de la bouche, aidée par les pattes mâchoires, les mandibules ou les pinces.",
+      "explanation": "La phrase relie directement la bouche et ses appendices à la taille des proies avalées ; elle ne parle ni de vitesse, ni de couleur, ni de profondeur."
+    },
+    {
+      "id": "q6",
+      "prompt": "Comment la baleine retient-elle le krill ?",
+      "options": [
+        "Elle gobe les insectes proches de la surface.",
+        "Elle crache des jets d’eau sur des insectes volants.",
+        "Elle filtre de grandes quantités d’eau avec ses fanons.",
+        "Elle poursuit les poissons et les saisit sur la berge."
+      ],
+      "answerIndex": 2,
+      "evidence": "La baleine filtre avec ses fanons d’énormes quantités d’eau pour retenir le krill, tandis que la truite gobe les insectes proches de la surface.",
+      "explanation": "Le texte associe la baleine au filtrage par les fanons ; les autres options décrivent la truite, le poisson-archer ou la loutre et le grizzli."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "水生食肉动物的捕猎策略",
+      "summary": "在水生环境中，许多食肉动物发展出多种技术，用来捕捉并吞下与其体型相适应的猎物。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "水生食肉动物是在水中进食的动物，水中的小型捕食者数量众多。",
+            "蜻蜓幼虫把下颚向前伸出，以抓住其他昆虫、蝌蚪或小鱼。",
+            "龙虱及其幼虫借助位于头部的两个钩子吸食猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "水母让有毒的细丝在透明的伞盖下漂浮，这些细丝能迅速捕获并消化小型猎物。",
+            "海葵用有毒的触手合拢住冒失靠近者，但带有相同气味的小丑鱼却安然无恙，并吃残渣。",
+            "章鱼用带有吸盘的腕足抓住猎物，然后用角质口器将其碾碎。",
+            "海星用腕足把贝壳稍微撬开，伸入胃部，并在不完全进入贝壳的情况下消化软体动物。"
+          ]
+        },
+        {
+          "sentences": [
+            "某些软体动物，如芋螺，会钻穿其他物种的贝壳以吸食其肉，并能用毒刺杀死鱼类。",
+            "电鳐、裸背电鳗和电鳗会产生使猎物麻痹的放电。",
+            "在黑暗的深水中，一些鱼长有用于吸引猎物的发光点。"
+          ]
+        },
+        {
+          "sentences": [
+            "在甲壳类和鱼类中，被吞下的猎物的大小往往取决于口部，并得到颚足、大颚或螯钳的辅助。",
+            "大多数鱼有小牙齿，会吞下与自己的口相适应的东西，而口有时像狗鱼那样可以扩张。",
+            "食人鱼成群生活，锋利的牙齿使它们能把大型动物撕成碎块，而某些鲨鱼则成群捕猎并包围猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "鲸用鲸须过滤大量海水以留住磷虾，而鳟鱼则吞食靠近水面的昆虫。",
+            "射水鱼向飞虫喷射水柱，鳄鱼则在水面下埋伏窥伺后咬住猎物并将其淹死。",
+            "水獭追逐鱼类，灰熊在岸边把鲑鱼拍跳起来，虎鲸则成群捕猎并包围海豹。",
+            "豹海豹藏在冰下以捕捉企鹅，而北极熊会撞破幼海豹巢室的顶部。"
+          ]
+        }
+      ],
+      "glossary": {
+        "ombrelle": "水母身体上方透明的伞状结构。",
+        "indemne": "没有受伤、未受损害。",
+        "ventouses": "章鱼等动物腕足上用于吸附的盘状器官。",
+        "cornée": "这里指口部结构坚硬如角质。",
+        "entrouvre": "稍微打开，使出现缝隙。",
+        "dard": "某些动物用于刺击和注入毒液的尖锐器官。",
+        "décharges": "电鱼释放的电流。",
+        "mandibules": "节肢动物口器中的大颚，用于夹持或咀嚼。",
+        "fanons": "须鲸口中用于过滤食物的角质鲸须板。",
+        "krill": "海洋中的小型甲壳类浮游动物，是鲸的食物。",
+        "guettées": "被暗中埋伏等待、窥伺。",
+        "dépecer": "把动物尸体撕割成块。"
+      },
+      "questions": {
+        "q2": "原文说海葵会合拢有毒触手困住冒失者，但带有相同气味的小丑鱼安然无恙并吃残渣，所以正确项是“因为它带有与海葵相同的气味”。小丑鱼吃的是残渣而非有毒细丝；原文没有说它自己合拢触手，也没有提到角质壳保护。",
+        "q3": "原文说海星用腕足把贝壳稍微撬开，伸入胃部，并在不完全进入贝壳的情况下消化软体动物，所以正确项是“它把胃伸入贝壳，但不完全进入其中”。把下颚向前伸出对应蜻蜓幼虫；用两个钩子吸食对应龙虱；用放电麻痹对应电鱼。",
+        "q4": "原文明确说这些鱼产生会“使猎物麻痹”的放电，所以正确项是“放电使它们麻痹”。发光点吸引猎物说的是深水鱼；在贝壳中消化、在透明伞盖下漂浮分别对应其他动物的捕食方式，均与放电作用无关。",
+        "q5": "原文说甲壳类和鱼类中被吞下的猎物大小往往取决于口部，并受颚足、大颚或螯钳辅助，所以正确项是“它们能够吞下的猎物的大小”。原文没有把口部与游动速度、猎物颜色或捕猎深度联系起来。",
+        "q6": "原文说鲸用鲸须过滤大量海水以留住磷虾，所以正确项是“它用鲸须过滤大量海水”。吞食水面昆虫对应鳟鱼；喷射水柱对应射水鱼；追逐鱼类并抓上岸对应水獭和灰熊等，均非鲸留住磷虾的方式。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "小丑鱼为什么不会被海葵的触手伤害？",
+          "options": [
+            "因为它以海葵的有毒细丝为食。",
+            "因为它在靠近前自己把触手合拢。",
+            "因为它带有与海葵相同的气味。",
+            "因为它受到角质壳的保护。"
+          ]
+        },
+        "q3": {
+          "prompt": "海星如何消化被它打开贝壳的软体动物？",
+          "options": [
+            "它把胃伸入贝壳，但不完全进入其中。",
+            "它把下颚向前伸出以碾碎软体动物。",
+            "它借助两个钩子吸食软体动物的肉。",
+            "它先用放电麻痹软体动物，再将其吞下。"
+          ]
+        },
+        "q4": {
+          "prompt": "电鳐、裸背电鳗和电鳗的放电对猎物有什么作用？",
+          "options": [
+            "放电用发光点吸引它们。",
+            "放电直接在它们的贝壳中消化它们。",
+            "放电让它们在透明伞盖下漂浮。",
+            "放电使它们麻痹。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，甲壳类和鱼类的口部往往决定什么？",
+          "options": [
+            "它们为躲避捕食者而游动的速度。",
+            "它们能够吞下的猎物的大小。",
+            "它们能够吸引的猎物的颜色。",
+            "它们能够捕猎的深度。"
+          ]
+        },
+        "q6": {
+          "prompt": "鲸如何留住磷虾？",
+          "options": [
+            "它吞食靠近水面的昆虫。",
+            "它向飞虫喷射水柱。",
+            "它用鲸须过滤大量海水。",
+            "它追逐鱼类并把它们抓上岸。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Carnivore aquatique",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1791956&title=Carnivore%20aquatique",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "1791956"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

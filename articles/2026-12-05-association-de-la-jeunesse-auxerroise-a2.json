@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-05-association-de-la-jeunesse-auxerroise-a2",
+  "title": "L'AJ Auxerre, un club de football français",
+  "level": "A2",
+  "theme": "sport",
+  "date": "2026-12-05",
+  "summary": "L'AJ Auxerre est un club français fondé en 1905. Il a connu de grands succès, dont un doublé en 1996, et il est revenu en Ligue 1 en 2024.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'AJ Auxerre est un club de football français.",
+        "Il est fondé en 1905 à Auxerre par l'abbé Ernest Deschamps."
+      ]
+    },
+    {
+      "sentences": [
+        "Le club joue d'abord dans les divisions régionales.",
+        "En 1962, Guy Roux devient entraîneur.",
+        "L'équipe monte en troisième division en 1970.",
+        "Puis elle monte en deuxième division en 1974."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1979, l'AJ Auxerre atteint la finale de la Coupe de France.",
+        "En 1980, le club monte en première division.",
+        "Il reste trente-deux saisons en première division.",
+        "En 1996, il gagne le championnat et la Coupe de France."
+      ]
+    },
+    {
+      "sentences": [
+        "Il gagne aussi la Coupe de France en 1994, 2003 et 2005.",
+        "Guy Roux part à la retraite en 2005.",
+        "Le club atteint la demi-finale de la Coupe UEFA en 1993.",
+        "Il arrive en quart de finale de la Ligue des champions en 1997."
+      ]
+    },
+    {
+      "sentences": [
+        "L'AJ Auxerre est relégué en Ligue 2 en 2012.",
+        "Le club joue dix saisons en Ligue 2.",
+        "Il revient en Ligue 1 en 2022.",
+        "Mais il redescend en 2023."
+      ]
+    },
+    {
+      "sentences": [
+        "En 2024, l'AJ Auxerre est champion de Ligue 2.",
+        "Le club remonte donc en Ligue 1.",
+        "Depuis 2016, le groupe chinois ORG Packaging possède le club.",
+        "Baptiste Malherbe est président depuis 2022."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "abbé"
+    },
+    {
+      "term": "divisions régionales"
+    },
+    {
+      "term": "entraîneur"
+    },
+    {
+      "term": "atteint"
+    },
+    {
+      "term": "relégué"
+    },
+    {
+      "term": "demi-finale"
+    },
+    {
+      "term": "quart de finale"
+    },
+    {
+      "term": "Coupe UEFA"
+    },
+    {
+      "term": "Ligue des champions"
+    },
+    {
+      "term": "possède"
+    },
+    {
+      "term": "président"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi l'AJ Auxerre remonte-t-il en Ligue 1 en 2024 ?",
+      "options": [
+        "Parce qu'il gagne la Coupe de France.",
+        "Parce qu'il est champion de Ligue 2.",
+        "Parce que Guy Roux devient entraîneur.",
+        "Parce que le club joue dix saisons en Ligue 2."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 2024, l'AJ Auxerre est champion de Ligue 2.",
+      "explanation": "Le texte indique ce titre juste avant de dire que le club remonte ; les autres options correspondent à des événements anciens ou à une durée."
+    },
+    {
+      "id": "q3",
+      "prompt": "De quoi parle surtout l'article ?",
+      "options": [
+        "De la vie de l'abbé Ernest Deschamps",
+        "Des règles du football en France",
+        "De l'histoire de l'AJ Auxerre et de ses divisions",
+        "Du rôle du groupe ORG Packaging"
+      ],
+      "answerIndex": 2,
+      "evidence": "L'AJ Auxerre est un club de football français.",
+      "explanation": "Le reste du texte présente les dates, les divisions et les dirigeants du club ; il s'agit donc d'un résumé de son histoire."
+    },
+    {
+      "id": "q4",
+      "prompt": "Le club revient en Ligue 1 en 2022. Que se passe-t-il ensuite ?",
+      "options": [
+        "Il gagne la Coupe de France.",
+        "Il reste longtemps en Ligue 1.",
+        "Il est champion de Ligue 2.",
+        "Il redescend en 2023."
+      ],
+      "answerIndex": 3,
+      "evidence": "Mais il redescend en 2023.",
+      "explanation": "Le texte oppose le retour en Ligue 1 à une nouvelle descente l'année suivante ; les autres faits appartiennent à d'autres périodes."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "AJ欧塞尔，一家法国足球俱乐部",
+      "summary": "AJ欧塞尔是一家成立于1905年的法国俱乐部。它取得过重大成功，包括1996年的双冠王，并于2024年重返法甲。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "AJ欧塞尔是一家法国足球俱乐部。",
+            "它于1905年在欧塞尔由埃尔内斯特·德尚神父创立。"
+          ]
+        },
+        {
+          "sentences": [
+            "俱乐部最初参加地区联赛。",
+            "1962年，居伊·鲁成为教练。",
+            "球队于1970年升入第三级别联赛。",
+            "随后它于1974年升入第二级别联赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "1979年，AJ欧塞尔打入法国杯决赛。",
+            "1980年，俱乐部升入甲级联赛。",
+            "它在甲级联赛待了32个赛季。",
+            "1996年，它赢得联赛冠军和法国杯。"
+          ]
+        },
+        {
+          "sentences": [
+            "它还在1994年、2003年和2005年赢得法国杯。",
+            "居伊·鲁于2005年退休。",
+            "俱乐部于1993年打入欧洲联盟杯半决赛。",
+            "它于1997年进入欧洲冠军联赛四分之一决赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "AJ欧塞尔于2012年降入法乙。",
+            "俱乐部在法乙踢了十个赛季。",
+            "它于2022年重返法甲。",
+            "但它于2023年再次降级。"
+          ]
+        },
+        {
+          "sentences": [
+            "2024年，AJ欧塞尔是法乙冠军。",
+            "俱乐部因此升回法甲。",
+            "自2016年起，中国集团ORG Packaging拥有该俱乐部。",
+            "巴蒂斯特·马莱尔布自2022年起担任主席。"
+          ]
+        }
+      ],
+      "glossary": {
+        "abbé": "神父；天主教中的司铎或教士称号。",
+        "divisions régionales": "地区级别联赛；法国足球联赛体系中的地区分区。",
+        "entraîneur": "教练；负责训练和指挥球队的人。",
+        "atteint": "达到；进入某一阶段或轮次。",
+        "relégué": "被降级；指球队降至较低级别联赛。",
+        "demi-finale": "半决赛；四强阶段比赛。",
+        "quart de finale": "四分之一决赛；八强阶段比赛。",
+        "Coupe UEFA": "欧洲联盟杯；欧足联旧有俱乐部赛事，后演变为欧罗巴联赛。",
+        "Ligue des champions": "欧洲冠军联赛；欧足联顶级俱乐部赛事。",
+        "possède": "拥有；持有俱乐部所有权。",
+        "président": "主席；俱乐部最高负责人之一。"
+      },
+      "questions": {
+        "q2": "证据说2024年AJ欧塞尔是法乙冠军，紧接的“因此升回法甲”表明夺冠是升级原因。赢得法国杯、居伊·鲁成为教练、在法乙踢十个赛季都不是2024年升级的原因；前两者是其他事件，后者是持续时间。",
+        "q3": "首句点明AJ欧塞尔是法国足球俱乐部，后文按时间列出其成立、升级、夺冠、降级和回归等，核心是俱乐部历史及所在级别；因此“AJ欧塞尔及其所属联赛级别的历史”最概括。神父生平、法国足球规则、集团作用都只是文中一处细节或未展开。",
+        "q4": "证据“但它于2023年再次降级”中的“但”与前句2022年重返法甲形成转折，说明随后在2023年又降级，所以正确选项是“它在2023年再次降级”。赢得法国杯属于较早年份，长期留在法甲与再次降级相反，法乙冠军是2024年的事，均不是紧接着发生的事。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么AJ欧塞尔在2024年升回法甲？",
+          "options": [
+            "因为它赢得法国杯。",
+            "因为它是法乙冠军。",
+            "因为居伊·鲁成为教练。",
+            "因为俱乐部在法乙踢了十个赛季。"
+          ]
+        },
+        "q3": {
+          "prompt": "这篇文章主要讲什么？",
+          "options": [
+            "埃尔内斯特·德尚神父的生平",
+            "法国足球规则",
+            "AJ欧塞尔及其所属联赛级别的历史",
+            "ORG Packaging集团的作用"
+          ]
+        },
+        "q4": {
+          "prompt": "俱乐部在2022年重返法甲。之后发生了什么？",
+          "options": [
+            "它赢得法国杯。",
+            "它长期留在法甲。",
+            "它是法乙冠军。",
+            "它在2023年再次降级。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Association de la jeunesse auxerroise",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241647901",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241647901"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-association-de-la-jeunesse-auxerroise-a2-d50f82b106a6.jpg",
+    "alt": "Plaque commémorative de la fondation de l'AJA en 1905 par l'Abbé Deschamps (octobre 2020, de nuit).",
+    "author": "Benoît Prieur",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_de_la_fondation_de_l'AJA_en_1905_par_l'Abb%C3%A9_Deschamps_(octobre_2020%2C_de_nuit)_-_2.jpg?oldid=1209280917",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Réduite à 1280×929 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 929,
+    "byteLength": 355068,
+    "sha256": "d50f82b106a678ecaeaa134a8f5397443c74360864026781439158637ffab1c8",
+    "fileRevisionId": "1209280917",
+    "retrievedAt": "2026-12-05"
+  }
+}

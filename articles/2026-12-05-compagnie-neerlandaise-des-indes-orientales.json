@@ -1,0 +1,298 @@
+{
+  "id": "2026-12-05-compagnie-neerlandaise-des-indes-orientales",
+  "title": "La Compagnie néerlandaise des Indes orientales : une puissance commerciale",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-05",
+  "summary": "Cet article retrace l’histoire de la Compagnie néerlandaise des Indes orientales, de sa création en 1602 à sa dissolution en 1799, en montrant son rôle majeur dans le commerce et le capitalisme.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La Compagnie néerlandaise des Indes orientales, appelée VOC, est fondée en 1602 par la république des Sept Provinces-Unies des Pays-Bas.",
+        "Elle reçoit alors le monopole du commerce avec les Indes orientales, c’est-à-dire l’Asie et l’océan Indien, pour une durée de vingt et un ans.",
+        "La compagnie est dissoute en 1799, après la transformation des Provinces-Unies en République batave pendant la Révolution française."
+      ]
+    },
+    {
+      "sentences": [
+        "En Asie, la VOC se heurte d’abord au Portugal, qui y est implanté depuis le voyage de Vasco de Gama en 1498.",
+        "À partir de 1619, Batavia, aujourd’hui Jakarta, devient le cœur de son empire commercial, mais la compagnie subit ensuite la concurrence des Anglais et des Français.",
+        "Elle obtient aussi des profits importants grâce au commerce des épices, du poivre, puis du thé et du café."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant près de deux siècles, la VOC est l’un des piliers du capitalisme des Provinces-Unies et une grande puissance commerciale des XVIIe et XVIIIe siècles.",
+        "Elle est considérée comme la première grande société anonyme, car elle émet des actions et des obligations, et comme une ancêtre des multinationales modernes.",
+        "Son modèle contribue de façon décisive à l’histoire des bourses de valeurs et à l’organisation des entreprises capitalistes."
+      ]
+    },
+    {
+      "sentences": [
+        "La compagnie dispose d’un capital considérable, et ses actions sont cotées en Bourse, ce qui attire de nombreux investisseurs.",
+        "Ses dirigeants gardent cependant une comptabilité peu claire et ne publient pas de bilan officiel, ce qui suscite des critiques chez les actionnaires.",
+        "La corruption, les conflits d’intérêts et les coûts croissants de la gestion de son empire affaiblissent progressivement son fonctionnement."
+      ]
+    },
+    {
+      "sentences": [
+        "À partir de la fin du XVIIe siècle, la demande européenne change, et le commerce du thé et du café se développe au détriment des épices.",
+        "La VOC ne s’adapte pas assez vite, tandis que la Compagnie anglaise des Indes orientales gagne du terrain et que les guerres maritimes troublent son commerce.",
+        "Asphyxiée par ses dettes, elle est finalement dissoute en 1799, et ses archives, classées par l’UNESCO depuis 2003, témoignent encore de son importance historique."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "monopole"
+    },
+    {
+      "term": "Provinces-Unies"
+    },
+    {
+      "term": "République batave"
+    },
+    {
+      "term": "Batavia"
+    },
+    {
+      "term": "société anonyme"
+    },
+    {
+      "term": "obligations"
+    },
+    {
+      "term": "multinationales"
+    },
+    {
+      "term": "bourses de valeurs"
+    },
+    {
+      "term": "comptabilité"
+    },
+    {
+      "term": "conflits d’intérêts"
+    },
+    {
+      "term": "Asphyxiée"
+    },
+    {
+      "term": "archives"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi les actionnaires de la VOC formulent-ils des critiques ?",
+      "options": [
+        "Parce que la compagnie ne publie pas de bilan officiel et tient une comptabilité peu claire.",
+        "Parce que ses actions cessent d’être cotées en Bourse au profit des obligations.",
+        "Parce que ses dirigeants refusent de recourir à des investisseurs extérieurs.",
+        "Parce que le coût de la gestion de son empire réduit les dividendes versés."
+      ],
+      "answerIndex": 0,
+      "evidence": "Ses dirigeants gardent cependant une comptabilité peu claire et ne publient pas de bilan officiel, ce qui suscite des critiques chez les actionnaires.",
+      "explanation": "Le manque de transparence comptable est donné comme la cause des critiques des actionnaires ; les autres options introduisent des causes absentes ou contraires."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle idée le passage sur le capitalisme défend-il principalement ?",
+      "options": [
+        "La VOC est décrite comme la seule puissance commerciale des XVIIe et XVIIIe siècles.",
+        "La VOC est critiquée pour avoir détourné le modèle des bourses de valeurs.",
+        "La VOC est présentée comme une innovation majeure dans l’organisation des sociétés et des marchés.",
+        "La VOC est jugée responsable de la transformation des Provinces-Unies en République batave."
+      ],
+      "answerIndex": 2,
+      "evidence": "Elle est considérée comme la première grande société anonyme, car elle émet des actions et des obligations, et comme une ancêtre des multinationales modernes.",
+      "explanation": "Le passage insiste sur le rôle pionnier de la VOC dans les sociétés anonymes et les marchés, sans en faire la seule puissance ni une responsable politique."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle opposition le texte souligne-t-il à propos de la VOC ?",
+      "options": [
+        "Elle dispose d’un capital faible alors que ses actions sont très cotées.",
+        "Elle publie un bilan officiel mais refuse d’émettre des obligations.",
+        "Elle critique les actionnaires alors que ses dirigeants sont transparents.",
+        "Elle attire de nombreux investisseurs malgré une gestion comptable critiquée."
+      ],
+      "answerIndex": 3,
+      "evidence": "La compagnie dispose d’un capital considérable, et ses actions sont cotées en Bourse, ce qui attire de nombreux investisseurs.",
+      "explanation": "Le texte oppose le capital attractif et la comptabilité critiquée ; les autres options inversent ou inventent les faits."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dans quel contexte la VOC est-elle dissoute ?",
+      "options": [
+        "Après la transformation des Provinces-Unies en République batave.",
+        "Juste après le voyage de Vasco de Gama en 1498.",
+        "Au moment où Batavia devient le cœur de son empire commercial.",
+        "Avant que la demande européenne ne commence à changer."
+      ],
+      "answerIndex": 0,
+      "evidence": "La compagnie est dissoute en 1799, après la transformation des Provinces-Unies en République batave pendant la Révolution française.",
+      "explanation": "La dissolution est située après la transformation politique des Provinces-Unies, non au moment de l’implantation de Batavia ou du voyage de Vasco de Gama."
+    },
+    {
+      "id": "q6",
+      "prompt": "Selon le texte, quelles circonstances contribuent à la dissolution finale de la VOC ?",
+      "options": [
+        "Son adaptation trop rapide au déclin des épices et la fin des guerres maritimes.",
+        "La baisse de la demande de thé et de café et le retrait des investisseurs.",
+        "Son incapacité à s’adapter, la progression des Anglais et les troubles de la guerre maritime.",
+        "La publication d’un bilan officiel et la hausse des profits du poivre."
+      ],
+      "answerIndex": 2,
+      "evidence": "La VOC ne s’adapte pas assez vite, tandis que la Compagnie anglaise des Indes orientales gagne du terrain et que les guerres maritimes troublent son commerce.",
+      "explanation": "Le texte relie la dissolution à une adaptation insuffisante, à la concurrence anglaise et aux guerres maritimes ; les dettes aggravent ensuite la situation."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "荷兰东印度公司：商业强国",
+      "summary": "本文追溯荷兰东印度公司从1602年成立到1799年解散的历史，并展示其在贸易和资本主义中的重要作用。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "荷兰东印度公司，简称VOC，由荷兰七省联合共和国于1602年成立。",
+            "它当时获得与东印度——即亚洲和印度洋——贸易的垄断权，为期二十一年。",
+            "该公司于1799年解散，此前在法国大革命期间，七省联合共和国转变为巴达维亚共和国。"
+          ]
+        },
+        {
+          "sentences": [
+            "在亚洲，VOC首先与葡萄牙发生冲突，自1498年瓦斯科·达·伽马航行以来，葡萄牙便已立足于此。",
+            "从1619年起，巴达维亚，即今天的雅加达，成为其商业帝国的核心，但该公司随后遭受英国人和法国人的竞争。",
+            "它还通过香料、胡椒，以及后来的茶叶和咖啡贸易获得巨额利润。"
+          ]
+        },
+        {
+          "sentences": [
+            "在近两个世纪里，VOC是七省联合共和国资本主义的支柱之一，也是17世纪和18世纪的商业强国。",
+            "它被视为第一家大型股份有限公司，因为它发行股票和债券，也被视为现代跨国公司的先驱。",
+            "它的模式对证券交易所的历史和资本主义企业的组织作出了决定性贡献。"
+          ]
+        },
+        {
+          "sentences": [
+            "该公司拥有巨额资本，其股票在交易所上市，这吸引了众多投资者。",
+            "然而，其管理者账目不清，并且不公布正式资产负债表，这引起股东的批评。",
+            "腐败、利益冲突以及管理其帝国日益增长的成本逐渐削弱了它的运作。"
+          ]
+        },
+        {
+          "sentences": [
+            "从17世纪末起，欧洲需求发生变化，茶叶和咖啡贸易发展起来，而香料贸易则相对衰退。",
+            "VOC未能足够迅速地适应，而英国东印度公司逐渐占据优势，海上战争也扰乱了它的贸易。",
+            "它因债务而窒息，最终于1799年解散，其档案自2003年起被联合国教科文组织列入名录，至今仍见证其历史重要性。"
+          ]
+        }
+      ],
+      "glossary": {
+        "monopole": "垄断权，指某一主体独家经营某种贸易或行业的权利。",
+        "Provinces-Unies": "七省联合共和国，即荷兰共和国在16至18世纪的正式名称。",
+        "République batave": "巴达维亚共和国，法国大革命时期在荷兰地区建立的共和国，存在于1795—1806年。",
+        "Batavia": "巴达维亚，荷兰殖民时期对今印度尼西亚雅加达的称呼。",
+        "société anonyme": "股份有限公司，一种以发行股份筹集资本、股东承担有限责任的企业形式。",
+        "obligations": "债券，一种借款凭证，发行人承诺向持有人支付利息并偿还本金。",
+        "multinationales": "跨国公司，在多个国家开展业务并设有分支机构的大型企业。",
+        "bourses de valeurs": "证券交易所，买卖股票、债券等有价证券的市场。",
+        "comptabilité": "会计、账务记录，指对企业财务收支和资产状况的系统记录。",
+        "conflits d’intérêts": "利益冲突，指个人或机构的私人利益与其职责可能发生冲突的情形。",
+        "Asphyxiée": "被窒息的；此处比喻因债务等问题而陷入瘫痪、难以运转。",
+        "archives": "档案，指保存下来的文件、记录等历史资料。"
+      },
+      "questions": {
+        "q2": "证据指出管理者账目不清且不公布正式资产负债表，这直接引起股东批评；第二项说股票停止上市、转向债券，第三项说拒绝外部投资者，第四项说管理成本减少分红，均非文中给出的批评原因。因此应选第一项。",
+        "q3": "该段把VOC称为第一家大型股份有限公司和现代跨国公司的先驱，并强调其模式对证券交易所与资本主义企业组织的贡献，因此主旨是组织与市场创新；第一项说它是唯一商业强国，第二项说它扭曲交易所模式，第四项说它导致共和国转型，均不符合文意。因此应选第三项。",
+        "q4": "文中一方面说公司资本可观、股票上市并吸引众多投资者，另一方面又说其账目不清、不公布正式资产负债表并遭股东批评，形成‘吸引力与治理缺陷并存’的对照；第一项说资本弱，第二项说只发债不上市，第三项说管理者透明且批评股东，均与原文相反。因此应选第四项。",
+        "q5": "证据把1799年解散放在七省联合共和国在法国大革命期间转变为巴达维亚共和国之后；第二项把时间错置于1498年达伽马航行后，第三项说在巴达维亚成为帝国核心时，第四项说在欧洲需求变化之前，均不符合。因此应选第一项。",
+        "q6": "文本说VOC未能足够快适应，英国东印度公司扩张，海上战争扰乱贸易，这些因素导致其最终解散，债务又使其窒息；第一项说适应过快且战争结束，第二项说茶咖啡需求下降和投资者退出，第四项说公布资产负债表和胡椒利润上升，均与原文相反或未提。因此应选第三项。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "VOC的股东为什么提出批评？",
+          "options": [
+            "因为公司不公布正式资产负债表，且账目不清。",
+            "因为其股票不再上市，而让位于债券。",
+            "因为其管理者拒绝借助外部投资者。",
+            "因为管理其帝国的成本减少了所支付的股息。"
+          ]
+        },
+        "q3": {
+          "prompt": "关于资本主义的段落主要主张什么观点？",
+          "options": [
+            "VOC被描述为17世纪和18世纪唯一的商业强国。",
+            "VOC因挪用证券交易所模式而受到批评。",
+            "VOC被视为公司和市场组织方面的重大创新。",
+            "VOC被认为应对七省联合共和国转变为巴达维亚共和国负责。"
+          ]
+        },
+        "q4": {
+          "prompt": "文本围绕VOC强调了什么对立？",
+          "options": [
+            "它资本薄弱，而其股票却非常受追捧。",
+            "它公布正式资产负债表，却拒绝发行债券。",
+            "它批评股东，而其管理者却透明。",
+            "它吸引了众多投资者，尽管会计管理受到批评。"
+          ]
+        },
+        "q5": {
+          "prompt": "VOC是在什么背景下解散的？",
+          "options": [
+            "在七省联合共和国转变为巴达维亚共和国之后。",
+            "就在1498年瓦斯科·达·伽马航行之后。",
+            "在巴达维亚成为其商业帝国核心之时。",
+            "在欧洲需求开始变化之前。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，哪些情况促成了VOC最终的解散？",
+          "options": [
+            "它过快适应了香料的衰落，以及海上战争的结束。",
+            "茶叶和咖啡需求下降，以及投资者撤出。",
+            "它无力适应、英国人的推进以及海上战争的扰乱。",
+            "公布正式资产负债表，以及胡椒利润上升。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Compagnie néerlandaise des Indes orientales",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241200909",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241200909"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-compagnie-neerlandaise-des-indes-orientales-b554267e2a7e.jpg",
+    "alt": "Plat à décor de personnages dans un paysage. Dynastie Qing, début de la période Qianlong (1736-1795) vers 1736-1738. Bleu de cobalt, rouge de fer et rehauts d'or.Pièce de commande pour la Compagnie des Indes hollandaises. Musée Guimet, Paris.",
+    "author": "Vassil",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porcelaine_chinoise_Guimet_291106.jpg?oldid=712039304",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Réduite à 1280×1032 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 1032,
+    "byteLength": 365374,
+    "sha256": "b554267e2a7e7718e50cc45caccff7518682d08ff918772a8a0432900c55b7c5",
+    "fileRevisionId": "712039304",
+    "retrievedAt": "2026-12-05"
+  }
+}

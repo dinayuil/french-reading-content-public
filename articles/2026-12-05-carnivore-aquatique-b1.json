@@ -1,0 +1,349 @@
+{
+  "id": "2026-12-05-carnivore-aquatique-b1",
+  "title": "Les carnivores aquatiques et leurs techniques de chasse",
+  "level": "B1",
+  "theme": "science",
+  "date": "2026-12-05",
+  "summary": "Dans l’eau, de nombreux animaux sont carnivores. Ils ont des techniques variées pour attraper et manger leurs proies, des petits insectes aux grands mammifères.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Un carnivore aquatique vit dans l’eau et mange d’autres animaux.",
+        "Dans les mares, la larve de libellule projette sa mâchoire pour saisir des insectes, des têtards ou de petits poissons.",
+        "Le dytique et sa larve sucent leurs proies avec deux crochets."
+      ]
+    },
+    {
+      "sentences": [
+        "La méduse a des filaments venimeux sous son corps transparent.",
+        "Ils attrapent de petites proies, qui sont ensuite digérées.",
+        "L’anémone de mer ressemble à une fleur, mais ses tentacules sont venimeux.",
+        "Le poisson-clown ne déclenche pas ces tentacules et peut manger des restes."
+      ]
+    },
+    {
+      "sentences": [
+        "La pieuvre utilise ses bras avec ventouses pour saisir des poissons ou des crustacés.",
+        "Sa bouche cornée lui permet de broyer et d’avaler ses proies.",
+        "L’étoile de mer ouvre de force des coquillages avec ses bras.",
+        "Elle introduit son estomac dans la coquille et digère la chair du mollusque."
+      ]
+    },
+    {
+      "sentences": [
+        "Certains mollusques, comme le cône, percent la coquille d’autres espèces pour manger leur chair.",
+        "Certains cônes tuent parfois des poissons avec leur dard venimeux.",
+        "La torpille, le gymnote et l’anguille électrique produisent des décharges électriques.",
+        "Elles peuvent paralyser leurs proies."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans les profondeurs obscures, certains poissons ont des points lumineux sur la tête.",
+        "Cette lumière attire des proies que le prédateur avale.",
+        "Les crustacés et les poissons sont souvent carnivores ou omnivores.",
+        "Leur problème principal est la taille des proies qu’ils peuvent avaler."
+      ]
+    },
+    {
+      "sentences": [
+        "Les crustacés ont une petite bouche, mais leurs pattes mâchoires coupent la nourriture.",
+        "Le crabe et le homard ont aussi des pinces pour saisir leurs proies.",
+        "La plupart des poissons ont de petites dents et avalent ce qui entre dans leur bouche.",
+        "Les petits poissons mangent du plancton, des œufs ou des alevins."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "larve"
+    },
+    {
+      "term": "mâchoire"
+    },
+    {
+      "term": "têtards"
+    },
+    {
+      "term": "filaments venimeux"
+    },
+    {
+      "term": "tentacules"
+    },
+    {
+      "term": "ventouses"
+    },
+    {
+      "term": "coquillages"
+    },
+    {
+      "term": "dard venimeux"
+    },
+    {
+      "term": "pattes mâchoires"
+    },
+    {
+      "term": "plancton"
+    },
+    {
+      "term": "alevins"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La reproduction des animaux qui vivent dans les mares et les océans.",
+        "Les différentes techniques de chasse des carnivores aquatiques.",
+        "Les dangers des animaux venimeux pour les baigneurs.",
+        "La comparaison entre les poissons d’eau douce et les poissons de mer."
+      ],
+      "answerIndex": 1,
+      "evidence": "Un carnivore aquatique vit dans l’eau et mange d’autres animaux.",
+      "explanation": "L’article donne ensuite plusieurs exemples de carnivores aquatiques et de leurs méthodes pour capturer ou consommer leurs proies. Il ne traite ni de reproduction, ni des baigneurs, ni d’une comparaison entre eau douce et mer."
+    },
+    {
+      "id": "q2",
+      "prompt": "Comment la larve de libellule saisit-elle ses proies ?",
+      "options": [
+        "Elle les suce avec deux crochets.",
+        "Elle les attire avec des points lumineux.",
+        "Elle les paralyse avec des décharges électriques.",
+        "Elle projette sa mâchoire pour les attraper."
+      ],
+      "answerIndex": 3,
+      "evidence": "Dans les mares, la larve de libellule projette sa mâchoire pour saisir des insectes, des têtards ou de petits poissons.",
+      "explanation": "Le texte indique que la larve de libellule projette sa mâchoire pour saisir ses proies. Les crochets concernent le dytique et sa larve, tandis que la lumière et l’électricité sont attribuées à d’autres animaux."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pourquoi le poisson-clown peut-il manger des restes près de l’anémone de mer ?",
+      "options": [
+        "Parce qu’il ne déclenche pas les tentacules de l’anémone.",
+        "Parce qu’il possède des filaments venimeux sous son corps.",
+        "Parce qu’il ressemble à une fleur et attire les petites proies.",
+        "Parce qu’il digère les tentacules de l’anémone."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le poisson-clown ne déclenche pas ces tentacules et peut manger des restes.",
+      "explanation": "Le texte relie directement le fait que le poisson-clown ne déclenche pas les tentacules à la possibilité de manger des restes. Les filaments venimeux sont ceux de la méduse, et l’anémone ressemble à une fleur, mais ce n’est pas le poisson-clown."
+    },
+    {
+      "id": "q4",
+      "prompt": "Comment l’étoile de mer digère-t-elle la chair du mollusque ?",
+      "options": [
+        "Elle broie la coquille avec sa bouche cornée.",
+        "Elle saisit le mollusque avec ses ventouses.",
+        "Elle introduit son estomac dans la coquille.",
+        "Elle perce la coquille avec un dard venimeux."
+      ],
+      "answerIndex": 2,
+      "evidence": "Elle introduit son estomac dans la coquille et digère la chair du mollusque.",
+      "explanation": "Le texte précise que l’étoile de mer ouvre la coquille avec ses bras, puis introduit son estomac pour digérer la chair. La bouche cornée et les ventouses appartiennent à d’autres animaux, et le dard venimeux aux cônes."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que peuvent faire certains cônes à des poissons ?",
+      "options": [
+        "Les paralyser avec des décharges électriques.",
+        "Les tuer avec leur dard venimeux.",
+        "Les attirer avec des points lumineux.",
+        "Les broyer avec leurs pattes mâchoires."
+      ],
+      "answerIndex": 1,
+      "evidence": "Certains cônes tuent parfois des poissons avec leur dard venimeux.",
+      "explanation": "Le texte attribue aux cônes le dard venimeux qui peut tuer des poissons. Les décharges électriques concernent la torpille, le gymnote et l’anguille électrique, et les points lumineux ou les pattes mâchoires sont attribués à d’autres animaux."
+    },
+    {
+      "id": "q6",
+      "prompt": "À quoi servent les points lumineux de certains poissons des profondeurs ?",
+      "options": [
+        "À éclairer le fond pour chercher des coquillages.",
+        "À avertir les autres prédateurs de leur présence.",
+        "À paralyser les proies avant de les avaler.",
+        "À attirer des proies que le prédateur avale."
+      ],
+      "answerIndex": 3,
+      "evidence": "Cette lumière attire des proies que le prédateur avale.",
+      "explanation": "Le texte dit que la lumière attire des proies qui sont ensuite avalées. Il ne parle ni d’éclairer le fond, ni d’avertir d’autres prédateurs, ni de paralysie."
+    },
+    {
+      "id": "q7",
+      "prompt": "Pourquoi les crustacés peuvent-ils manger malgré leur petite bouche ?",
+      "options": [
+        "Parce que leurs pattes mâchoires coupent la nourriture.",
+        "Parce que leurs pinces broient les coquillages.",
+        "Parce qu’ils avalent tout ce qui entre dans leur bouche.",
+        "Parce qu’ils se nourrissent seulement de plancton."
+      ],
+      "answerIndex": 0,
+      "evidence": "Les crustacés ont une petite bouche, mais leurs pattes mâchoires coupent la nourriture.",
+      "explanation": "Le texte oppose la petite bouche des crustacés à leurs pattes mâchoires qui coupent la nourriture. Les pinces servent à saisir les proies, et l’avalement complet est présenté pour la plupart des poissons."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "水生食肉动物及其捕猎技巧",
+      "summary": "在水中，许多动物是食肉动物。它们有各种技巧来捕捉并吃掉猎物，从小昆虫到大型哺乳动物。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "水生食肉动物生活在水中，并吃其他动物。",
+            "在池塘里，蜻蜓幼虫弹出它的颚，以抓住昆虫、蝌蚪或小鱼。",
+            "龙虱及其幼虫用两个钩子吸食猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "水母在透明的身体下方有有毒丝。",
+            "这些有毒丝抓住小猎物，随后猎物被消化。",
+            "海葵看起来像一朵花，但它的触手有毒。",
+            "小丑鱼不会触发这些触手，因此可以吃残渣。"
+          ]
+        },
+        {
+          "sentences": [
+            "章鱼用带吸盘的腕足抓住鱼或甲壳类动物。",
+            "它的角质口使它能够碾碎并吞下猎物。",
+            "海星用腕足强行打开贝壳。",
+            "它把胃伸进贝壳里，并消化软体动物的肉。"
+          ]
+        },
+        {
+          "sentences": [
+            "某些软体动物，例如芋螺，会刺穿其他物种的贝壳以吃它们的肉。",
+            "某些芋螺有时用毒刺杀死鱼。",
+            "电鳐、裸背电鳗和电鳗会产生放电。",
+            "它们能麻痹猎物。"
+          ]
+        },
+        {
+          "sentences": [
+            "在黑暗的深水处，某些鱼头上有发光点。",
+            "这种光吸引猎物，捕食者会把猎物吞下。",
+            "甲壳类动物和鱼常常是食肉动物或杂食动物。",
+            "它们的主要问题是所能吞下的猎物的大小。"
+          ]
+        },
+        {
+          "sentences": [
+            "甲壳类动物有一张小嘴，但它们的颚足会切碎食物。",
+            "蟹和龙虾也有钳子来抓住猎物。",
+            "大多数鱼有小牙齿，并吞下进入嘴里的东西。",
+            "小鱼吃浮游生物、卵或鱼苗。"
+          ]
+        }
+      ],
+      "glossary": {
+        "larve": "昆虫等动物发育过程中的幼体阶段。",
+        "mâchoire": "口器或颌部中用于咬住、夹住食物的结构。",
+        "têtards": "蛙或蟾蜍的幼体，生活在水中。",
+        "filaments venimeux": "细长、可释放毒液的丝状结构。",
+        "tentacules": "某些无脊椎动物口周围或身体上的柔软细长附肢。",
+        "ventouses": "能吸附物体表面的杯状器官。",
+        "coquillages": "软体动物等外面的硬壳。",
+        "dard venimeux": "能刺入并注入毒液的尖锐器官。",
+        "pattes mâchoires": "甲壳动物用于处理食物的附肢，可切割食物。",
+        "plancton": "漂浮在水中的微小生物。",
+        "alevins": "刚孵化不久的小鱼。"
+      },
+      "questions": {
+        "q1": "文章开头说水生食肉动物在水中生活并吃其他动物，随后列举蜻蜓幼虫、水母、章鱼、海星、芋螺、电鱼、深海鱼和甲壳类等捕食或处理猎物的方式，因此主题是第二项“水生食肉动物的不同捕猎技巧”。文章没有讲生活在池塘和海洋中的动物的繁殖，没有讲有毒动物对游泳者的危险，也没有比较淡水鱼和海水鱼，所以其余三项不符合。",
+        "q2": "证据句说蜻蜓幼虫弹出颚来抓住昆虫、蝌蚪或小鱼，所以正确是第四项“它们弹出颚来抓住猎物”。用两个钩子吸食猎物的是龙虱及其幼虫；用发光点吸引猎物属于深海鱼；用电击麻痹猎物属于电鳐等，因此其他选项不对。",
+        "q3": "证据句说小丑鱼不会触发海葵的这些触手，因此可以吃残渣，所以正确是第一项“因为它不触发海葵的触手”。身体下方有有毒丝的是水母；像花一样的是海葵，不是小丑鱼；文中没有说小丑鱼消化海葵的触手，因此其他选项不对。",
+        "q4": "证据句说海星用腕足强行打开贝壳，然后把胃伸进贝壳里消化软体动物的肉，所以正确是第三项“它把胃伸进贝壳里”。用角质口碾碎贝壳和用吸盘抓住软体动物属于其他动物，用毒刺刺穿贝壳属于芋螺，因此其他选项不对。",
+        "q5": "证据句说某些芋螺有时用毒刺杀死鱼，所以正确是第二项“用毒刺杀死它们”。用电击麻痹它们的是电鳐、裸背电鳗和电鳗；用发光点吸引它们的是深海鱼；用颚足碾碎它们的是甲壳类动物，因此其他选项不对。",
+        "q6": "证据句说这种光吸引猎物，捕食者会把猎物吞下，所以正确是第四项“吸引猎物，让捕食者将其吞下”。文中没有说照亮海底以寻找贝壳，没有说警告其他捕食者，也没有说在吞下猎物前将其麻痹，因此其他选项不对。",
+        "q7": "证据句说甲壳类动物有一张小嘴，但它们的颚足会切碎食物，所以正确是第一项“因为它们的颚足会切碎食物”。钳子用于抓住猎物，不是碾碎贝壳；吞下进入嘴里的一切是大多数鱼的情况；只以浮游生物为食不符合文中对甲壳类处理食物的说明，因此其他选项不对。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "生活在池塘和海洋中的动物的繁殖。",
+            "水生食肉动物不同的捕猎技巧。",
+            "有毒动物对游泳者的危险。",
+            "淡水鱼和海水鱼的比较。"
+          ]
+        },
+        "q2": {
+          "prompt": "蜻蜓幼虫如何抓住猎物？",
+          "options": [
+            "它们用两个钩子吸食猎物。",
+            "它们用发光点吸引猎物。",
+            "它们用电击麻痹猎物。",
+            "它们弹出颚来抓住猎物。"
+          ]
+        },
+        "q3": {
+          "prompt": "为什么小丑鱼能在海葵附近吃残渣？",
+          "options": [
+            "因为它不触发海葵的触手。",
+            "因为它的身体下面有有毒丝。",
+            "因为它像花一样吸引小猎物。",
+            "因为它消化海葵的触手。"
+          ]
+        },
+        "q4": {
+          "prompt": "海星如何消化软体动物的肉？",
+          "options": [
+            "它用角质口碾碎贝壳。",
+            "它用吸盘抓住软体动物。",
+            "它把胃伸进贝壳里。",
+            "它用毒刺刺穿贝壳。"
+          ]
+        },
+        "q5": {
+          "prompt": "某些芋螺能对鱼做什么？",
+          "options": [
+            "用电击麻痹它们。",
+            "用毒刺杀死它们。",
+            "用发光点吸引它们。",
+            "用颚足碾碎它们。"
+          ]
+        },
+        "q6": {
+          "prompt": "某些深海鱼的发光点有什么作用？",
+          "options": [
+            "照亮海底以寻找贝壳。",
+            "警告其他捕食者它们的到来。",
+            "在吞下猎物前将其麻痹。",
+            "吸引猎物，让捕食者将其吞下。"
+          ]
+        },
+        "q7": {
+          "prompt": "为什么甲壳类动物嘴小还能吃东西？",
+          "options": [
+            "因为它们的颚足会切碎食物。",
+            "因为它们的钳子会碾碎贝壳。",
+            "因为它们吞下进入嘴里的一切。",
+            "因为它们只以浮游生物为食。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Carnivore aquatique",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=1791956&title=Carnivore%20aquatique",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "1791956"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

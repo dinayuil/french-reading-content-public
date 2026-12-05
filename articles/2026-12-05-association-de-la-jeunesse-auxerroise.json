@@ -1,0 +1,319 @@
+{
+  "id": "2026-12-05-association-de-la-jeunesse-auxerroise",
+  "title": "L’AJ Auxerre, un club historique entre tradition et renouveau",
+  "level": "B2",
+  "theme": "sport",
+  "date": "2026-12-05",
+  "summary": "Fondé en 1905 par l’abbé Deschamps, l’AJ Auxerre est un club de football français qui s’est développé sous Guy Roux avant d’alterner entre Ligue 1 et Ligue 2.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’Association de la jeunesse auxerroise, située à Auxerre dans l’Yonne, est fondée le 29 décembre 1905 par l’abbé Ernest Deschamps.",
+        "Cette société sportive et d’éducation est créée en réaction à la loi de séparation de l’Église et de l’État, votée le 9 décembre 1905.",
+        "Ses activités initiales comprennent la gymnastique masculine, la clique, la préparation militaire, le tir et le football, tandis que le club s’affilie à la FGSPF le 1er janvier 1906."
+      ]
+    },
+    {
+      "sentences": [
+        "Avec l’arrivée de Guy Roux comme entraîneur en 1962, le club connaît une progression régulière et accède à la troisième division en 1970, puis à la deuxième en 1974.",
+        "Après une finale de Coupe de France en 1979, l’AJ Auxerre monte en première division en 1980 et y reste pendant trente-deux saisons consécutives.",
+        "Cette période faste est marquée par un doublé Coupe-Championnat en 1996 et par trois autres Coupes de France, remportées en 1994, 2003 et 2005.",
+        "Sur la scène européenne, le club atteint la demi-finale de la Coupe UEFA en 1993 et les quarts de finale de la Ligue des champions en 1997."
+      ]
+    },
+    {
+      "sentences": [
+        "La présidence de Jean-Claude Hamel, de 1963 à 2009, et le soutien financier de Gérard Bourgoin permettent au club de s’installer durablement en Ligue 1.",
+        "Un centre de formation performant est alors développé, d’où sortent notamment Éric Cantona, Basile Boli, Lionel Charbonnier, Bernard Diomède et Djibril Cissé.",
+        "Ce dernier est sacré deux fois meilleur buteur du championnat avec l’AJA, ce qui illustre la qualité de la formation auxerroise."
+      ]
+    },
+    {
+      "sentences": [
+        "Après le départ à la retraite de Guy Roux en 2005, plusieurs entraîneurs se succèdent et le club est relégué en Ligue 2 en 2012.",
+        "L’AJ Auxerre passe ensuite dix saisons consécutives en Ligue 2, avant de retrouver l’élite pour la saison 2022-2023.",
+        "Cette remontée est suivie d’une relégation, mais le club obtient le titre de champion de Ligue 2 en 2024 et remonte aussitôt en Ligue 1."
+      ]
+    },
+    {
+      "sentences": [
+        "Depuis octobre 2016, l’AJ Auxerre appartient au groupe chinois ORG Packaging, dont le dirigeant est James Zhou.",
+        "Le club est présidé par Baptiste Malherbe depuis août 2022, après avoir connu plusieurs changements de direction.",
+        "Bien que le club ait connu des périodes difficiles, il a su retrouver l’élite en 2024."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "s’affilie"
+    },
+    {
+      "term": "progression régulière"
+    },
+    {
+      "term": "consécutives"
+    },
+    {
+      "term": "faste"
+    },
+    {
+      "term": "doublé"
+    },
+    {
+      "term": "demi-finale"
+    },
+    {
+      "term": "présidence"
+    },
+    {
+      "term": "relégué"
+    },
+    {
+      "term": "remontée"
+    },
+    {
+      "term": "dirigeant"
+    },
+    {
+      "term": "élite"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pour quelle raison l’AJ Auxerre est-elle créée en 1905, selon le texte ?",
+      "options": [
+        "Pour promouvoir la gymnastique masculine et la préparation militaire.",
+        "En réaction à la loi de séparation de l’Église et de l’État.",
+        "Pour permettre au club de s’affilier à la FGSPF dès sa fondation.",
+        "Pour préparer la finale de Coupe de France de 1979."
+      ],
+      "answerIndex": 1,
+      "evidence": "Cette société sportive et d’éducation est créée en réaction à la loi de séparation de l’Église et de l’État, votée le 9 décembre 1905.",
+      "explanation": "Le texte présente la création comme une réaction à cette loi ; les activités et l’affiliation sont mentionnées ensuite, et 1979 est hors période."
+    },
+    {
+      "id": "q2",
+      "prompt": "Qu’est-ce qui permet à l’AJ Auxerre de s’installer durablement en Ligue 1 selon le troisième paragraphe ?",
+      "options": [
+        "La finale de Coupe de France de 1979 et la demi-finale de Coupe UEFA de 1993.",
+        "La formation de Djibril Cissé et ses deux titres de meilleur buteur.",
+        "La présidence de Jean-Claude Hamel et le soutien financier de Gérard Bourgoin.",
+        "L’arrivée de Baptiste Malherbe et le rachat par ORG Packaging."
+      ],
+      "answerIndex": 2,
+      "evidence": "La présidence de Jean-Claude Hamel, de 1963 à 2009, et le soutien financier de Gérard Bourgoin permettent au club de s’installer durablement en Ligue 1.",
+      "explanation": "Le texte attribue cette installation à ces deux facteurs ; les autres éléments sont cités plus tard ou concernent une autre période."
+    },
+    {
+      "id": "q3",
+      "prompt": "Selon le texte, quel événement précède la montée de l’AJ Auxerre en première division en 1980 ?",
+      "options": [
+        "Une finale de Coupe de France en 1979.",
+        "Une demi-finale de Coupe UEFA en 1993.",
+        "Un doublé Coupe-Championnat en 1996.",
+        "Une relégation en Ligue 2 en 2012."
+      ],
+      "answerIndex": 0,
+      "evidence": "Après une finale de Coupe de France en 1979, l’AJ Auxerre monte en première division en 1980 et y reste pendant trente-deux saisons consécutives.",
+      "explanation": "La phrase indique explicitement que la montée en 1980 suit la finale de 1979 ; les autres événements sont postérieurs."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel rôle joue la mention des joueurs formés à l’AJA dans le troisième paragraphe ?",
+      "options": [
+        "Elle explique pourquoi le club a été relégué en Ligue 2 en 2012.",
+        "Elle montre que le club a changé plusieurs fois de direction.",
+        "Elle prouve que l’AJA a gagné la Coupe UEFA en 1993.",
+        "Elle illustre la qualité du centre de formation auxerrois."
+      ],
+      "answerIndex": 3,
+      "evidence": "Un centre de formation performant est alors développé, d’où sortent notamment Éric Cantona, Basile Boli, Lionel Charbonnier, Bernard Diomède et Djibril Cissé.",
+      "explanation": "La liste sert d’exemple concret pour appuyer l’idée d’un centre de formation performant ; les autres options renvoient à des passages ou faits différents."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que se passe-t-il après le départ à la retraite de Guy Roux en 2005 ?",
+      "options": [
+        "Le club est immédiatement sacré champion de Ligue 2.",
+        "Plusieurs entraîneurs se succèdent et le club est relégué en Ligue 2 en 2012.",
+        "Le club atteint les quarts de finale de la Ligue des champions en 2007.",
+        "Jean-Claude Hamel devient président du club."
+      ],
+      "answerIndex": 1,
+      "evidence": "Après le départ à la retraite de Guy Roux en 2005, plusieurs entraîneurs se succèdent et le club est relégué en Ligue 2 en 2012.",
+      "explanation": "La phrase relie directement la retraite de 2005 à la succession d’entraîneurs et à la relégation de 2012 ; les autres options ne sont pas soutenues par le texte."
+    },
+    {
+      "id": "q6",
+      "prompt": "Depuis quand l’AJ Auxerre appartient-elle au groupe chinois ORG Packaging ?",
+      "options": [
+        "Depuis août 2022.",
+        "Depuis 2009.",
+        "Depuis octobre 2016.",
+        "Depuis 2024."
+      ],
+      "answerIndex": 2,
+      "evidence": "Depuis octobre 2016, l’AJ Auxerre appartient au groupe chinois ORG Packaging, dont le dirigeant est James Zhou.",
+      "explanation": "Le texte donne octobre 2016 comme date d’appartenance au groupe ; août 2022 concerne la présidence de Baptiste Malherbe et 2024 la remontée."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "欧塞尔AJ，一家介于传统与复兴之间的历史性俱乐部",
+      "summary": "欧塞尔AJ由德尚神父于1905年创立，是一家法国足球俱乐部，在居伊·鲁的带领下发展起来，之后在法甲和法乙之间交替。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "位于约讷省欧塞尔的欧塞尔青年协会于1905年12月29日由埃尔内斯特·德尚神父创立。",
+            "这个体育与教育团体是为回应1905年12月9日通过的政教分离法而创建的。",
+            "其最初活动包括男子体操、铜管乐队、军事准备、射击和足球，同时俱乐部于1906年1月1日加入FGSPF。"
+          ]
+        },
+        {
+          "sentences": [
+            "随着居伊·鲁于1962年到来担任教练，俱乐部稳步进步，于1970年升入第三级别，随后于1974年升入第二级别。",
+            "在1979年法国杯决赛之后，欧塞尔AJ于1980年升入甲级，并在那里连续待了32个赛季。",
+            "这段辉煌时期以1996年的法国杯-联赛双冠为标志，并以1994年、2003年和2005年赢得的另外三座法国杯为标志。",
+            "在欧洲赛场上，俱乐部于1993年打入欧洲联盟杯半决赛，并于1997年打入欧洲冠军联赛四分之一决赛。"
+          ]
+        },
+        {
+          "sentences": [
+            "让-克洛德·阿梅尔从1963年至2009年担任主席，以及热拉尔·布尔干的财政支持，使俱乐部得以长期立足法甲。",
+            "当时发展出一个高效的青训中心，从那里走出了尤其是埃里克·坎通纳、巴西勒·博利、利昂内尔·沙博尼耶、贝尔纳·迪奥梅德和吉布里尔·西塞。",
+            "后者随欧塞尔AJ两次荣膺联赛最佳射手，这体现了欧塞尔青训的质量。"
+          ]
+        },
+        {
+          "sentences": [
+            "2005年居伊·鲁退休离任后，多位教练相继上任，俱乐部于2012年降入法乙。",
+            "欧塞尔AJ随后连续十个赛季留在法乙，之后在2022-2023赛季重返顶级联赛。",
+            "这次升级随后又伴随一次降级，但俱乐部于2024年获得法乙冠军，并随即升回法甲。"
+          ]
+        },
+        {
+          "sentences": [
+            "自2016年10月起，欧塞尔AJ属于中国集团ORG Packaging，其负责人是James Zhou。",
+            "俱乐部自2022年8月起由巴蒂斯特·马尔赫布担任主席，此前经历了多次管理层变动。",
+            "尽管俱乐部经历过困难时期，它仍于2024年成功重返顶级联赛。"
+          ]
+        }
+      ],
+      "glossary": {
+        "s’affilie": "加入或隶属某个组织；文中指俱乐部于1906年1月1日加入FGSPF。",
+        "progression régulière": "持续而稳定的进步；文中指俱乐部在居伊·鲁执教下逐级上升。",
+        "consécutives": "连续的、接连的；文中指连续32个赛季。",
+        "faste": "昌盛、辉煌的；文中指俱乐部成绩出色的时期。",
+        "doublé": "双冠王；文中指同一赛季包揽法国杯和联赛冠军。",
+        "demi-finale": "半决赛。",
+        "présidence": "主席职位或担任主席的时期；文中指让-克洛德·阿梅尔任主席。",
+        "relégué": "降级；文中指俱乐部于2012年降入法乙。",
+        "remontée": "升回更高级别联赛；文中指重返法甲。",
+        "dirigeant": "负责人、领导人；文中指James Zhou是ORG Packaging的负责人。",
+        "élite": "顶级水平或顶级联赛；文中指法甲。"
+      },
+      "questions": {
+        "q1": "文本直接说明这个体育与教育团体是“为回应1905年12月9日通过的政教分离法”而创建，因此正确原因是作为对政教分离法的回应。男子体操和军事准备只是随后列出的初始活动，加入FGSPF是1906年的隶属行为，1979年法国杯决赛则远晚于1905年，均不能解释创立原因。",
+        "q2": "第三段把长期立足法甲归因于让-克洛德·阿梅尔担任主席和热拉尔·布尔干的财政支持。1979年决赛和1993年联盟杯半决赛是赛事成绩，不是该段所说的立足原因；西塞的例子说明青训质量；巴蒂斯特·马尔赫布和ORG Packaging属于更晚时期。",
+        "q3": "文本说“在1979年法国杯决赛之后”，欧塞尔AJ于1980年升入甲级，所以先于1980年升级的是1979年法国杯决赛。1993年联盟杯半决赛、1996年双冠和2012年降级都发生在此后。",
+        "q4": "第三段先说有高效的青训中心，随后列出坎通纳、博利、沙博尼耶、迪奥梅德和西塞，这些名字是用具体例子说明欧塞尔青训中心的质量。2012年降级、多次管理层变动和1993年联盟杯都不是该列表要证明的内容，且文本说的是联盟杯半决赛而非夺冠。",
+        "q5": "文本直接说2005年居伊·鲁退休后，多位教练相继上任，俱乐部于2012年降入法乙。立即获得法乙冠军不符合时间线（文本说2024年夺冠）；2007年欧冠四分之一决赛未提及；阿梅尔任主席是从1963年至2009年，并非退休后新发生。",
+        "q6": "文本明确说“自2016年10月起”欧塞尔AJ属于中国集团ORG Packaging。2022年8月是巴蒂斯特·马尔赫布担任主席的起始时间，2024年是重返法甲或获得法乙冠军的年份，2009年是阿梅尔主席任期的结束年份，均不是归属ORG Packaging的时间。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，欧塞尔AJ为何于1905年创立？",
+          "options": [
+            "为了推广男子体操和军事准备。",
+            "作为对政教分离法的回应。",
+            "为了使俱乐部自成立起就能加入FGSPF。",
+            "为了准备1979年法国杯决赛。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据第三段，是什么使欧塞尔AJ得以长期立足法甲？",
+          "options": [
+            "1979年法国杯决赛和1993年欧洲联盟杯半决赛。",
+            "吉布里尔·西塞的培养以及他两次获得最佳射手称号。",
+            "让-克洛德·阿梅尔担任主席以及热拉尔·布尔干的财政支持。",
+            "巴蒂斯特·马尔赫布的到任以及ORG Packaging的收购。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文本，哪个事件发生在欧塞尔AJ于1980年升入甲级之前？",
+          "options": [
+            "1979年的一场法国杯决赛。",
+            "1993年的一场欧洲联盟杯半决赛。",
+            "1996年的法国杯-联赛双冠。",
+            "2012年降入法乙。"
+          ]
+        },
+        "q4": {
+          "prompt": "第三段提到由欧塞尔AJ培养的球员有什么作用？",
+          "options": [
+            "它解释了俱乐部为何于2012年降入法乙。",
+            "它表明俱乐部多次更换管理层。",
+            "它证明欧塞尔AJ赢得了1993年欧洲联盟杯。",
+            "它说明欧塞尔青训中心的质量。"
+          ]
+        },
+        "q5": {
+          "prompt": "2005年居伊·鲁退休后发生了什么？",
+          "options": [
+            "俱乐部立即加冕法乙冠军。",
+            "多位教练相继上任，俱乐部于2012年降入法乙。",
+            "俱乐部于2007年打入欧冠四分之一决赛。",
+            "让-克洛德·阿梅尔成为俱乐部主席。"
+          ]
+        },
+        "q6": {
+          "prompt": "欧塞尔AJ从何时起属于中国集团ORG Packaging？",
+          "options": [
+            "自2022年8月起。",
+            "自2009年起。",
+            "自2016年10月起。",
+            "自2024年起。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Association de la jeunesse auxerroise",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241647901",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-05",
+    "revisionId": "241647901"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-05",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-05-association-de-la-jeunesse-auxerroise-d50f82b106a6.jpg",
+    "alt": "Plaque commémorative de la fondation de l'AJA en 1905 par l'Abbé Deschamps (octobre 2020, de nuit).",
+    "author": "Benoît Prieur",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_de_la_fondation_de_l'AJA_en_1905_par_l'Abb%C3%A9_Deschamps_(octobre_2020%2C_de_nuit)_-_2.jpg?oldid=1209280917",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Réduite à 1280×929 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 929,
+    "byteLength": 355068,
+    "sha256": "d50f82b106a678ecaeaa134a8f5397443c74360864026781439158637ffab1c8",
+    "fileRevisionId": "1209280917",
+    "retrievedAt": "2026-12-05"
+  }
+}
