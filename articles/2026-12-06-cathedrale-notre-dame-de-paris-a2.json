@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-06-cathedrale-notre-dame-de-paris-a2",
+  "title": "Notre-Dame de Paris",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-12-06",
+  "summary": "Notre-Dame de Paris est une célèbre cathédrale au cœur de Paris. Un incendie a détruit une partie de son toit en 2019, puis elle a rouvert en 2024.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Notre-Dame de Paris est une cathédrale très connue.",
+        "Elle se trouve sur l'île de la Cité, au centre de Paris.",
+        "Son architecture est romane et gothique.",
+        "Elle est le siège de l'archidiocèse de Paris."
+      ]
+    },
+    {
+      "sentences": [
+        "Maurice de Sully, évêque de Paris, a lancé sa construction en 1163.",
+        "Les travaux ont duré longtemps et se sont terminés en 1330.",
+        "La cathédrale a gardé un même style.",
+        "Elle est dédiée à la Vierge Marie."
+      ]
+    },
+    {
+      "sentences": [
+        "Notre-Dame a connu de grands moments de l'histoire de France.",
+        "La Sainte Couronne est arrivée en 1239.",
+        "Napoléon Ier y a été sacré en 1804.",
+        "Plusieurs présidents français ont eu leurs funérailles ici."
+      ]
+    },
+    {
+      "sentences": [
+        "Un grand incendie a eu lieu dans la nuit du 15 au 16 avril 2019.",
+        "Le feu a détruit une partie du toit et la flèche.",
+        "Les pompiers ont sauvé les reliques et le grand orgue.",
+        "Un seul pompier a été blessé."
+      ]
+    },
+    {
+      "sentences": [
+        "Le président Emmanuel Macron a promis de reconstruire la cathédrale.",
+        "Les dons ont atteint 800 millions d'euros dès le lendemain.",
+        "La cathédrale rénovée a rouvert le 7 décembre 2024.",
+        "Elle n'a pas rouvert à temps pour les Jeux olympiques."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "cathédrale"
+    },
+    {
+      "term": "architecture"
+    },
+    {
+      "term": "romane"
+    },
+    {
+      "term": "gothique"
+    },
+    {
+      "term": "archidiocèse"
+    },
+    {
+      "term": "évêque"
+    },
+    {
+      "term": "reliques"
+    },
+    {
+      "term": "flèche"
+    },
+    {
+      "term": "funérailles"
+    },
+    {
+      "term": "rénovée"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Quand la construction de Notre-Dame a-t-elle commencé ?",
+      "options": [
+        "En 1239.",
+        "En 1330.",
+        "En 1163.",
+        "En 1804."
+      ],
+      "answerIndex": 2,
+      "evidence": "Maurice de Sully, évêque de Paris, a lancé sa construction en 1163.",
+      "explanation": "La phrase indique que Maurice de Sully a lancé la construction en 1163. Les autres dates correspondent à d'autres événements du texte ou ne sont pas liées au début des travaux."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel est le sujet principal de ce texte ?",
+      "options": [
+        "La vie de Maurice de Sully.",
+        "Les Jeux olympiques de Paris en 2024.",
+        "Le travail des pompiers en France.",
+        "L'histoire et les événements importants de Notre-Dame de Paris."
+      ],
+      "answerIndex": 3,
+      "evidence": "Notre-Dame de Paris est une cathédrale très connue.",
+      "explanation": "Le texte présente d'abord la cathédrale, puis raconte plusieurs moments de son histoire et l'incendie de 2019. Les autres options ne concernent qu'un détail ou sont hors sujet."
+    },
+    {
+      "id": "q5",
+      "prompt": "Où se trouve Notre-Dame de Paris ?",
+      "options": [
+        "Sur une île au milieu de Paris.",
+        "Dans le centre de Lyon.",
+        "Au nord de la France.",
+        "Sur une place de Paris."
+      ],
+      "answerIndex": 0,
+      "evidence": "Elle se trouve sur l'île de la Cité, au centre de Paris.",
+      "explanation": "Le texte situe la cathédrale sur l'île de la Cité, dans le centre de Paris. La bonne réponse reprend cette idée avec des mots plus simples ; les autres lieux ne sont pas donnés dans le texte."
+    },
+    {
+      "id": "q6",
+      "prompt": "Qu'est-ce que l'incendie a détruit ?",
+      "options": [
+        "Les reliques et le grand orgue.",
+        "Le haut du bâtiment et la pointe qui le surmonte.",
+        "Toute la cathédrale et ses tours.",
+        "Le siège de l'archidiocèse de Paris."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le feu a détruit une partie du toit et la flèche.",
+      "explanation": "Le texte dit que le feu a détruit une partie du toit et la flèche ; la bonne réponse reformule ces deux éléments. Les reliques et le grand orgue ont été sauvés, et le texte ne dit pas que toute la cathédrale a été détruite."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quel événement a eu lieu après l'incendie de 2019 ?",
+      "options": [
+        "L'arrivée de la Sainte Couronne.",
+        "Le sacre de Napoléon Ier.",
+        "La réouverture de la cathédrale rénovée.",
+        "Le début de la construction en 1163."
+      ],
+      "answerIndex": 2,
+      "evidence": "La cathédrale rénovée a rouvert le 7 décembre 2024.",
+      "explanation": "Après l'incendie de 2019, le texte mentionne la réouverture de la cathédrale rénovée en décembre 2024. Les autres événements sont antérieurs à l'incendie."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "巴黎圣母院",
+      "summary": "巴黎圣母院是巴黎市中心一座著名的主教座堂。2019年，一场火灾摧毁了其屋顶的一部分，随后它于2024年重新开放。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "巴黎圣母院是一座非常著名的主教座堂。",
+            "它位于巴黎市中心的西岱岛上。",
+            "它的建筑风格是罗马式和哥特式。",
+            "它是巴黎总教区的所在地。"
+          ]
+        },
+        {
+          "sentences": [
+            "巴黎主教莫里斯·德·苏利于1163年启动了它的建造工程。",
+            "工程持续了很长时间，并于1330年结束。",
+            "这座主教座堂保持了统一的风格。",
+            "它献给圣母玛利亚。"
+          ]
+        },
+        {
+          "sentences": [
+            "巴黎圣母院经历了法国历史上的重大时刻。",
+            "圣冠于1239年到达。",
+            "拿破仑一世于1804年在此加冕。",
+            "多位法国总统曾在此举行葬礼。"
+          ]
+        },
+        {
+          "sentences": [
+            "2019年4月15日至16日夜间发生了一场大火。",
+            "大火摧毁了屋顶的一部分和尖塔。",
+            "消防员保住了圣物和大管风琴。",
+            "只有一名消防员受伤。"
+          ]
+        },
+        {
+          "sentences": [
+            "总统埃马纽埃尔·马克龙承诺重建这座主教座堂。",
+            "捐款在第二天就达到了8亿欧元。",
+            "修复后的主教座堂于2024年12月7日重新开放。",
+            "它未能赶在奥运会前重新开放。"
+          ]
+        }
+      ],
+      "glossary": {
+        "cathédrale": "主教座堂，通常指主教所在城市的主要教堂。",
+        "architecture": "建筑风格或建筑艺术。",
+        "romane": "罗马式的，指一种中世纪建筑风格。",
+        "gothique": "哥特式的，指一种中世纪建筑风格。",
+        "archidiocèse": "总教区，由大主教管辖的教会行政区。",
+        "évêque": "主教，负责管理一个教区的神职人员。",
+        "reliques": "圣物或宗教遗物，常指与圣人有关的珍贵物品。",
+        "flèche": "尖塔，教堂屋顶上高耸的尖顶结构。",
+        "funérailles": "葬礼，为死者举行的仪式。",
+        "rénovée": "修复后的、翻新过的。"
+      },
+      "questions": {
+        "q2": "文中说莫里斯·德·苏利于1163年启动建造，因此正确选项是“1163年”。“1239年”对应圣冠到达，“1330年”对应工程结束，“1804年”对应拿破仑一世加冕，都不是建造开始的时间。",
+        "q4": "文章先介绍巴黎圣母院，再叙述其历史中的重要时刻以及2019年火灾，因此主题是“巴黎圣母院的历史及其重要事件”。莫里斯·德·苏利的生平只涉及文中一个引入建造的人物，2024年巴黎奥运会只在末尾作为时间参照，法国消防员的工作只出现在火灾救援的细节中，均不能概括全文。",
+        "q5": "文中说它位于巴黎市中心的西岱岛，也就是巴黎中部的一座岛上，因此正确选项是“在巴黎中部的一座岛上”。里昂市中心、法国北部和巴黎的一个广场都不是文中给出的位置。",
+        "q6": "文中说大火摧毁了屋顶的一部分和尖塔；“建筑的上部以及其顶上的尖端”正是对这两个部分的概括。圣物和大管风琴被消防员保住，文中没有说整座主教座堂及其塔楼被毁，巴黎总教区的所在地也不是火灾破坏的对象。",
+        "q7": "2019年火灾之后，文中提到“修复后的主教座堂于2024年12月7日重新开放”，所以正确选项是“修复后的主教座堂重新开放”。圣冠到达、拿破仑一世加冕和1163年动工都发生在火灾之前。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "巴黎圣母院的建造工程是什么时候开始的？",
+          "options": [
+            "1239年。",
+            "1330年。",
+            "1163年。",
+            "1804年。"
+          ]
+        },
+        "q4": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "莫里斯·德·苏利的生平。",
+            "2024年巴黎奥运会。",
+            "法国消防员的工作。",
+            "巴黎圣母院的历史及其重要事件。"
+          ]
+        },
+        "q5": {
+          "prompt": "巴黎圣母院位于哪里？",
+          "options": [
+            "在巴黎中部的一座岛上。",
+            "在里昂市中心。",
+            "在法国北部。",
+            "在巴黎的一个广场上。"
+          ]
+        },
+        "q6": {
+          "prompt": "大火摧毁了什么？",
+          "options": [
+            "圣物和大管风琴。",
+            "建筑的上部以及其顶上的尖端。",
+            "整座主教座堂及其塔楼。",
+            "巴黎总教区的所在地。"
+          ]
+        },
+        "q7": {
+          "prompt": "2019年火灾之后发生了哪个事件？",
+          "options": [
+            "圣冠的到来。",
+            "拿破仑一世的加冕。",
+            "修复后的主教座堂重新开放。",
+            "1163年动工。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame de Paris",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2734738&title=Cath%C3%A9drale%20Notre-Dame%20de%20Paris",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "2734738"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-06-cathedrale-notre-dame-de-paris-a2-4cea8b75f1cf.jpg",
+    "alt": "Fire in the roof of Notre Dame photographed from Square René-Viviani at 19:51.",
+    "author": "LeLaisserPasserA38",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incendie_Notre_Dame_de_Paris.jpg?oldid=1302217678",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 288255,
+    "sha256": "4cea8b75f1cf7a95363a4ab05de94214686865012202f137f7ace5f994cfa60b",
+    "fileRevisionId": "1302217678",
+    "retrievedAt": "2026-12-06"
+  }
+}

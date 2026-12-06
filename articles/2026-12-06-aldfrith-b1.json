@@ -1,0 +1,262 @@
+{
+  "id": "2026-12-06-aldfrith-b1",
+  "title": "Aldfrith, roi savant de Northumbrie",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-06",
+  "summary": "Aldfrith a régné sur la Northumbrie de 685 à 704 ou 705. Ce roi cultivé a connu un règne plutôt pacifique et a favorisé un essor culturel important.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Aldfrith est roi de Northumbrie de 685 à sa mort, le 14 décembre 704 ou 705.",
+        "Il est le fils du roi Oswiu et de la princesse irlandaise Fín.",
+        "Il passe sa jeunesse en Irlande et reçoit une bonne éducation."
+      ]
+    },
+    {
+      "sentences": [
+        "En 685, son demi-frère Ecgfrith est tué à la bataille de Nechtansmere contre les Pictes.",
+        "Aldfrith quitte alors le monastère d'Iona pour devenir roi.",
+        "Son règne est surtout pacifique, mais il a des disputes avec l'évêque d'York Wilfrid."
+      ]
+    },
+    {
+      "sentences": [
+        "Aldfrith est connu comme un homme très savant.",
+        "Bède, Alcuin et Étienne de Ripon parlent de son savoir.",
+        "Il est peut-être le premier roi de Northumbrie à frapper des sceattas, de petites pièces d'argent."
+      ]
+    },
+    {
+      "sentences": [
+        "Son règne ouvre une période culturelle importante pour la Northumbrie.",
+        "On produit alors les Évangiles de Lindisfarne et le Codex Amiatinus, deux manuscrits bibliques richement décorés.",
+        "Aldfrith correspond avec des savants et soutient l'Église.",
+        "Cette période est souvent appelée un âge d'or pour la Northumbrie."
+      ]
+    },
+    {
+      "sentences": [
+        "Aldfrith meurt le 14 décembre 704 ou 705.",
+        "Son jeune fils Osred est d'abord écarté par Eadwulf, qui règne quelques mois.",
+        "Les partisans d'Osred finissent par le mettre sur le trône."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Northumbrie"
+    },
+    {
+      "term": "Fín"
+    },
+    {
+      "term": "Nechtansmere"
+    },
+    {
+      "term": "Pictes"
+    },
+    {
+      "term": "sceattas"
+    },
+    {
+      "term": "Codex Amiatinus"
+    },
+    {
+      "term": "Évangiles de Lindisfarne"
+    },
+    {
+      "term": "manuscrits"
+    },
+    {
+      "term": "bibliques"
+    },
+    {
+      "term": "richement"
+    },
+    {
+      "term": "écarté"
+    },
+    {
+      "term": "partisans"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Aldfrith quitte-t-il le monastère d'Iona en 685 ?",
+      "options": [
+        "Parce que son demi-frère est tué à la bataille et qu'il devient roi.",
+        "Parce qu'il veut poursuivre ses études en Irlande.",
+        "Parce qu'il a des disputes avec l'évêque Wilfrid.",
+        "Parce qu'il veut frapper des sceattas en Northumbrie."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 685, son demi-frère Ecgfrith est tué à la bataille de Nechtansmere contre les Pictes.",
+      "explanation": "Le texte présente la mort d'Ecgfrith comme le moment qui précède le départ d'Aldfrith vers le pouvoir ; les autres choix renvoient à d'autres parties de sa vie ou de son règne."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que dit le texte du règne d'Aldfrith après son accession au trône ?",
+      "options": [
+        "Il est surtout marqué par une guerre contre les Pictes.",
+        "Il est pacifique et ne connaît aucun conflit avec l'Église.",
+        "Il est généralement pacifique, malgré des disputes avec Wilfrid.",
+        "Il est consacré à des disputes avec les Pictes plutôt qu'à la paix."
+      ],
+      "answerIndex": 2,
+      "evidence": "Son règne est surtout pacifique, mais il a des disputes avec l'évêque d'York Wilfrid.",
+      "explanation": "La phrase oppose la paix générale du règne à des désaccords précis avec Wilfrid ; les options absolues ou celles qui attribuent la guerre à Aldfrith contredisent ce contraste."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que sont les sceattas dont parle l'article ?",
+      "options": [
+        "Des manuscrits bibliques richement décorés.",
+        "Des pièces d'or frappées par Ecgfrith.",
+        "Des petites pièces d'argent utilisées par les Pictes.",
+        "De petites pièces d'argent qu'Aldfrith a peut-être frappées le premier."
+      ],
+      "answerIndex": 3,
+      "evidence": "Il est peut-être le premier roi de Northumbrie à frapper des sceattas, de petites pièces d'argent.",
+      "explanation": "L'article définit les sceattas comme de petites pièces d'argent et présente Aldfrith comme peut-être le premier à les frapper ; les manuscrits et les Pictes sont mentionnés ailleurs."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment Osred devient-il roi après la mort d'Aldfrith ?",
+      "options": [
+        "Eadwulf le met immédiatement sur le trône.",
+        "Il est d'abord écarté par Eadwulf, puis ses partisans le font roi.",
+        "Il règne quelques mois avant Eadwulf.",
+        "Il quitte la Northumbrie pour le monastère d'Iona."
+      ],
+      "answerIndex": 1,
+      "evidence": "Son jeune fils Osred est d'abord écarté par Eadwulf, qui règne quelques mois.",
+      "explanation": "Le texte précise qu'Eadwulf écarte d'abord Osred, puis que les partisans d'Osred finissent par le mettre sur le trône ; les autres options inversent l'ordre ou inventent un départ."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿尔德弗里斯，诺森布里亚的博学国王",
+      "summary": "阿尔德弗里斯于685年至704年或705年统治诺森布里亚。这位有教养的国王经历了较为和平的统治，并促进了重要的文化繁荣。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿尔德弗里斯从685年起担任诺森布里亚国王，直到他于704年或705年12月14日去世。",
+            "他是国王奥斯维乌和爱尔兰公主芬的儿子。",
+            "他在爱尔兰度过青年时代，并接受了良好的教育。"
+          ]
+        },
+        {
+          "sentences": [
+            "685年，他的同父异母兄弟埃克弗里思在与皮克特人的内赫坦斯米尔战役中被杀。",
+            "阿尔德弗里斯随后离开爱奥那修道院，成为国王。",
+            "他的统治大体和平，但他与约克主教威尔弗里德有争执。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿尔德弗里斯以非常博学的人而闻名。",
+            "比德、阿尔昆和里彭的斯蒂芬都谈到他的学识。",
+            "他也许是诺森布里亚第一位铸造斯凯塔——一种小银币——的国王。"
+          ]
+        },
+        {
+          "sentences": [
+            "他的统治为诺森布里亚开启了一个重要的文化时期。",
+            "当时制作了《林迪斯法恩福音书》和《阿米亚蒂努斯抄本》，这是两部装饰华丽的圣经抄本。",
+            "阿尔德弗里斯与学者通信，并支持教会。",
+            "这一时期常被称为诺森布里亚的黄金时代。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿尔德弗里斯于704年或705年12月14日去世。",
+            "他的年幼儿子奥斯雷德起初被埃德武尔夫排挤，后者统治了几个月。",
+            "奥斯雷德的支持者最终把他扶上王位。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Northumbrie": "中世纪英格兰北部的王国，位于今英格兰北部。",
+        "Fín": "爱尔兰公主，阿尔德弗里斯之母。",
+        "Nechtansmere": "战场名；685年皮克特人在此击败诺森布里亚国王埃克弗里思。",
+        "Pictes": "古代苏格兰地区的民族，常与诺森布里亚交战。",
+        "sceattas": "小银币；阿尔德弗里斯可能是诺森布里亚最早铸造这种钱币的国王。",
+        "Codex Amiatinus": "大型拉丁文圣经抄本，在诺森布里亚制作，装饰精美。",
+        "Évangiles de Lindisfarne": "林迪斯法恩福音书，诺森布里亚时期装饰华丽的圣经抄本。",
+        "manuscrits": "手抄本；尤指中世纪的手写书籍。",
+        "bibliques": "圣经的；与《圣经》有关的。",
+        "richement": "精美地、奢华地；此处指装饰华丽。",
+        "écarté": "被排除、被排挤；此处指被剥夺王位机会。",
+        "partisans": "支持者、拥护者。"
+      },
+      "questions": {
+        "q1": "文本说685年埃克弗里思战死，随后阿尔德弗里斯离开爱奥那修道院并成为国王，因此正确原因是同父异母兄弟在战斗中被杀、他因而继位。第二项说他想继续在爱尔兰学习，但文本只说他青年时在爱尔兰受教育，并非685年离开修道院的原因；第三项说与威尔弗里德主教争执，这发生在他的统治期间，不是离开修道院的原因；第四项说他想在诺森布里亚铸造斯凯塔，这也是其统治时期可能发生的事，不是离开修道院的原因。",
+        "q2": "证据句说他的统治“大体和平”，但同时又与约克主教威尔弗里德有争执，所以正确选项是“它大体和平，尽管与威尔弗里德有争执”。第一项说统治以对皮克特人的战争为标志，与“大体和平”相反；第二项说与教会没有任何冲突，直接违背与威尔弗里德争执的事实；第四项说致力于与皮克特人的争执而非和平，也歪曲了文本的和平基调。",
+        "q4": "文章把斯凯塔定义为“小银币”，并说阿尔德弗里斯也许是诺森布里亚第一位铸造它们的人，所以正确选项是“阿尔德弗里斯可能最先铸造的小银币”。第一项说装饰华丽的圣经抄本，那是另外提到的抄本；第二项说埃克弗里思铸造的金币，文本没有这样说；第三项说皮克特人使用的小银币，把斯凯塔错误归给皮克特人。",
+        "q5": "证据句说奥斯雷德起初被埃德武尔夫排挤，埃德武尔夫统治了几个月；后文又说奥斯雷德的支持者最终把他扶上王位，因此正确选项是“他先被埃德武尔夫排挤，然后他的支持者让他成为国王”。第一项说埃德武尔夫立即把他扶上王位，与“被排挤”矛盾；第三项说他在埃德武尔夫之前统治几个月，颠倒了顺序；第四项说他离开诺森布里亚前往爱奥那修道院，文本没有这样说，那是阿尔德弗里斯早年的经历。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么阿尔德弗里斯于685年离开爱奥那修道院？",
+          "options": [
+            "因为他的同父异母兄弟在战斗中被杀，而他成为国王。",
+            "因为他想继续在爱尔兰学习。",
+            "因为他与威尔弗里德主教发生争执。",
+            "因为他想在诺森布里亚铸造斯凯塔。"
+          ]
+        },
+        "q2": {
+          "prompt": "关于阿尔德弗里斯登基后的统治，文章说了什么？",
+          "options": [
+            "它主要以对皮克特人的战争为标志。",
+            "它和平，且与教会没有任何冲突。",
+            "它大体和平，尽管与威尔弗里德有争执。",
+            "它致力于与皮克特人的争执而非和平。"
+          ]
+        },
+        "q4": {
+          "prompt": "文章提到的斯凯塔是什么？",
+          "options": [
+            "装饰华丽的圣经抄本。",
+            "埃克弗里思铸造的金币。",
+            "皮克特人使用的小银币。",
+            "阿尔德弗里斯可能最先铸造的小银币。"
+          ]
+        },
+        "q5": {
+          "prompt": "阿尔德弗里斯死后，奥斯雷德如何成为国王？",
+          "options": [
+            "埃德武尔夫立即把他扶上王位。",
+            "他先被埃德武尔夫排挤，然后他的支持者让他成为国王。",
+            "他在埃德武尔夫之前统治了几个月。",
+            "他离开诺森布里亚前往爱奥那修道院。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aldfrith",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=233529091",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "233529091"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

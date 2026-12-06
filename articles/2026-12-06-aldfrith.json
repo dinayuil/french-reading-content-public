@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-06-aldfrith",
+  "title": "Aldfrith, roi érudit de Northumbrie",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-06",
+  "summary": "Aldfrith, roi de Northumbrie de 685 à 704 ou 705, est présenté comme un souverain érudit dont le règne pacifique favorisa un essor culturel, malgré des tensions avec l’Église et une succession contestée.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Aldfrith est le fils du roi Oswiu et de la princesse irlandaise Fín.",
+        "Il grandit en Irlande et reçoit une éducation celtique, ce qui explique peut-être son goût pour le savoir.",
+        "En 685, après la mort de son demi-frère Ecgfrith à Nechtansmere contre les Pictes, il quitte le monastère d’Iona pour devenir roi."
+      ]
+    },
+    {
+      "sentences": [
+        "Son règne de vingt ans est surtout pacifique, malgré une bataille contre les Pictes en 697 ou 698.",
+        "Il doit affronter l’évêque Wilfrid, qui refuse la division de son diocèse décidée par Théodore.",
+        "Aldfrith exile Wilfrid en 692 et refuse ensuite d’obéir au pape Jean VI, qui demandait son rétablissement."
+      ]
+    },
+    {
+      "sentences": [
+        "Le roi soutient les principaux religieux du royaume, comme Cuthbert de Lindisfarne et Ælfflæd de Whitby.",
+        "Il correspond avec Aldhelm et Adomnán, et il fait circuler le traité De locis sanctis de ce dernier.",
+        "Bède et Alcuin le décrivent comme un homme très savant, capable d’échanger un domaine contre un manuscrit de cosmographie."
+      ]
+    },
+    {
+      "sentences": [
+        "La Northumbrie connaît alors un essor culturel remarquable, illustré par les Évangiles de Lindisfarne et le Codex Amiatinus.",
+        "Aldfrith semble être le premier roi northumbrien à faire frapper des sceattas, de petites pièces d’argent portant son nom.",
+        "Des objets d’orfèvrerie, comme la croix de Cuthbert, témoignent aussi de la richesse artistique de cette période."
+      ]
+    },
+    {
+      "sentences": [
+        "Aldfrith meurt le 14 décembre 704 ou 705, peut-être à Driffield.",
+        "Sa succession est contestée : Eadwulf règne quelques mois avant que les partisans d’Osred, jeune fils d’Aldfrith, ne prennent le pouvoir.",
+        "Malgré cette fin incertaine, son règne ouvre un âge d’or pour la Northumbrie jusqu’à la fin du VIIIe siècle."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "celtique"
+    },
+    {
+      "term": "demi-frère"
+    },
+    {
+      "term": "Nechtansmere"
+    },
+    {
+      "term": "diocèse"
+    },
+    {
+      "term": "exile"
+    },
+    {
+      "term": "rétablissement"
+    },
+    {
+      "term": "cosmographie"
+    },
+    {
+      "term": "sceattas"
+    },
+    {
+      "term": "orfèvrerie"
+    },
+    {
+      "term": "succession"
+    },
+    {
+      "term": "contestée"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Selon l’article, dans quelle circonstance Aldfrith quitte-t-il le monastère d’Iona ?",
+      "options": [
+        "Après la mort de son demi-frère lors d’une bataille contre les Pictes.",
+        "Après avoir été exilé par l’évêque Wilfrid.",
+        "Pour signer un accord avec Adomnán.",
+        "Parce que le pape Jean VI le rappelle à Rome."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 685, après la mort de son demi-frère Ecgfrith à Nechtansmere contre les Pictes, il quitte le monastère d’Iona pour devenir roi.",
+      "explanation": "Le texte relie directement le départ d’Iona à la mort d’Ecgfrith à Nechtansmere et à l’accession au trône. Les autres options attribuent ce départ à des événements qui concernent Wilfrid, Adomnán ou le pape, sans lien avec cette décision."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel lien l’article établit-il entre l’éducation d’Aldfrith et son goût pour le savoir ?",
+      "options": [
+        "Son goût pour le savoir l’a poussé à quitter l’Irlande pour Iona.",
+        "Son éducation celtique pourrait expliquer son intérêt pour le savoir.",
+        "Il a reçu une éducation celtique parce qu’il voulait devenir roi.",
+        "Son éducation celtique l’a empêché de correspondre avec Aldhelm."
+      ],
+      "answerIndex": 1,
+      "evidence": "Il grandit en Irlande et reçoit une éducation celtique, ce qui explique peut-être son goût pour le savoir.",
+      "explanation": "Le texte présente l’éducation celtique comme une explication possible, avec la nuance de peut-être, de son attrait pour le savoir. Les autres options inversent la cause, inventent un motif ou contredisent les correspondances mentionnées plus loin."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que fait Aldfrith après avoir exilé Wilfrid en 692 ?",
+      "options": [
+        "Il accepte de le rétablir sur ordre du pape Jean VI.",
+        "Il demande à Théodore de lever l’exil.",
+        "Il refuse de suivre la demande du pape Jean VI concernant son rétablissement.",
+        "Il divise lui-même le diocèse de Wilfrid."
+      ],
+      "answerIndex": 2,
+      "evidence": "Aldfrith exile Wilfrid en 692 et refuse ensuite d’obéir au pape Jean VI, qui demandait son rétablissement.",
+      "explanation": "Le texte indique qu’Aldfrith refuse d’obéir au pape, qui réclamait le rétablissement de Wilfrid. Les autres options lui attribuent au contraire une acceptation, une démarche auprès de Théodore ou une division du diocèse."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel rôle joue le paragraphe sur l’essor culturel de la Northumbrie ?",
+      "options": [
+        "Il illustre le développement culturel et artistique de la Northumbrie à cette période.",
+        "Il montre qu’Aldfrith a surtout été un roi guerrier.",
+        "Il explique pourquoi Aldfrith a été exilé par Wilfrid.",
+        "Il décrit la succession contestée après la mort d’Aldfrith."
+      ],
+      "answerIndex": 0,
+      "evidence": "La Northumbrie connaît alors un essor culturel remarquable, illustré par les Évangiles de Lindisfarne et le Codex Amiatinus.",
+      "explanation": "Ce passage sert à montrer la richesse culturelle et artistique de la période, avec des exemples de manuscrits et d’objets. Les autres options renvoient à la guerre, à l’exil de Wilfrid ou à la succession, qui sont traités ailleurs."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que se passe-t-il lors de la succession d’Aldfrith ?",
+      "options": [
+        "Osred règne immédiatement après Aldfrith sans opposition.",
+        "Eadwulf gouverne brièvement avant que les partisans d’Osred prennent le pouvoir.",
+        "Wilfrid devient roi pendant quelques mois.",
+        "Aldfrith désigne Eadwulf comme successeur avant sa mort."
+      ],
+      "answerIndex": 1,
+      "evidence": "Sa succession est contestée : Eadwulf règne quelques mois avant que les partisans d’Osred, jeune fils d’Aldfrith, ne prennent le pouvoir.",
+      "explanation": "Le texte précise que la succession est contestée et qu’Eadwulf règne peu de temps avant l’accession des partisans d’Osred. Les autres options suppriment la contestation, attribuent le trône à Wilfrid ou inventent une désignation par Aldfrith."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle idée principale l’article donne-t-il du règne d’Aldfrith ?",
+      "options": [
+        "Un règne surtout marqué par des conquêtes contre les Pictes.",
+        "Un règne sans importance culturelle, malgré sa longueur.",
+        "Un règne entièrement consacré au conflit avec Wilfrid.",
+        "Un règne érudit et surtout pacifique qui ouvre une période faste pour la Northumbrie."
+      ],
+      "answerIndex": 3,
+      "evidence": "Malgré cette fin incertaine, son règne ouvre un âge d’or pour la Northumbrie jusqu’à la fin du VIIIe siècle.",
+      "explanation": "L’article insiste sur le caractère surtout pacifique du règne, le soutien aux religieux, la réputation savante d’Aldfrith et l’essor culturel. Les autres options réduisent le règne à la guerre, à un manque d’importance culturelle ou au seul conflit avec Wilfrid."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿尔德弗里斯，诺森布里亚的博学国王",
+      "summary": "阿尔德弗里斯于685年至704年或705年任诺森布里亚国王，被呈现为一位博学君主，其和平统治促进了文化繁荣，尽管存在与教会的紧张关系和一场有争议的继承。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿尔德弗里斯是国王奥斯维乌与爱尔兰公主芬之子。",
+            "他在爱尔兰长大并接受凯尔特教育，这或许解释了他对知识的喜爱。",
+            "685年，在他的同父异母兄弟埃克弗里思于内赫坦斯米尔对抗皮克特人时阵亡后，他离开爱奥纳修道院成为国王。"
+          ]
+        },
+        {
+          "sentences": [
+            "他长达二十年的统治总体上和平，尽管697年或698年与皮克特人发生过一场战斗。",
+            "他必须面对主教威尔弗里德，后者拒绝接受狄奥多尔决定对其教区的划分。",
+            "阿尔德弗里斯于692年流放威尔弗里德，随后拒绝服从要求恢复其职位的教皇若望六世。"
+          ]
+        },
+        {
+          "sentences": [
+            "国王支持王国中的主要宗教人士，如林迪斯法恩的卡斯伯特和惠特比的艾尔弗莱德。",
+            "他与阿尔德海姆和阿多姆南通信，并让后者的《论圣地》流传。",
+            "比德和阿尔昆将他描述为极为博学的人，能够用一块地产换取一部宇宙志手稿。"
+          ]
+        },
+        {
+          "sentences": [
+            "诺森布里亚当时经历了显著的文化繁荣，林迪斯法恩福音书和阿米阿提努斯抄本即为例证。",
+            "阿尔德弗里斯似乎是第一位铸造斯凯塔的诺森布里亚国王，这是一种刻有他名字的小银币。",
+            "金银工艺品，如卡斯伯特十字架，也见证了这一时期艺术上的富饶。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿尔德弗里斯于704年或705年12月14日去世，可能是在德里菲尔德。",
+            "他的继承存在争议：埃德武尔夫统治了几个月，之后阿尔德弗里斯年幼的儿子奥斯雷德的支持者夺取了权力。",
+            "尽管结局不确定，他的统治为诺森布里亚开启了直至8世纪末的黄金时代。"
+          ]
+        }
+      ],
+      "glossary": {
+        "celtique": "凯尔特的；指与凯尔特文化或教会传统相关。",
+        "demi-frère": "同父异母或同母异父的兄弟。",
+        "Nechtansmere": "内赫坦斯米尔，685年皮克特人击败诺森布里亚军队的地点。",
+        "diocèse": "教区，主教管辖的区域。",
+        "exile": "流放，驱逐出领地或国家。",
+        "rétablissement": "恢复职位或地位；此处指恢复威尔弗里德的主教职位。",
+        "cosmographie": "宇宙志，描述世界或宇宙地理的著作。",
+        "sceattas": "斯凯塔，sceatta 的复数，指盎格鲁-撒克逊小银币。",
+        "orfèvrerie": "金银器工艺或金银制品。",
+        "succession": "继承，尤指王位继承。",
+        "contestée": "有争议的，受到争夺或质疑的。"
+      },
+      "questions": {
+        "q1": "证据句明确指出，685年埃克弗里思在内赫坦斯米尔对抗皮克特人时死亡后，阿尔德弗里斯离开爱奥纳修道院成为国王，因此正确情形是“在其同父异母兄弟于对抗皮克特人的战斗中死亡后”。第二项把流放威尔弗里德误作离开原因；第三项把与阿多姆南的通信或协议混入；第四项提到教皇若望六世召其回罗马，文中无此说。",
+        "q2": "证据句说他在爱尔兰长大并接受凯尔特教育，这或许解释了他对知识的喜爱，因此正确选项是“他的凯尔特教育可能解释了他对知识的兴趣”。第一项颠倒因果并虚构离开爱尔兰前往爱奥纳；第三项把教育说成是为了成为国王；第四项与后文他和阿尔德海姆通信相矛盾。",
+        "q3": "证据句说阿尔德弗里斯692年流放威尔弗里德，随后拒绝服从要求恢复威尔弗里德职位的教皇若望六世，因此正确选项是“他拒绝遵从教皇若望六世关于恢复其职位的要求”。第一项说接受恢复，与拒绝相反；第二项说请求狄奥多尔解除流放，文中无；第四项说他自己划分教区，文中划分由狄奥多尔决定且威尔弗里德拒绝。",
+        "q4": "该段以林迪斯法恩福音书、阿米阿提努斯抄本、斯凯塔银币和金银工艺品说明诺森布里亚当时文化艺术的繁荣，因此正确选项是“它说明这一时期诺森布里亚文化与艺术的发展”。其余选项分别把该段误解为证明尚武、解释威尔弗里德流放或描述继承争议，这些内容不在该段。",
+        "q5": "证据句说继承有争议：埃德武尔夫统治数月，随后阿尔德弗里斯年幼之子奥斯雷德的支持者掌权，因此正确选项是“埃德武尔夫短暂统治后，奥斯雷德的支持者掌权”。第一项说奥斯雷德立即无反对地继位，与争议和埃德武尔夫统治不符；第三项说威尔弗里德为王，文中无；第四项说阿尔德弗里斯指定埃德武尔夫，文中无。",
+        "q6": "文章反复强调其统治总体和平、支持宗教人士、阿尔德弗里斯博学以及诺森布里亚文化繁荣，结尾还称其开启黄金时代，因此正确选项是“一个博学且总体和平、为诺森布里亚开启繁荣时期的统治”。第一项把重点缩成对皮克特人的征服；第二项否认文化重要性；第三项把统治缩成与威尔弗里德的冲突，均不合全文主旨。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文章，阿尔德弗里斯在什么情况下离开爱奥纳修道院？",
+          "options": [
+            "在他的同父异母兄弟于对抗皮克特人的战斗中死亡后。",
+            "在被主教威尔弗里德流放后。",
+            "为了与阿多姆南签署协议。",
+            "因为教皇若望六世召他回罗马。"
+          ]
+        },
+        "q2": {
+          "prompt": "文章在阿尔德弗里斯的教育与他对知识的热爱之间建立了什么联系？",
+          "options": [
+            "他对知识的热爱促使他离开爱尔兰前往爱奥纳。",
+            "他的凯尔特教育可能解释了他对知识的兴趣。",
+            "他接受凯尔特教育是因为他想成为国王。",
+            "他的凯尔特教育使他无法与阿尔德海姆通信。"
+          ]
+        },
+        "q3": {
+          "prompt": "阿尔德弗里斯在692年流放威尔弗里德之后做了什么？",
+          "options": [
+            "他按照教皇若望六世的命令同意恢复其职位。",
+            "他请求狄奥多尔解除流放。",
+            "他拒绝遵从教皇若望六世关于恢复其职位的要求。",
+            "他亲自划分了威尔弗里德的教区。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于诺森布里亚文化繁荣的段落起什么作用？",
+          "options": [
+            "它说明这一时期诺森布里亚文化与艺术的发展。",
+            "它表明阿尔德弗里斯主要是一位战争国王。",
+            "它解释阿尔德弗里斯为何被威尔弗里德流放。",
+            "它描述阿尔德弗里斯死后有争议的继承。"
+          ]
+        },
+        "q5": {
+          "prompt": "阿尔德弗里斯继承时发生了什么？",
+          "options": [
+            "奥斯雷德在阿尔德弗里斯之后立即无反对地统治。",
+            "埃德武尔夫短暂统治后，奥斯雷德的支持者掌权。",
+            "威尔弗里德成为国王数月。",
+            "阿尔德弗里斯在死前指定埃德武尔夫为继承人。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章对阿尔德弗里斯的统治给出了什么主要观点？",
+          "options": [
+            "一个主要以对皮克特人的征服为标志的统治。",
+            "一个尽管持续时间长却无文化重要性的统治。",
+            "一个完全致力于与威尔弗里德冲突的统治。",
+            "一个博学且总体和平、为诺森布里亚开启繁荣时期的统治。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aldfrith",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=233529091",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "233529091"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

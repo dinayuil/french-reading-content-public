@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-06-autostabilisation-a2",
+  "title": "L'autostabilisation en informatique",
+  "level": "A2",
+  "theme": "technologie",
+  "date": "2026-12-06",
+  "summary": "L'autostabilisation permet à un système informatique de revenir seul à un bon fonctionnement après une panne. Dijkstra a défini ce concept en 1974.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'autostabilisation est une propriété des systèmes répartis.",
+        "Ces systèmes utilisent plusieurs machines qui communiquent entre elles.",
+        "Après une erreur, le système revient seul à un bon fonctionnement.",
+        "Ce retour se fait en un nombre fini d'étapes."
+      ]
+    },
+    {
+      "sentences": [
+        "Dijkstra a défini ce concept en 1974.",
+        "On l'utilise dans les réseaux, les capteurs et les satellites.",
+        "Dans ces cas, un humain ne peut pas toujours intervenir."
+      ]
+    },
+    {
+      "sentences": [
+        "Un réseau de capteurs est un ensemble de petites machines autonomes.",
+        "Chaque capteur a un petit processeur, une mémoire, une batterie et une radio.",
+        "Il peut aussi mesurer la température ou l'humidité.",
+        "Le réseau rassemble les mesures pour donner un résultat global."
+      ]
+    },
+    {
+      "sentences": [
+        "Les capteurs peuvent surveiller une forêt contre les incendies.",
+        "Ils peuvent aussi détecter des ennemis ou observer des animaux.",
+        "Mais leur batterie est limitée et ils sont souvent fixes."
+      ]
+    },
+    {
+      "sentences": [
+        "Le réseau doit être autonome.",
+        "Les capteurs échangent leurs informations sans intervention.",
+        "Un capteur peut tomber en panne ou de nouveaux capteurs peuvent arriver.",
+        "Des algorithmes autostabilisants résolvent des problèmes de base.",
+        "Ils gèrent les moments où un seul capteur parle, les messages et les pannes.",
+        "L'autostabilisation aide le réseau à se corriger seul."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autostabilisation"
+    },
+    {
+      "term": "systèmes répartis"
+    },
+    {
+      "term": "Dijkstra"
+    },
+    {
+      "term": "autonomes"
+    },
+    {
+      "term": "processeur"
+    },
+    {
+      "term": "mémoire"
+    },
+    {
+      "term": "batterie"
+    },
+    {
+      "term": "radio"
+    },
+    {
+      "term": "humidité"
+    },
+    {
+      "term": "algorithmes autostabilisants"
+    },
+    {
+      "term": "pannes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel est le sujet principal du texte ?",
+      "options": [
+        "La vie de Dijkstra en 1974.",
+        "Le rôle des humains dans les satellites.",
+        "Une propriété qui aide un système à se corriger seul.",
+        "La construction de petites batteries pour les capteurs."
+      ],
+      "answerIndex": 2,
+      "evidence": "L'autostabilisation est une propriété des systèmes répartis.",
+      "explanation": "Le texte présente l'autostabilisation et montre comment elle permet à un réseau de capteurs de se corriger seul. Les autres options ne portent que sur un détail ou sur un point absent."
+    },
+    {
+      "id": "q2",
+      "prompt": "De quoi un capteur est-il équipé dans le texte ?",
+      "options": [
+        "D'un petit calculateur, de la mémoire, d'une pile et d'un moyen de communication.",
+        "D'un grand écran, d'un clavier, d'une prise et d'un câble réseau.",
+        "D'un moteur, d'une caméra, d'un haut-parleur et d'une antenne GPS.",
+        "D'un disque dur, d'un ventilateur, d'une lampe et d'un bouton."
+      ],
+      "answerIndex": 0,
+      "evidence": "Chaque capteur a un petit processeur, une mémoire, une batterie et une radio.",
+      "explanation": "Le texte décrit les éléments de base d’un capteur : capacité de calcul, stockage, alimentation et communication. Les autres listes ajoutent des pièces non mentionnées ou remplacent ces éléments."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle limite des capteurs le texte signale-t-il ?",
+      "options": [
+        "Ils coûtent trop cher et sont trop grands.",
+        "Leur pile dure peu et ils restent au même endroit.",
+        "Ils mesurent seulement la température et pas l'humidité.",
+        "Ils ne peuvent pas communiquer entre eux."
+      ],
+      "answerIndex": 1,
+      "evidence": "Mais leur batterie est limitée et ils sont souvent fixes.",
+      "explanation": "Le passage oppose les usages des capteurs à deux contraintes : l’énergie disponible et l’immobilité. Les autres options ne sont pas présentées comme des limites dans le texte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que font les algorithmes autostabilisants dans le réseau ?",
+      "options": [
+        "Ils fabriquent de nouvelles batteries pour tous les capteurs.",
+        "Ils empêchent les capteurs de mesurer l'humidité.",
+        "Ils remplacent les humains dans la surveillance de la forêt.",
+        "Ils règlent des problèmes simples du réseau."
+      ],
+      "answerIndex": 3,
+      "evidence": "Des algorithmes autostabilisants résolvent des problèmes de base.",
+      "explanation": "Le texte dit que ces algorithmes traitent des problèmes de base, puis cite la gestion de la parole d’un capteur, des messages et des pannes. Les autres options ne correspondent pas à leur rôle."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "计算机科学中的自稳定",
+      "summary": "自稳定使计算机系统在发生故障后能够自行恢复正常运行。Dijkstra 于1974年定义了这一概念。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "自稳定是分布式系统的一种性质。",
+            "这些系统使用多台相互通信的机器。",
+            "发生错误后，系统会自行恢复到正常运行状态。",
+            "这种恢复通过有限个步骤完成。"
+          ]
+        },
+        {
+          "sentences": [
+            "Dijkstra 于1974年定义了这一概念。",
+            "它被用于网络、传感器和卫星。",
+            "在这些情况下，人并不总能进行干预。"
+          ]
+        },
+        {
+          "sentences": [
+            "传感器网络是一组小型自治机器。",
+            "每个传感器都有小型处理器、存储器、电池和无线电装置。",
+            "它还可以测量温度或湿度。",
+            "网络汇集这些测量值以给出整体结果。"
+          ]
+        },
+        {
+          "sentences": [
+            "传感器可以监测森林火灾。",
+            "它们还可以探测敌人或观察动物。",
+            "但它们的电池有限，而且常常固定不动。"
+          ]
+        },
+        {
+          "sentences": [
+            "网络必须能够自治。",
+            "传感器在无需干预的情况下交换信息。",
+            "某个传感器可能发生故障，或者可能有新传感器加入。",
+            "自稳定算法解决一些基础问题。",
+            "它们管理只有一个传感器发言的时刻、消息以及故障。",
+            "自稳定帮助网络自行纠正。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autostabilisation": "系统在发生故障后无需外部干预，通过有限步骤自行恢复到正常状态的性质。",
+        "systèmes répartis": "由多台相互通信的机器共同完成任务的计算机系统。",
+        "Dijkstra": "艾兹格·迪杰斯特拉，计算机科学家，1974年提出自稳定概念。",
+        "autonomes": "能独立工作、无需人工持续干预的。",
+        "processeur": "计算机中执行指令和处理数据的核心部件。",
+        "mémoire": "用于存储数据和程序的部件。",
+        "batterie": "为设备提供电能的电池或电源。",
+        "radio": "用于无线发送和接收信息的通信装置。",
+        "humidité": "空气中或环境中的水分含量。",
+        "algorithmes autostabilisants": "即使网络出现故障或变化，也能使系统自行恢复到正确状态的一类算法。",
+        "pannes": "设备或系统不能正常工作的故障。"
+      },
+      "questions": {
+        "q1": "文章开篇把自稳定定义为分布式系统的一种性质，并说明系统出错后无需人工介入即可恢复，随后用传感器网络举例说明这种自我纠正。Dijkstra 的1974年定义只是引入细节；卫星中的人类作用、小电池制造都不是全文中心，故第一项、第二项和第四项只涉及局部或未出现的内容。",
+        "q2": "文中列举每个传感器的基本组成：小型处理器负责计算，存储器保存数据，电池供电，无线电用于通信；这与第一项对应。第二项像普通电脑外设，第三项和第四项加入马达、摄像头、GPS、硬盘、风扇等文中未说传感器必备的部件，因此不对。",
+        "q3": "文中在讲完传感器可监测火灾、敌人或动物后，用“但是”指出能量受限并且常常固定不动；这对应第二项的续航短与位置固定。第一项的成本和尺寸、第三项的只能测温、第四项不能通信都没有被说成限制，且文中明确提到可测湿度并交换信息。",
+        "q4": "文中说自稳定算法解决“基础问题”，接着说明它们处理单个传感器发言的时机、消息和故障，也就是维持网络基本运行。第四项概括了这种作用。制造电池、阻止测湿、取代人类监测都不是文中给这些算法安排的任务，因此前三项不对。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "Dijkstra 在1974年的生活。",
+            "人类在卫星中的作用。",
+            "一种帮助系统自行纠正的性质。",
+            "为传感器制造小电池。"
+          ]
+        },
+        "q2": {
+          "prompt": "文中说传感器配备了什么？",
+          "options": [
+            "小型处理器、存储器、电池和通信装置。",
+            "大屏幕、键盘、插座和网线。",
+            "发动机、摄像头、扬声器和 GPS 天线。",
+            "硬盘、风扇、灯和按钮。"
+          ]
+        },
+        "q3": {
+          "prompt": "文中指出了传感器的什么限制？",
+          "options": [
+            "它们太贵而且太大。",
+            "它们的电池续航短，而且固定在同一位置。",
+            "它们只测量温度而不测量湿度。",
+            "它们之间不能通信。"
+          ]
+        },
+        "q4": {
+          "prompt": "自稳定算法在网络中做什么？",
+          "options": [
+            "它们为所有传感器制造新电池。",
+            "它们阻止传感器测量湿度。",
+            "它们在森林监测中取代人类。",
+            "它们解决网络中的简单问题。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Autostabilisation",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=237231703",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "237231703"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

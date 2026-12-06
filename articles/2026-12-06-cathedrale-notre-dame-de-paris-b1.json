@@ -1,0 +1,298 @@
+{
+  "id": "2026-12-06-cathedrale-notre-dame-de-paris-b1",
+  "title": "Notre-Dame de Paris, une cathédrale au cœur de l’histoire",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-12-06",
+  "summary": "Notre-Dame de Paris est une cathédrale célèbre au cœur de Paris. Elle a connu une longue histoire, un grand incendie en 2019 et une réouverture en 2024.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cathédrale Notre-Dame de Paris se trouve sur l’île de la Cité, au centre de Paris.",
+        "Elle est appelée Notre-Dame et parfois « la vieille dame » par les Parisiens.",
+        "Son architecture est romano-gothique.",
+        "Elle est le siège de l’archidiocèse de Paris."
+      ]
+    },
+    {
+      "sentences": [
+        "Maurice de Sully, évêque de Paris, a voulu construire une cathédrale dédiée à la Vierge Marie.",
+        "Le chantier a commencé vers 1160 et la cathédrale est achevée environ cent soixante-dix ans plus tard.",
+        "Elle est célèbre dans le monde entier grâce à son architecture et au roman de Victor Hugo.",
+        "Devant la cathédrale, une marque indique le Kilomètre zéro des routes de France."
+      ]
+    },
+    {
+      "sentences": [
+        "Notre-Dame est liée à de nombreux moments de l’histoire de France.",
+        "Par exemple, Napoléon Ier y a été sacré en 1804.",
+        "La cathédrale a aussi accueilli les funérailles de plusieurs présidents de la République.",
+        "Pendant la Révolution française, elle a été gravement endommagée."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans la nuit du 15 au 16 avril 2019, un incendie a détruit une partie de la toiture et la flèche.",
+        "Les pompiers ont sauvé des reliques importantes et le grand orgue.",
+        "Le président Emmanuel Macron a annoncé vouloir reconstruire la cathédrale en cinq ans.",
+        "Les dégâts ont été très importants."
+      ]
+    },
+    {
+      "sentences": [
+        "La cathédrale a été restaurée à l’identique.",
+        "Sa réouverture a eu lieu le 7 décembre 2024.",
+        "Aujourd’hui, Notre-Dame reste le monument le plus visité de France, avec vingt millions de visiteurs par an."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "archidiocèse"
+    },
+    {
+      "term": "romano-gothique"
+    },
+    {
+      "term": "chantier"
+    },
+    {
+      "term": "sacré"
+    },
+    {
+      "term": "funérailles"
+    },
+    {
+      "term": "endommagée"
+    },
+    {
+      "term": "toiture"
+    },
+    {
+      "term": "flèche"
+    },
+    {
+      "term": "reliques"
+    },
+    {
+      "term": "réouverture"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "D’après le texte, comment peut-on décrire l’emplacement de Notre-Dame ?",
+      "options": [
+        "Sur une île située au centre de Paris, appelée l’île de la Cité.",
+        "Sur une île en périphérie de Paris, appelée l’île de la Cité.",
+        "Au centre de Paris, mais sur la rive droite de la Seine.",
+        "Près du Kilomètre zéro, en dehors de Paris."
+      ],
+      "answerIndex": 0,
+      "evidence": "La cathédrale Notre-Dame de Paris se trouve sur l’île de la Cité, au centre de Paris.",
+      "explanation": "L’article situe l’édifice au milieu de la capitale, sur l’île de la Cité ; les autres choix le déplacent ou contredisent cette indication."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel effet la Révolution française a-t-elle eu sur Notre-Dame, d’après le texte ?",
+      "options": [
+        "Elle a accueilli le sacre de Napoléon Ier.",
+        "Elle a subi de graves dommages.",
+        "Elle a été restaurée à l’identique.",
+        "Elle a accueilli les funérailles de plusieurs présidents."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pendant la Révolution française, elle a été gravement endommagée.",
+      "explanation": "Le passage associe cette période à des dommages importants pour l’édifice. Les autres choix concernent d’autres événements ou la restauration, pas la Révolution."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le rôle du troisième paragraphe dans le texte ?",
+      "options": [
+        "Il explique comment la cathédrale a été construite au Moyen Âge.",
+        "Il décrit les dégâts causés par l’incendie de 2019.",
+        "Il donne des exemples de moments historiques associés à Notre-Dame.",
+        "Il présente les raisons pour lesquelles Victor Hugo a écrit son roman."
+      ],
+      "answerIndex": 2,
+      "evidence": "Notre-Dame est liée à de nombreux moments de l’histoire de France.",
+      "explanation": "Ce paragraphe annonce le lien entre l’édifice et l’histoire de France, puis en donne plusieurs exemples. Il ne traite ni de la construction, ni de l’incendie, ni du roman de Hugo."
+    },
+    {
+      "id": "q5",
+      "prompt": "Combien de temps le chantier de Notre-Dame a-t-il duré environ, d’après le texte ?",
+      "options": [
+        "Environ soixante ans.",
+        "Environ cent ans.",
+        "Environ cent soixante-dix ans.",
+        "Environ deux cent cinquante ans."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le chantier a commencé vers 1160 et la cathédrale est achevée environ cent soixante-dix ans plus tard.",
+      "explanation": "L’article indique que l’achèvement arrive environ cent soixante-dix ans après le début des travaux. Les autres durées ne correspondent pas à cet écart."
+    },
+    {
+      "id": "q6",
+      "prompt": "Pourquoi Notre-Dame est-elle célèbre dans le monde entier, selon le texte ?",
+      "options": [
+        "Pour le sacre de Napoléon et le Kilomètre zéro.",
+        "Pour son architecture et le roman de Victor Hugo.",
+        "Pour sa réouverture en 2024 et son grand orgue.",
+        "Pour les funérailles des présidents et l’incendie de 2019."
+      ],
+      "answerIndex": 1,
+      "evidence": "Elle est célèbre dans le monde entier grâce à son architecture et au roman de Victor Hugo.",
+      "explanation": "L’article relie la renommée mondiale de l’édifice à deux éléments : son architecture et l’œuvre de Victor Hugo. Les autres choix citent des faits présents dans le texte, mais pas comme raisons de cette renommée."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "巴黎圣母院：一座处于历史中心的大教堂",
+      "summary": "巴黎圣母院是巴黎市中心一座著名的大教堂。它有着悠久的历史，经历了2019年的大火，并于2024年重新开放。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "巴黎圣母院大教堂位于巴黎市中心的西岱岛上。",
+            "它被称为圣母院，有时也被巴黎人称作“老妇人”。",
+            "它的建筑风格是罗曼-哥特式。",
+            "它是巴黎总教区的主教座堂。"
+          ]
+        },
+        {
+          "sentences": [
+            "巴黎主教莫里斯·德·苏利想建造一座献给圣母玛利亚的大教堂。",
+            "工程约于1160年开始，大教堂在大约一百七十年后完工。",
+            "它因建筑和维克多·雨果的小说而闻名全世界。",
+            "在大教堂前，有一个标志标示法国公路的“零公里”点。"
+          ]
+        },
+        {
+          "sentences": [
+            "圣母院与法国历史上的许多时刻相关联。",
+            "例如，拿破仑一世于1804年在此加冕。",
+            "这座大教堂还承办了多位共和国总统的葬礼。",
+            "在法国大革命期间，它遭到严重损坏。"
+          ]
+        },
+        {
+          "sentences": [
+            "2019年4月15日至16日夜间，一场大火摧毁了部分屋顶和尖塔。",
+            "消防员抢救出了重要圣物和大管风琴。",
+            "总统埃马纽埃尔·马克龙宣布希望在五年内重建大教堂。",
+            "损失非常严重。"
+          ]
+        },
+        {
+          "sentences": [
+            "大教堂已按原样修复。",
+            "它于2024年12月7日重新开放。",
+            "如今，圣母院仍是法国参观人数最多的古迹，每年有两千万游客。"
+          ]
+        }
+      ],
+      "glossary": {
+        "archidiocèse": "总教区（天主教中由总主教管辖的教区；此处指巴黎总教区）。",
+        "romano-gothique": "罗曼-哥特式（融合罗曼式和哥特式特征的建筑风格）。",
+        "chantier": "工地；工程（此处指建造大教堂的施工工程）。",
+        "sacré": "祝圣；加冕（此处指拿破仑一世在圣母院举行的加冕礼）。",
+        "funérailles": "葬礼。",
+        "endommagée": "受损的；被损坏的（指建筑遭到严重破坏）。",
+        "toiture": "屋顶；屋面。",
+        "flèche": "尖塔；教堂尖顶。",
+        "reliques": "圣物；遗物（宗教中受敬礼的圣者遗骸或遗物）。",
+        "réouverture": "重新开放。"
+      },
+      "questions": {
+        "q1": "文中明确说圣母院位于巴黎市中心的西岱岛；第一项把这一位置表述为“巴黎市中心的一座岛，即西岱岛”，与原文一致。第二项把岛说成在巴黎边缘，第三项说在塞纳河右岸而非岛上，第四项说在巴黎之外，均与原文冲突。",
+        "q2": "文中说在法国大革命期间圣母院遭到严重损坏；第二项“遭受了严重的损坏”是对这一结果的概括。第一项是拿破仑加冕，第三项是后来按原样修复，第四项是总统葬礼，都不是法国大革命造成的影响。",
+        "q3": "第三段开头指出圣母院与法国历史的许多时刻相连，随后举拿破仑加冕、总统葬礼和革命破坏等例子；因此其作用是给出相关历史时刻的例子。第一项讲中世纪建造，第二项讲2019年火灾，第四项讲雨果写小说的原因，均非该段内容。",
+        "q5": "文中说工程约1160年开始，大教堂约一百七十年后完工；因此持续时间约为一百七十年，第三项符合。其余六十年、一百年、二百五十年都不符合原文给出的时间差。",
+        "q6": "文中把世界闻名的原因归于两点：建筑和维克多·雨果的小说；第二项准确概括这两点。第一项、第三项、第四项提到的事实虽见于文中，但并非文中给出的世界闻名原因。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文本，可以怎样描述圣母院的位置？",
+          "options": [
+            "位于巴黎市中心的一座岛上，这座岛叫西岱岛。",
+            "位于巴黎边缘的一座岛上，这座岛叫西岱岛。",
+            "在巴黎市中心，但在塞纳河右岸。",
+            "在零公里标附近，但在巴黎之外。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，法国大革命对圣母院造成了什么影响？",
+          "options": [
+            "它见证了拿破仑一世的加冕。",
+            "它遭受了严重的损坏。",
+            "它被按原样修复。",
+            "它承办了多位总统的葬礼。"
+          ]
+        },
+        "q3": {
+          "prompt": "第三段在文中起什么作用？",
+          "options": [
+            "它解释了大教堂在中世纪是如何建造的。",
+            "它描述了2019年火灾造成的损坏。",
+            "它举出了与圣母院相关的历史时刻的例子。",
+            "它介绍了维克多·雨果写小说的原因。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，圣母院的工程大约持续了多久？",
+          "options": [
+            "大约六十年。",
+            "大约一百年。",
+            "大约一百七十年。",
+            "大约二百五十年。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，圣母院为什么闻名全世界？",
+          "options": [
+            "因为拿破仑加冕和零公里标。",
+            "因为它的建筑和维克多·雨果的小说。",
+            "因为它在2024年重新开放及其大管风琴。",
+            "因为总统们的葬礼和2019年火灾。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame de Paris",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2734738&title=Cath%C3%A9drale%20Notre-Dame%20de%20Paris",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "2734738"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-06-cathedrale-notre-dame-de-paris-b1-4cea8b75f1cf.jpg",
+    "alt": "Fire in the roof of Notre Dame photographed from Square René-Viviani at 19:51.",
+    "author": "LeLaisserPasserA38",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incendie_Notre_Dame_de_Paris.jpg?oldid=1302217678",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 288255,
+    "sha256": "4cea8b75f1cf7a95363a4ab05de94214686865012202f137f7ace5f994cfa60b",
+    "fileRevisionId": "1302217678",
+    "retrievedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "id": "2026-12-06-autostabilisation",
+  "title": "L’autostabilisation des systèmes répartis",
+  "level": "B2",
+  "theme": "technologie",
+  "date": "2026-12-06",
+  "summary": "L’autostabilisation permet à un système réparti de retrouver seul un fonctionnement correct après une perturbation, sans intervention humaine, grâce à des algorithmes conçus pour tolérer des défaillances transitoires.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’autostabilisation est une propriété des systèmes répartis, composés de plusieurs machines qui communiquent entre elles.",
+        "Lorsque le système est mal initialisé ou perturbé, il doit revenir automatiquement à un fonctionnement correct en un nombre fini d’étapes de calcul.",
+        "Cette notion a été définie par Edsger Dijkstra en 1974.",
+        "Elle est surtout étudiée en informatique théorique, mais elle concerne aussi les réseaux informatiques, les réseaux de capteurs et les systèmes critiques comme les satellites."
+      ]
+    },
+    {
+      "sentences": [
+        "Un réseau de capteurs sans fil rassemble de petites machines autonomes dotées d’un microprocesseur, de mémoire, d’une batterie et d’un émetteur-récepteur radio.",
+        "Leur puissance de calcul et leur énergie sont limitées, ce qui réduit la portée de leurs communications.",
+        "Ces capteurs peuvent surveiller une forêt contre les incendies, détecter des ennemis dans une zone de conflit ou observer des animaux sans les perturber.",
+        "Pour être utile, un tel réseau doit fonctionner sans intervention humaine et récupérer automatiquement après une panne ou l’ajout de nouveaux capteurs."
+      ]
+    },
+    {
+      "sentences": [
+        "Des algorithmes autostabilisants peuvent résoudre des problèmes propres à ces réseaux, comme le multiplexage temporel ou la communication par diffusion orientée.",
+        "Ils permettent aussi de traiter des questions classiques telles que la coloration de graphe, l’arbre couvrant ou la synchronisation d’horloges.",
+        "Dans les réseaux mobiles, les capteurs peuvent être placés sur des animaux afin d’étudier leur comportement sans trop le modifier.",
+        "La recherche étudie également le comptage autostabilisant, qui consiste à déterminer le nombre de capteurs présents dans le système."
+      ]
+    },
+    {
+      "sentences": [
+        "Dijkstra a présenté en 1974 trois algorithmes fondés sur l’anneau à jeton, qui organise l’exclusion mutuelle entre processus.",
+        "Si des jetons supplémentaires apparaissent, le système doit éliminer les jetons en trop et conserver un seul jeton.",
+        "La preuve de correction de cet algorithme a été publiée en 1986.",
+        "En 2007, une équipe a montré que cet algorithme se stabilise en O(n²) étapes."
+      ]
+    },
+    {
+      "sentences": [
+        "L’article de Dijkstra est longtemps resté peu connu, jusqu’à ce que Leslie Lamport le mentionne en 1984 lors de la conférence PODC.",
+        "L’autostabilisation est ensuite devenue un sujet important de l’algorithmique répartie, avec des thèses, des cours et des conférences dédiées.",
+        "Le livre Self-Stabilization de Shlomi Dolev paraît en 2000.",
+        "Dijkstra reçoit en 2002 le prix PODC de l’article influent, prix renommé en son honneur l’année suivante."
+      ]
+    },
+    {
+      "sentences": [
+        "Plusieurs variantes renforcent ou relâchent la définition de base, notamment la pseudo-stabilisation, la superstabilisation et la stabilisation instantanée.",
+        "La pseudo-stabilisation exige qu’une tâche abstraite soit réalisée, sans imposer exactement les mêmes exécutions légitimes.",
+        "La superstabilisation traite les changements de topologie comme des événements spéciaux.",
+        "Enfin, des algorithmes probabilistes, étudiés par Ted Herman en 1990, permettent de dépasser certaines limites des algorithmes déterministes."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autostabilisation"
+    },
+    {
+      "term": "initialisé"
+    },
+    {
+      "term": "multiplexage temporel"
+    },
+    {
+      "term": "diffusion orientée"
+    },
+    {
+      "term": "coloration de graphe"
+    },
+    {
+      "term": "arbre couvrant"
+    },
+    {
+      "term": "synchronisation d’horloges"
+    },
+    {
+      "term": "comptage autostabilisant"
+    },
+    {
+      "term": "exclusion mutuelle"
+    },
+    {
+      "term": "pseudo-stabilisation"
+    },
+    {
+      "term": "superstabilisation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la portée des communications d’un réseau de capteurs sans fil est-elle réduite ?",
+      "options": [
+        "Parce que les capteurs doivent surveiller une forêt contre les incendies.",
+        "Parce que leur émetteur-récepteur radio organise l’exclusion mutuelle.",
+        "Parce que leur puissance de calcul et leur énergie sont limitées.",
+        "Parce que l’ajout de nouveaux capteurs supprime les pannes."
+      ],
+      "answerIndex": 2,
+      "evidence": "Leur puissance de calcul et leur énergie sont limitées, ce qui réduit la portée de leurs communications.",
+      "explanation": "Le texte relie directement la portée réduite aux limites de puissance de calcul et d’énergie ; les autres options déplacent la cause vers une application, une fonction ou un effet inverse."
+    },
+    {
+      "id": "q4",
+      "prompt": "Dans les trois algorithmes présentés par Dijkstra en 1974, qu’organise l’anneau à jeton ?",
+      "options": [
+        "La synchronisation d’horloges entre capteurs.",
+        "Le comptage autostabilisant des capteurs présents.",
+        "La coloration de graphe dans les réseaux mobiles.",
+        "L’exclusion mutuelle entre processus."
+      ],
+      "answerIndex": 3,
+      "evidence": "Dijkstra a présenté en 1974 trois algorithmes fondés sur l’anneau à jeton, qui organise l’exclusion mutuelle entre processus.",
+      "explanation": "La phrase attribue explicitement à l’anneau à jeton l’organisation de l’exclusion mutuelle ; les autres notions sont citées ailleurs comme problèmes ou applications."
+    },
+    {
+      "id": "q5",
+      "prompt": "En quelle année la preuve de correction de l’algorithme fondé sur l’anneau à jeton a-t-elle été publiée ?",
+      "options": [
+        "1974",
+        "1984",
+        "1986",
+        "2007"
+      ],
+      "answerIndex": 2,
+      "evidence": "La preuve de correction de cet algorithme a été publiée en 1986.",
+      "explanation": "Le texte associe la publication de la preuve de correction à l’année 1986 ; 1974 concerne la présentation des algorithmes, 1984 la mention par Lamport et 2007 la stabilisation en O(n²)."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel effet la mention de l’article de Dijkstra par Leslie Lamport en 1984 a-t-elle eu, d’après le texte ?",
+      "options": [
+        "Elle a mis fin à une période où cet article restait peu connu.",
+        "Elle a prouvé que l’algorithme se stabilise en O(n²) étapes.",
+        "Elle a renommé le prix PODC en l’honneur de Dijkstra.",
+        "Elle a introduit la pseudo-stabilisation dans les réseaux de capteurs."
+      ],
+      "answerIndex": 0,
+      "evidence": "L’article de Dijkstra est longtemps resté peu connu, jusqu’à ce que Leslie Lamport le mentionne en 1984 lors de la conférence PODC.",
+      "explanation": "La phrase indique que l’article est resté peu connu jusqu’à cette mention, ce qui suggère qu’elle a contribué à le faire connaître ; les autres options attribuent à Lamport des événements distincts."
+    },
+    {
+      "id": "q8",
+      "prompt": "Pourquoi le texte souligne-t-il qu’un réseau de capteurs doit fonctionner sans intervention humaine et se rétablir après un incident ?",
+      "options": [
+        "Parce que ces conditions sont nécessaires pour que le réseau remplisse réellement sa mission.",
+        "Parce que ces conditions permettent de réduire la puissance de calcul des capteurs.",
+        "Parce que ces conditions remplacent la surveillance d’une forêt par un comptage de capteurs.",
+        "Parce que ces conditions imposent l’emploi d’un anneau à jeton dans le réseau."
+      ],
+      "answerIndex": 0,
+      "evidence": "Pour être utile, un tel réseau doit fonctionner sans intervention humaine et récupérer automatiquement après une panne ou l’ajout de nouveaux capteurs.",
+      "explanation": "Le texte présente l’autonomie et le rétablissement automatique comme des conditions d’utilité du réseau ; les autres options attribuent à ces exigences des effets ou des moyens qui ne sont pas énoncés."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "分布式系统的自稳定性",
+      "summary": "自稳定使分布式系统在受到扰动后无需人工干预即可自行恢复正常运行，这得益于为容忍瞬态故障而设计的算法。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "自稳定是分布式系统的一种性质，这类系统由多台相互通信的机器组成。",
+            "当系统初始化不当或受到扰动时，它必须在有限个计算步骤内自动恢复到正确运行状态。",
+            "这一概念由 Edsger Dijkstra 于 1974 年定义。",
+            "它主要在理论计算机科学中研究，但也涉及计算机网络、传感器网络以及卫星等关键系统。"
+          ]
+        },
+        {
+          "sentences": [
+            "无线传感器网络由许多小型自主机器组成，这些机器配有微处理器、存储器、电池和无线电收发器。",
+            "它们的计算能力和能量有限，这降低了其通信范围。",
+            "这些传感器可以监测森林火灾、探测冲突区域中的敌人，或在不干扰动物的情况下观察动物。",
+            "为了有用，这样的网络必须无需人工干预即可运行，并在发生故障或新增传感器后自动恢复。"
+          ]
+        },
+        {
+          "sentences": [
+            "自稳定算法可以解决这些网络特有的问题，例如时分复用或有向扩散通信。",
+            "它们也可以处理图着色、生成树或时钟同步等经典问题。",
+            "在移动网络中，传感器可以安装在动物身上，以便在不使其行为发生太大改变的情况下研究其行为。",
+            "研究还涉及自稳定计数，即确定系统中存在的传感器数量。"
+          ]
+        },
+        {
+          "sentences": [
+            "Dijkstra 于 1974 年提出了三种基于令牌环的算法，令牌环组织进程之间的互斥。",
+            "如果出现多余的令牌，系统必须消除多余令牌并只保留一个令牌。",
+            "该算法的正确性证明于 1986 年发表。",
+            "2007 年，一个团队证明该算法在 O(n²) 步内稳定。"
+          ]
+        },
+        {
+          "sentences": [
+            "Dijkstra 的文章长期鲜为人知，直到 Leslie Lamport 于 1984 年在 PODC 会议上提到它。",
+            "此后，自稳定成为分布式算法的一个重要主题，并出现了相关博士论文、课程和专门会议。",
+            "Shlomi Dolev 的著作 Self-Stabilization 于 2000 年出版。",
+            "Dijkstra 于 2002 年获得 PODC 有影响力文章奖，该奖于次年以他的名字重新命名。"
+          ]
+        },
+        {
+          "sentences": [
+            "若干变体强化或放宽了基本定义，尤其是伪稳定、超级稳定和瞬时稳定。",
+            "伪稳定要求完成某个抽象任务，而不要求完全相同的合法执行。",
+            "超级稳定将拓扑变化视为特殊事件。",
+            "最后，Ted Herman 于 1990 年研究的概率算法可以突破确定性算法的某些限制。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autostabilisation": "分布式系统在受到扰动或初始化不当后，无需人工干预即可在有限步骤内自行恢复正确运行的性质。",
+        "initialisé": "指系统或进程的初始状态已被设置；初始化不当即初始状态有误。",
+        "multiplexage temporel": "让多个通信或任务按时间片轮流使用同一资源的技术。",
+        "diffusion orientée": "将消息按特定方向或目标范围传播的通信方式。",
+        "coloration de graphe": "给图的顶点分配颜色，使相邻顶点颜色不同的经典问题。",
+        "arbre couvrant": "连接图中所有顶点且不含环的树形子图。",
+        "synchronisation d’horloges": "使分布式系统中各节点的时钟保持一致或可比较。",
+        "comptage autostabilisant": "在可能发生扰动的情况下仍能自行恢复并确定系统中传感器数量的计算任务。",
+        "exclusion mutuelle": "保证多个进程不会同时进入临界区、从而避免并发冲突的机制。",
+        "pseudo-stabilisation": "一种放宽的自稳定变体：要求完成抽象任务，但不要求合法执行与基本定义完全一致。",
+        "superstabilisation": "一种自稳定变体，把拓扑变化等当作特殊事件来处理。"
+      },
+      "questions": {
+        "q2": "文中把通信范围缩小直接归因于计算能力和能量有限；监测森林火灾只是应用场景，无线电收发器并非用来组织互斥，新增传感器也不会消除故障，因此这三项都不是原因。",
+        "q4": "原句明确说令牌环组织进程之间的互斥；时钟同步、自稳定计数和图着色在文中是其他问题或应用，并非此处令牌环的功能。",
+        "q5": "文中明确把该算法正确性证明的发表年份定为 1986 年；1974 年是提出算法的年份，1984 年是 Lamport 提及文章的年份，2007 年是证明 O(n²) 稳定的年份。",
+        "q6": "句子说 Dijkstra 的文章长期鲜为人知，直到 Lamport 于 1984 年提及它，因此这次提及对应的是结束其鲜为人知阶段、推动其被认识；O(n²) 稳定、奖项改名和伪稳定分别属于其他段落的事件。",
+        "q8": "文中把无需人工干预和自动恢复说成网络“为了有用”所必需的条件，也就是说自主性关系到任务能否实际完成；降低计算能力、用计数替代监测、强制采用令牌环都不是该句所表达的目的。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么无线传感器网络的通信范围会缩小？",
+          "options": [
+            "因为传感器必须监测森林火灾。",
+            "因为它们的无线电收发器负责组织进程间的互斥。",
+            "因为它们的计算能力和能量有限。",
+            "因为添加新传感器会消除故障。"
+          ]
+        },
+        "q4": {
+          "prompt": "在 Dijkstra 于 1974 年提出的三种算法中，令牌环组织什么？",
+          "options": [
+            "传感器之间的时钟同步。",
+            "对现有传感器进行自稳定计数。",
+            "移动网络中的图着色。",
+            "进程之间的互斥。"
+          ]
+        },
+        "q5": {
+          "prompt": "基于令牌环的算法的正确性证明发表于哪一年？",
+          "options": [
+            "1974",
+            "1984",
+            "1986",
+            "2007"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，Leslie Lamport 于 1984 年提到 Dijkstra 的文章产生了什么效果？",
+          "options": [
+            "它结束了这篇文章长期鲜为人知的阶段。",
+            "它证明了该算法在 O(n²) 步内稳定。",
+            "它把 PODC 奖以 Dijkstra 的名字重新命名。",
+            "它把伪稳定引入传感器网络。"
+          ]
+        },
+        "q8": {
+          "prompt": "为什么文本强调传感器网络必须无需人工干预运行，并在发生故障后恢复？",
+          "options": [
+            "因为只有具备这些条件，网络才能真正完成其监测或观察任务。",
+            "因为这些条件能够直接降低每个传感器的计算能力和能量消耗。",
+            "因为这些条件会用传感器计数来取代对森林火灾的监测。",
+            "因为这些条件要求网络中必须采用令牌环来组织通信。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Autostabilisation",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=237231703",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "237231703"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

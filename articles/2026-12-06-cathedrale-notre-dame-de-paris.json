@@ -1,0 +1,290 @@
+{
+  "id": "2026-12-06-cathedrale-notre-dame-de-paris",
+  "title": "Notre-Dame de Paris : histoire, incendie et renaissance",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-12-06",
+  "summary": "La cathédrale Notre-Dame de Paris, bâtie entre le XIIe et le XIVe siècle, est un monument majeur de l’histoire et de la culture françaises, gravement endommagé par un incendie en 2019 puis rouvert au public en décembre 2024.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cathédrale Notre-Dame de Paris se trouve sur l’île de la Cité, au cœur de la capitale française.",
+        "Elle est dédiée à la Vierge Marie et constitue le siège de l’archidiocèse de Paris.",
+        "Même si elle n’est pas la plus grande cathédrale de France, son architecture romano-gothique la rend particulièrement remarquable."
+      ]
+    },
+    {
+      "sentences": [
+        "Sa construction a été lancée par l’évêque Maurice de Sully en 1163, puis l’édifice a été achevé en 1330 après un long chantier.",
+        "Malgré la succession des architectes, les plans d’origine ont été conservés et la cathédrale garde une unité de style.",
+        "Au fil des siècles, elle a été restaurée, notamment par Viollet-le-Duc entre 1844 et 1864, après avoir subi des dégradations."
+      ]
+    },
+    {
+      "sentences": [
+        "Notre-Dame occupe une place importante dans l’histoire de France, car elle a accueilli des événements comme l’arrivée de la Sainte Couronne en 1239 et le sacre de Napoléon Ier en 1804.",
+        "Elle a aussi inspiré de nombreux artistes, notamment Victor Hugo, dont le roman a contribué à relancer l’intérêt pour le monument.",
+        "Aujourd’hui, elle reste l’un des édifices les plus visités de France."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans la nuit du 15 au 16 avril 2019, un incendie a détruit une partie de la toiture et la flèche de la cathédrale.",
+        "Les pompiers ont évacué les personnes présentes et sauvé plusieurs reliques et œuvres d’art, tandis que la structure principale n’a pas été touchée.",
+        "Environ deux tiers de la toiture, qui datait du XIIIe siècle, ont été perdus."
+      ]
+    },
+    {
+      "sentences": [
+        "Le président Emmanuel Macron a annoncé vouloir reconstruire l’édifice dans les cinq ans, et les dons ont atteint 800 millions d’euros dès le lendemain.",
+        "Les travaux ont commencé rapidement, mais la réouverture n’a pas eu lieu avant les Jeux olympiques de 2024.",
+        "Finalement, la cathédrale rénovée à l’identique a été rouverte le 7 décembre 2024."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "archidiocèse"
+    },
+    {
+      "term": "romano-gothique"
+    },
+    {
+      "term": "chantier"
+    },
+    {
+      "term": "dégradations"
+    },
+    {
+      "term": "Sainte Couronne"
+    },
+    {
+      "term": "sacre"
+    },
+    {
+      "term": "reliques"
+    },
+    {
+      "term": "flèche"
+    },
+    {
+      "term": "rénovée"
+    },
+    {
+      "term": "identique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Notre-Dame garde-t-elle une unité de style malgré la succession des architectes ?",
+      "options": [
+        "Parce que Maurice de Sully a dirigé tout le chantier jusqu’en 1330.",
+        "Parce que les plans d’origine ont été conservés.",
+        "Parce que Viollet-le-Duc l’a restaurée entre 1844 et 1864.",
+        "Parce que l’édifice a été achevé après un long chantier."
+      ],
+      "answerIndex": 1,
+      "evidence": "Malgré la succession des architectes, les plans d’origine ont été conservés et la cathédrale garde une unité de style.",
+      "explanation": "L’unité de style est expliquée par la conservation des plans d’origine, et non par la durée du chantier ou par une restauration postérieure."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel rôle l’article attribue-t-il au roman de Victor Hugo ?",
+      "options": [
+        "Il a servi à célébrer le sacre de Napoléon Ier en 1804.",
+        "Il a entraîné l’arrivée de la Sainte Couronne en 1239.",
+        "Il a contribué à relancer l’intérêt pour le monument.",
+        "Il a rendu nécessaire la restauration de Viollet-le-Duc."
+      ],
+      "answerIndex": 2,
+      "evidence": "Elle a aussi inspiré de nombreux artistes, notamment Victor Hugo, dont le roman a contribué à relancer l’intérêt pour le monument.",
+      "explanation": "Le texte relie explicitement le roman de Victor Hugo au regain d’intérêt pour Notre-Dame. Les autres options attribuent au roman des événements ou des causes qui ne sont pas indiqués dans l’article."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle proportion de la toiture de Notre-Dame a été perdue dans l’incendie de 2019 ?",
+      "options": [
+        "La moitié de la toiture.",
+        "Un tiers de la toiture.",
+        "La totalité de la toiture.",
+        "Environ deux tiers de la toiture."
+      ],
+      "answerIndex": 3,
+      "evidence": "Environ deux tiers de la toiture, qui datait du XIIIe siècle, ont été perdus.",
+      "explanation": "L’article donne une proportion précise : environ deux tiers de la toiture ont été perdus. Les autres options proposent des proportions que le texte ne soutient pas."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle affirmation correspond à la chronologie de la réouverture donnée par l’article ?",
+      "options": [
+        "La cathédrale a rouvert avant les Jeux olympiques de 2024.",
+        "La cathédrale est restée fermée jusqu’en 2029.",
+        "Les travaux ont commencé rapidement, mais la cathédrale n’a rouvert qu’après les Jeux olympiques de 2024, le 7 décembre 2024.",
+        "La cathédrale a rouvert dès le lendemain de l’incendie."
+      ],
+      "answerIndex": 2,
+      "evidence": "Finalement, la cathédrale rénovée à l’identique a été rouverte le 7 décembre 2024.",
+      "explanation": "La réouverture effective a lieu le 7 décembre 2024, après les Jeux olympiques de 2024, alors que les travaux avaient commencé rapidement. Les autres options contredisent cette chronologie."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La construction de Notre-Dame au Moyen Âge et le rôle de Victor Hugo.",
+        "L’histoire de Notre-Dame de Paris, son incendie de 2019 et sa réouverture après restauration.",
+        "L’incendie de 2019 et les difficultés rencontrées par les pompiers.",
+        "Les événements politiques accueillis par Notre-Dame au fil des siècles."
+      ],
+      "answerIndex": 1,
+      "evidence": "Finalement, la cathédrale rénovée à l’identique a été rouverte le 7 décembre 2024.",
+      "explanation": "L’article suit plusieurs étapes, de la construction à l’incendie puis à la réouverture ; la dernière phrase marque l’aboutissement de cette renaissance. Les autres options ne retiennent qu’un aspect secondaire du texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "巴黎圣母院：历史、火灾与重生",
+      "summary": "巴黎圣母院建于12至14世纪，是法国历史与文化的重要古迹，2019年遭火灾严重损毁，后于2024年12月重新向公众开放。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "巴黎圣母院位于法国首都中心的西岱岛上。",
+            "它献给圣母玛利亚，是巴黎总教区的主教座堂。",
+            "尽管它不是法国最大的主教座堂，但其罗曼-哥特式建筑使它格外引人注目。"
+          ]
+        },
+        {
+          "sentences": [
+            "其建造由主教莫里斯·德·苏利于1163年启动，随后这座建筑在经历漫长施工后于1330年完工。",
+            "尽管建筑师相继更替，最初的设计图得以保留，主教座堂仍保持风格统一。",
+            "几个世纪以来，它遭到损坏后得到修复，尤其是1844年至1864年间由维奥莱-勒-杜克主持的修复。"
+          ]
+        },
+        {
+          "sentences": [
+            "圣母院在法国历史上占有重要地位，因为它曾迎来诸如1239年圣冠到来和1804年拿破仑一世加冕这样的事件。",
+            "它还启发了许多艺术家，尤其是维克多·雨果，他的小说有助于重新唤起人们对这座古迹的兴趣。",
+            "如今，它仍是法国参观人数最多的建筑之一。"
+          ]
+        },
+        {
+          "sentences": [
+            "2019年4月15日至16日夜间，一场火灾摧毁了主教座堂的一部分屋顶和尖塔。",
+            "消防员疏散了在场人员，并抢救了多件圣物和艺术品，而主体结构未受波及。",
+            "约三分之二的屋顶被毁，这部分屋顶可追溯至13世纪。"
+          ]
+        },
+        {
+          "sentences": [
+            "总统埃马纽埃尔·马克龙宣布希望在五年内重建这座建筑，而捐款在次日就达到了8亿欧元。",
+            "工程迅速开始，但重新开放并未在2024年奥运会之前实现。",
+            "最终，按原样修复的主教座堂于2024年12月7日重新开放。"
+          ]
+        }
+      ],
+      "glossary": {
+        "archidiocèse": "天主教的总教区，通常由总主教管理；文中指巴黎总教区，即巴黎圣母院作为主教座堂所属的教区机构。",
+        "romano-gothique": "罗曼-哥特式，指融合罗曼式与哥特式特征的建筑风格。",
+        "chantier": "施工现场、工程；文中指建造主教座堂的长期工程。",
+        "dégradations": "损坏、破损；文中指建筑在历史中遭受的损伤。",
+        "Sainte Couronne": "圣冠，基督教圣物；文中指1239年被迎入巴黎圣母院的圣冠（常指荆棘冠冕）。",
+        "sacre": "加冕礼、祝圣礼；文中指1804年拿破仑一世的加冕。",
+        "reliques": "圣物，指与圣人或宗教事件相关的遗物；文中指火灾中抢救的宗教遗物。",
+        "flèche": "尖塔，指主教座堂屋顶上的高耸尖顶建筑构件。",
+        "rénovée": "修复过的、翻新过的；文中指经过修复工程后的主教座堂。",
+        "identique": "相同的、原样的；文中“à l’identique”表示按原样修复。"
+      },
+      "questions": {
+        "q2": "原文把建筑师相继更替与风格统一并列，并明确说“最初的设计图得以保留”，这才是风格统一的原因。第一项说莫里斯·德·苏利一直主持到1330年，原文只说1163年由他启动建造；第三项提到后来的维奥莱-勒-杜克修复，不能解释最初建造中的风格统一；第四项只说明工程漫长，未说明风格统一的原因。",
+        "q3": "原文说圣母院启发了包括维克多·雨果在内的艺术家，并明确指出“他的小说有助于重新唤起人们对这座古迹的兴趣”。第三项直接对应这一因果关系；第一项把小说与1804年拿破仑加冕相连，第二项把小说与1239年圣冠到来相连，第四项说小说导致维奥莱-勒-杜克修复必要，原文均未支持。",
+        "q4": "原文明确给出数字“约三分之二的屋顶……被毁”。第四项保留“约三分之二”这一比例；第一项“一半”、第二项“三分之一”、第三项“全部”都不符合原文数字。",
+        "q5": "原文先说工程迅速开始，又说重新开放没有在2024年奥运会之前实现，最后明确“按原样修复的主教座堂于2024年12月7日重新开放”。第三项把这两层时间关系合并起来，符合原文。第一项说奥运前开放，与“没有在奥运之前”矛盾；第二项说关闭到2029年，原文无此信息；第四项说火灾次日就开放，明显错误。",
+        "q6": "文章从位置、建造和历史讲起，随后写2019年火灾，最后以2024年12月7日重新开放收束，因此主题覆盖“历史—火灾—修复后重开”的完整过程。第二项概括这一整体。第一项只突出中世纪建造和雨果，第三项只突出火灾与消防困难，第四项只突出政治事件，都是文中局部内容而非全篇主旨。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "尽管建筑师相继更替，为什么巴黎圣母院仍保持风格统一？",
+          "options": [
+            "因为莫里斯·德·苏利一直主持整个工程到1330年。",
+            "因为最初的设计图得以保留。",
+            "因为维奥莱-勒-杜克在1844年至1864年间修复了它。",
+            "因为这座建筑在漫长施工后完工。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章赋予维克多·雨果的小说什么作用？",
+          "options": [
+            "它用来庆祝1804年拿破仑一世的加冕。",
+            "它促成了1239年圣冠的到来。",
+            "它有助于重新唤起人们对这座古迹的兴趣。",
+            "它使维奥莱-勒-杜克的修复变得必要。"
+          ]
+        },
+        "q4": {
+          "prompt": "2019年火灾中巴黎圣母院屋顶有多大比例被毁？",
+          "options": [
+            "屋顶的一半。",
+            "屋顶的三分之一。",
+            "屋顶的全部。",
+            "屋顶的约三分之二。"
+          ]
+        },
+        "q5": {
+          "prompt": "哪种说法符合文章给出的重新开放时间顺序？",
+          "options": [
+            "主教座堂在2024年奥运会之前重新开放。",
+            "主教座堂一直关闭到2029年。",
+            "工程迅速开始，但主教座堂只是在2024年奥运会之后、于2024年12月7日才重新开放。",
+            "主教座堂在火灾次日就重新开放。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "中世纪巴黎圣母院的建造以及维克多·雨果的作用。",
+            "巴黎圣母院的历史、2019年火灾以及修复后的重新开放。",
+            "2019年火灾以及消防员遇到的困难。",
+            "几个世纪以来巴黎圣母院承办的政治事件。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Cathédrale Notre-Dame de Paris",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2734738&title=Cath%C3%A9drale%20Notre-Dame%20de%20Paris",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "2734738"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-06-cathedrale-notre-dame-de-paris-4cea8b75f1cf.jpg",
+    "alt": "Fire in the roof of Notre Dame photographed from Square René-Viviani at 19:51.",
+    "author": "LeLaisserPasserA38",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incendie_Notre_Dame_de_Paris.jpg?oldid=1302217678",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 288255,
+    "sha256": "4cea8b75f1cf7a95363a4ab05de94214686865012202f137f7ace5f994cfa60b",
+    "fileRevisionId": "1302217678",
+    "retrievedAt": "2026-12-06"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-06-autostabilisation-b1",
+  "title": "L’autostabilisation des systèmes répartis",
+  "level": "B1",
+  "theme": "technologie",
+  "date": "2026-12-06",
+  "summary": "Définie par Dijkstra, l’autostabilisation permet à un système réparti de retrouver seul un fonctionnement correct après une perturbation, sans intervention humaine.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’autostabilisation est une propriété des systèmes répartis, composés de plusieurs machines qui communiquent entre elles.",
+        "Si le système est mal initialisé ou perturbé, il peut revenir seul à un bon fonctionnement en un nombre fini d’étapes.",
+        "Edsger Dijkstra a défini ce concept en 1974.",
+        "Elle sert surtout dans les réseaux informatiques, les réseaux de capteurs et les systèmes critiques, comme les satellites."
+      ]
+    },
+    {
+      "sentences": [
+        "Un réseau de capteurs sans fil comprend de petites machines autonomes appelées capteurs.",
+        "Chaque capteur a un microprocesseur, peu de mémoire, une batterie et un émetteur-récepteur radio.",
+        "Les capteurs sont souvent fixes et placés dans des endroits difficiles d’accès, donc leur batterie ne peut pas être remplacée facilement.",
+        "Une station de base récupère les informations et possède plus de puissance de calcul et de transmission."
+      ]
+    },
+    {
+      "sentences": [
+        "Un réseau de capteurs doit être autonome : les capteurs échangent leurs informations et font leurs traitements sans intervention humaine.",
+        "Pourtant, des pannes ou des perturbations peuvent arriver.",
+        "Par exemple, un capteur peut tomber en panne ou de nouveaux capteurs peuvent être ajoutés.",
+        "L’autostabilisation permet au réseau de récupérer automatiquement après ces problèmes."
+      ]
+    },
+    {
+      "sentences": [
+        "Des algorithmes autostabilisants peuvent résoudre des problèmes importants des réseaux de capteurs, comme les créneaux d’émission ou les routes.",
+        "Dijkstra a proposé un algorithme célèbre avec un anneau à jeton.",
+        "Si des jetons en trop apparaissent, le système supprime les jetons surnuméraires et garde un seul jeton.",
+        "Sa preuve de correction date de 1986, et une équipe a montré en 2007 une stabilisation en O(n²) étapes."
+      ]
+    },
+    {
+      "sentences": [
+        "Le concept est resté peu connu jusqu’en 1984, quand Leslie Lamport l’a présenté comme très intéressant.",
+        "L’autostabilisation est alors devenue un sujet important de l’algorithmique répartie.",
+        "Un livre lui est consacré en 2000, et Dijkstra a reçu le prix PODC en 2002.",
+        "Ce prix a ensuite été renommé prix Dijkstra, et des variantes comme la pseudo-stabilisation existent aussi."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "systèmes répartis"
+    },
+    {
+      "term": "mal initialisé"
+    },
+    {
+      "term": "émetteur-récepteur radio"
+    },
+    {
+      "term": "surnuméraires"
+    },
+    {
+      "term": "pseudo-stabilisation"
+    },
+    {
+      "term": "algorithmique répartie"
+    },
+    {
+      "term": "créneaux d’émission"
+    },
+    {
+      "term": "station de base"
+    },
+    {
+      "term": "prix Dijkstra"
+    },
+    {
+      "term": "autostabilisants"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que se passe-t-il si un système réparti autostabilisant est mal initialisé ou perturbé ?",
+      "options": [
+        "Il doit être redémarré manuellement pour retrouver un bon fonctionnement.",
+        "Il revient à un bon fonctionnement en un nombre infini d’étapes.",
+        "Il peut retrouver seul un bon fonctionnement en un nombre limité d’étapes.",
+        "Il reste perturbé tant qu’un capteur n’est pas remplacé."
+      ],
+      "answerIndex": 2,
+      "evidence": "Si le système est mal initialisé ou perturbé, il peut revenir seul à un bon fonctionnement en un nombre fini d’étapes.",
+      "explanation": "Le texte indique un retour autonome à un bon fonctionnement et précise que cela se fait en un nombre fini d’étapes ; les autres options ajoutent une intervention humaine, une durée infinie ou une condition absente."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la batterie des capteurs ne peut-elle pas être remplacée facilement ?",
+      "options": [
+        "Parce que les capteurs sont souvent fixes et situés dans des endroits difficiles d’accès.",
+        "Parce que la station de base possède plus de puissance de calcul.",
+        "Parce que chaque capteur échange ses informations sans intervention humaine.",
+        "Parce que le microprocesseur du capteur dispose de peu de mémoire."
+      ],
+      "answerIndex": 0,
+      "evidence": "Les capteurs sont souvent fixes et placés dans des endroits difficiles d’accès, donc leur batterie ne peut pas être remplacée facilement.",
+      "explanation": "Le texte relie directement l’emplacement fixe et peu accessible des capteurs à la difficulté de changer leur batterie ; les autres options décrivent d’autres caractéristiques sans ce lien de cause."
+    },
+    {
+      "id": "q3",
+      "prompt": "Dans le troisième paragraphe, à quoi servent les exemples du capteur en panne et des nouveaux capteurs ajoutés ?",
+      "options": [
+        "À montrer comment la station de base récupère les informations.",
+        "À illustrer des pannes ou perturbations auxquelles le réseau doit faire face.",
+        "À expliquer pourquoi les capteurs ont peu de mémoire.",
+        "À prouver que l’algorithme de Dijkstra utilise O(n²) étapes."
+      ],
+      "answerIndex": 1,
+      "evidence": "Par exemple, un capteur peut tomber en panne ou de nouveaux capteurs peuvent être ajoutés.",
+      "explanation": "Ces exemples suivent l’annonce de pannes ou perturbations possibles et montrent des cas concrets de ces problèmes ; ils ne concernent ni la mémoire, ni la station de base, ni la preuve de complexité."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que fait le système avec un anneau à jeton si des jetons en trop apparaissent ?",
+      "options": [
+        "Il ajoute encore des jetons pour rétablir l’équilibre.",
+        "Il remplace tous les jetons par un seul message de la station de base.",
+        "Il arrête les émissions jusqu’à une intervention humaine.",
+        "Il supprime les jetons en trop et conserve un seul jeton."
+      ],
+      "answerIndex": 3,
+      "evidence": "Si des jetons en trop apparaissent, le système supprime les jetons surnuméraires et garde un seul jeton.",
+      "explanation": "Le texte décrit une réduction automatique du nombre de jetons : les surnuméraires sont retirés et un seul est maintenu ; les autres options vont contre cette action ou ajoutent une intervention extérieure."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel rôle Leslie Lamport a-t-il joué en 1984 selon le texte ?",
+      "options": [
+        "Il a défini le concept d’autostabilisation pour la première fois.",
+        "Il a reçu le prix PODC pour ses travaux sur les réseaux de capteurs.",
+        "Il a présenté le concept comme très intéressant, ce qui a aidé à le faire connaître.",
+        "Il a montré une stabilisation de l’anneau à jeton en O(n²) étapes."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le concept est resté peu connu jusqu’en 1984, quand Leslie Lamport l’a présenté comme très intéressant.",
+      "explanation": "La phrase situe Lamport en 1984 et le présente comme celui qui a mis en avant l’intérêt du concept ; Dijkstra est associé à la définition et à l’anneau, tandis que la preuve en O(n²) est attribuée à une équipe en 2007."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "分布式系统的自稳定",
+      "summary": "由Dijkstra定义，自稳定使分布式系统在受到扰动后无需人工干预即可自行恢复正常运行。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "自稳定是分布式系统的一种性质，这类系统由多台相互通信的机器组成。",
+            "如果系统初始化不当或受到扰动，它可以在有限步内自行恢复正常运行。",
+            "Edsger Dijkstra于1974年定义了这一概念。",
+            "它主要用于计算机网络、传感器网络和关键系统，例如卫星。"
+          ]
+        },
+        {
+          "sentences": [
+            "无线传感器网络由称为传感器的小型自主机器组成。",
+            "每个传感器都有一个微处理器、少量内存、一块电池和一个无线电收发器。",
+            "传感器常常固定安装并放置在难以到达的地方，因此其电池不容易更换。",
+            "基站收集信息，并拥有更强的计算和传输能力。"
+          ]
+        },
+        {
+          "sentences": [
+            "传感器网络必须自主运行：传感器交换信息并在没有人工干预的情况下进行处理。",
+            "然而，故障或扰动可能会发生。",
+            "例如，一个传感器可能发生故障，或者可能添加新的传感器。",
+            "自稳定使网络能够在这些问题之后自动恢复。"
+          ]
+        },
+        {
+          "sentences": [
+            "自稳定算法可以解决传感器网络中的重要问题，例如发送时隙或路由。",
+            "Dijkstra提出了一种著名的带令牌环算法。",
+            "如果出现多余令牌，系统会删除多余的令牌并只保留一个令牌。",
+            "其正确性证明可追溯到1986年，而一个团队在2007年展示了在O(n²)步内实现稳定。"
+          ]
+        },
+        {
+          "sentences": [
+            "这一概念直到1984年仍鲜为人知，当时Leslie Lamport将其介绍为非常有趣。",
+            "自稳定随后成为分布式算法的一个重要主题。",
+            "2000年有一本书专门论述它，Dijkstra于2002年获得了PODC奖。",
+            "该奖项后来更名为Dijkstra奖，并且也存在诸如伪稳定之类的变体。"
+          ]
+        }
+      ],
+      "glossary": {
+        "systèmes répartis": "分布式系统：由多台相互通信的机器组成的系统。",
+        "mal initialisé": "初始化不当：系统启动时的初始状态不正确。",
+        "émetteur-récepteur radio": "无线电收发器：用于无线发送和接收信号的装置。",
+        "surnuméraires": "多余的：数量超过所需的部分。",
+        "pseudo-stabilisation": "伪稳定：一种与自稳定相近但条件更弱的变体。",
+        "algorithmique répartie": "分布式算法：研究分布式系统中算法设计与分析的领域。",
+        "créneaux d’émission": "发送时隙：为传输分配的时间片段。",
+        "station de base": "基站：收集传感器信息并具有更强计算和传输能力的节点。",
+        "prix Dijkstra": "Dijkstra奖：以Edsger Dijkstra命名的奖项，由PODC奖更名而来。",
+        "autostabilisants": "自稳定的：具有自稳定性质的（算法或系统）。"
+      },
+      "questions": {
+        "q1": "原文说系统若初始化不当或受到扰动，可以在有限步内自行恢复正常运行；这直接对应“能自行恢复且步数有限”。其他选项分别加入必须人工重启、无限步或必须更换传感器等原文没有的条件，因此不对。",
+        "q2": "原文用“传感器常固定且位于难以到达之处”直接解释电池不易更换，二者是因果关系；正确选项正是这一点。基站算力、无需人工交换信息、内存少都不是电池难换的原因。",
+        "q3": "原文先说有故障或扰动可能发生，随后用“传感器故障或新增传感器”作为例子，因此这些例子是在具体说明网络必须应对的故障或扰动；正确选项对应此功能。它们不说明基站收集信息、内存少或O(n²)步骤。",
+        "q4": "原文明确说若出现多余令牌，系统删除多余令牌并只保留一个；正确选项正是这种自动减少。增加令牌、全部替换为基站消息、停止发送直到人工干预都与原文动作相反或添加外部干预。",
+        "q5": "原文说该概念直到1984年仍少为人知，而Lamport将其介绍为非常有趣；这说明他的作用是突出其价值并帮助传播，正确选项对应此点。定义概念是Dijkstra，PODC奖是Dijkstra于2002年获，O(n²)稳定是团队2007年展示，均不归给1984年的Lamport。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "如果一个自稳定的分布式系统初始化不当或受到扰动，会发生什么？",
+          "options": [
+            "它必须被手动重启才能恢复正常运行。",
+            "它会在无限步内恢复正常运行。",
+            "它可以在有限步内自行恢复正常运行。",
+            "只要不更换传感器，它就会一直处于受扰状态。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么传感器的电池不容易更换？",
+          "options": [
+            "因为传感器常常固定安装且位于难以到达的地方。",
+            "因为基站拥有更强的计算能力。",
+            "因为每个传感器无需人工干预就能交换信息。",
+            "因为传感器的微处理器内存很少。"
+          ]
+        },
+        "q3": {
+          "prompt": "在第三段中，传感器故障和新增传感器的例子用来说明什么？",
+          "options": [
+            "说明基站如何收集信息。",
+            "说明网络必须应对的故障或扰动。",
+            "解释为什么传感器内存很少。",
+            "证明Dijkstra算法使用O(n²)步。"
+          ]
+        },
+        "q4": {
+          "prompt": "如果出现多余令牌，带令牌环的系统会怎么做？",
+          "options": [
+            "它会再添加令牌以恢复平衡。",
+            "它会把所有令牌替换为一条来自基站的消息。",
+            "它会停止发送，直到人工干预。",
+            "它会删除多余令牌并只保留一个令牌。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据文本，Leslie Lamport在1984年起了什么作用？",
+          "options": [
+            "他首次定义了自稳定的概念。",
+            "他因传感器网络方面的工作获得了PODC奖。",
+            "他把这一概念介绍为非常有趣，从而帮助人们了解它。",
+            "他展示了令牌环在O(n²)步内稳定。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Autostabilisation",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=237231703",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "237231703"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

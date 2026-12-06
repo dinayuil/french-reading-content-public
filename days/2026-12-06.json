@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "id": "2026-12-06-cathedrale-notre-dame-de-paris",
+      "title": "Notre-Dame de Paris : histoire, incendie et renaissance",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-12-06",
+      "summary": "La cathédrale Notre-Dame de Paris, bâtie entre le XIIe et le XIVe siècle, est un monument majeur de l’histoire et de la culture françaises, gravement endommagé par un incendie en 2019 puis rouvert au public en décembre 2024.",
+      "path": "articles/2026-12-06-cathedrale-notre-dame-de-paris.json",
+      "variants": [
+        {
+          "id": "2026-12-06-cathedrale-notre-dame-de-paris-b1",
+          "title": "Notre-Dame de Paris, une cathédrale au cœur de l’histoire",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-12-06",
+          "summary": "Notre-Dame de Paris est une cathédrale célèbre au cœur de Paris. Elle a connu une longue histoire, un grand incendie en 2019 et une réouverture en 2024.",
+          "path": "articles/2026-12-06-cathedrale-notre-dame-de-paris-b1.json"
+        },
+        {
+          "id": "2026-12-06-cathedrale-notre-dame-de-paris-a2",
+          "title": "Notre-Dame de Paris",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-12-06",
+          "summary": "Notre-Dame de Paris est une célèbre cathédrale au cœur de Paris. Un incendie a détruit une partie de son toit en 2019, puis elle a rouvert en 2024.",
+          "path": "articles/2026-12-06-cathedrale-notre-dame-de-paris-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-autostabilisation",
+      "title": "L’autostabilisation des systèmes répartis",
+      "level": "B2",
+      "theme": "technologie",
+      "date": "2026-12-06",
+      "summary": "L’autostabilisation permet à un système réparti de retrouver seul un fonctionnement correct après une perturbation, sans intervention humaine, grâce à des algorithmes conçus pour tolérer des défaillances transitoires.",
+      "path": "articles/2026-12-06-autostabilisation.json",
+      "variants": [
+        {
+          "id": "2026-12-06-autostabilisation-b1",
+          "title": "L’autostabilisation des systèmes répartis",
+          "level": "B1",
+          "theme": "technologie",
+          "date": "2026-12-06",
+          "summary": "Définie par Dijkstra, l’autostabilisation permet à un système réparti de retrouver seul un fonctionnement correct après une perturbation, sans intervention humaine.",
+          "path": "articles/2026-12-06-autostabilisation-b1.json"
+        },
+        {
+          "id": "2026-12-06-autostabilisation-a2",
+          "title": "L'autostabilisation en informatique",
+          "level": "A2",
+          "theme": "technologie",
+          "date": "2026-12-06",
+          "summary": "L'autostabilisation permet à un système informatique de revenir seul à un bon fonctionnement après une panne. Dijkstra a défini ce concept en 1974.",
+          "path": "articles/2026-12-06-autostabilisation-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-aldfrith",
+      "title": "Aldfrith, roi érudit de Northumbrie",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-06",
+      "summary": "Aldfrith, roi de Northumbrie de 685 à 704 ou 705, est présenté comme un souverain érudit dont le règne pacifique favorisa un essor culturel, malgré des tensions avec l’Église et une succession contestée.",
+      "path": "articles/2026-12-06-aldfrith.json",
+      "variants": [
+        {
+          "id": "2026-12-06-aldfrith-b1",
+          "title": "Aldfrith, roi savant de Northumbrie",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-06",
+          "summary": "Aldfrith a régné sur la Northumbrie de 685 à 704 ou 705. Ce roi cultivé a connu un règne plutôt pacifique et a favorisé un essor culturel important.",
+          "path": "articles/2026-12-06-aldfrith-b1.json"
+        },
+        {
+          "id": "2026-12-06-aldfrith-a2",
+          "title": "Aldfrith, roi savant de Northumbrie",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-06",
+          "summary": "Aldfrith devient roi de Northumbrie en 685. Son règne est calme et marque un bel essor culturel, malgré des disputes avec l’Église.",
+          "path": "articles/2026-12-06-aldfrith-a2.json"
+        }
+      ]
+    }
+  ]
+}

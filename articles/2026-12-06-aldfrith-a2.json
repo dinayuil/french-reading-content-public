@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-06-aldfrith-a2",
+  "title": "Aldfrith, roi savant de Northumbrie",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-06",
+  "summary": "Aldfrith devient roi de Northumbrie en 685. Son règne est calme et marque un bel essor culturel, malgré des disputes avec l’Église.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Aldfrith est roi de Northumbrie de 685 à sa mort.",
+        "Il meurt le 14 décembre 704 ou 705.",
+        "Il est le fils du roi Oswiu et de la princesse irlandaise Fín.",
+        "Il passe sa jeunesse en Irlande."
+      ]
+    },
+    {
+      "sentences": [
+        "En 685, son demi-frère Ecgfrith est tué par les Pictes.",
+        "Aldfrith quitte alors le monastère d'Iona et devient roi.",
+        "Son règne est surtout paisible.",
+        "Il a cependant des disputes avec l'évêque Wilfrid."
+      ]
+    },
+    {
+      "sentences": [
+        "Aldfrith est un homme très savant.",
+        "Bède et Alcuin parlent de son grand savoir.",
+        "Son règne voit un essor culturel important en Northumbrie.",
+        "On produit alors les Évangiles de Lindisfarne et le Codex Amiatinus."
+      ]
+    },
+    {
+      "sentences": [
+        "Aldfrith est peut-être le premier roi à frapper des sceattas.",
+        "Ce sont de petites pièces d'argent.",
+        "Elles remplacent les grandes monnaies en or."
+      ]
+    },
+    {
+      "sentences": [
+        "À sa mort, son jeune fils Osred est écarté par Eadwulf.",
+        "Eadwulf règne quelques mois.",
+        "Puis les partisans d'Osred le mettent sur le trône."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Northumbrie"
+    },
+    {
+      "term": "demi-frère"
+    },
+    {
+      "term": "Pictes"
+    },
+    {
+      "term": "monastère"
+    },
+    {
+      "term": "paisible"
+    },
+    {
+      "term": "évêque"
+    },
+    {
+      "term": "essor culturel"
+    },
+    {
+      "term": "Évangiles"
+    },
+    {
+      "term": "Codex Amiatinus"
+    },
+    {
+      "term": "sceattas"
+    },
+    {
+      "term": "monnaies"
+    },
+    {
+      "term": "partisans"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Aldfrith devient-il roi en 685 ?",
+      "options": [
+        "Parce que son demi-frère Ecgfrith est tué par les Pictes.",
+        "Parce que son père Oswiu meurt cette année-là.",
+        "Parce que l'évêque Wilfrid le choisit comme roi.",
+        "Parce qu'il veut produire les Évangiles de Lindisfarne."
+      ],
+      "answerIndex": 0,
+      "evidence": "En 685, son demi-frère Ecgfrith est tué par les Pictes.",
+      "explanation": "Le texte indique que le demi-frère d'Aldfrith est tué par les Pictes en 685, ce qui explique son départ du monastère et son accession au trône. Les autres options donnent une cause qui n'est pas dans le texte."
+    },
+    {
+      "id": "q2",
+      "prompt": "Le règne d'Aldfrith est surtout paisible, mais que se passe-t-il aussi ?",
+      "options": [
+        "Il est tué par les Pictes.",
+        "Il devient moine en Irlande.",
+        "Il a des disputes avec l'évêque Wilfrid.",
+        "Il remplace les pièces d'argent par des monnaies en or."
+      ],
+      "answerIndex": 2,
+      "evidence": "Il a cependant des disputes avec l'évêque Wilfrid.",
+      "explanation": "Le texte présente d'abord un règne surtout paisible, puis ajoute un point négatif avec l'évêque Wilfrid. Les autres options concernent d'autres personnes ou contredisent le texte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Qu'est-ce qui se passe dans la culture pendant le règne d'Aldfrith ?",
+      "options": [
+        "Il y a des disputes avec l'évêque Wilfrid.",
+        "Il y a un essor culturel important en Northumbrie.",
+        "Il y a une grande guerre contre les Pictes.",
+        "Il y a un changement de monnaie en or."
+      ],
+      "answerIndex": 1,
+      "evidence": "Son règne voit un essor culturel important en Northumbrie.",
+      "explanation": "Le texte relie le règne d'Aldfrith à un développement culturel en Northumbrie. Les disputes, la guerre ou la monnaie ne sont pas présentées comme ce développement culturel."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle phrase résume le mieux Aldfrith dans l'article ?",
+      "options": [
+        "C'est un évêque de Northumbrie qui écrit les Évangiles de Lindisfarne.",
+        "C'est un roi picte qui tue Ecgfrith et prend le pouvoir.",
+        "C'est un roi de Northumbrie qui passe toute sa vie en Irlande et ne devient jamais roi.",
+        "C'est un roi de Northumbrie très savant, dont le règne est surtout paisible."
+      ],
+      "answerIndex": 3,
+      "evidence": "Aldfrith est un homme très savant.",
+      "explanation": "L'article montre Aldfrith comme un roi savant et surtout pacifique. Les autres choix contredisent des faits explicites : il n'est pas évêque, n'est pas picte et ne reste pas toute sa vie en Irlande."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "阿尔德弗里斯，诺森布里亚的博学国王",
+      "summary": "阿尔德弗里斯于685年成为诺森布里亚国王。他的统治平静，尽管与教会发生争执，却标志着文化的美好繁荣。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "阿尔德弗里斯从685年起至去世一直是诺森布里亚国王。",
+            "他于704年或705年12月14日去世。",
+            "他是国王奥斯维乌和爱尔兰公主芬之子。",
+            "他在爱尔兰度过青年时代。"
+          ]
+        },
+        {
+          "sentences": [
+            "685年，他的同父异母兄弟埃格弗里思被皮克特人杀死。",
+            "阿尔德弗里斯于是离开爱奥纳修道院并成为国王。",
+            "他的统治总体上是和平的。",
+            "然而，他与主教威尔弗里德发生争执。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿尔德弗里斯是一个非常博学的人。",
+            "比德和阿尔昆谈到他的渊博学识。",
+            "他的统治时期，诺森布里亚出现了重要的文化繁荣。",
+            "当时制作了《林迪斯法恩福音书》和《阿米亚提努斯抄本》。"
+          ]
+        },
+        {
+          "sentences": [
+            "阿尔德弗里斯也许是第一位铸造sceattas的国王。",
+            "这些是小银币。",
+            "它们取代了大型金币。"
+          ]
+        },
+        {
+          "sentences": [
+            "他去世后，他年幼的儿子奥斯雷德被埃德武尔夫排挤。",
+            "埃德武尔夫统治了几个月。",
+            "随后，奥斯雷德的支持者把他推上王位。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Northumbrie": "诺森布里亚，中世纪英格兰北部的盎格鲁-撒克逊王国。",
+        "demi-frère": "同父异母或同母异父的兄弟。",
+        "Pictes": "皮克特人，古代苏格兰地区的民族。",
+        "monastère": "修道院，修士或修女共同生活和祈祷的宗教场所。",
+        "paisible": "和平的、平静的，没有重大冲突的。",
+        "évêque": "主教，基督教教会中负责管理教区的高级神职人员。",
+        "essor culturel": "文化繁荣，指文化创作、学术或艺术活动的显著发展。",
+        "Évangiles": "福音书，基督教《新约》中记载耶稣生平与教导的书卷。",
+        "Codex Amiatinus": "阿米亚提努斯抄本，一部大型拉丁文《圣经》抄本。",
+        "sceattas": "sceattas，盎格鲁-撒克逊时期的小银币。",
+        "monnaies": "货币、钱币。",
+        "partisans": "支持者、拥护者。"
+      },
+      "questions": {
+        "q1": "文中说685年阿尔德里斯的同父异母兄弟埃格弗里思被皮克特人杀死，这解释了他离开爱奥纳修道院并成为国王，因此第一项正确。第二项说父亲奥斯维乌同年去世，文中没有这样说；第三项说主教威尔弗里德选他为国王，文中没有依据；第四项说他想制作林迪斯法恩福音书，这不是他成为国王的原因。",
+        "q2": "文中先称他的统治总体和平，随后用转折指出他与主教威尔弗里德发生争执，所以第三项正确。第一项说他自己被皮克特人杀死，但文中被杀的是他的兄弟；第二项说他在爱尔兰成为修士，文中只说他年轻时在爱尔兰并离开修道院；第四项说用金币取代银币，与文中银币取代金币相反。",
+        "q3": "文中直接说他的统治时期诺森布里亚出现重要的文化繁荣，因此第二项正确。第一项与主教威尔弗里德的争执不是文化繁荣；第三项说与皮克特人发生大战，文中没有这种说法；第四项说货币变为金币，既不是文化繁荣，也与文中银币取代金币相反。",
+        "q4": "文章明确说阿尔德弗里斯非常博学，并称他的统治总体和平，因此第四项最能概括。第一项说他是撰写林迪斯法恩福音书的主教，身份错误；第二项说他是杀死埃格弗里思并夺权的皮克特国王，事实错误；第三项说他一生活在爱尔兰且从未成为国王，与文中他成为国王矛盾。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么阿尔德弗里斯在685年成为国王？",
+          "options": [
+            "因为他的同父异母兄弟埃格弗里思被皮克特人杀死。",
+            "因为他的父亲奥斯维乌在那一年去世。",
+            "因为主教威尔弗里德选他为国王。",
+            "因为他想制作林迪斯法恩福音书。"
+          ]
+        },
+        "q2": {
+          "prompt": "阿尔德里斯的统治总体和平，但也发生了什么？",
+          "options": [
+            "他被皮克特人杀死。",
+            "他在爱尔兰成为修士。",
+            "他与主教威尔弗里德发生争执。",
+            "他用金币取代银币。"
+          ]
+        },
+        "q3": {
+          "prompt": "阿尔德弗里斯统治期间文化方面发生了什么？",
+          "options": [
+            "与主教威尔弗里德发生争执。",
+            "诺森布里亚出现重要的文化繁荣。",
+            "与皮克特人发生一场大战。",
+            "货币变为金币。"
+          ]
+        },
+        "q4": {
+          "prompt": "文章中哪句话最能概括阿尔德弗里斯？",
+          "options": [
+            "他是一位诺森布里亚主教，撰写林迪斯法恩福音书。",
+            "他是一位皮克特国王，杀死埃格弗里思并夺取权力。",
+            "他是一位诺森布里亚国王，一生都在爱尔兰度过，从未成为国王。",
+            "他是一位非常博学的诺森布里亚国王，统治总体和平。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Aldfrith",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=233529091",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-06",
+    "revisionId": "233529091"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-06",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}
