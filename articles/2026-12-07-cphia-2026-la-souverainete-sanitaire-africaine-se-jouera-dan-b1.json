@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-b1",
+  "title": "Santé en Afrique : des promesses à financer",
+  "level": "B1",
+  "theme": "santé",
+  "date": "2026-12-07",
+  "summary": "La conférence CPHIA 2026 à Addis-Abeba rappelle que la souveraineté sanitaire en Afrique demande des budgets nationaux. Les États sont appelés à financer la santé, mais leurs engagements restent souvent des promesses.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Du 23 au 27 novembre, la cinquième Conférence sur la santé publique en Afrique (CPHIA 2026) a eu lieu à Addis-Abeba.",
+        "Elle a donné une idée simple : la souveraineté sanitaire ne se déclare pas, elle se finance dans les budgets.",
+        "Selon Africa CDC, l’aide extérieure à la santé devrait baisser d’environ 70 % entre 2021 et 2025.",
+        "Les urgences de santé publique ont augmenté de 41 %, passant de 152 en 2022 à 213 en 2024."
+      ]
+    },
+    {
+      "sentences": [
+        "La déclaration d’Abuja de 2001 demandait 15 % du budget pour la santé.",
+        "Vingt-quatre ans après, seulement trois pays ont atteint cet objectif : le Botswana, le Cap-Vert et le Rwanda.",
+        "Le rapport d’Addis-Abeba appelle sept groupes d’acteurs à agir, mais il ne prévoit pas de sanctions."
+      ]
+    },
+    {
+      "sentences": [
+        "Les États doivent financer la préparation aux urgences, les agents de santé communautaires et les systèmes de données.",
+        "Les ministères des Finances et de la Santé doivent publier chaque trimestre l’exécution du budget.",
+        "Les bailleurs doivent aligner leur aide sur un plan national unique.",
+        "Le secteur privé est appelé à investir dans les médicaments, les vaccins et les diagnostics."
+      ]
+    },
+    {
+      "sentences": [
+        "Le continent vise 90 % des établissements de soins primaires numérisés d’ici 2035.",
+        "Il vise aussi la fabrication locale de 60 % de ses produits de santé d’ici 2040.",
+        "Le Ghana a annoncé un milliard de dollars sur quatre ans pour des pôles pharmaceutiques.",
+        "La République centrafricaine veut passer d’environ 4 % de son budget pour la santé en 2026 à 6 % en 2027, puis 10 % en 2029."
+      ]
+    },
+    {
+      "sentences": [
+        "Un tableau de bord d’Africa CDC doit suivre les engagements.",
+        "La Côte d’Ivoire a signé un accord avec les États-Unis le 30 décembre 2025.",
+        "Elle doit augmenter ses dépenses de santé de 30 millions de dollars en 2026, puis de 60, 90, 120 et 150 millions.",
+        "Le Burkina Faso a signé un accord le 25 février 2026, et plus de dix pays africains ont fait de même."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "souveraineté"
+    },
+    {
+      "term": "bailleurs"
+    },
+    {
+      "term": "aligner"
+    },
+    {
+      "term": "diagnostics"
+    },
+    {
+      "term": "numérisés"
+    },
+    {
+      "term": "pharmaceutiques"
+    },
+    {
+      "term": "exécution"
+    },
+    {
+      "term": "sanctions"
+    },
+    {
+      "term": "préparation"
+    },
+    {
+      "term": "communautaires"
+    },
+    {
+      "term": "engagements"
+    },
+    {
+      "term": "trimestre"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que signifie l’idée selon laquelle la souveraineté sanitaire « se finance dans les budgets » ?",
+      "options": [
+        "Elle se construit par des conférences internationales régulières.",
+        "Elle dépend de crédits prévus dans les budgets publics.",
+        "Elle repose sur la baisse de l’aide extérieure.",
+        "Elle consiste à déclarer des objectifs sans sanctions."
+      ],
+      "answerIndex": 1,
+      "evidence": "Elle a donné une idée simple : la souveraineté sanitaire ne se déclare pas, elle se finance dans les budgets.",
+      "explanation": "L’expression indique que la souveraineté sanitaire doit être préparée par des crédits budgétaires, et non par une simple annonce. Les autres options ajoutent des causes ou des conséquences que le texte ne défend pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel contraste le premier paragraphe met-il en évidence ?",
+      "options": [
+        "L’aide extérieure diminue fortement tandis que les urgences de santé publique progressent.",
+        "L’aide extérieure progresse fortement tandis que les urgences de santé publique reculent.",
+        "L’aide extérieure reste stable alors que les urgences de santé publique doublent.",
+        "L’aide extérieure et les urgences de santé publique baissent en même temps."
+      ],
+      "answerIndex": 0,
+      "evidence": "Selon Africa CDC, l’aide extérieure à la santé devrait baisser d’environ 70 % entre 2021 et 2025.",
+      "explanation": "Le texte annonce une forte baisse de l’aide extérieure et ajoute que les urgences ont augmenté de 41 %. Les autres options inversent ou modifient ces deux évolutions."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que prévoit l’accord de la Côte d’Ivoire avec les États-Unis pour ses dépenses de santé ?",
+      "options": [
+        "Une baisse de 30 millions de dollars en 2026, puis une stabilisation.",
+        "Une hausse unique de 150 millions de dollars dès 2026.",
+        "Une hausse de 30 à 150 millions de dollars entre 2026 et les années suivantes.",
+        "Un financement de 1 milliard de dollars pour des pôles pharmaceutiques."
+      ],
+      "answerIndex": 2,
+      "evidence": "Elle doit augmenter ses dépenses de santé de 30 millions de dollars en 2026, puis de 60, 90, 120 et 150 millions.",
+      "explanation": "La progression annoncée va de 30 à 150 millions de dollars. Les autres options attribuent à la Côte d’Ivoire une baisse, une hausse unique ou le projet ghanéen."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle phrase résume le mieux l’article ?",
+      "options": [
+        "Les bailleurs internationaux ont décidé de supprimer toute aide à la santé en Afrique.",
+        "La conférence d’Addis-Abeba a fixé un nouvel objectif unique de 15 % pour tous.",
+        "Les pays africains refusent la fabrication locale de médicaments et de vaccins.",
+        "Les pays africains doivent transformer leurs engagements sanitaires en financements suivis."
+      ],
+      "answerIndex": 3,
+      "evidence": "Un tableau de bord d’Africa CDC doit suivre les engagements.",
+      "explanation": "L’article présente des objectifs, des accords et un mécanisme de suivi ; l’idée centrale est donc de financer et contrôler les promesses. Les autres options contredisent le texte ou lui prêtent une décision absente."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "非洲卫生：需要融资的承诺",
+      "summary": "在亚的斯亚贝巴举行的2026年CPHIA会议提醒，非洲的卫生主权需要国家预算。各国被呼吁为卫生提供资金，但它们的承诺往往仍只是承诺。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "11月23日至27日，第五届非洲公共卫生会议（CPHIA 2026）在亚的斯亚贝巴举行。",
+            "它提出了一个简单的观点：卫生主权不能只靠宣布，而要在预算中融资。",
+            "据非洲疾控中心称，2021年至2025年间，外部卫生援助预计将下降约70%。",
+            "公共卫生紧急事件增加了41%，从2022年的152起增加到2024年的213起。"
+          ]
+        },
+        {
+          "sentences": [
+            "2001年的《阿布贾宣言》要求将15%的预算用于卫生。",
+            "二十四年后，只有三个国家达到了这一目标：博茨瓦纳、佛得角和卢旺达。",
+            "亚的斯亚贝巴报告呼吁七类行动者采取行动，但并未规定制裁措施。"
+          ]
+        },
+        {
+          "sentences": [
+            "各国必须为应急准备、社区卫生工作者和数据系统提供资金。",
+            "财政部和卫生部必须每季度公布预算执行情况。",
+            "捐助方必须使其援助与单一国家计划保持一致。",
+            "私营部门被呼吁投资于药品、疫苗和诊断。"
+          ]
+        },
+        {
+          "sentences": [
+            "非洲大陆的目标是到2035年使90%的初级保健机构实现数字化。",
+            "它还力求到2040年本地生产60%的卫生产品。",
+            "加纳宣布四年内为制药中心投入10亿美元。",
+            "中非共和国希望将其卫生预算占比从2026年的约4%提高到2027年的6%，再到2029年的10%。"
+          ]
+        },
+        {
+          "sentences": [
+            "非洲疾控中心的一个仪表盘必须跟踪各项承诺。",
+            "科特迪瓦于2025年12月30日与美国签署了一项协议。",
+            "它必须在2026年将卫生支出增加3000万美元，随后增加6000万、9000万、1.2亿和1.5亿美元。",
+            "布基纳法索于2026年2月25日签署了一项协议，十多个非洲国家也采取了同样行动。"
+          ]
+        }
+      ],
+      "glossary": {
+        "souveraineté": "主权；这里指非洲在卫生领域自主决策、自主筹资和承担责任的能力。",
+        "bailleurs": "捐助方、出资方；指向卫生项目提供资金的国家或机构。",
+        "aligner": "使一致、协调；文中指捐助方把援助纳入统一的国家计划。",
+        "diagnostics": "诊断、检测；指识别疾病和健康状况的检测手段。",
+        "numérisés": "数字化的；指借助数字技术管理和提供服务的机构。",
+        "pharmaceutiques": "制药的、医药的；与药品生产相关的。",
+        "exécution": "执行、落实；文中指预算实际拨付和使用的情况。",
+        "sanctions": "制裁、处罚；指对未履行承诺者采取的惩罚措施。",
+        "préparation": "准备、防范；文中指应对公共卫生紧急事件的准备能力。",
+        "communautaires": "社区的、基层的；文中指在社区中工作的卫生人员。",
+        "engagements": "承诺、义务；指各方在政策和资金方面作出的承诺。",
+        "trimestre": "季度；三个月为一期的时间段。"
+      },
+      "questions": {
+        "q1": "原文说卫生主权“不能只靠宣布，而要在预算中融资”，强调要有公共预算拨款，因此第二个选项“取决于公共预算中安排的拨款”最贴合。第一个选项把重点放在国际会议；第三个选项把外部援助下降当成基础；第四个选项只讲宣布目标而无制裁，均未对应“预算融资”的核心。",
+        "q2": "证据显示外部卫生援助预计在2021至2025年间下降约70%，同时公共卫生紧急事件从2022年的152起增至2024年的213起，增幅41%，所以对比是“援助大幅减少、紧急事件增加”。第二个选项把两者方向颠倒；第三个选项说援助稳定且紧急事件翻倍；第四个选项说二者同时下降，都不符合数字。",
+        "q4": "证据说科特迪瓦要在2026年把卫生支出增加3000万美元，随后增至6000万、9000万、1.2亿和1.5亿美元，即从3000万逐步增至1.5亿，因此第三个选项正确。第一个选项说减少后稳定；第二个选项说2026年起一次性增加1.5亿；第四个选项把加纳的10亿美元制药中心项目套到科特迪瓦身上。",
+        "q5": "文章从援助下降、紧急事件增加谈到预算目标、协议和非洲疾控中心仪表盘跟踪承诺；证据“非洲疾控中心的仪表盘必须跟踪各项承诺”说明核心是把承诺变成可跟踪的资金落实，因此第四个选项最合适。第一个选项说取消全部援助，文中只说援助预计下降；第二个选项说设定新的唯一15%目标，文中15%来自2001年阿布贾宣言；第三个选项说拒绝本地生产，与文中本地制造目标相反。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "卫生主权“通过预算来融资”这一说法是什么意思？",
+          "options": [
+            "它通过定期的国际会议来建立。",
+            "它取决于公共预算中安排的拨款。",
+            "它依赖于外部援助的下降。",
+            "它在于宣布没有制裁的目标。"
+          ]
+        },
+        "q2": {
+          "prompt": "第一段突出了什么对比？",
+          "options": [
+            "外部援助大幅减少，而公共卫生紧急事件增加。",
+            "外部援助大幅增加，而公共卫生紧急事件减少。",
+            "外部援助保持稳定，而公共卫生紧急事件翻倍。",
+            "外部援助和公共卫生紧急事件同时下降。"
+          ]
+        },
+        "q4": {
+          "prompt": "科特迪瓦与美国的协议对其卫生支出作了什么安排？",
+          "options": [
+            "2026年减少3000万美元，随后保持稳定。",
+            "从2026年起一次性增加1.5亿美元。",
+            "2026年至随后几年从3000万美元增加到1.5亿美元。",
+            "为制药中心提供10亿美元资金。"
+          ]
+        },
+        "q5": {
+          "prompt": "哪句话最能概括文章？",
+          "options": [
+            "国际捐助方决定取消对非洲卫生的全部援助。",
+            "亚的斯亚贝巴会议为所有国家设定了新的唯一15%目标。",
+            "非洲国家拒绝本地生产药品和疫苗。",
+            "非洲国家必须把卫生承诺转化为受跟踪的融资。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "CPHIA 2026 : la souveraineté sanitaire africaine se jouera dans les budgets",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/07/304436/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

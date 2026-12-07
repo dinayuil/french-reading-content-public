@@ -1,0 +1,324 @@
+{
+  "id": "2026-12-07-ecosse-b1",
+  "title": "L'Écosse : géographie, histoire et culture",
+  "level": "B1",
+  "theme": "géographie",
+  "date": "2026-12-07",
+  "summary": "Ce texte présente l’Écosse, une nation du Royaume-Uni, et donne des informations sur sa géographie, son histoire, sa politique, son économie et sa culture.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'Écosse est une des quatre nations du Royaume-Uni.",
+        "Elle se trouve au nord de l'île de Grande-Bretagne.",
+        "Sa capitale est Édimbourg, mais Glasgow est la plus grande ville.",
+        "Elle compte plus de 5 millions d'habitants."
+      ]
+    },
+    {
+      "sentences": [
+        "Le pays a une superficie d'environ 78 772 km².",
+        "Il est bordé par la mer du Nord à l'est et par l'océan Atlantique à l'ouest.",
+        "L'Écosse possède environ 800 îles.",
+        "Les plus grandes sont Lewis et Harris, puis Skye.",
+        "Les côtes sont très découpées, avec des falaises et des plages."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Highlands sont des montagnes anciennes au nord et à l'ouest.",
+        "Le Ben Nevis culmine à 1 344 m.",
+        "Les lochs sont des lacs d'eau douce, comme le loch Ness.",
+        "Le canal Calédonien traverse les Highlands et il a été achevé en 1822.",
+        "Le climat est océanique : les températures sont douces et il pleut beaucoup."
+      ]
+    },
+    {
+      "sentences": [
+        "Le site de Skara Brae, dans les Orcades, date d'environ 5 000 ans.",
+        "Les Romains ont construit le mur d'Hadrien et le mur d'Antonin.",
+        "En 1707, le traité d'Union a créé le Royaume-Uni de Grande-Bretagne.",
+        "La bataille de Culloden a eu lieu le 16 avril 1746."
+      ]
+    },
+    {
+      "sentences": [
+        "Édimbourg est la capitale politique et économique.",
+        "Le Parlement écossais a 129 députés.",
+        "En 2014, 55,3 % des votants ont dit non à l'indépendance.",
+        "L'économie repose sur l'élevage, les céréales, le tourisme, le pétrole et le gaz.",
+        "La monnaie est la livre sterling."
+      ]
+    },
+    {
+      "sentences": [
+        "Les langues sont l'anglais, le scots et le gaélique.",
+        "Le gaélique comptait 58 750 locuteurs en 2006.",
+        "Le tartan et le kilt font partie de la culture.",
+        "Le football est populaire, avec Celtic et Rangers.",
+        "Le golf et le curling ont aussi un lien avec l'Écosse."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "superficie"
+    },
+    {
+      "term": "découpées"
+    },
+    {
+      "term": "falaises"
+    },
+    {
+      "term": "Highlands"
+    },
+    {
+      "term": "culmine"
+    },
+    {
+      "term": "lochs"
+    },
+    {
+      "term": "Calédonien"
+    },
+    {
+      "term": "océanique"
+    },
+    {
+      "term": "votants"
+    },
+    {
+      "term": "gaélique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q3",
+      "prompt": "Quelle phrase résume le mieux la situation de l'Écosse dans le texte ?",
+      "options": [
+        "C'est une nation du Royaume-Uni située au nord de Grande-Bretagne.",
+        "C'est une nation indépendante située au sud de l'Angleterre.",
+        "C'est la plus grande ville du Royaume-Uni.",
+        "C'est une île de l'océan Atlantique sans lien avec le Royaume-Uni."
+      ],
+      "answerIndex": 0,
+      "evidence": "L'Écosse est une des quatre nations du Royaume-Uni.",
+      "explanation": "Le texte présente l'Écosse comme l'une des quatre nations du Royaume-Uni et précise sa position au nord de Grande-Bretagne. Les autres options la présentent comme indépendante, comme une ville ou comme une île sans lien avec le Royaume-Uni."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que peut-on dire d'Édimbourg et de Glasgow d'après le texte ?",
+      "options": [
+        "Glasgow est la capitale, alors qu'Édimbourg rassemble plus d'habitants.",
+        "Les deux villes ont la même importance politique et démographique.",
+        "Édimbourg est la capitale, alors que Glasgow rassemble plus d'habitants.",
+        "Édimbourg est la plus grande ville, mais Glasgow est la capitale."
+      ],
+      "answerIndex": 2,
+      "evidence": "Sa capitale est Édimbourg, mais Glasgow est la plus grande ville.",
+      "explanation": "Le passage distingue le rôle politique d'Édimbourg, capitale, et la taille de Glasgow, plus grande ville. Les autres options inversent ces deux rôles ou les mettent sur un pied d'égalité."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel lien le texte établit-il entre le canal Calédonien et les Highlands ?",
+      "options": [
+        "Il se trouve dans les Orcades et date de 5 000 ans.",
+        "Il traverse les Highlands et son achèvement date de 1822.",
+        "Il borde les Highlands et a été achevé en 1707.",
+        "Il relie les lochs sans traverser les Highlands."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le canal Calédonien traverse les Highlands et il a été achevé en 1822.",
+      "explanation": "Le texte joint deux informations sur ce canal : sa traversée des Highlands et la date de fin des travaux. Les autres options déplacent le canal, changent la date ou nient la traversée."
+    },
+    {
+      "id": "q7",
+      "prompt": "Que s'est-il passé en 1707 selon le texte ?",
+      "options": [
+        "L'Écosse a obtenu son indépendance par un traité.",
+        "Le Parlement écossais a été créé avec 129 députés.",
+        "La bataille de Culloden a mis fin à l'union.",
+        "Un traité a officiellement uni la Grande-Bretagne."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1707, le traité d'Union a créé le Royaume-Uni de Grande-Bretagne.",
+      "explanation": "Le texte attribue à l'année 1707 la création du Royaume-Uni de Grande-Bretagne par un traité d'Union. Les autres options associent 1707 à l'indépendance, au Parlement ou à Culloden, qui sont présentés ailleurs ou contredits."
+    },
+    {
+      "id": "q8",
+      "prompt": "Que révèle le résultat du vote de 2014 ?",
+      "options": [
+        "La majorité des votants a soutenu l'indépendance.",
+        "La majorité des votants a rejeté l'indépendance.",
+        "Tous les votants ont refusé de participer.",
+        "Le Parlement a voté pour l'indépendance."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 2014, 55,3 % des votants ont dit non à l'indépendance.",
+      "explanation": "Le pourcentage donné indique qu'une majorité s'est prononcée contre l'indépendance. Les autres options inversent le résultat, inventent une abstention générale ou attribuent le vote au Parlement."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "苏格兰：地理、历史与文化",
+      "summary": "本文介绍英国的一个构成国苏格兰，并提供关于其地理、历史、政治、经济和文化的信息。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "苏格兰是英国的四个构成国之一。",
+            "它位于大不列颠岛北部。",
+            "它的首都是爱丁堡，但格拉斯哥是最大的城市。",
+            "它拥有超过500万居民。"
+          ]
+        },
+        {
+          "sentences": [
+            "该国面积约为78 772平方公里。",
+            "它东临北海，西临大西洋。",
+            "苏格兰拥有约800座岛屿。",
+            "最大的是刘易斯和哈里斯，然后是斯凯。",
+            "海岸线非常曲折，有悬崖和海滩。"
+          ]
+        },
+        {
+          "sentences": [
+            "高地是北部和西部的古老山脉。",
+            "本尼维斯山海拔最高处为1 344米。",
+            "湖泊是淡水湖，如尼斯湖。",
+            "喀里多尼亚运河穿过高地，它于1822年完工。",
+            "气候是海洋性的：气温温和，降雨很多。"
+          ]
+        },
+        {
+          "sentences": [
+            "奥克尼群岛的斯卡拉布雷遗址距今约5000年。",
+            "罗马人修建了哈德良长城和安东尼长城。",
+            "1707年，《联合条约》创建了大不列颠联合王国。",
+            "卡洛登战役发生于1746年4月16日。"
+          ]
+        },
+        {
+          "sentences": [
+            "爱丁堡是政治和经济首都。",
+            "苏格兰议会有129名议员。",
+            "2014年，55.3%的投票者对独立说了“不”。",
+            "经济依赖畜牧业、谷物、旅游、石油和天然气。",
+            "货币是英镑。"
+          ]
+        },
+        {
+          "sentences": [
+            "语言是英语、苏格兰语和盖尔语。",
+            "2006年，盖尔语有58 750名使用者。",
+            "格纹呢和苏格兰短裙是文化的一部分。",
+            "足球很受欢迎，有凯尔特人和流浪者。",
+            "高尔夫和冰壶也与苏格兰有关。"
+          ]
+        }
+      ],
+      "glossary": {
+        "superficie": "面积，指土地或国土的表面积。",
+        "découpées": "指海岸线曲折、轮廓不规则。",
+        "falaises": "悬崖，陡峭的岩壁，常位于海岸。",
+        "Highlands": "苏格兰高地，指苏格兰北部和西部的古老山地地区。",
+        "culmine": "达到最高点，指山峰海拔的最高处。",
+        "lochs": "苏格兰语中的湖泊，尤指淡水湖。",
+        "Calédonien": "喀里多尼亚的，指与苏格兰古称喀里多尼亚有关；用于运河名称。",
+        "océanique": "海洋性的，指受海洋影响、温差小且降水多的气候。",
+        "votants": "投票者，参与投票的人。",
+        "gaélique": "盖尔语，苏格兰地区的一种凯尔特语言。"
+      },
+      "questions": {
+        "q3": "文中把苏格兰介绍为英国的四个构成国之一，并说明其位于大不列颠北部；因此第一项最准确。第二项说它独立且位于英格兰南部，第三项把它说成城市，第四项说它是大西洋岛屿且与英国无关，均与文中信息不符。",
+        "q4": "文中区分了爱丁堡作为首都、政治和经济中心与格拉斯哥作为最大城市、人口更多的角色。第三项保留了这一区分；第一项把两个角色对调，第二项说两者同等，第四项把首都和最大城市对调，均不符合文本。",
+        "q5": "文中说喀里多尼亚运河穿过高地，并说明它于1822年完工；第二项同时保留这两点。第一项把它放到奥克尼群岛并改成5000年前，第三项改成年份1707，第四项否认它穿过高地，均与文本不符。",
+        "q7": "文中把1707年与《联合条约》联系起来，该条约创建了大不列颠联合王国。第四项用“正式联合大不列颠”改写这一点；第一项说获得独立，第二项说创建议会，第三项说卡洛登战役终结联合，均与1707年的信息不符。",
+        "q8": "文中说55.3%的投票者对独立说“不”，这表示多数投票者反对独立；第二项正是这一结果的概括。第一项把结果反过来，第三项说所有人拒绝参与，第四项把投票归于议会，均不符合文本。"
+      },
+      "questionTexts": {
+        "q3": {
+          "prompt": "哪句话最能概括文中苏格兰的地位？",
+          "options": [
+            "它是英国的一个构成国，位于大不列颠北部。",
+            "它是一个独立国家，位于英格兰南部。",
+            "它是英国最大的城市。",
+            "它是大西洋中的一个岛屿，与英国没有联系。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据文本，关于爱丁堡和格拉斯哥可以说什么？",
+          "options": [
+            "权力机构所在地在格拉斯哥，而爱丁堡居民更多。",
+            "两座城市在政治和人口上同等重要。",
+            "权力机构所在地是爱丁堡，但居民人数更多的是格拉斯哥。",
+            "爱丁堡是最大城市，但格拉斯哥是首都。"
+          ]
+        },
+        "q5": {
+          "prompt": "文本在喀里多尼亚运河与高地之间建立了什么联系？",
+          "options": [
+            "它位于奥克尼群岛，距今约5000年。",
+            "它穿过高地地区，工程于1822年完成。",
+            "它沿高地边缘延伸，于1707年完工。",
+            "它连接各个湖泊，但不穿过高地。"
+          ]
+        },
+        "q7": {
+          "prompt": "根据文本，1707年发生了什么？",
+          "options": [
+            "苏格兰通过一项条约获得独立。",
+            "苏格兰议会成立，有129名议员。",
+            "卡洛登战役终结了联合。",
+            "正是在这一年，一项条约正式联合了大不列颠。"
+          ]
+        },
+        "q8": {
+          "prompt": "2014年投票结果说明了什么？",
+          "options": [
+            "多数投票者支持独立。",
+            "多数投票者表示反对独立。",
+            "所有投票者都拒绝参加。",
+            "议会投票支持独立。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Écosse",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2761742&title=%C3%89cosse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "2761742"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-ecosse-b1-db92559a3a3e.jpg",
+    "alt": "Intérieur d'une maison de Skara Brae",
+    "author": "Daniel Bordeleau",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae-maison.jpg?oldid=484133311",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 644087,
+    "sha256": "db92559a3a3e9bc799c21b8502dce68a0fd27406dffbe0fae758c2ac9037e116",
+    "fileRevisionId": "484133311",
+    "retrievedAt": "2026-12-07"
+  }
+}

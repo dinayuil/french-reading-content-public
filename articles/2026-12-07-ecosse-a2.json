@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-07-ecosse-a2",
+  "title": "L'Écosse, une nation au nord du Royaume-Uni",
+  "level": "A2",
+  "theme": "géographie",
+  "date": "2026-12-07",
+  "summary": "L'Écosse est une nation du Royaume-Uni, au nord de la Grande-Bretagne. Elle a une capitale célèbre, des îles, des montagnes et une culture vivante.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L'Écosse est une des quatre nations du Royaume-Uni.",
+        "Elle se trouve au nord de l'île de Grande-Bretagne.",
+        "Plus de 5 millions de personnes habitent en Écosse.",
+        "Sa capitale est Édimbourg, mais Glasgow est la plus grande ville."
+      ]
+    },
+    {
+      "sentences": [
+        "Le pays a environ 800 îles.",
+        "Les plus grandes sont Lewis et Harris, puis Skye.",
+        "Les côtes ont des falaises, des rochers et des plages.",
+        "Au nord et à l'ouest, les Highlands sont des montagnes anciennes."
+      ]
+    },
+    {
+      "sentences": [
+        "Au sud et à l'est, les Lowlands ont des plaines et des villes.",
+        "Le climat est océanique : il est doux et il pleut souvent.",
+        "Les étés ont de longues journées et les hivers ont des journées courtes."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Écossais parlent anglais, scots et gaélique.",
+        "Le football, le golf et le rugby sont des sports populaires.",
+        "Le kilt et le tartan font partie de la culture traditionnelle.",
+        "La cornemuse est un instrument célèbre en Écosse."
+      ]
+    },
+    {
+      "sentences": [
+        "Édimbourg est la capitale politique et économique.",
+        "Le Parlement écossais a 129 députés.",
+        "En 2014, un référendum a demandé si l'Écosse devait devenir indépendante.",
+        "55,3 % des votants ont voté contre l'indépendance."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Royaume-Uni"
+    },
+    {
+      "term": "Grande-Bretagne"
+    },
+    {
+      "term": "falaises"
+    },
+    {
+      "term": "Highlands"
+    },
+    {
+      "term": "Lowlands"
+    },
+    {
+      "term": "océanique"
+    },
+    {
+      "term": "gaélique"
+    },
+    {
+      "term": "tartan"
+    },
+    {
+      "term": "cornemuse"
+    },
+    {
+      "term": "référendum"
+    },
+    {
+      "term": "indépendance"
+    },
+    {
+      "term": "votants"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q3",
+      "prompt": "Au référendum de 2014, qu'a choisi la majorité des votants ?",
+      "options": [
+        "Ils ont voté pour l'indépendance de l'Écosse.",
+        "Ils ont voté pour que Glasgow devienne la capitale.",
+        "Ils ont voté contre l'indépendance de l'Écosse.",
+        "Ils ont voté pour réduire le nombre de députés."
+      ],
+      "answerIndex": 2,
+      "evidence": "55,3 % des votants ont voté contre l'indépendance.",
+      "explanation": "Le texte indique que 55,3 % des votants ont voté contre l'indépendance : la majorité était donc contre. Les autres choix ne correspondent pas au résultat donné."
+    },
+    {
+      "id": "q4",
+      "prompt": "De quoi parle cet article ?",
+      "options": [
+        "Il explique comment visiter Édimbourg.",
+        "Il raconte l'histoire du référendum de 2014.",
+        "Il compare les sports en Grande-Bretagne.",
+        "Il présente l'Écosse, sa géographie, sa culture et sa politique."
+      ],
+      "answerIndex": 3,
+      "evidence": "L'Écosse est une des quatre nations du Royaume-Uni.",
+      "explanation": "L'article donne une présentation générale de l'Écosse, puis parle de sa géographie, de sa culture et de son Parlement. Il ne se limite ni à Édimbourg, ni au référendum, ni aux sports."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle phrase est vraie sur les plus grandes îles de l'Écosse ?",
+      "options": [
+        "Skye est plus grande que Lewis et Harris.",
+        "Lewis et Harris sont plus grandes que Skye.",
+        "Lewis et Skye sont plus grandes que Harris.",
+        "Harris et Skye sont plus grandes que Lewis."
+      ],
+      "answerIndex": 1,
+      "evidence": "Les plus grandes sont Lewis et Harris, puis Skye.",
+      "explanation": "Le texte classe Lewis et Harris avant Skye : elles sont donc plus grandes que Skye. Les autres options modifient cet ordre de taille."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "苏格兰：英国北部的一个构成国",
+      "summary": "苏格兰是英国的一个构成国，位于大不列颠北部。它拥有著名的首都、岛屿、山脉和充满活力的文化。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "苏格兰是英国四个构成国之一。",
+            "它位于大不列颠岛北部。",
+            "超过500万人居住在苏格兰。",
+            "它的首都是爱丁堡，但格拉斯哥是最大的城市。"
+          ]
+        },
+        {
+          "sentences": [
+            "这个国家约有800个岛屿。",
+            "最大的岛屿是刘易斯和哈里斯，然后是斯凯岛。",
+            "海岸有悬崖、岩石和海滩。",
+            "在北部和西部，高地是古老的山脉。"
+          ]
+        },
+        {
+          "sentences": [
+            "在南部和东部，低地有平原和城市。",
+            "气候是海洋性的：温和且经常下雨。",
+            "夏季有漫长的白天，冬季有短暂的白天。"
+          ]
+        },
+        {
+          "sentences": [
+            "苏格兰人讲英语、苏格兰语和盖尔语。",
+            "足球、高尔夫和橄榄球是受欢迎的运动。",
+            "苏格兰短裙和格子呢是传统文化的一部分。",
+            "风笛是苏格兰著名的乐器。"
+          ]
+        },
+        {
+          "sentences": [
+            "爱丁堡是政治和经济首都。",
+            "苏格兰议会有129名议员。",
+            "2014年，一场公投询问苏格兰是否应该独立。",
+            "55.3%的投票者投票反对独立。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Royaume-Uni": "英国：由英格兰、苏格兰、威尔士和北爱尔兰组成的国家。",
+        "Grande-Bretagne": "大不列颠：英国最大的岛屿，包括英格兰、苏格兰和威尔士；有时也指英国。",
+        "falaises": "悬崖：陡峭的岩壁，常位于海岸。",
+        "Highlands": "高地：苏格兰北部和西部的山地地区。",
+        "Lowlands": "低地：苏格兰南部和东部的平原和城市地区。",
+        "océanique": "海洋性的：受海洋影响、温和且多雨的气候。",
+        "gaélique": "盖尔语：苏格兰的一种凯尔特语言。",
+        "tartan": "格子呢：由交叉条纹组成的传统苏格兰格子图案。",
+        "cornemuse": "风笛：一种通过袋子供气的管乐器，在苏格兰很有名。",
+        "référendum": "公投：由选民直接对某一问题投票。",
+        "indépendance": "独立：不再受另一个国家或政府统治。",
+        "votants": "投票者：参加投票的人。"
+      },
+      "questions": {
+        "q3": "文中说55.3%的投票者投票反对独立，因此多数投票者选择的是反对独立。第一项说投票支持独立，与多数结果相反；第二项说让格拉斯哥成为首都，公投证据没有提到；第四项说减少议员人数，也没有依据。",
+        "q4": "文章先点明苏格兰是英国四个构成国之一，随后介绍其地理、文化、体育、议会和2014年公投，因此主旨是全面介绍苏格兰。第一项只讲如何游览爱丁堡，第二项只讲2014年公投历史，第三项只比较英国体育，都过于狭窄。",
+        "q6": "文中说最大的岛屿是刘易斯和哈里斯，然后是斯凯岛，也就是刘易斯和哈里斯排在斯凯岛之前，因此它们比斯凯岛大。第一项说斯凯岛比刘易斯和哈里斯大，颠倒了顺序；第三项和第四项把刘易斯、哈里斯、斯凯岛的大小关系拆错。"
+      },
+      "questionTexts": {
+        "q3": {
+          "prompt": "在2014年的公投中，多数投票者选择了什么？",
+          "options": [
+            "他们投票支持苏格兰独立。",
+            "他们投票让格拉斯哥成为首都。",
+            "他们投票反对苏格兰独立。",
+            "他们投票减少议员人数。"
+          ]
+        },
+        "q4": {
+          "prompt": "这篇文章讲的是什么？",
+          "options": [
+            "它解释如何游览爱丁堡。",
+            "它讲述2014年公投的历史。",
+            "它比较英国的体育运动。",
+            "它介绍苏格兰、其地理、文化和政治。"
+          ]
+        },
+        "q6": {
+          "prompt": "关于苏格兰最大的岛屿，哪句话是正确的？",
+          "options": [
+            "斯凯岛比刘易斯和哈里斯大。",
+            "刘易斯和哈里斯比斯凯岛大。",
+            "刘易斯和斯凯岛比哈里斯大。",
+            "哈里斯和斯凯岛比刘易斯大。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Écosse",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2761742&title=%C3%89cosse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "2761742"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-ecosse-a2-db92559a3a3e.jpg",
+    "alt": "Intérieur d'une maison de Skara Brae",
+    "author": "Daniel Bordeleau",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae-maison.jpg?oldid=484133311",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 644087,
+    "sha256": "db92559a3a3e9bc799c21b8502dce68a0fd27406dffbe0fae758c2ac9037e116",
+    "fileRevisionId": "484133311",
+    "retrievedAt": "2026-12-07"
+  }
+}

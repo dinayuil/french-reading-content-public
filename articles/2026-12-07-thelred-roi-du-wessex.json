@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-07-thelred-roi-du-wessex",
+  "title": "Æthelred Ier, roi du Wessex face aux vikings",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-07",
+  "summary": "Roi du Wessex de 865 à 871, Æthelred Ier défendit son royaume contre les vikings et aligna sa monnaie sur celle de la Mercie avant qu’Alfred ne lui succède.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Æthelred Ier fut roi du Wessex de 865 à sa mort, en 871.",
+        "Quatrième fils d’Æthelwulf, il succéda à son frère aîné Æthelberht et régna pendant une période brève mais marquée par la guerre.",
+        "Son pouvoir fut surtout consacré à la défense du royaume face aux vikings de la Grande Armée."
+      ]
+    },
+    {
+      "sentences": [
+        "En 870, les vikings envahirent le Wessex après avoir conquis d’autres territoires anglais.",
+        "Æthelred et son frère cadet Alfred furent vaincus à Reading en janvier 871, mais ils remportèrent la bataille d’Ashdown quatre jours plus tard.",
+        "Deux nouvelles défaites suivirent à Basing, à la fin de janvier, puis à Meretun, deux mois plus tard."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred collabora aussi avec la Mercie, royaume voisin gouverné par son beau-frère Burgred.",
+        "Il aligna sa monnaie sur celle de Burgred, ce qui constitua la première frappe monétaire commune à tout le sud de l’Angleterre.",
+        "Cette décision renforça les liens économiques entre les deux royaumes et soutint leur alliance contre les vikings."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred mourut peu après Pâques de l’année 871, alors qu’il n’avait pas trente ans, et fut enterré à Wimborne Minster, dans le Dorset.",
+        "Bien qu’il laissât deux fils, Æthelhelm et Æthelwold, Alfred lui succéda, car ses neveux étaient encore trop jeunes pour assurer la défense du royaume.",
+        "Æthelwold tenta plus tard de prendre le pouvoir après la mort d’Alfred, en 899, mais il échoua."
+      ]
+    },
+    {
+      "sentences": [
+        "La lignée d’Æthelred se poursuivit néanmoins au moins jusqu’au début du XIe siècle.",
+        "Des descendants comme l’ealdorman Æthelweard et l’archevêque Æthelnoth témoignèrent de la persistance de cette famille dans l’histoire anglaise.",
+        "Le règne d’Æthelred resta donc associé à la résistance contre les vikings et à une première unification monétaire du sud de l’Angleterre."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "succéda"
+    },
+    {
+      "term": "Grande Armée"
+    },
+    {
+      "term": "conquis"
+    },
+    {
+      "term": "aligna"
+    },
+    {
+      "term": "frappe monétaire"
+    },
+    {
+      "term": "beau-frère"
+    },
+    {
+      "term": "enterré"
+    },
+    {
+      "term": "ealdorman"
+    },
+    {
+      "term": "archevêque"
+    },
+    {
+      "term": "persistance"
+    },
+    {
+      "term": "unification monétaire"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Alfred a-t-il succédé à Æthelred plutôt qu’un des fils de celui-ci ?",
+      "options": [
+        "Parce que Burgred de Mercie avait exigé qu’Alfred prenne le trône.",
+        "Parce qu’Æthelwold avait déjà été écarté du pouvoir en 899.",
+        "Parce que les deux fils d’Æthelred étaient trop jeunes pour défendre le royaume.",
+        "Parce qu’Æthelred n’avait pas de fils au moment de sa mort."
+      ],
+      "answerIndex": 2,
+      "evidence": "Bien qu’il laissât deux fils, Æthelhelm et Æthelwold, Alfred lui succéda, car ses neveux étaient encore trop jeunes pour assurer la défense du royaume.",
+      "explanation": "Le texte attribue la succession d’Alfred à la jeunesse de ses neveux, qui ne pouvaient pas garantir la défense du royaume. Les autres options ajoutent des causes ou des faits absents du passage."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel effet l’alignement de la monnaie d’Æthelred sur celle de Burgred a-t-il eu, selon le texte ?",
+      "options": [
+        "Il a permis au Wessex d’annexer la Mercie.",
+        "Il a renforcé les liens économiques et l’alliance contre les vikings.",
+        "Il a mis fin aux défaites militaires du Wessex.",
+        "Il a fait de Burgred le conseiller principal d’Æthelred."
+      ],
+      "answerIndex": 1,
+      "evidence": "Cette décision renforça les liens économiques entre les deux royaumes et soutint leur alliance contre les vikings.",
+      "explanation": "L’alignement monétaire est présenté comme un moyen de rapprocher économiquement les deux royaumes et de soutenir leur alliance. Il n’est pas question d’annexion, de fin des défaites ni d’un rôle de conseiller pour Burgred."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel ordre des événements militaires de 871 correspond au récit ?",
+      "options": [
+        "Victoire à Ashdown, défaite à Reading, défaite à Meretun, défaite à Basing.",
+        "Défaite à Basing, défaite à Reading, victoire à Ashdown, défaite à Meretun.",
+        "Défaite à Reading, victoire à Ashdown, défaite à Basing, défaite à Meretun.",
+        "Victoire à Reading, défaite à Ashdown, victoire à Basing, défaite à Meretun."
+      ],
+      "answerIndex": 2,
+      "evidence": "Æthelred et son frère cadet Alfred furent vaincus à Reading en janvier 871, mais ils remportèrent la bataille d’Ashdown quatre jours plus tard.",
+      "explanation": "Le récit place Reading avant Ashdown, puis indique les défaites de Basing et de Meretun. Les options qui inversent ces moments ne suivent pas la chronologie du paragraphe."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel est le rôle principal du passage sur la Mercie ?",
+      "options": [
+        "Expliquer pourquoi Alfred a succédé à Æthelred.",
+        "Décrire l’invasion du Wessex par la Grande Armée en 870.",
+        "Présenter les descendants d’Æthelred jusqu’au début du XIe siècle.",
+        "Montrer qu’Æthelred a aussi renforcé son royaume par une alliance économique."
+      ],
+      "answerIndex": 3,
+      "evidence": "Æthelred collabora aussi avec la Mercie, royaume voisin gouverné par son beau-frère Burgred.",
+      "explanation": "Ce passage ne concerne ni la succession ni les invasions ni les descendants : il montre un aspect politique et économique du règne, l’alliance avec la Mercie."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que fit Æthelwold après la mort d’Alfred ?",
+      "options": [
+        "Il tenta de prendre le pouvoir en 899, mais échoua.",
+        "Il succéda à Alfred et régna sur le Wessex.",
+        "Il fut enterré à Wimborne Minster avec Æthelred.",
+        "Il devint ealdorman et soutint l’archevêque Æthelnoth."
+      ],
+      "answerIndex": 0,
+      "evidence": "Æthelwold tenta plus tard de prendre le pouvoir après la mort d’Alfred, en 899, mais il échoua.",
+      "explanation": "Le texte indique une tentative de prise de pouvoir après 899, suivie d’un échec. Les autres options attribuent à Æthelwold des actions ou des fonctions qui ne lui sont pas associées."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que retient la conclusion à propos du règne d’Æthelred ?",
+      "options": [
+        "Sa famille disparut après la mort d’Alfred et son règne fut oublié.",
+        "Son règne se résuma à une série de défaites sans conséquence politique.",
+        "Il resta associé à la résistance contre les vikings et à une première unification monétaire du sud.",
+        "Il fut surtout connu pour avoir transmis le pouvoir à Æthelwold en 899."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le règne d’Æthelred resta donc associé à la résistance contre les vikings et à une première unification monétaire du sud de l’Angleterre.",
+      "explanation": "La conclusion relie le règne à la lutte contre les vikings et à l’unification monétaire du sud. Elle ne dit pas que la famille disparaît ni qu’Æthelwold reçoit le pouvoir en 899."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "埃塞尔雷德一世：面对维京人的威塞克斯国王",
+      "summary": "埃塞尔雷德一世于865年至871年任威塞克斯国王，抵御维京人保卫王国，并在阿尔弗雷德继位前将货币与麦西亚对齐。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "埃塞尔雷德一世从865年起担任威塞克斯国王，直到他于871年去世。",
+            "作为埃塞尔伍尔夫的第四个儿子，他继承了兄长埃塞尔伯特，并在一个短暂但充满战争的时期统治。",
+            "他的统治主要致力于保卫王国，抵御维京大军的维京人。"
+          ]
+        },
+        {
+          "sentences": [
+            "870年，维京人在征服英格兰其他领土后入侵威塞克斯。",
+            "埃塞尔雷德和他的弟弟阿尔弗雷德于871年1月在雷丁战败，但四天后他们赢得了阿什当战役。",
+            "随后又遭遇两次新的失败：1月底在贝辛，两个月后在梅雷顿。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德还与麦西亚合作，这是一个由他的姻亲兄弟伯格雷德统治的邻国。",
+            "他使自己的货币与伯格雷德的货币保持一致，这构成了整个英格兰南部首次共同铸币。",
+            "这一决定加强了两国之间的经济联系，并支持了它们对抗维京人的联盟。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德在871年复活节后不久去世，当时他还不到三十岁，并被埋葬在多塞特郡的温伯恩大教堂。",
+            "尽管他留下了两个儿子埃塞尔赫尔姆和埃塞尔沃尔德，阿尔弗雷德仍继承了他，因为他的侄子们还太年轻，无法承担保卫王国的责任。",
+            "埃塞尔沃尔德后来在899年阿尔弗雷德死后试图夺取权力，但失败了。"
+          ]
+        },
+        {
+          "sentences": [
+            "尽管如此，埃塞尔雷德的血脉至少延续到11世纪初。",
+            "像郡长埃塞尔韦尔德和大主教埃塞尔诺斯这样的后代见证了该家族在英格兰历史中的延续。",
+            "因此，埃塞尔雷德的统治始终与抵抗维京人以及英格兰南部首次货币统一联系在一起。"
+          ]
+        }
+      ],
+      "glossary": {
+        "succéda": "接替（王位），继位。",
+        "Grande Armée": "维京大军，指9世纪入侵英格兰的丹麦维京人军队。",
+        "conquis": "征服，攻占。",
+        "aligna": "使（货币）与……一致，对齐。",
+        "frappe monétaire": "铸币，货币铸造。",
+        "beau-frère": "姐夫、妹夫或姻亲兄弟；此处指伯格雷德与埃塞尔雷德的姻亲关系。",
+        "enterré": "埋葬。",
+        "ealdorman": "郡长，盎格鲁-撒克逊时期的地方贵族长官。",
+        "archevêque": "大主教。",
+        "persistance": "持续存在，延续。",
+        "unification monétaire": "货币统一，统一铸币。"
+      },
+      "questions": {
+        "q1": "证据指出，虽然埃塞尔雷德留下两个儿子埃塞尔赫尔姆和埃塞尔沃尔德，但阿尔弗雷德继位，因为他的侄子们还太年轻，无法确保王国防御。因此第三项“两个儿子太年轻，无法保卫王国”正确。第一项把伯格雷德说成要求阿尔弗雷德登位，文中没有；第二项把899年埃塞尔沃尔德被排除权力当作原因，时间在后且不是继承理由；第四项说埃塞尔雷德没有儿子，与证据相反。",
+        "q2": "证据说，使货币与伯格雷德一致的决定加强了两国经济联系，并支撑对抗维京人的联盟。因此第二项正确。第一项吞并麦西亚、第三项结束军事失败、第四项伯格雷德成为首席顾问，文本均未提及或与内容不符。",
+        "q3": "证据先写871年1月在雷丁战败，四天后赢得阿什当战役；随后又写1月底在贝辛、两个月后在梅雷顿两次新败。所以顺序是雷丁失败、阿什当胜利、贝辛失败、梅雷顿失败，即第三项。第一项把阿什当胜利放在雷丁失败前；第二项从贝辛开始；第四项把雷丁写成胜利、阿什当写成失败，均与叙述不符。",
+        "q4": "该段说埃塞尔雷德与邻国麦西亚合作，麦西亚由其姻亲兄弟伯格雷德统治，并使货币与伯格雷德一致；证据强调这加强经济联系并支持反维京联盟。因此该段主要展示他以经济联盟加强王国，第四项正确。第一项涉及继承，在后文；第二项涉及870年入侵，属前一段；第三项涉及后代，属后文。",
+        "q5": "证据明确说，阿尔弗雷德死后，埃塞尔沃尔德于899年试图夺取权力但失败。因此第一项正确。第二项说他继位并统治威塞克斯，与失败相反；第三项说与埃塞尔雷德同葬，文中无此说；第四项把郡长和大主教角色安到他身上，而文中这些是后代中的其他人。",
+        "q6": "结论句把埃塞尔雷德的统治与抵抗维京人以及英格兰南部首次货币统一联系起来，因此第三项正确。第一项说家族消失且统治被遗忘，与后文说血脉延续到11世纪初相反；第二项说只是一系列无政治后果的失败，忽略了联盟和货币统一；第四项说899年把权力传给埃塞尔沃尔德，实际是埃塞尔沃尔德夺权失败。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么是阿尔弗雷德继承埃塞尔雷德，而不是埃塞尔雷德的一个儿子？",
+          "options": [
+            "因为麦西亚的伯格雷德曾要求阿尔弗雷德登上王位。",
+            "因为埃塞尔沃尔德在899年已经被排除在权力之外。",
+            "因为埃塞尔雷德的两个儿子太年轻，无法保卫王国。",
+            "因为埃塞尔雷德去世时没有儿子。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，埃塞尔雷德的货币与伯格雷德的货币保持一致产生了什么影响？",
+          "options": [
+            "它使威塞克斯得以吞并麦西亚。",
+            "它加强了经济联系以及对抗维京人的联盟。",
+            "它结束了威塞克斯的军事失败。",
+            "它使伯格雷德成为埃塞尔雷德的首席顾问。"
+          ]
+        },
+        "q3": {
+          "prompt": "叙述中871年军事事件的顺序是哪一项？",
+          "options": [
+            "阿什当胜利、雷丁失败、梅雷顿失败、贝辛失败。",
+            "贝辛失败、雷丁失败、阿什当胜利、梅雷顿失败。",
+            "雷丁失败、阿什当胜利、贝辛失败、梅雷顿失败。",
+            "雷丁胜利、阿什当失败、贝辛胜利、梅雷顿失败。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于麦西亚的段落主要起什么作用？",
+          "options": [
+            "解释为什么阿尔弗雷德继承了埃塞尔雷德。",
+            "描述870年维京大军入侵威塞克斯。",
+            "介绍埃塞尔雷德的后代直到11世纪初。",
+            "表明埃塞尔雷德也通过经济联盟加强了自己的王国。"
+          ]
+        },
+        "q5": {
+          "prompt": "阿尔弗雷德死后，埃塞尔沃尔德做了什么？",
+          "options": [
+            "他在899年试图夺取权力，但失败了。",
+            "他继承了阿尔弗雷德并统治威塞克斯。",
+            "他与埃塞尔雷德一起被埋葬在温伯恩大教堂。",
+            "他成为郡长并支持大主教埃塞尔诺斯。"
+          ]
+        },
+        "q6": {
+          "prompt": "结论如何概括埃塞尔雷德的统治？",
+          "options": [
+            "他的家族在阿尔弗雷德死后消失，他的统治被遗忘。",
+            "他的统治只不过是一系列没有政治后果的失败。",
+            "它仍与抵抗维京人以及南方首次货币统一联系在一起。",
+            "他尤其以在899年将权力传给埃塞尔沃尔德而闻名。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Æthelred (roi du Wessex)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=238248508",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "238248508"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-thelred-roi-du-wessex-dae419789e0c.jpg",
+    "alt": "Wimborne Minster, Dorset",
+    "author": "Michael Day",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wimborne_Minster%2C_Dorset.jpg?oldid=1183799904",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 352595,
+    "sha256": "dae419789e0c8f96cd0b4d07665b9528d7e65ef8e8842eaa2d3de0f93ec4f1ba",
+    "fileRevisionId": "1183799904",
+    "retrievedAt": "2026-12-07"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-a2",
+  "title": "La santé en Afrique doit être financée par les États",
+  "level": "A2",
+  "theme": "santé",
+  "date": "2026-12-07",
+  "summary": "La conférence CPHIA 2026 à Addis-Abeba dit que les pays africains doivent financer eux-mêmes leur santé. L’aide extérieure baisse et les urgences augmentent.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "La cinquième Conférence sur la santé publique en Afrique a eu lieu à Addis-Abeba.",
+        "Elle s’est tenue du 23 au 27 novembre 2026.",
+        "Son message : la santé doit avoir un budget."
+      ]
+    },
+    {
+      "sentences": [
+        "Selon Africa CDC, l’aide extérieure pour la santé baisse d’environ 70 % entre 2021 et 2025.",
+        "Les urgences de santé publique passent de 152 en 2022 à 213 en 2024.",
+        "Seulement le Botswana, le Cap-Vert et le Rwanda ont atteint l’objectif de 15 %."
+      ]
+    },
+    {
+      "sentences": [
+        "Le rapport demande à sept groupes d’acteurs de faire des efforts.",
+        "Les États doivent financer les urgences, les agents de santé et les données.",
+        "Les bailleurs doivent aligner leur aide sur un seul plan national.",
+        "Les ministères doivent publier le budget chaque trimestre."
+      ]
+    },
+    {
+      "sentences": [
+        "Les pays veulent fabriquer 60 % de leurs produits de santé en 2040.",
+        "Ils visent aussi 90 % des centres de soins numérisés en 2035.",
+        "Le Soudan, le Soudan du Sud et le Botswana ont signé les achats groupés.",
+        "Le Ghana annonce un milliard de dollars pour des pôles pharmaceutiques."
+      ]
+    },
+    {
+      "sentences": [
+        "La République centrafricaine veut passer de 4 % en 2026 à 10 % en 2029 pour la santé.",
+        "La Côte d’Ivoire et le Burkina Faso ont signé des accords avec les États-Unis.",
+        "La conférence veut suivre les promesses avec un tableau de bord public."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Conférence"
+    },
+    {
+      "term": "extérieure"
+    },
+    {
+      "term": "bailleurs"
+    },
+    {
+      "term": "trimestre"
+    },
+    {
+      "term": "pôles"
+    },
+    {
+      "term": "pharmaceutiques"
+    },
+    {
+      "term": "numérisés"
+    },
+    {
+      "term": "achats groupés"
+    },
+    {
+      "term": "tableau de bord"
+    },
+    {
+      "term": "aligner"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que dit le message de la conférence sur la santé ?",
+      "options": [
+        "Les États africains doivent prévoir de l’argent pour la santé.",
+        "Les États africains doivent demander plus d’argent aux bailleurs.",
+        "Les États africains doivent réduire leurs dépenses de santé.",
+        "Les États africains doivent attendre les décisions des bailleurs."
+      ],
+      "answerIndex": 0,
+      "evidence": "Son message : la santé doit avoir un budget.",
+      "explanation": "La phrase indique que la conférence veut un budget pour la santé. Cela veut dire que les États doivent prévoir de l’argent, et non attendre ou demander plus d’aide."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que se passe-t-il pour l’aide extérieure à la santé selon Africa CDC ?",
+      "options": [
+        "L’argent étranger pour la santé augmente fortement.",
+        "L’argent étranger pour la santé diminue beaucoup.",
+        "L’argent étranger pour la santé reste stable.",
+        "L’argent étranger pour la santé paie les urgences."
+      ],
+      "answerIndex": 1,
+      "evidence": "Selon Africa CDC, l’aide extérieure pour la santé baisse d’environ 70 % entre 2021 et 2025.",
+      "explanation": "Africa CDC parle d’une baisse d’environ 70 % : il y a donc beaucoup moins d’argent venu de l’étranger. Les autres choix parlent d’une hausse, d’une stabilité ou d’un usage précis non donné."
+    },
+    {
+      "id": "q3",
+      "prompt": "À quoi doit servir le tableau de bord public ?",
+      "options": [
+        "À choisir les pays qui reçoivent l’aide.",
+        "À fixer le prix des produits de santé.",
+        "À vérifier si les promesses sont tenues.",
+        "À former les agents de santé."
+      ],
+      "answerIndex": 2,
+      "evidence": "La conférence veut suivre les promesses avec un tableau de bord public.",
+      "explanation": "Le tableau de bord public doit permettre de suivre les promesses, c’est-à-dire de vérifier si elles sont tenues. Les autres options concernent d’autres sujets de la conférence."
+    },
+    {
+      "id": "q4",
+      "prompt": "Combien de pays ont atteint l’objectif de 15 % ?",
+      "options": [
+        "Aucun pays.",
+        "Deux pays.",
+        "Sept groupes.",
+        "Trois pays."
+      ],
+      "answerIndex": 3,
+      "evidence": "Seulement le Botswana, le Cap-Vert et le Rwanda ont atteint l’objectif de 15 %.",
+      "explanation": "La phrase nomme trois pays : le Botswana, le Cap-Vert et le Rwanda. « Sept groupes » vient d’une autre information sur les acteurs, et les autres nombres ne sont pas donnés pour cet objectif."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "非洲卫生必须由各国出资",
+      "summary": "2026年在亚的斯亚贝巴举行的CPHIA会议表示，非洲国家必须自行资助本国卫生。外部援助下降，紧急情况增加。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "第五届非洲公共卫生会议在亚的斯亚贝巴举行。",
+            "会议于2026年11月23日至27日举行。",
+            "其传达的信息是：卫生必须拥有预算。"
+          ]
+        },
+        {
+          "sentences": [
+            "据非洲疾控中心称，2021年至2025年间，卫生领域的外部援助下降约70%。",
+            "公共卫生紧急事件从2022年的152起增至2024年的213起。",
+            "只有博茨瓦纳、佛得角和卢旺达达到了15%的目标。"
+          ]
+        },
+        {
+          "sentences": [
+            "报告要求七类行动者作出努力。",
+            "各国必须为紧急情况、卫生工作者和数据提供资金。",
+            "捐助方必须将其援助与单一国家计划保持一致。",
+            "各部必须每季度公布预算。"
+          ]
+        },
+        {
+          "sentences": [
+            "各国希望到2040年生产其60%的卫生产品。",
+            "他们还力求到2035年使90%的卫生中心实现数字化。",
+            "苏丹、南苏丹和博茨瓦纳签署了联合采购。",
+            "加纳宣布为制药中心投入10亿美元。"
+          ]
+        },
+        {
+          "sentences": [
+            "中非共和国希望把卫生投入从2026年的4%提高到2029年的10%。",
+            "科特迪瓦和布基纳法索与美国签署了协议。",
+            "会议希望用公共仪表板跟踪承诺。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Conférence": "会议；大型正式会议。",
+        "extérieure": "外部的；来自国外的（此处指外部援助）。",
+        "bailleurs": "捐助方；提供资金的机构或国家。",
+        "trimestre": "季度；三个月的时间段。",
+        "pôles": "中心；具有聚集功能的枢纽或园区。",
+        "pharmaceutiques": "制药的；与药品生产有关的。",
+        "numérisés": "数字化的；改用数字技术管理的。",
+        "achats groupés": "联合采购；多个主体集中采购以增强议价能力。",
+        "tableau de bord": "仪表板；用于集中展示和跟踪指标的公开面板。",
+        "aligner": "使一致；使与……保持一致。"
+      },
+      "questions": {
+        "q1": "证据句说会议的信息是卫生必须拥有预算，意思是要为卫生安排资金，而不是减少支出或等待捐助方；因此正确选项是“非洲国家必须为卫生安排资金”。其他选项说向捐助方要求更多资金、减少卫生支出或等待捐助方决定，都与“必须拥有预算”所强调的自主安排资金不符。",
+        "q2": "证据句说2021至2025年外部卫生援助下降约70%，即来自国外的资金大幅减少。因此正确选项是“用于卫生的外国资金大幅减少”。其他选项分别说大幅增加、保持稳定或用于紧急情况，均与下降约70%不符。",
+        "q3": "证据句说会议要用公共仪表板跟踪承诺，跟踪承诺就是核查承诺是否得到履行。因此正确选项是“核查承诺是否得到履行”。其他选项涉及选择受援国、确定价格或培训人员，都不是仪表板跟踪承诺的作用。",
+        "q4": "证据句只列出博茨瓦纳、佛得角和卢旺达达到15%目标，正好是三个国家。因此正确选项是“三个国家”。其他选项“没有国家”“两个国家”“七个群体”都不符合该句；七个群体是报告要求作出努力的对象，不是达到目标的国家数。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "会议关于卫生传达了什么信息？",
+          "options": [
+            "非洲国家必须为卫生安排资金。",
+            "非洲国家必须向捐助方要求更多资金。",
+            "非洲国家必须减少卫生支出。",
+            "非洲国家必须等待捐助方的决定。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据非洲疾控中心，卫生领域的外部援助发生了什么？",
+          "options": [
+            "用于卫生的外国资金大幅增加。",
+            "用于卫生的外国资金大幅减少。",
+            "用于卫生的外国资金保持稳定。",
+            "用于卫生的外国资金支付紧急情况。"
+          ]
+        },
+        "q3": {
+          "prompt": "公共仪表板应当用于什么？",
+          "options": [
+            "选择接受援助的国家。",
+            "确定卫生产品的价格。",
+            "核查承诺是否得到履行。",
+            "培训卫生工作者。"
+          ]
+        },
+        "q4": {
+          "prompt": "有多少国家达到了15%的目标？",
+          "options": [
+            "没有国家。",
+            "两个国家。",
+            "七个群体。",
+            "三个国家。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "CPHIA 2026 : la souveraineté sanitaire africaine se jouera dans les budgets",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/07/304436/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

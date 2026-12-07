@@ -1,0 +1,295 @@
+{
+  "id": "2026-12-07-thelred-roi-du-wessex-b1",
+  "title": "Æthelred Ier, roi du Wessex face aux Vikings",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-07",
+  "summary": "Æthelred Ier, roi du Wessex de 865 à 871, a défendu son royaume contre les Vikings. Il a aussi rapproché sa monnaie de celle de la Mercie avant de mourir jeune.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Æthelred est roi du Wessex de 865 à sa mort, en 871.",
+        "Il est le quatrième fils du roi Æthelwulf.",
+        "Il succède à son frère aîné Æthelberht.",
+        "Son règne est court et marqué par la lutte contre les Vikings."
+      ]
+    },
+    {
+      "sentences": [
+        "En 865, la Grande Armée viking arrive en Angleterre.",
+        "En 868, Æthelred et Alfred aident la Mercie contre les Vikings à Nottingham.",
+        "Mais le siège de Nottingham échoue et les Anglais doivent payer le départ des Vikings.",
+        "En décembre 870, les Vikings entrent dans le Wessex et installent leur camp à Reading."
+      ]
+    },
+    {
+      "sentences": [
+        "Le 31 décembre 870, les Anglais gagnent une bataille à Englefield.",
+        "Le 4 janvier 871, Æthelred et Alfred attaquent Reading, mais ils sont vaincus.",
+        "L’ealdorman Æthelwulf est tué pendant ce combat.",
+        "Quatre jours plus tard, les Anglais remportent la bataille d’Ashdown."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Vikings perdent cinq comtes et leur roi Bagsecg à Ashdown.",
+        "Ensuite, les Anglais sont battus à Basing, le 22 janvier.",
+        "Vers la fin mars, ils perdent encore à Meretun et subissent de lourdes pertes.",
+        "L’évêque Heahmund meurt dans cette bataille."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred collabore avec la Mercie, où règne son beau-frère Burgred.",
+        "Il aligne sa monnaie sur celle de la Mercie.",
+        "C’est la première frappe monétaire commune dans tout le sud de l’Angleterre.",
+        "Cette décision renforce les liens économiques et l’alliance contre les Vikings."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred meurt après Pâques 871, alors qu’il n’a pas trente ans.",
+        "Il est enterré à Wimborne Minster, dans le Dorset.",
+        "Il laisse deux fils, Æthelhelm et Æthelwold, mais c’est Alfred qui lui succède.",
+        "Plus tard, Æthelwold tente de prendre le pouvoir en 899, mais il échoue.",
+        "La lignée d’Æthelred continue jusqu’au début du XIe siècle."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ealdorman"
+    },
+    {
+      "term": "frappe monétaire"
+    },
+    {
+      "term": "lignée"
+    },
+    {
+      "term": "siège"
+    },
+    {
+      "term": "comtes"
+    },
+    {
+      "term": "beau-frère"
+    },
+    {
+      "term": "aligne"
+    },
+    {
+      "term": "subissent"
+    },
+    {
+      "term": "enterré"
+    },
+    {
+      "term": "succède"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que se passe-t-il le 4 janvier 871 ?",
+      "options": [
+        "L’assaut mené par Æthelred et Alfred sur Reading se termine par une défaite anglaise.",
+        "Les Anglais remportent une victoire à Englefield.",
+        "Les Vikings perdent leur roi Bagsecg à Ashdown.",
+        "L’évêque Heahmund meurt à Meretun."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le 4 janvier 871, Æthelred et Alfred attaquent Reading, mais ils sont vaincus.",
+      "explanation": "La phrase indique que l’attaque contre Reading échoue pour les Anglais à cette date. Les autres options renvoient à des événements situés avant ou après, ou à d’autres lieux."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel est le résultat du siège de Nottingham pour les Anglais ?",
+      "options": [
+        "Ils s’emparent de Nottingham et forcent les Vikings à partir.",
+        "Ils obtiennent l’aide de Burgred et chassent les Vikings sans payer.",
+        "Ils ne réussissent pas à prendre la ville et doivent financer le retrait viking.",
+        "Ils perdent Æthelwulf pendant le siège et quittent la Mercie."
+      ],
+      "answerIndex": 2,
+      "evidence": "Mais le siège de Nottingham échoue et les Anglais doivent payer le départ des Vikings.",
+      "explanation": "Le texte dit que le siège échoue et que les Anglais paient pour que les Vikings partent. Les autres options contredisent ce résultat ou attribuent au siège des événements qui ne sont pas indiqués."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le rôle du dernier paragraphe ?",
+      "options": [
+        "Il décrit les causes de la Grande Armée viking.",
+        "Il explique la première frappe monétaire commune.",
+        "Il compare les règnes d’Æthelred et d’Alfred.",
+        "Il rapporte la mort d’Æthelred, sa sépulture et sa succession."
+      ],
+      "answerIndex": 3,
+      "evidence": "Æthelred meurt après Pâques 871, alors qu’il n’a pas trente ans.",
+      "explanation": "Ce paragraphe clôt le récit en donnant la fin du règne, le lieu d’inhumation et la manière dont Alfred succède à Æthelred. Les autres options correspondent à des passages antérieurs ou à une comparaison absente du texte."
+    },
+    {
+      "id": "q5",
+      "prompt": "Qui succède à Æthelred après sa mort ?",
+      "options": [
+        "Æthelhelm",
+        "Alfred",
+        "Æthelwold",
+        "Burgred"
+      ],
+      "answerIndex": 1,
+      "evidence": "Il laisse deux fils, Æthelhelm et Æthelwold, mais c’est Alfred qui lui succède.",
+      "explanation": "Le texte précise que malgré deux fils, c’est Alfred qui succède ; Æthelwold ne tente de prendre le pouvoir qu’en 899."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "埃塞尔雷德一世：面对维京人的威塞克斯国王",
+      "summary": "埃塞尔雷德一世于865年至871年任威塞克斯国王，抵御维京人保卫王国。他还在英年早逝前使自己的货币与麦西亚的货币趋同。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "埃塞尔雷德从865年起担任威塞克斯国王，直到871年去世。",
+            "他是国王埃塞尔伍尔夫的第四个儿子。",
+            "他继承兄长埃塞尔伯特。",
+            "他的统治短暂，并以对抗维京人的斗争为标志。"
+          ]
+        },
+        {
+          "sentences": [
+            "865年，维京大军抵达英格兰。",
+            "868年，埃塞尔雷德和阿尔弗雷德在诺丁汉帮助麦西亚对抗维京人。",
+            "但诺丁汉之围失败，英格兰人不得不为维京人撤离付钱。",
+            "870年12月，维京人进入威塞克斯，并在雷丁建立营地。"
+          ]
+        },
+        {
+          "sentences": [
+            "870年12月31日，英格兰人在恩格尔菲尔德赢得一场战斗。",
+            "871年1月4日，埃塞尔雷德和阿尔弗雷德进攻雷丁，但被击败。",
+            "地方长官埃塞尔伍尔夫在这场战斗中阵亡。",
+            "四天后，英格兰人赢得阿什当战役。"
+          ]
+        },
+        {
+          "sentences": [
+            "维京人在阿什当损失五位伯爵及其国王巴格塞格。",
+            "随后，英格兰人于1月22日在贝辛被击败。",
+            "快到3月底时，他们又在梅雷通失利，并遭受重大损失。",
+            "主教海厄蒙德在这场战斗中死亡。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德与麦西亚合作，那里由他的姻亲兄弟伯格雷德统治。",
+            "他使自己的货币与麦西亚的货币保持一致。",
+            "这是整个英格兰南部第一次共同铸币。",
+            "这一决定加强了经济联系以及对抗维京人的联盟。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德在871年复活节后去世，当时他不到三十岁。",
+            "他被安葬在多塞特郡的温伯恩明斯特教堂。",
+            "他留下两个儿子埃塞尔赫尔姆和埃塞尔沃尔德，但继位的是阿尔弗雷德。",
+            "后来，埃塞尔沃尔德于899年试图夺取权力，但失败了。",
+            "埃塞尔雷德的血统延续到11世纪初。"
+          ]
+        }
+      ],
+      "glossary": {
+        "ealdorman": "盎格鲁-撒克逊时期的地方高级官员，地位近似伯爵或郡长。",
+        "frappe monétaire": "铸币，即制造货币。",
+        "lignée": "家族世系、血统。",
+        "siège": "围攻，指军队包围并试图攻占城镇或要塞。",
+        "comtes": "伯爵；此处指维京军队中的首领。",
+        "beau-frère": "姻亲兄弟，可指姐夫、妹夫或妻兄弟等。",
+        "aligne": "使一致、使对齐；此处指使货币标准与另一地相同。",
+        "subissent": "遭受、承受（损失等）。",
+        "enterré": "被埋葬。",
+        "succède": "继位、继任。"
+      },
+      "questions": {
+        "q1": "证据说明871年1月4日埃塞尔雷德和阿尔弗雷德进攻雷丁后反被击败，因此正确项是“埃塞尔雷德和阿尔弗雷德对雷丁发动的进攻以英格兰人失败告终”。恩格尔菲尔德胜利在12月31日，阿什当与梅雷通的事件发生在更晚且地点不同，所以其他选项与这一日期不符。",
+        "q2": "证据说诺丁汉之围失败，英格兰人必须付钱让维京人离开；因此正确项是“他们未能攻下该城，并且必须为维京人的撤退提供资金”。前两项说他们夺取城市或无需付钱就赶走维京人，与证据相反；最后一项把围城期间埃塞尔伍尔夫之死与离开麦西亚混在一起，文中并无此说。",
+        "q3": "最后一段先写埃塞尔雷德在871年复活节后去世且不到三十岁，再写安葬地、两个儿子以及阿尔弗雷德继位，因此作用是叙述死亡、安葬和继承，正确项是“它叙述埃塞尔雷德的死亡、安葬和继位”。其他项分别对应维京大军起因、共同铸币或两位国王比较，均非该段内容。",
+        "q5": "证据说埃塞尔雷德留下埃塞尔赫尔姆和埃塞尔沃尔德两个儿子，但继位的是阿尔弗雷德，所以正确项是“阿尔弗雷德”。埃塞尔沃尔德直到899年才试图夺权，伯格雷德是麦西亚统治者，埃塞尔赫尔姆也未继位。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "871年1月4日发生了什么？",
+          "options": [
+            "埃塞尔雷德和阿尔弗雷德对雷丁发动的进攻以英格兰人失败告终。",
+            "英格兰人在恩格尔菲尔德取得胜利。",
+            "维京人在阿什当失去国王巴格塞格。",
+            "主教海厄蒙德在梅雷通死亡。"
+          ]
+        },
+        "q2": {
+          "prompt": "诺丁汉之围对英格兰人的结果是什么？",
+          "options": [
+            "他们夺取诺丁汉并迫使维京人离开。",
+            "他们得到伯格雷德的帮助，不付钱就赶走维京人。",
+            "他们未能攻下该城，并且必须为维京人的撤退提供资金。",
+            "他们在围城期间失去埃塞尔伍尔夫，并离开麦西亚。"
+          ]
+        },
+        "q3": {
+          "prompt": "最后一段的作用是什么？",
+          "options": [
+            "它描述维京大军的原因。",
+            "它解释第一次共同铸币。",
+            "它比较埃塞尔雷德和阿尔弗雷德的统治。",
+            "它叙述埃塞尔雷德的死亡、安葬和继位。"
+          ]
+        },
+        "q5": {
+          "prompt": "埃塞尔雷德死后由谁继位？",
+          "options": [
+            "埃塞尔赫尔姆",
+            "阿尔弗雷德",
+            "埃塞尔沃尔德",
+            "伯格雷德"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Æthelred (roi du Wessex)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=238248508",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "238248508"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-thelred-roi-du-wessex-b1-dae419789e0c.jpg",
+    "alt": "Wimborne Minster, Dorset",
+    "author": "Michael Day",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wimborne_Minster%2C_Dorset.jpg?oldid=1183799904",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 352595,
+    "sha256": "dae419789e0c8f96cd0b4d07665b9528d7e65ef8e8842eaa2d3de0f93ec4f1ba",
+    "fileRevisionId": "1183799904",
+    "retrievedAt": "2026-12-07"
+  }
+}

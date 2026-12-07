@@ -1,0 +1,331 @@
+{
+  "id": "2026-12-07-ecosse",
+  "title": "L’Écosse : géographie, histoire et culture",
+  "level": "B2",
+  "theme": "géographie",
+  "date": "2026-12-07",
+  "summary": "L’Écosse, nation du Royaume-Uni située au nord de la Grande-Bretagne, se distingue par ses Highlands, ses nombreuses îles, son climat océanique et une culture riche.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’Écosse est l’une des quatre nations du Royaume-Uni et occupe le nord de l’île de Grande-Bretagne, avec plus de 5 millions d’habitants.",
+        "Sa capitale est Édimbourg, mais Glasgow, plus peuplée, constitue le principal centre industriel du pays.",
+        "D’une superficie d’environ 78 772 km², le territoire est bordé par la mer du Nord et les eaux atlantiques.",
+        "Il compte environ 800 îles, dont Lewis et Harris, Skye, les Orcades, les Shetland et les Hébrides."
+      ]
+    },
+    {
+      "sentences": [
+        "Les Highlands, ou « hautes terres », occupent le nord et l’ouest ; ces montagnes anciennes, rabotées par les glaciers, sont séparées par le Great Glen.",
+        "On y trouve le Ben Nevis, qui culmine à 1 344 m, ainsi que des lochs célèbres comme le loch Ness et le loch Lomond.",
+        "Les Lowlands, au sud et à l’est, concentrent les plaines, les principales villes et la quasi-totalité de la population.",
+        "Les Southern Uplands s’étirent sur 200 km et atteignent 843 m."
+      ]
+    },
+    {
+      "sentences": [
+        "Le climat écossais est océanique : les températures restent douces toute l’année et les précipitations sont abondantes.",
+        "Les côtes et les étendues désertes abritent des chats sauvages, des phoques gris, des phoques communs et des grands dauphins.",
+        "Parmi les oiseaux figurent le fou de Bassan, l’aigle royal, le balbuzard pêcheur et le bec-croisé d’Écosse, seule espèce endémique de Grande-Bretagne.",
+        "Les mousses, lichens, fougères et champignons poussent partout, tandis que les rivières accueillent des saumons atlantiques."
+      ]
+    },
+    {
+      "sentences": [
+        "Le site néolithique de Skara Brae, dans les Orcades, remonte à environ 5 000 ans et conserve des habitations anciennes.",
+        "Du temps des Romains, la Calédonie était habitée par les Pictes, que les Romains isolèrent derrière les murs d’Hadrien et d’Antonin.",
+        "En 1707, le traité d’Union crée le Royaume-Uni de Grande-Bretagne, tandis que Culloden, en 1746, ruine l’espoir de restauration des Stuarts.",
+        "Les langues officielles sont l’anglais, le scots et le gaélique, ce dernier étant surtout parlé dans les Highlands et les îles."
+      ]
+    },
+    {
+      "sentences": [
+        "Édimbourg est la capitale politique et financière, et le Parlement écossais, composé de 129 députés élus pour quatre ans, détient le pouvoir législatif.",
+        "En septembre 2014, un référendum sur l’indépendance a donné 55,3 % de « non » et 44,7 % de « oui ».",
+        "L’économie repose sur l’élevage, les céréales, le tourisme et l’exportation de pétrole et de gaz de la mer du Nord, tandis que la culture est marquée par le kilt, la cornemuse et le whisky.",
+        "Le football, le golf, le curling et le rugby à XV occupent une place importante, notamment grâce aux clubs Celtic et Rangers."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "rabotées"
+    },
+    {
+      "term": "Great Glen"
+    },
+    {
+      "term": "lochs"
+    },
+    {
+      "term": "Southern Uplands"
+    },
+    {
+      "term": "océanique"
+    },
+    {
+      "term": "endémique"
+    },
+    {
+      "term": "néolithique"
+    },
+    {
+      "term": "Calédonie"
+    },
+    {
+      "term": "Pictes"
+    },
+    {
+      "term": "traité d’Union"
+    },
+    {
+      "term": "référendum"
+    },
+    {
+      "term": "cornemuse"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que dit l’article à propos de Glasgow ?",
+      "options": [
+        "Glasgow est la capitale politique du pays et son principal centre industriel.",
+        "Glasgow est plus peuplée qu’Édimbourg et constitue le principal centre industriel du pays.",
+        "Glasgow est moins peuplée qu’Édimbourg, mais elle reste le principal centre industriel.",
+        "Glasgow est la capitale financière, tandis qu’Édimbourg est le principal centre industriel."
+      ],
+      "answerIndex": 1,
+      "evidence": "Sa capitale est Édimbourg, mais Glasgow, plus peuplée, constitue le principal centre industriel du pays.",
+      "explanation": "Le texte réserve le statut de capitale à Édimbourg et indique que Glasgow la dépasse en population tout en étant le principal centre industriel ; les autres options inversent la population, confondent capitale et centre industriel ou attribuent à Glasgow un rôle de capitale financière."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que peut-on déduire de la place des Lowlands dans le pays ?",
+      "options": [
+        "Les Highlands y attirent la quasi-totalité de la population.",
+        "Les Southern Uplands y concentrent les plaines et les principales villes.",
+        "La quasi-totalité de la population vit dans les Lowlands, où se trouvent les principales villes.",
+        "Les Lowlands sont surtout composées de montagnes rabotées par les glaciers."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les Lowlands, au sud et à l’est, concentrent les plaines, les principales villes et la quasi-totalité de la population.",
+      "explanation": "Le texte associe explicitement les Lowlands aux plaines, aux villes principales et à presque toute la population ; les autres options déplacent ces caractéristiques vers les Highlands ou les Southern Uplands, ou attribuent aux Lowlands un relief qui est celui des Highlands."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel oiseau l’article présente-t-il comme la seule espèce endémique de Grande-Bretagne ?",
+      "options": [
+        "Le bec-croisé d’Écosse est la seule espèce endémique de Grande-Bretagne.",
+        "Le fou de Bassan est la seule espèce endémique de Grande-Bretagne.",
+        "L’aigle royal est la seule espèce endémique de Grande-Bretagne.",
+        "Le balbuzard pêcheur est la seule espèce endémique de Grande-Bretagne."
+      ],
+      "answerIndex": 0,
+      "evidence": "Parmi les oiseaux figurent le fou de Bassan, l’aigle royal, le balbuzard pêcheur et le bec-croisé d’Écosse, seule espèce endémique de Grande-Bretagne.",
+      "explanation": "La phrase mentionne plusieurs oiseaux, mais réserve l’expression « seule espèce endémique de Grande-Bretagne » au bec-croisé d’Écosse ; les trois autres espèces sont citées sans ce statut."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle relation l’article établit-il entre le traité d’Union et Culloden ?",
+      "options": [
+        "Culloden, en 1707, permet la restauration des Stuarts avant le traité d’Union de 1746.",
+        "Le traité d’Union et Culloden, tous deux en 1746, mettent fin aux espoirs des Stuarts.",
+        "Culloden, en 1746, crée le Royaume-Uni, tandis que le traité d’Union de 1707 restaure les Stuarts.",
+        "Le traité d’Union de 1707 crée le Royaume-Uni, puis Culloden en 1746 ruine l’espoir de restauration des Stuarts."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1707, le traité d’Union crée le Royaume-Uni de Grande-Bretagne, tandis que Culloden, en 1746, ruine l’espoir de restauration des Stuarts.",
+      "explanation": "Le texte situe la création du Royaume-Uni en 1707 par le traité d’Union et place en 1746 la défaite de Culloden qui anéantit les espoirs Stuart ; les autres options inversent les dates, les événements ou les conséquences."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel rôle joue le dernier paragraphe dans l’ensemble de l’article ?",
+      "options": [
+        "Il se limite à décrire les résultats du référendum de 2014 sur l’indépendance.",
+        "Il présente plusieurs aspects contemporains de l’Écosse : institutions, référendum, économie, culture et sport.",
+        "Il explique les causes historiques de l’Union de 1707 et la chute des Stuarts.",
+        "Il compare la géographie des Highlands et des Lowlands."
+      ],
+      "answerIndex": 1,
+      "evidence": "Édimbourg est la capitale politique et financière, et le Parlement écossais, composé de 129 députés élus pour quatre ans, détient le pouvoir législatif.",
+      "explanation": "Ce paragraphe commence par les institutions, puis évoque le référendum, l’économie, la culture et le sport ; il ne se réduit donc pas au référendum et ne traite ni de la géographie ni des causes de l’Union."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quel résultat le référendum de septembre 2014 a-t-il donné ?",
+      "options": [
+        "44,7 % de « non » et 55,3 % de « oui ».",
+        "55,3 % de « oui » et 44,7 % de « non ».",
+        "55,3 % de « non » et 44,7 % de « oui ».",
+        "44,7 % de « non » et 55,3 % d’abstention."
+      ],
+      "answerIndex": 2,
+      "evidence": "En septembre 2014, un référendum sur l’indépendance a donné 55,3 % de « non » et 44,7 % de « oui ».",
+      "explanation": "Le texte attribue 55,3 % au « non » et 44,7 % au « oui » ; les autres options inversent les chiffres, les camps ou introduisent une abstention absente."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "苏格兰：地理、历史与文化",
+      "summary": "苏格兰是联合王国的一个构成国，位于大不列颠北部，以其高地、众多岛屿、海洋性气候和丰富文化而著称。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "苏格兰是联合王国的四个构成国之一，占据大不列颠岛北部，人口超过500万。",
+            "它的首都是爱丁堡，但人口更多的格拉斯哥是该国的主要工业中心。",
+            "领土面积约78 772平方公里，濒临北海和大西洋水域。",
+            "它拥有约800座岛屿，包括刘易斯和哈里斯、斯凯、奥克尼、设得兰和赫布里底群岛。"
+          ]
+        },
+        {
+          "sentences": [
+            "高地，即“高地区域”，占据北部和西部；这些被冰川削平的古老山脉由大峡谷分隔。",
+            "在那里可以找到海拔1 344米的本尼维斯山，以及尼斯湖和洛蒙德湖等著名湖泊。",
+            "南部和东部的低地集中了平原、主要城市以及几乎所有人口。",
+            "南部高地绵延200公里，最高达到843米。"
+          ]
+        },
+        {
+          "sentences": [
+            "苏格兰的气候是海洋性的：全年气温温和，降水充沛。",
+            "海岸和人迹罕至的广阔地区栖息着野猫、灰海豹、港海豹和宽吻海豚。",
+            "鸟类中有北方塘鹅、金雕、鹗（鱼鹰）和苏格兰交嘴雀，后者是大不列颠唯一的特有物种。",
+            "苔藓、地衣、蕨类和真菌到处生长，而河流中则有大西洋鲑。"
+          ]
+        },
+        {
+          "sentences": [
+            "奥克尼群岛的新石器时代遗址斯卡拉布雷距今约5000年，保存着古代住所。",
+            "在罗马人时代，喀里多尼亚居住着皮克特人，罗马人将他们隔离在哈德良长城和安东尼长城之后。",
+            "1707年，《联合条约》创建了大不列颠联合王国，而1746年的卡洛登战役摧毁了斯图亚特王朝复辟的希望。",
+            "官方语言是英语、苏格兰语和盖尔语，其中盖尔语主要在高地和岛屿上使用。"
+          ]
+        },
+        {
+          "sentences": [
+            "爱丁堡是政治和金融首都，由129名每四年选举一次的议员组成的苏格兰议会拥有立法权。",
+            "2014年9月，一场关于独立的公投结果为55.3%“否”和44.7%“是”。",
+            "经济依赖畜牧业、谷物、旅游业以及北海石油和天然气的出口，而文化则以苏格兰裙、风笛和威士忌为标志。",
+            "足球、高尔夫、冰壶和十五人制橄榄球占有重要地位，尤其是因为凯尔特人和流浪者两家俱乐部。"
+          ]
+        }
+      ],
+      "glossary": {
+        "rabotées": "被（冰川）削平、磨平的；文中指古老山脉经冰川侵蚀而变得平缓。",
+        "Great Glen": "大峡谷；苏格兰高地的一条大型断层谷地，把高地分隔开。",
+        "lochs": "苏格兰的湖泊或海湾；文中指湖泊，如尼斯湖、洛蒙德湖。",
+        "Southern Uplands": "南部高地；苏格兰南部的丘陵或高地区域。",
+        "océanique": "海洋性的；指受海洋影响、温差较小、降水丰富的温带气候。",
+        "endémique": "特有的；仅自然分布于某一地区的。",
+        "néolithique": "新石器时代的；约公元前数千年。",
+        "Calédonie": "喀里多尼亚；罗马人对苏格兰地区的旧称。",
+        "Pictes": "皮克特人；罗马时代居住在喀里多尼亚的古代民族。",
+        "traité d’Union": "联合条约；1707年使苏格兰与英格兰合并、创建大不列颠联合王国的条约。",
+        "référendum": "公民投票；文中指2014年苏格兰独立公投。",
+        "cornemuse": "风笛；苏格兰传统乐器。"
+      },
+      "questions": {
+        "q1": "证据句明确说首都是爱丁堡，而格拉斯哥人口更多，并且是主要工业中心。因此第二项“格拉斯哥人口比爱丁堡多，并且是该国的主要工业中心”正确；第一项把政治首都也归给格拉斯哥，第三项说格拉斯哥人口少于爱丁堡，第四项把金融首都归给格拉斯哥并把工业中心归给爱丁堡，均与原文相反或错位。",
+        "q2": "证据句把低地放在南部和东部，并说那里集中平原、主要城市和几乎所有人口。因此第三项“几乎所有人口都生活在低地，主要城市也位于那里”正确；第一项把人口集中地移到高地，第二项把平原和主要城市移到南部高地，第四项把冰川削平的山地特征错给低地。",
+        "q3": "证据句在列举北方塘鹅、金雕、鹗（鱼鹰）和苏格兰交嘴雀时，只把“大不列颠唯一的特有物种”这一身份给苏格兰交嘴雀。因此第一项正确；第二、第三、第四项分别把这一身份错给北方塘鹅、金雕和鹗（鱼鹰），而它们只是被列出，并未获得特有物种的说明。",
+        "q4": "证据句把1707年《联合条约》与创建大不列颠联合王国相连，又把1746年卡洛登与斯图亚特复辟希望的破灭相连。因此第四项正确；第一项颠倒了事件和日期，第二项把两件事都放在1746年，第三项把创建联合王国和复辟斯图亚特的结果互换。",
+        "q5": "该段先讲爱丁堡和苏格兰议会等制度，随后讲2014年公投、经济、文化和体育，所以它呈现的是当代苏格兰的多个方面。因此第二项正确；第一项说只讲公投，第三项说讲1707年联合的历史原因和斯图亚特垮台，第四项说比较高地与低地地理，都不符合整段内容。",
+        "q6": "证据句给出2014年9月公投为55.3%“否”和44.7%“是”。因此第三项正确；第一项把两个比例对调，第二项把“是”和“否”的多数派说反，第四项引入原文没有的“弃权”。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章关于格拉斯哥说了什么？",
+          "options": [
+            "格拉斯哥是该国的政治首都和主要工业中心。",
+            "格拉斯哥人口比爱丁堡多，并且是该国的主要工业中心。",
+            "格拉斯哥人口比爱丁堡少，但仍是主要工业中心。",
+            "格拉斯哥是金融首都，而爱丁堡是主要工业中心。"
+          ]
+        },
+        "q2": {
+          "prompt": "关于低地在国家中的地位，可以推断出什么？",
+          "options": [
+            "高地在该国吸引了几乎所有人口。",
+            "南部高地在该国集中了平原和主要城市。",
+            "几乎所有人口都生活在低地，主要城市也位于那里。",
+            "低地主要由被冰川削平的群山组成。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章把哪种鸟列为大不列颠唯一的特有物种？",
+          "options": [
+            "苏格兰交嘴雀是大不列颠唯一的特有物种。",
+            "北方塘鹅是大不列颠唯一的特有物种。",
+            "金雕是大不列颠唯一的特有物种。",
+            "鹗（鱼鹰）是大不列颠唯一的特有物种。"
+          ]
+        },
+        "q4": {
+          "prompt": "文章在《联合条约》和卡洛登之间建立了什么关系？",
+          "options": [
+            "1707年的卡洛登在1746年《联合条约》之前使斯图亚特王朝得以复辟。",
+            "《联合条约》和卡洛登都在1746年，终结了斯图亚特王朝的希望。",
+            "1746年的卡洛登创建了联合王国，而1707年的《联合条约》使斯图亚特王朝复辟。",
+            "1707年的《联合条约》创建了联合王国，随后1746年的卡洛登摧毁了斯图亚特王朝复辟的希望。"
+          ]
+        },
+        "q5": {
+          "prompt": "最后一段在整篇文章中起什么作用？",
+          "options": [
+            "它只描述2014年独立公投的结果。",
+            "它介绍苏格兰当代的多个方面：制度、公投、经济、文化和体育。",
+            "它解释1707年联合的历史原因和斯图亚特王朝的垮台。",
+            "它比较高地和低地的地理。"
+          ]
+        },
+        "q6": {
+          "prompt": "2014年9月的公投结果如何？",
+          "options": [
+            "44.7%“否”和55.3%“是”。",
+            "55.3%“是”和44.7%“否”。",
+            "55.3%“否”和44.7%“是”。",
+            "44.7%“否”和55.3%弃权。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Écosse",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2761742&title=%C3%89cosse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "2761742"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-ecosse-db92559a3a3e.jpg",
+    "alt": "Intérieur d'une maison de Skara Brae",
+    "author": "Daniel Bordeleau",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae-maison.jpg?oldid=484133311",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 644087,
+    "sha256": "db92559a3a3e9bc799c21b8502dce68a0fd27406dffbe0fae758c2ac9037e116",
+    "fileRevisionId": "484133311",
+    "retrievedAt": "2026-12-07"
+  }
+}

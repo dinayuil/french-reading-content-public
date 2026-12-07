@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan",
+  "title": "La souveraineté sanitaire africaine : des promesses à financer",
+  "level": "B2",
+  "theme": "santé",
+  "date": "2026-12-07",
+  "summary": "Réunis à Addis-Abeba pour la CPHIA 2026, les acteurs africains de la santé ont insisté sur une idée simple : la souveraineté sanitaire exige des budgets nationaux, alors que l’aide extérieure recule et que les urgences augmentent.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Alors que l'aide extérieure recule et qu'une épidémie d'Ebola Bundibugyo frappe la RDC, la cinquième CPHIA, tenue du 23 au 27 novembre à Addis-Abeba, a défendu une idée centrale.",
+        "Selon Africa CDC, l'aide extérieure à la santé devrait baisser d'environ 70 % entre 2021 et 2025.",
+        "Dans le même temps, les urgences de santé publique ont progressé de 41 %, passant de 152 en 2022 à 213 en 2024.",
+        "Par conséquent, la souveraineté sanitaire ne peut pas être seulement déclarée : elle doit être budgétée."
+      ]
+    },
+    {
+      "sentences": [
+        "Vingt-quatre ans après la déclaration d'Abuja, qui fixait en 2001 un objectif de 15 % du budget pour la santé, seuls le Botswana, le Cap-Vert et le Rwanda ont atteint ce seuil, selon Africa CDC.",
+        "Le rapport d'Addis-Abeba adresse donc des appels à sept groupes d'acteurs, sans prévoir de sanction, de sorte que ces demandes restent politiques.",
+        "Les États sont notamment invités à financer la préparation aux urgences, les agents communautaires et les systèmes de données, afin que ces fonctions ne dépendent plus de projets extérieurs."
+      ]
+    },
+    {
+      "sentences": [
+        "Durant la conférence, plusieurs annonces ont été présentées, même si leurs instruments n'ont pas tous la même portée.",
+        "Le rapport fixe un objectif de 90 % des établissements de soins primaires numérisés d'ici 2035, et quarante-deux États ont déclaré qu'ils ajouteraient une ligne budgétaire pour la santé numérique.",
+        "En revanche, un serveur installé dans le pays n'est pas réellement souverain si son fonctionnement dépend de fonds qui peuvent être coupés."
+      ]
+    },
+    {
+      "sentences": [
+        "Le mécanisme africain d'achats groupés doit permettre de regrouper les besoins ; le Soudan, le Soudan du Sud et le Botswana ont signé, tandis que le Zimbabwe termine ses procédures.",
+        "Le Ghana a annoncé un milliard de dollars sur quatre ans pour des pôles pharmaceutiques, et la Zambie a lancé une usine de vaccins.",
+        "La République centrafricaine veut faire passer la part de la santé dans son budget d'environ 4 % en 2026 à 6 % en 2027, puis 10 % en 2029."
+      ]
+    },
+    {
+      "sentences": [
+        "Tous les engagements doivent être consignés dans le tableau de bord d'Africa CDC, et un bilan sera présenté en 2027.",
+        "Toutefois, plusieurs États africains ont déjà conclu des accords avec les États-Unis ; le protocole ivoirien, signé le 30 décembre 2025, prévoit 450 millions de dollars de hausse jusqu'en 2030.",
+        "Le texte burkinabè, signé le 25 février 2026, prévoit aussi une montée en charge du financement national et une notification des épidémies sous 24 heures.",
+        "Ces accords ne sont pas des traités internationaux, mais leur portée politique pose une question : les budgets nationaux suivront-ils les promesses d'Addis-Abeba ?"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "souveraineté"
+    },
+    {
+      "term": "Bundibugyo"
+    },
+    {
+      "term": "CPHIA"
+    },
+    {
+      "term": "budgétée"
+    },
+    {
+      "term": "préparation"
+    },
+    {
+      "term": "numérisés"
+    },
+    {
+      "term": "pôles"
+    },
+    {
+      "term": "consignés"
+    },
+    {
+      "term": "protocole"
+    },
+    {
+      "term": "notification"
+    },
+    {
+      "term": "traités"
+    },
+    {
+      "term": "montée en charge"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quelle idée centrale la cinquième CPHIA défend-elle dans un contexte de recul de l'aide et d'urgences sanitaires ?",
+      "options": [
+        "La souveraineté sanitaire doit être financée par des budgets, pas seulement proclamée.",
+        "L'aide extérieure doit être remplacée immédiatement par des traités internationaux contraignants.",
+        "Les urgences sanitaires ont diminué grâce aux promesses d'Addis-Abeba.",
+        "Les États doivent prioriser la numérisation avant toute préparation aux urgences."
+      ],
+      "answerIndex": 0,
+      "evidence": "Par conséquent, la souveraineté sanitaire ne peut pas être seulement déclarée : elle doit être budgétée.",
+      "explanation": "Le texte lie la baisse annoncée de l'aide et la hausse des urgences à l'exigence de budget : proclamer la souveraineté ne suffit donc pas. Les autres options ajoutent des traités, une baisse des urgences ou une priorité exclusive absentes du passage."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi les appels du rapport d'Addis-Abeba restent-ils politiques ?",
+      "options": [
+        "Parce qu'ils fixent un objectif de 15 % du budget pour la santé.",
+        "Parce qu'ils s'adressent à sept groupes sans prévoir de sanction.",
+        "Parce qu'ils ont été signés par quarante-deux États.",
+        "Parce qu'ils dépendent du tableau de bord d'Africa CDC."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le rapport d'Addis-Abeba adresse donc des appels à sept groupes d'acteurs, sans prévoir de sanction, de sorte que ces demandes restent politiques.",
+      "explanation": "C'est l'absence de sanction qui empêche ces demandes de devenir contraignantes. Les 15 %, les quarante-deux États et le tableau de bord concernent d'autres passages."
+    },
+    {
+      "id": "q3",
+      "prompt": "Selon le rapport, que doivent financer les États en priorité pour réduire leur dépendance aux projets extérieurs ?",
+      "options": [
+        "Les accords avec les États-Unis et le protocole ivoirien.",
+        "Les pôles pharmaceutiques et l'usine de vaccins zambienne.",
+        "La préparation aux urgences, les agents communautaires et les systèmes de données.",
+        "La numérisation de 90 % des établissements de soins primaires."
+      ],
+      "answerIndex": 2,
+      "evidence": "Les États sont notamment invités à financer la préparation aux urgences, les agents communautaires et les systèmes de données, afin que ces fonctions ne dépendent plus de projets extérieurs.",
+      "explanation": "Le rapport cible ces trois fonctions pour qu'elles cessent de dépendre de financements extérieurs ; les pôles, l'usine et les accords relèvent d'annonces distinctes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle limite le texte souligne-t-il à propos d'un serveur installé dans le pays ?",
+      "options": [
+        "Il ne peut être considéré comme souverain que s'il est relié au tableau de bord d'Africa CDC.",
+        "Il permet automatiquement aux États de respecter l'objectif de 90 % d'ici 2035.",
+        "Il exige que quarante-deux États ajoutent une ligne budgétaire pour la santé numérique.",
+        "Sa souveraineté réelle est remise en cause s'il dépend de financements susceptibles d'être interrompus."
+      ],
+      "answerIndex": 3,
+      "evidence": "En revanche, un serveur installé dans le pays n'est pas réellement souverain si son fonctionnement dépend de fonds qui peuvent être coupés.",
+      "explanation": "Le texte oppose l'installation locale à la dépendance financière : un serveur peut être sur place tout en restant vulnérable à une coupure de fonds. Les autres options confondent avec le tableau de bord, l'objectif de 2035 ou la ligne budgétaire."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que prévoit le texte pour le suivi des engagements ?",
+      "options": [
+        "Ils seront sanctionnés dès 2025 par Africa CDC.",
+        "Ils seront consignés dans un tableau de bord et évalués en 2027.",
+        "Ils seront intégrés à des traités internationaux signés en 2026.",
+        "Ils seront remplacés par les accords bilatéraux avec les États-Unis."
+      ],
+      "answerIndex": 1,
+      "evidence": "Tous les engagements doivent être consignés dans le tableau de bord d'Africa CDC, et un bilan sera présenté en 2027.",
+      "explanation": "Le suivi passe par un tableau de bord, avec un bilan prévu en 2027 ; rien n'indique une sanction en 2025, un traité en 2026 ou un remplacement par les accords bilatéraux."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle question les accords conclus avec les États-Unis soulèvent-ils ?",
+      "options": [
+        "Ils sont des traités internationaux qui remplacent les promesses d'Addis-Abeba.",
+        "Ils garantissent une hausse de 450 millions de dollars pour tous les États africains.",
+        "Leur portée politique interroge sur l'alignement des budgets nationaux avec Addis-Abeba.",
+        "Ils suppriment l'obligation de notifier les épidémies sous 24 heures."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ces accords ne sont pas des traités internationaux, mais leur portée politique pose une question : les budgets nationaux suivront-ils les promesses d'Addis-Abeba ?",
+      "explanation": "Le texte précise que ces accords n'ont pas valeur de traité et pose la question de leur effet sur les budgets nationaux. La hausse de 450 millions ne concerne que le protocole ivoirien, et la notification sous 24 heures est liée au texte burkinabè."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "非洲卫生主权：承诺有待出资",
+      "summary": "在亚的斯亚贝巴参加2026年CPHIA的非洲卫生行动者强调一个简单观点：卫生主权需要国家预算，而外部援助正在减少、紧急事件正在增加。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "在外部援助减少、本迪布焦型埃博拉疫情冲击刚果（金）之际，于11月23日至27日在亚的斯亚贝巴举行的第五届CPHIA捍卫了一个核心观点。",
+            "据非洲疾控中心（Africa CDC）称，2021年至2025年间，对外卫生援助应会下降约70%。",
+            "与此同时，公共卫生紧急事件增加了41%，从2022年的152起升至2024年的213起。",
+            "因此，卫生主权不能只停留在宣告层面：它必须被纳入预算。"
+          ]
+        },
+        {
+          "sentences": [
+            "据非洲疾控中心称，在2001年规定卫生预算占比15%目标的《阿布贾宣言》发表二十四年后，只有博茨瓦纳、佛得角和卢旺达达到了这一门槛。",
+            "因此，亚的斯亚贝巴报告向七类行动者发出呼吁，却没有规定制裁，因而这些要求仍属政治性。",
+            "报告尤其呼吁各国资助应急准备、社区卫生工作者和数据系统，使这些职能不再依赖外部项目。"
+          ]
+        },
+        {
+          "sentences": [
+            "会议期间宣布了多项举措，尽管其工具并非都具有同等效力。",
+            "报告设定到2035年90%的初级卫生机构实现数字化的目标，并且四十二个国家表示将增加一项数字卫生预算科目。",
+            "然而，若一台安装在本国的服务器运行依赖可能被切断的资金，它就并非真正主权。"
+          ]
+        },
+        {
+          "sentences": [
+            "非洲联合采购机制应能整合需求；苏丹、南苏丹和博茨瓦纳已签署，而津巴布韦正在完成程序。",
+            "加纳宣布四年内投入十亿美元用于制药中心，赞比亚则启动了一家疫苗工厂。",
+            "中非共和国希望将其预算中卫生占比从2026年的约4%提高到2027年的6%，再到2029年的10%。"
+          ]
+        },
+        {
+          "sentences": [
+            "所有承诺都必须记录在非洲疾控中心的仪表盘中，并将在2027年提交一份评估。",
+            "然而，若干非洲国家已与美国达成协议；2025年12月30日签署的科特迪瓦议定书规定，到2030年增加4.5亿美元。",
+            "2026年2月25日签署的布基纳法索文本也规定逐步扩大国家融资，并在24小时内通报疫情。",
+            "这些协议并非国际条约，但其政治影响提出一个问题：国家预算会否跟上亚的斯亚贝巴的承诺？"
+          ]
+        }
+      ],
+      "glossary": {
+        "souveraineté": "主权；指国家或地区在关键事务上自主决定和掌控的能力，文中指卫生领域减少对外依赖。",
+        "Bundibugyo": "本迪布焦型；埃博拉病毒的一种亚型/毒株名称，文中指刚果（金）暴发的该型埃博拉疫情。",
+        "CPHIA": "非洲公共卫生大会（Conference on Public Health in Africa）的缩写；文中指第五届会议。",
+        "budgétée": "被纳入预算、在预算中安排资金；文中强调卫生主权必须有预算落实。",
+        "préparation": "应急准备/防范准备；指为应对突发卫生事件提前建设能力。",
+        "numérisés": "数字化的；指把机构或流程转为数字系统管理。",
+        "pôles": "中心、集群或枢纽；文中指制药产业中心。",
+        "consignés": "被记录、登记在案；文中指承诺写入仪表盘。",
+        "protocole": "协议/议定书；通常指较正式但未必等同条约的文件，文中指科特迪瓦与美国签署的协议。",
+        "notification": "通报、报告；文中指在24小时内报告疫情。",
+        "traités": "条约；具有国际法约束力的正式国际协定。",
+        "montée en charge": "逐步扩大、提升投入或能力；文中指国家融资逐步增加。"
+      },
+      "questions": {
+        "q1": "文中把对外援助预计下降和公共卫生紧急事件增加联系起来，得出“卫生主权不能只被宣告，必须纳入预算”的结论；因此仅宣告不够，需要预算落实。第二项说立即用有约束力的国际条约取代援助，文中未提；第三项说紧急事件减少，与文中增加41%相反；第四项说数字化优先于应急准备，文中未作此排序。",
+        "q2": "文中直接说明，报告向七类行动者发出呼吁且未规定制裁，所以这些要求仍是政治性的；关键在于缺乏制裁使其不具约束力。第一项15%目标出自《阿布贾宣言》，并非解释政治性的原因；第三项四十二国涉及数字卫生预算科目；第四项仪表盘涉及后续记录评估，均不是原因。",
+        "q3": "文中明确呼吁各国资助应急准备、社区卫生工作者和数据系统，目的正是让这些职能不再依赖外部项目；这构成减少依赖的优先项。第一项协议和议定书是后文另述；第二项制药中心和疫苗工厂是其他国家的宣布；第四项数字化是报告另一目标，并非此处针对减少外部项目依赖所列的三项职能。",
+        "q4": "文中将本地安装与资金依赖对照：服务器即使在国内，若运行依赖可能被切断的资金，也不是真正主权；因此真正主权受资金可持续性制约。第一项把主权误连到仪表盘；第二项把服务器与2035年目标混同；第三项把服务器与四十二国预算科目混同。",
+        "q5": "文中说所有承诺必须记录在非洲疾控中心仪表盘中，并将在2027年提交评估；所以跟踪方式是仪表盘加2027年评估。第一项2025年制裁、第三项2026年条约、第四项被双边协议取代，均未在文中出现。",
+        "q6": "文中指出这些协议并非国际条约，但其政治影响引出问题：国家预算是否会跟随亚的斯亚贝巴的承诺；因此问题在于预算是否对齐。第一项说它们是国际条约，与文中相反；第二项4.5亿美元只涉及科特迪瓦议定书，并非所有非洲国家；第四项取消24小时通报与布基纳法索文本规定在24小时内通报疫情相反。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "在援助减少和卫生紧急事件增多的背景下，第五届CPHIA捍卫的核心观点是什么？",
+          "options": [
+            "卫生主权必须由预算来出资，而不能仅仅被宣告。",
+            "外部援助必须立即由具有约束力的国际条约取代。",
+            "得益于亚的斯亚贝巴的承诺，卫生紧急事件已经减少。",
+            "各国必须优先推进数字化，而不是任何应急准备。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么亚的斯亚贝巴报告的呼吁仍属政治性？",
+          "options": [
+            "因为它们设定卫生预算占比15%的目标。",
+            "因为它们面向七个群体却没有规定制裁。",
+            "因为它们已由四十二个国家签署。",
+            "因为它们依赖非洲疾控中心的仪表盘。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据报告，各国应优先资助什么以减少对外部项目的依赖？",
+          "options": [
+            "与美国达成的协议和科特迪瓦议定书。",
+            "制药中心和赞比亚疫苗工厂。",
+            "应急准备、社区卫生工作者和数据系统。",
+            "90%初级卫生机构的数字化。"
+          ]
+        },
+        "q4": {
+          "prompt": "文中就一台安装在本国的服务器指出了什么局限？",
+          "options": [
+            "只有连接到非洲疾控中心仪表盘，它才能被视为主权。",
+            "它自动使各国能够实现到2035年90%的目标。",
+            "它要求四十二个国家增加数字卫生预算科目。",
+            "若它依赖可能被中断的资金，其真正主权就受到质疑。"
+          ]
+        },
+        "q5": {
+          "prompt": "文中对承诺的跟踪作了什么规定？",
+          "options": [
+            "非洲疾控中心将从2025年起对它们实施制裁。",
+            "它们将记录在仪表盘中，并于2027年评估。",
+            "它们将被纳入2026年签署的国际条约。",
+            "它们将被与美国的双边协议取代。"
+          ]
+        },
+        "q6": {
+          "prompt": "与美国达成的协议提出了什么问题？",
+          "options": [
+            "它们是取代亚的斯亚贝巴承诺的国际条约。",
+            "它们保证所有非洲国家增加4.5亿美元。",
+            "它们的政治影响令人质疑国家预算是否会与亚的斯亚贝巴保持一致。",
+            "它们取消了24小时内通报疫情的义务。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Global Voices en Français",
+    "title": "CPHIA 2026 : la souveraineté sanitaire africaine se jouera dans les budgets",
+    "authors": [
+      "Jean Sovon"
+    ],
+    "url": "https://fr.globalvoices.org/2026/12/07/304436/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "retrievedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "attributionPosition": "top"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-07",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

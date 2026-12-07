@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "id": "2026-12-07-thelred-roi-du-wessex",
+      "title": "Æthelred Ier, roi du Wessex face aux vikings",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-07",
+      "summary": "Roi du Wessex de 865 à 871, Æthelred Ier défendit son royaume contre les vikings et aligna sa monnaie sur celle de la Mercie avant qu’Alfred ne lui succède.",
+      "path": "articles/2026-12-07-thelred-roi-du-wessex.json",
+      "variants": [
+        {
+          "id": "2026-12-07-thelred-roi-du-wessex-b1",
+          "title": "Æthelred Ier, roi du Wessex face aux Vikings",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-07",
+          "summary": "Æthelred Ier, roi du Wessex de 865 à 871, a défendu son royaume contre les Vikings. Il a aussi rapproché sa monnaie de celle de la Mercie avant de mourir jeune.",
+          "path": "articles/2026-12-07-thelred-roi-du-wessex-b1.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-ecosse",
+      "title": "L’Écosse : géographie, histoire et culture",
+      "level": "B2",
+      "theme": "géographie",
+      "date": "2026-12-07",
+      "summary": "L’Écosse, nation du Royaume-Uni située au nord de la Grande-Bretagne, se distingue par ses Highlands, ses nombreuses îles, son climat océanique et une culture riche.",
+      "path": "articles/2026-12-07-ecosse.json",
+      "variants": [
+        {
+          "id": "2026-12-07-ecosse-b1",
+          "title": "L'Écosse : géographie, histoire et culture",
+          "level": "B1",
+          "theme": "géographie",
+          "date": "2026-12-07",
+          "summary": "Ce texte présente l’Écosse, une nation du Royaume-Uni, et donne des informations sur sa géographie, son histoire, sa politique, son économie et sa culture.",
+          "path": "articles/2026-12-07-ecosse-b1.json"
+        },
+        {
+          "id": "2026-12-07-ecosse-a2",
+          "title": "L'Écosse, une nation au nord du Royaume-Uni",
+          "level": "A2",
+          "theme": "géographie",
+          "date": "2026-12-07",
+          "summary": "L'Écosse est une nation du Royaume-Uni, au nord de la Grande-Bretagne. Elle a une capitale célèbre, des îles, des montagnes et une culture vivante.",
+          "path": "articles/2026-12-07-ecosse-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan",
+      "title": "La souveraineté sanitaire africaine : des promesses à financer",
+      "level": "B2",
+      "theme": "santé",
+      "date": "2026-12-07",
+      "summary": "Réunis à Addis-Abeba pour la CPHIA 2026, les acteurs africains de la santé ont insisté sur une idée simple : la souveraineté sanitaire exige des budgets nationaux, alors que l’aide extérieure recule et que les urgences augmentent.",
+      "path": "articles/2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan.json",
+      "variants": [
+        {
+          "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-b1",
+          "title": "Santé en Afrique : des promesses à financer",
+          "level": "B1",
+          "theme": "santé",
+          "date": "2026-12-07",
+          "summary": "La conférence CPHIA 2026 à Addis-Abeba rappelle que la souveraineté sanitaire en Afrique demande des budgets nationaux. Les États sont appelés à financer la santé, mais leurs engagements restent souvent des promesses.",
+          "path": "articles/2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-b1.json"
+        },
+        {
+          "id": "2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-a2",
+          "title": "La santé en Afrique doit être financée par les États",
+          "level": "A2",
+          "theme": "santé",
+          "date": "2026-12-07",
+          "summary": "La conférence CPHIA 2026 à Addis-Abeba dit que les pays africains doivent financer eux-mêmes leur santé. L’aide extérieure baisse et les urgences augmentent.",
+          "path": "articles/2026-12-07-cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dan-a2.json"
+        }
+      ]
+    }
+  ]
+}
