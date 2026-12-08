@@ -1,0 +1,297 @@
+{
+  "id": "2026-12-08-gustav-klimt",
+  "title": "Gustav Klimt, peintre de Vienne",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Gustav Klimt, peintre autrichien de la fin du XIXe et du début du XXe siècle, a marqué l’Art nouveau avec des portraits, des paysages et des œuvres dorées.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Gustav Klimt est un peintre autrichien né à Vienne en 1862 et mort dans la même ville en 1918.",
+        "Il appartient au symbolisme, qui ajoute des symboles mystérieux au monde réel.",
+        "Il fait aussi partie de l’Art nouveau, qui rejette la peinture classique de la Renaissance.",
+        "Ce mouvement préfère un art décoratif et architectural accessible à tous."
+      ]
+    },
+    {
+      "sentences": [
+        "Son œuvre la plus célèbre est un tableau peint en 1907.",
+        "C’est une toile carrée de 180 sur 180 cm, faite à l’huile et recouverte de feuilles d’or.",
+        "Elle montre un couple qui s’embrasse sur un parterre de fleurs.",
+        "L’homme est légèrement plus haut que la femme."
+      ]
+    },
+    {
+      "sentences": [
+        "Le Portrait d’Adele Bloch-Bauer I est commandé par Ferdinand Bloch-Bauer, un riche industriel et mécène viennois.",
+        "Klimt admire les mosaïques byzantines de Ravenne et leurs fonds d’or, donc il utilise des feuilles d’or et d’argent.",
+        "Ce tableau de 138 sur 138 cm est prêt en 1907, après trois ans de travail.",
+        "Une autre version, Adele Bloch-Bauer II, est réalisée en 1912."
+      ]
+    },
+    {
+      "sentences": [
+        "Le Portrait d’Adele Bloch-Bauer I atteint 135 millions de dollars lors d’une vente en juin 2006.",
+        "Klimt a aussi réalisé d’importantes frises murales.",
+        "L’une des plus célèbres est L’Arbre de vie, peinte en 1909 dans un palais luxueux à Bruxelles.",
+        "Elle montre un arbre stylisé en spirales et un homme et une femme enlacés dans des vêtements décorés, typiques de l’Art nouveau."
+      ]
+    },
+    {
+      "sentences": [
+        "Parmi les 230 tableaux laissés par Klimt, on trouve beaucoup de figures de femmes et 54 paysages.",
+        "Ces femmes allégoriques ou mythologiques ne sont généralement pas des portraits.",
+        "Ce sont plutôt des « femmes fatales » verticales, droites, devenues des symboles.",
+        "Les fonds dorés reviennent souvent, mais des couleurs vives apparaissent aussi."
+      ]
+    },
+    {
+      "sentences": [
+        "Les paysages de Klimt sont de format carré et sans personnages.",
+        "C’est une habitude fréquente chez les peintres de la Sécession viennoise."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "symbolisme"
+    },
+    {
+      "term": "Art nouveau"
+    },
+    {
+      "term": "Renaissance"
+    },
+    {
+      "term": "mécène"
+    },
+    {
+      "term": "mosaïques"
+    },
+    {
+      "term": "byzantines"
+    },
+    {
+      "term": "frises"
+    },
+    {
+      "term": "allégoriques"
+    },
+    {
+      "term": "mythologiques"
+    },
+    {
+      "term": "Sécession viennoise"
+    },
+    {
+      "term": "stylisé"
+    },
+    {
+      "term": "spirales"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Klimt utilise-t-il des feuilles d’or et d’argent dans le Portrait d’Adele Bloch-Bauer I ?",
+      "options": [
+        "Parce que Ferdinand Bloch-Bauer le lui demande.",
+        "Parce qu’il admire les mosaïques byzantines de Ravenne et leurs fonds d’or.",
+        "Parce qu’il veut représenter un couple qui s’embrasse.",
+        "Parce que le tableau doit mesurer 138 sur 138 cm."
+      ],
+      "answerIndex": 1,
+      "evidence": "Klimt admire les mosaïques byzantines de Ravenne et leurs fonds d’or, donc il utilise des feuilles d’or et d’argent.",
+      "explanation": "La phrase indique que l’admiration de Klimt pour les fonds d’or des mosaïques byzantines explique l’emploi de feuilles d’or et d’argent ; la commande ou le format ne sont pas donnés comme causes."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que dit le texte de L’Arbre de vie ?",
+      "options": [
+        "C’est un tableau carré de 180 sur 180 cm.",
+        "C’est un portrait commandé par Ferdinand Bloch-Bauer.",
+        "C’est une œuvre célèbre peinte en 1909 à Bruxelles.",
+        "C’est une version d’Adele Bloch-Bauer réalisée en 1912."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’une des plus célèbres est L’Arbre de vie, peinte en 1909 dans un palais luxueux à Bruxelles.",
+      "explanation": "Le passage situe L’Arbre de vie parmi les frises célèbres et précise qu’elle a été peinte en 1909 à Bruxelles ; les autres options concernent d’autres œuvres ou d’autres formats."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que précise le texte sur la réalisation du Portrait d’Adele Bloch-Bauer I ?",
+      "options": [
+        "Il est réalisé en 1912 après trois ans de travail.",
+        "Il est commandé en 1907 par Adele Bloch-Bauer.",
+        "Il atteint 135 millions de dollars en 1907.",
+        "Il est prêt en 1907 après trois ans de travail."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ce tableau de 138 sur 138 cm est prêt en 1907, après trois ans de travail.",
+      "explanation": "Le texte donne une durée de trois ans et une fin en 1907 pour cette version ; 1912 concerne Adele Bloch-Bauer II, et le prix de 2006 n’est pas une date de réalisation."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment le texte décrit-il beaucoup de figures de femmes dans l’œuvre de Klimt ?",
+      "options": [
+        "Ce sont souvent des figures symboliques et non des portraits.",
+        "Ce sont toutes des portraits de femmes réelles.",
+        "Ce sont des paysages carrés sans personnages.",
+        "Ce sont des mosaïques byzantines de Ravenne."
+      ],
+      "answerIndex": 0,
+      "evidence": "Ces femmes allégoriques ou mythologiques ne sont généralement pas des portraits.",
+      "explanation": "Le texte oppose ces figures allégoriques ou mythologiques aux portraits et les présente comme des symboles ; il ne dit pas qu’il s’agit de portraits réels ou de paysages."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "古斯塔夫·克里姆特，维也纳的画家",
+      "summary": "古斯塔夫·克里姆特是19世纪末至20世纪初的奥地利画家，他以肖像画、风景画和金色作品影响了新艺术运动。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "古斯塔夫·克里姆特是奥地利画家，1862年生于维也纳，1918年卒于同一城市。",
+            "他属于象征主义，该流派在现实世界中加入神秘的象征。",
+            "他也属于新艺术运动，该运动拒绝文艺复兴的古典绘画。",
+            "这一运动更偏好装饰性和建筑性的艺术，且面向所有人。"
+          ]
+        },
+        {
+          "sentences": [
+            "他最著名的作品是一幅绘于1907年的画。",
+            "这是一幅180乘180厘米的方形画布，以油彩绘制并覆有金箔。",
+            "它表现一对在花坛上亲吻的伴侣。",
+            "男子略高于女子。"
+          ]
+        },
+        {
+          "sentences": [
+            "《阿黛尔·布洛赫-鲍尔肖像I》由费迪南德·布洛赫-鲍尔委托创作，他是维也纳富有的工业家和艺术赞助人。",
+            "克里姆特欣赏拉文纳的拜占庭马赛克及其金色背景，因此使用金箔和银箔。",
+            "这幅138乘138厘米的画作经过三年工作，于1907年完成。",
+            "另一版本《阿黛尔·布洛赫-鲍尔肖像II》创作于1912年。"
+          ]
+        },
+        {
+          "sentences": [
+            "《阿黛尔·布洛赫-鲍尔肖像I》在2006年6月的一次拍卖中达到1.35亿美元。",
+            "克里姆特还创作了重要的墙面饰带。",
+            "其中最著名的之一是在1909年绘于布鲁塞尔一座豪华宫殿中的《生命树》。",
+            "它展示一棵由螺旋形构成的风格化树木，以及一对相拥的男女，他们穿着装饰繁复的服装，具有新艺术运动的典型特征。"
+          ]
+        },
+        {
+          "sentences": [
+            "在克里姆特留下的230幅画作中，有许多女性形象和54幅风景画。",
+            "这些寓意性或神话性的女性通常不是肖像画。",
+            "她们更像是垂直、笔直的“蛇蝎美人”，成为象征。",
+            "金色背景经常出现，但也出现鲜艳色彩。"
+          ]
+        },
+        {
+          "sentences": [
+            "克里姆特的风景画为方形格式，且没有人物。",
+            "这是维也纳分离派画家常见的习惯。"
+          ]
+        }
+      ],
+      "glossary": {
+        "symbolisme": "19世纪文学艺术流派，通过象征、梦境和神秘意象暗示现实之外的意义。",
+        "Art nouveau": "19世纪末20世纪初的装饰艺术运动，强调曲线、装饰和建筑整体性，反对学院派古典传统。",
+        "Renaissance": "14至17世纪欧洲文化运动，以古典古代为典范，强调写实、透视和人文主义；文中指其古典绘画传统。",
+        "mécène": "资助艺术家或文化事业的富有赞助人。",
+        "mosaïques": "用小块彩色石、玻璃或瓷砖拼成的装饰图像。",
+        "byzantines": "与拜占庭帝国艺术相关，常见金色背景和华丽镶嵌。",
+        "frises": "沿墙面或建筑横向展开的装饰性带状绘画或浮雕。",
+        "allégoriques": "用具体人物或形象表达抽象概念的。",
+        "mythologiques": "与神话故事或神祇有关的。",
+        "Sécession viennoise": "19世纪末维也纳艺术家团体，脱离学院派，推动现代装饰艺术。",
+        "stylisé": "对自然形态进行简化、变形和装饰化处理，而非写实再现。",
+        "spirales": "围绕中心不断旋转扩展的曲线形状。"
+      },
+      "questions": {
+        "q2": "文中明确给出因果关系：克里姆特欣赏拉文纳拜占庭马赛克的金色背景，所以使用金箔和银箔，因此正确选项是第二项“因为他欣赏拉文纳的拜占庭马赛克及其金色背景”。第一项只说明委托者是谁，并不是文中给出的使用金银箔原因；第三项“想表现一对亲吻的伴侣”描述的是另一幅作品的内容，不是此处原因；第四项“必须为138乘138厘米”是画作尺寸事实，也不是原因。",
+        "q3": "文中说《生命树》是最著名的墙面饰带之一，1909年绘于布鲁塞尔的一座豪华宫殿，因此正确选项是第三项“它是一件1909年在布鲁塞尔创作的著名作品”。第一项“180乘180厘米的方形画”说的是另一幅著名画作；第二项“由费迪南德·布洛赫-鲍尔委托的肖像”指《阿黛尔·布洛赫-鲍尔肖像I》；第四项“1912年创作的《阿黛尔·布洛赫-鲍尔》版本”指《阿黛尔·布洛赫-鲍尔肖像II》。",
+        "q4": "文中说这幅138乘138厘米的画作经过三年工作，于1907年完成，因此正确选项是第四项“它在三年工作后于1907年完成”。第一项把1912年与《阿黛尔·布洛赫-鲍尔肖像II》混淆；第二项把委托人说成阿黛尔，而文中委托人是费迪南德·布洛赫-鲍尔；第三项1.35亿美元是2006年拍卖价，不是1907年的创作信息。",
+        "q5": "文中说这些寓意性或神话性的女性通常不是肖像画，而是成为象征的“蛇蝎美人”，因此正确选项是第一项“它们往往是象征性形象，而不是肖像”。第二项“全是真实女性的肖像”与文中“通常不是肖像画”相反；第三项把女性形象说成“没有人物的方形风景画”，混淆了两类作品；第四项“拉文纳的拜占庭马赛克”是克里姆特欣赏的艺术来源，不是这些女性形象本身。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么克里姆特在《阿黛尔·布洛赫-鲍尔肖像I》中使用金箔和银箔？",
+          "options": [
+            "因为费迪南德·布洛赫-鲍尔要求他这样做。",
+            "因为他欣赏拉文纳的拜占庭马赛克及其金色背景。",
+            "因为他想表现一对亲吻的伴侣。",
+            "因为这幅画必须为138乘138厘米。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本如何说《生命树》？",
+          "options": [
+            "它是一幅180乘180厘米的方形画。",
+            "它是由费迪南德·布洛赫-鲍尔委托的肖像。",
+            "它是一件1909年在布鲁塞尔创作的著名作品。",
+            "它是1912年创作的《阿黛尔·布洛赫-鲍尔》的一个版本。"
+          ]
+        },
+        "q4": {
+          "prompt": "关于《阿黛尔·布洛赫-鲍尔肖像I》的创作，文本说明了什么？",
+          "options": [
+            "它是在三年工作后于1912年完成的。",
+            "它于1907年由阿黛尔·布洛赫-鲍尔委托。",
+            "它在1907年达到1.35亿美元。",
+            "它在三年工作后于1907年完成。"
+          ]
+        },
+        "q5": {
+          "prompt": "文本如何描述克里姆特作品中许多女性形象？",
+          "options": [
+            "它们往往是象征性形象，而不是肖像。",
+            "它们全是真实女性的肖像。",
+            "它们是没有人物方形风景画。",
+            "它们是拉文纳的拜占庭马赛克。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Gustav Klimt",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2752375&title=Gustav%20Klimt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "2752375"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-08-gustav-klimt-eada5f5b5260.jpg",
+    "alt": "Photographic portrait of Gustav Klimt",
+    "author": "Josef Anton Trčka",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klimt.jpg?oldid=1204059920",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 780,
+    "height": 997,
+    "byteLength": 417493,
+    "sha256": "eada5f5b5260e8e70183196809874b63b7f14f463f23ccb44a4daab72a4fd0e3",
+    "fileRevisionId": "1204059920",
+    "retrievedAt": "2026-12-08"
+  }
+}

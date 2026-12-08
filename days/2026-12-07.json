@@ -18,6 +18,15 @@
           "date": "2026-12-07",
           "summary": "Æthelred Ier, roi du Wessex de 865 à 871, a défendu son royaume contre les Vikings. Il a aussi rapproché sa monnaie de celle de la Mercie avant de mourir jeune.",
           "path": "articles/2026-12-07-thelred-roi-du-wessex-b1.json"
+        },
+        {
+          "id": "2026-12-07-thelred-roi-du-wessex-a2",
+          "title": "Æthelred, roi du Wessex",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-07",
+          "summary": "Æthelred est roi du Wessex de 865 à 871 ; il combat les Vikings et meurt jeune, puis son frère Alfred lui succède.",
+          "path": "articles/2026-12-07-thelred-roi-du-wessex-a2.json"
         }
       ]
     },

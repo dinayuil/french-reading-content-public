@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-08-cinema-iranien-a2",
+  "title": "Le cinéma iranien : une longue histoire",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Le cinéma iranien commence au début du XXe siècle. Après la révolution de 1979, il change et devient célèbre dans le monde.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma arrive en Iran en 1900.",
+        "Le chah Mozaffaredin Shah voit un film en France.",
+        "Il demande à son photographe d'acheter une caméra."
+      ]
+    },
+    {
+      "sentences": [
+        "La première salle de cinéma ouvre à Téhéran en 1904.",
+        "En 1932, le premier film parlant iranien s'appelle Dokhtar-e Lor.",
+        "En 1947, Tufān-e Zendegi est le premier film parlant tourné en Iran."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans les années 1960, un nouveau cinéma iranien apparaît.",
+        "En 1969, Qeysar et La Vache ont beaucoup de succès.",
+        "Ces films sont plus réalistes et plus artistiques."
+      ]
+    },
+    {
+      "sentences": [
+        "La révolution iranienne de 1979 change le cinéma.",
+        "Les règles sont plus strictes, surtout pour les femmes et l'amour.",
+        "L'État aide un cinéma national et islamique."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans les années 1990, le cinéma iranien gagne des prix dans le monde.",
+        "En 1997, Le Goût de la cerise reçoit la Palme d'or à Cannes.",
+        "Des réalisateurs comme Abbas Kiarostami et Asghar Farhadi sont connus à l'étranger."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "photographe"
+    },
+    {
+      "term": "caméra"
+    },
+    {
+      "term": "parlant"
+    },
+    {
+      "term": "tourné"
+    },
+    {
+      "term": "réalistes"
+    },
+    {
+      "term": "artistiques"
+    },
+    {
+      "term": "révolution"
+    },
+    {
+      "term": "strictes"
+    },
+    {
+      "term": "islamique"
+    },
+    {
+      "term": "réalisateurs"
+    },
+    {
+      "term": "Palme d'or"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel est le sujet principal de l'article ?",
+      "options": [
+        "L'histoire du cinéma en Iran",
+        "La vie du chah Mozaffaredin Shah",
+        "Les films d'amour en France",
+        "Les salles de cinéma à Cannes"
+      ],
+      "answerIndex": 0,
+      "evidence": "Le cinéma arrive en Iran en 1900.",
+      "explanation": "L’article présente les grandes étapes du cinéma iranien, de son arrivée à ses succès internationaux. Les autres options ne concernent qu’un détail ou un autre pays."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi le chah Mozaffaredin Shah demande-t-il à son photographe d'acheter une caméra ?",
+      "options": [
+        "Parce qu'il veut équiper la première salle de cinéma de Téhéran.",
+        "Parce qu'il prépare le premier film parlant iranien.",
+        "Parce qu'il a découvert le cinéma lors d'un séjour en France.",
+        "Parce qu'il veut montrer des films à Cannes."
+      ],
+      "answerIndex": 2,
+      "evidence": "Le chah Mozaffaredin Shah voit un film en France.",
+      "explanation": "Le texte indique qu'il voit un film en France juste avant de demander l'achat d'une caméra ; les autres options proposent des buts non mentionnés."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel film reçoit la Palme d'or à Cannes en 1997 ?",
+      "options": [
+        "Qeysar",
+        "Le Goût de la cerise",
+        "Dokhtar-e Lor",
+        "Tufān-e Zendegi"
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1997, Le Goût de la cerise reçoit la Palme d'or à Cannes.",
+      "explanation": "Le texte associe clairement cette récompense à ce film en 1997. Les autres titres sont cités à d’autres dates ou pour d’autres faits."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel film est le premier film parlant tourné en Iran ?",
+      "options": [
+        "Dokhtar-e Lor",
+        "Qeysar",
+        "Tufān-e Zendegi",
+        "Le Goût de la cerise"
+      ],
+      "answerIndex": 2,
+      "evidence": "En 1947, Tufān-e Zendegi est le premier film parlant tourné en Iran.",
+      "explanation": "Le texte distingue Dokhtar-e Lor, présenté plus tôt, de Tufān-e Zendegi, qui est le premier film parlant tourné en Iran."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "伊朗电影：一段漫长的历史",
+      "summary": "伊朗电影始于20世纪初。1979年革命后，它发生变化并在世界上闻名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影于1900年传入伊朗。",
+            "沙阿穆扎法尔丁·沙阿在法国观看了一部电影。",
+            "他要求他的摄影师购买一台摄影机。"
+          ]
+        },
+        {
+          "sentences": [
+            "第一家电影院于1904年在德黑兰开业。",
+            "1932年，伊朗第一部有声电影名为《Dokhtar-e Lor》。",
+            "1947年，《Tufān-e Zendegi》是伊朗拍摄的第一部有声电影。"
+          ]
+        },
+        {
+          "sentences": [
+            "20世纪60年代，一种新的伊朗电影出现。",
+            "1969年，《Qeysar》和《奶牛》大获成功。",
+            "这些电影更现实主义，也更具艺术性。"
+          ]
+        },
+        {
+          "sentences": [
+            "1979年伊朗革命改变了电影。",
+            "规则更加严格，尤其是对女性和爱情而言。",
+            "国家支持一种民族和伊斯兰的电影。"
+          ]
+        },
+        {
+          "sentences": [
+            "20世纪90年代，伊朗电影在世界上获奖。",
+            "1997年，《樱桃的滋味》在戛纳获得金棕榈奖。",
+            "阿巴斯·基亚罗斯塔米和阿斯哈·法哈蒂等导演在国外知名。"
+          ]
+        }
+      ],
+      "glossary": {
+        "photographe": "摄影师，即拍摄照片或操作摄影设备的人。",
+        "caméra": "摄影机或摄像机，用于拍摄电影影像的设备。",
+        "parlant": "有声的，指电影带有同步声音。",
+        "tourné": "拍摄的，指电影被摄制完成。",
+        "réalistes": "现实主义的，指更贴近现实生活的表现方式。",
+        "artistiques": "艺术性的，指具有较强艺术表达和美学追求。",
+        "révolution": "革命，这里指1979年伊朗的政治与社会大变革。",
+        "strictes": "严格的，指规则限制更多、更严厉。",
+        "islamique": "伊斯兰的，指与伊斯兰宗教和规范相关。",
+        "réalisateurs": "导演，指负责电影创作和拍摄的人。",
+        "Palme d'or": "金棕榈奖，戛纳电影节的最高奖项。"
+      },
+      "questions": {
+        "q1": "文章按时间介绍伊朗电影从1900年传入、出现首批影院和有声片、1960年代新电影、1979年后变化到1990年代国际获奖的历程，因此主题是伊朗电影史。第二项只涉及文中一个人物，第三项把法国和爱情电影混在一起，第四项把戛纳误作影院地点，均非全文主题。",
+        "q2": "文中先说他1900年在法国看到电影，紧接着才要求摄影师购买摄影机；这说明他是在法国接触到电影放映后产生购买设备的想法。第一项说为德黑兰第一家影院配设备，但该影院1904年才开业且未提此目的；第二项说准备伊朗第一部有声片，时间与文本不符；第四项说要在戛纳放映，文中没有依据。",
+        "q3": "文本明确把1997年戛纳金棕榈奖与《樱桃的滋味》相连。第一项《Qeysar》是1969年成功影片，第三项《Dokhtar-e Lor》是1932年影片，第四项《Tufān-e Zendegi》是1947年影片，均未获该奖。",
+        "q5": "文本区分了两部有声片：1932年的《Dokhtar-e Lor》被称为伊朗第一部有声电影，而1947年的《Tufān-e Zendegi》被明确说成在伊朗拍摄的第一部有声电影。问题问的是在伊朗拍摄的第一部有声片，所以是第三项《Tufān-e Zendegi》。第一项是1932年那部，第二项《Qeysar》是1969年影片，第四项《樱桃的滋味》是1997年获金棕榈奖影片。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "伊朗电影的历史",
+            "沙阿穆扎法尔丁·沙阿的生平",
+            "法国的爱情电影",
+            "戛纳的电影院"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么沙阿穆扎法尔丁·沙阿要求他的摄影师购买一台摄影机？",
+          "options": [
+            "因为他想为德黑兰的第一家电影院配备设备。",
+            "因为他正在准备伊朗第一部有声电影。",
+            "因为他在法国旅行期间观看了一场电影放映。",
+            "因为他想在戛纳放映电影。"
+          ]
+        },
+        "q3": {
+          "prompt": "1997年在戛纳获得金棕榈奖的是哪部电影？",
+          "options": [
+            "《Qeysar》",
+            "《樱桃的滋味》",
+            "《Dokhtar-e Lor》",
+            "《Tufān-e Zendegi》"
+          ]
+        },
+        "q5": {
+          "prompt": "哪部电影是伊朗拍摄的第一部有声电影？",
+          "options": [
+            "《Dokhtar-e Lor》",
+            "《Qeysar》",
+            "《Tufān-e Zendegi》",
+            "《樱桃的滋味》"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma iranien",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=235811177",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "235811177"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

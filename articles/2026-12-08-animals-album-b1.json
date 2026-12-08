@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-08-animals-album-b1",
+  "title": "Animals de Pink Floyd : critique et changement",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Sorti en 1977, Animals est un album-concept de Pink Floyd. Inspiré par Orwell, il critique la société britannique avec des animaux et marque un tournant politique du groupe.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Animals est le dixième album studio de Pink Floyd.",
+        "Il est sorti le 21 janvier 1977 au Royaume-Uni.",
+        "Cet album-concept critique la société britannique de la fin des années 1970.",
+        "Il montre aussi un changement de style musical pour le groupe."
+      ]
+    },
+    {
+      "sentences": [
+        "L'album s'inspire du livre La Ferme des animaux de George Orwell.",
+        "Il utilise des animaux pour parler des classes sociales.",
+        "Les chiens cherchent le confort, les cochons sont autoritaires et les moutons sont exploités.",
+        "Pink Floyd prend un ton politique, alors que le punk devient populaire en Angleterre."
+      ]
+    },
+    {
+      "sentences": [
+        "Le groupe enregistre Animals dans son studio Britannia Row à Londres.",
+        "La production est difficile car les membres commencent à être en désaccord.",
+        "Richard Wright quitte le groupe deux ans plus tard.",
+        "La pochette montre un cochon qui flotte entre deux cheminées de Battersea Power Station."
+      ]
+    },
+    {
+      "sentences": [
+        "À sa sortie, l'album reçoit un bon accueil critique.",
+        "Il atteint la deuxième place des charts au Royaume-Uni et la troisième aux États-Unis.",
+        "Il est certifié quatre fois disque de platine par la RIAA.",
+        "La tournée In the Flesh rencontre aussi des problèmes, notamment à Montréal."
+      ]
+    },
+    {
+      "sentences": [
+        "À Montréal, Roger Waters crache sur un fan.",
+        "Cet incident et la fatigue de la tournée inspirent plus tard l'album The Wall.",
+        "Animals reste un album important car il mêle critique sociale et musique rock progressive."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "album-concept"
+    },
+    {
+      "term": "autoritaires"
+    },
+    {
+      "term": "exploités"
+    },
+    {
+      "term": "enregistre"
+    },
+    {
+      "term": "désaccord"
+    },
+    {
+      "term": "certifié"
+    },
+    {
+      "term": "tournée"
+    },
+    {
+      "term": "progressive"
+    },
+    {
+      "term": "mêle"
+    },
+    {
+      "term": "pochette"
+    },
+    {
+      "term": "cheminées"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la production d'Animals est-elle difficile ?",
+      "options": [
+        "Parce que des tensions apparaissent entre les musiciens.",
+        "Parce que le groupe doit changer de studio.",
+        "Parce que le punk devient plus populaire en Angleterre.",
+        "Parce que Richard Wright quitte le groupe pendant l'enregistrement."
+      ],
+      "answerIndex": 0,
+      "evidence": "La production est difficile car les membres commencent à être en désaccord.",
+      "explanation": "Le texte relie la difficulté de production à un désaccord naissant entre les membres, ce que l'expression « tensions » reformule. Les autres options ajoutent une cause absente ou contredisent la chronologie donnée."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle phrase résume le mieux l'importance d'Animals selon le dernier paragraphe ?",
+      "options": [
+        "Un album qui a remplacé le punk en Angleterre.",
+        "Un album connu seulement pour sa pochette avec un cochon.",
+        "Un album important qui associe critique sociale et rock progressif.",
+        "Un album qui a provoqué la séparation définitive du groupe."
+      ],
+      "answerIndex": 2,
+      "evidence": "Animals reste un album important car il mêle critique sociale et musique rock progressive.",
+      "explanation": "La conclusion insiste sur la combinaison entre critique sociale et rock progressif. Les autres options exagèrent le rôle de la pochette, du punk ou de la séparation du groupe."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle place Animals atteint-il dans les charts à sa sortie ?",
+      "options": [
+        "Premier au Royaume-Uni et troisième aux États-Unis.",
+        "Deuxième aux États-Unis et troisième au Royaume-Uni.",
+        "Quatrième au Royaume-Uni et deuxième aux États-Unis.",
+        "Deuxième au Royaume-Uni et troisième aux États-Unis."
+      ],
+      "answerIndex": 3,
+      "evidence": "Il atteint la deuxième place des charts au Royaume-Uni et la troisième aux États-Unis.",
+      "explanation": "Le texte donne deux positions distinctes : deuxième au Royaume-Uni, troisième aux États-Unis. Les autres options inversent les pays ou modifient les places."
+    },
+    {
+      "id": "q6",
+      "prompt": "Qu'est-ce qui inspire plus tard l'album The Wall ?",
+      "options": [
+        "Le succès de Animals aux États-Unis.",
+        "L'incident de Montréal et la fatigue de la tournée.",
+        "Le désaccord entre les membres pendant l'enregistrement.",
+        "La pochette avec le cochon à Battersea Power Station."
+      ],
+      "answerIndex": 1,
+      "evidence": "Cet incident et la fatigue de la tournée inspirent plus tard l'album The Wall.",
+      "explanation": "Le texte indique que l'incident de Montréal et la fatigue de la tournée sont à l'origine de The Wall. Les autres éléments appartiennent à Animals mais ne sont pas présentés comme source de The Wall."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quel rôle les animaux jouent-ils dans Animals ?",
+      "options": [
+        "Ils représentent différents groupes de la société.",
+        "Ils servent à raconter la vie quotidienne à la ferme.",
+        "Ils montrent pourquoi le punk devient populaire.",
+        "Ils décrivent les conditions d'enregistrement à Londres."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il utilise des animaux pour parler des classes sociales.",
+      "explanation": "Le texte explique que les animaux permettent de parler des classes sociales, donc de différents groupes de la société. Les autres options détournent le rôle des animaux vers la ferme, le punk ou l'enregistrement."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Pink Floyd 的《Animals》：批评与转变",
+      "summary": "《Animals》于1977年发行，是Pink Floyd的一张概念专辑。它受奥威尔启发，用动物批评英国社会，并标志着乐队在政治上的转折。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《Animals》是Pink Floyd的第十张录音室专辑。",
+            "它于1977年1月21日在英国发行。",
+            "这张概念专辑批评20世纪70年代末的英国社会。",
+            "它也显示了乐队音乐风格的转变。"
+          ]
+        },
+        {
+          "sentences": [
+            "这张专辑灵感来自乔治·奥威尔的书《动物农场》。",
+            "它用动物来谈论社会阶层。",
+            "狗追求舒适，猪专横，羊被剥削。",
+            "Pink Floyd采取政治口吻，而当时朋克在英国变得流行。"
+          ]
+        },
+        {
+          "sentences": [
+            "乐队在伦敦的Britannia Row录音室录制《Animals》。",
+            "制作很困难，因为成员们开始产生分歧。",
+            "Richard Wright两年后离开乐队。",
+            "封面显示一只猪漂浮在巴特西发电站的两座烟囱之间。"
+          ]
+        },
+        {
+          "sentences": [
+            "发行时，这张专辑获得良好的评论界欢迎。",
+            "它在英国排行榜达到第二名，在美国达到第三名。",
+            "它被RIAA认证为四白金唱片。",
+            "In the Flesh巡演也遇到问题，尤其是在蒙特利尔。"
+          ]
+        },
+        {
+          "sentences": [
+            "在蒙特利尔，Roger Waters朝一名歌迷吐口水。",
+            "这一事件和巡演的疲惫后来启发了专辑《The Wall》。",
+            "《Animals》仍然是一张重要专辑，因为它结合了社会批判与前卫摇滚音乐。"
+          ]
+        }
+      ],
+      "glossary": {
+        "album-concept": "围绕统一主题或叙事构建的专辑。",
+        "autoritaires": "喜欢发号施令、要求服从的。",
+        "exploités": "被不公平利用或压榨的。",
+        "enregistre": "录制（音乐）。",
+        "désaccord": "意见不一致、分歧。",
+        "certifié": "被官方认证（如唱片销量）。",
+        "tournée": "巡回演出。",
+        "progressive": "前卫的，指摇滚中注重实验和复杂结构的风格。",
+        "mêle": "结合、混合。",
+        "pochette": "唱片封面。",
+        "cheminées": "烟囱（此处指发电站烟囱）。"
+      },
+      "questions": {
+        "q2": "文中把制作困难的原因归于成员开始产生分歧；第一项“音乐人之间出现了紧张关系”正是对这种分歧的概括。第二项说更换录音室，文中没有依据；第三项朋克流行只是时代背景，不是制作困难的原因；第四项Richard Wright是两年后离开，并非在录制期间离开。",
+        "q4": "最后一段结论说《Animals》仍重要，因为它结合社会批判与前卫摇滚；第三项“结合社会批判与前卫摇滚的重要专辑”直接概括了这一因果关系。第一项说取代朋克，文中没有；第二项把重要性缩为猪封面，过于片面；第四项说导致乐队最终解散，文中只提Richard Wright两年后离开，并未说本专辑导致最终解散。",
+        "q5": "文中明确说英国排行榜第二名、美国第三名；第四项“英国第二，美国第三”与这两个位置完全一致。第一项把英国写成第一；第二项把英美名次对调；第三项把英国写成第四、美国写成第二，均与原文数字不符。",
+        "q6": "文中说“这一事件和巡演的疲惫”后来启发了《The Wall》；第二项“蒙特利尔事件和巡演的疲惫”正是该句指出的两个来源。第一项美国成功、第三项录制期间分歧、第四项猪封面都出现在文中，但未被说成《The Wall》的灵感来源。",
+        "q7": "文中说专辑用动物来谈论社会阶层；第一项“代表社会中不同的群体”把“社会阶层”具体化为不同群体，符合语义。第二项把动物引向农场日常生活，第三项把动物与朋克流行相连，第四项说动物描述伦敦录音条件，文中都没有这种作用。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么《Animals》的制作很困难？",
+          "options": [
+            "因为音乐人之间出现了紧张关系。",
+            "因为乐队必须更换录音室。",
+            "因为朋克在英国变得更流行。",
+            "因为Richard Wright在录制期间离开乐队。"
+          ]
+        },
+        "q4": {
+          "prompt": "根据最后一段，哪句话最好地概括了《Animals》的重要性？",
+          "options": [
+            "一张在英国取代了朋克的专辑。",
+            "一张仅因猪封面而闻名的专辑。",
+            "一张结合社会批判与前卫摇滚的重要专辑。",
+            "一张导致乐队最终解散的专辑。"
+          ]
+        },
+        "q5": {
+          "prompt": "《Animals》发行时在排行榜上达到什么位置？",
+          "options": [
+            "英国第一，美国第三。",
+            "美国第二，英国第三。",
+            "英国第四，美国第二。",
+            "英国第二，美国第三。"
+          ]
+        },
+        "q6": {
+          "prompt": "后来是什么启发了专辑《The Wall》？",
+          "options": [
+            "《Animals》在美国的成功。",
+            "蒙特利尔事件和巡演的疲惫。",
+            "录制期间成员之间的分歧。",
+            "巴特西发电站那只猪的封面。"
+          ]
+        },
+        "q7": {
+          "prompt": "动物在《Animals》中起什么作用？",
+          "options": [
+            "它们代表社会中不同的群体。",
+            "它们用于讲述农场的日常生活。",
+            "它们说明朋克为什么变得流行。",
+            "它们描述伦敦的录音条件。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Animals (album)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241379847",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "241379847"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-08-animals-album-b1-5d7f6e66db76.jpg",
+    "alt": "A pig balloon flying over the Battersea Power Station as part of Pink Floyd's Why Pink Floyd...? re-release campaign",
+    "author": "Bex Walton",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_pig_2.jpg?oldid=893088893",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1163,
+    "height": 715,
+    "byteLength": 154760,
+    "sha256": "5d7f6e66db76ebcbc21f03a234d722da7d66cbe0419deb292320890ce679a836",
+    "fileRevisionId": "893088893",
+    "retrievedAt": "2026-12-08"
+  }
+}

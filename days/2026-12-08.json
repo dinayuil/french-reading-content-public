@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-08",
+  "articles": [
+    {
+      "id": "2026-12-08-gustav-klimt",
+      "title": "Gustav Klimt, peintre de Vienne",
+      "level": "B1",
+      "theme": "culture",
+      "date": "2026-12-08",
+      "summary": "Gustav Klimt, peintre autrichien de la fin du XIXe et du début du XXe siècle, a marqué l’Art nouveau avec des portraits, des paysages et des œuvres dorées.",
+      "path": "articles/2026-12-08-gustav-klimt.json",
+      "variants": [
+        {
+          "id": "2026-12-08-gustav-klimt-a2",
+          "title": "Gustav Klimt, peintre autrichien",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-12-08",
+          "summary": "Gustav Klimt est un peintre autrichien célèbre. Il a créé des tableaux dorés et des fresques décoratives au début du XXe siècle.",
+          "path": "articles/2026-12-08-gustav-klimt-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-cinema-iranien",
+      "title": "Le cinéma iranien : un siècle entre tradition, censure et reconnaissance internationale",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-12-08",
+      "summary": "Cet article retrace l’histoire du cinéma iranien, depuis son introduction en 1900 jusqu’à sa reconnaissance internationale, en montrant comment la politique et la censure ont façonné sa production.",
+      "path": "articles/2026-12-08-cinema-iranien.json",
+      "variants": [
+        {
+          "id": "2026-12-08-cinema-iranien-b1",
+          "title": "Une histoire du cinéma iranien",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-12-08",
+          "summary": "Le cinéma iranien naît au début du XXe siècle. Il change avec la révolution de 1979 et devient célèbre dans le monde à partir des années 1990.",
+          "path": "articles/2026-12-08-cinema-iranien-b1.json"
+        },
+        {
+          "id": "2026-12-08-cinema-iranien-a2",
+          "title": "Le cinéma iranien : une longue histoire",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-12-08",
+          "summary": "Le cinéma iranien commence au début du XXe siècle. Après la révolution de 1979, il change et devient célèbre dans le monde.",
+          "path": "articles/2026-12-08-cinema-iranien-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-animals-album",
+      "title": "Animals de Pink Floyd : un tournant politique et musical",
+      "level": "B2",
+      "theme": "culture",
+      "date": "2026-12-08",
+      "summary": "Sorti en 1977, Animals est un album-concept de Pink Floyd inspiré de La Ferme des animaux d’Orwell, qui critique la société britannique et marque un tournant musical, malgré des tensions internes.",
+      "path": "articles/2026-12-08-animals-album.json",
+      "variants": [
+        {
+          "id": "2026-12-08-animals-album-b1",
+          "title": "Animals de Pink Floyd : critique et changement",
+          "level": "B1",
+          "theme": "culture",
+          "date": "2026-12-08",
+          "summary": "Sorti en 1977, Animals est un album-concept de Pink Floyd. Inspiré par Orwell, il critique la société britannique avec des animaux et marque un tournant politique du groupe.",
+          "path": "articles/2026-12-08-animals-album-b1.json"
+        },
+        {
+          "id": "2026-12-08-animals-album-a2",
+          "title": "Animals de Pink Floyd",
+          "level": "A2",
+          "theme": "culture",
+          "date": "2026-12-08",
+          "summary": "Animals est le dixième album de Pink Floyd, sorti en 1977. Il critique la société et s’inspire du livre La Ferme des animaux de George Orwell.",
+          "path": "articles/2026-12-08-animals-album-a2.json"
+        }
+      ]
+    }
+  ]
+}

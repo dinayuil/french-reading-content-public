@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-08-cinema-iranien-b1",
+  "title": "Une histoire du cinéma iranien",
+  "level": "B1",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Le cinéma iranien naît au début du XXe siècle. Il change avec la révolution de 1979 et devient célèbre dans le monde à partir des années 1990.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma arrive en Iran en 1900.",
+        "Le chah Mozaffaredin Shah voit un film en France et demande à son photographe d’acheter une caméra.",
+        "Les premiers films sont des films de commande pour la cour.",
+        "La première salle publique ouvre à Téhéran en 1904."
+      ]
+    },
+    {
+      "sentences": [
+        "Au début, le cinéma est surtout réservé aux hommes et aux classes aisées.",
+        "En 1928, des salles pour femmes ouvrent, mais elles ferment vite.",
+        "La même année, des salles mixtes apparaissent avec des places séparées.",
+        "Les premiers films iraniens muets montrent des scènes politiques et des cérémonies."
+      ]
+    },
+    {
+      "sentences": [
+        "Dans les années 1950, l’industrie produit beaucoup de films commerciaux, appelés film fārsi.",
+        "Ce sont des mélodrames avec des chants, des danses et des bagarres.",
+        "En 1969, Qeysar et La Vache marquent un tournant.",
+        "Un cinéma plus réaliste et plus artistique se développe."
+      ]
+    },
+    {
+      "sentences": [
+        "La révolution de 1979 change le cinéma iranien.",
+        "Le nouveau régime impose des règles islamiques et une censure stricte.",
+        "Les femmes et l’amour disparaissent souvent des écrans.",
+        "Pendant la guerre Iran-Irak, beaucoup de films parlent de la guerre."
+      ]
+    },
+    {
+      "sentences": [
+        "À partir des années 1990, le cinéma iranien gagne des prix internationaux.",
+        "Le Goût de la cerise d’Abbas Kiarostami obtient la Palme d’or à Cannes en 1997.",
+        "Des réalisatrices comme Samira Makhmalbaf sont aussi remarquées.",
+        "Aujourd’hui, les films iraniens sont souvent sélectionnés dans les grands festivals."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "photographe"
+    },
+    {
+      "term": "commande"
+    },
+    {
+      "term": "mixtes"
+    },
+    {
+      "term": "muets"
+    },
+    {
+      "term": "mélodrames"
+    },
+    {
+      "term": "bagarres"
+    },
+    {
+      "term": "tournant"
+    },
+    {
+      "term": "censure"
+    },
+    {
+      "term": "réalisatrices"
+    },
+    {
+      "term": "sélectionnés"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi le chah Mozaffaredin Shah demande-t-il à son photographe d’acheter une caméra ?",
+      "options": [
+        "Parce qu’il a vu un film en France.",
+        "Parce qu’il veut ouvrir une salle publique à Téhéran.",
+        "Parce que les premiers films sont des films de commande pour la cour.",
+        "Parce que des salles mixtes apparaissent avec des places séparées."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le chah Mozaffaredin Shah voit un film en France et demande à son photographe d’acheter une caméra.",
+      "explanation": "Le texte indique qu’il voit d’abord un film en France, puis qu’il demande une caméra. Les autres options concernent d’autres faits du cinéma iranien, pas la raison de cette demande."
+    },
+    {
+      "id": "q2",
+      "prompt": "Que se passe-t-il en 1928 pour les salles destinées aux femmes ?",
+      "options": [
+        "Elles ouvrent avec des places séparées pour les hommes et les femmes.",
+        "Elles ouvrent, puis elles ferment rapidement.",
+        "Elles restent réservées aux hommes et aux classes aisées.",
+        "Elles sont créées après la révolution de 1979."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1928, des salles pour femmes ouvrent, mais elles ferment vite.",
+      "explanation": "Le mot « mais » montre que l’ouverture est suivie d’une fermeture rapide ; les places séparées concernent les salles mixtes, évoquées dans une autre phrase."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel changement Qeysar et La Vache annoncent-ils en 1969 ?",
+      "options": [
+        "Ils ouvrent la voie à un cinéma plus commercial avec chants et danses.",
+        "Ils marquent le retour des films de commande pour la cour.",
+        "Ils imposent des règles islamiques et une censure stricte.",
+        "Ils font évoluer le cinéma vers des films plus réalistes et artistiques."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1969, Qeysar et La Vache marquent un tournant.",
+      "explanation": "Après avoir présenté les films commerciaux des années 1950, le texte indique que ces deux films changent la direction du cinéma et ouvrent un cinéma plus réaliste ; les autres options décrivent des périodes antérieures ou postérieures."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel est le sujet principal de cet article ?",
+      "options": [
+        "L’histoire du cinéma iranien, de son arrivée en 1900 à sa présence dans les festivals aujourd’hui.",
+        "La biographie du chah Mozaffaredin Shah et le rôle de son photographe.",
+        "Les effets de la censure islamique sur les films iraniens depuis 1979.",
+        "La carrière d’Abbas Kiarostami et de Samira Makhmalbaf."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le cinéma arrive en Iran en 1900.",
+      "explanation": "L’article suit plusieurs étapes chronologiques, des premières projections aux festivals actuels, ce qui correspond à une histoire générale ; les autres options ne portent que sur un épisode ou des personnes précises."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle conséquence la révolution de 1979 a-t-elle sur le cinéma iranien selon le texte ?",
+      "options": [
+        "Les films commerciaux avec chants et danses deviennent plus nombreux.",
+        "Un pouvoir religieux impose des règles et limite fortement ce que les films peuvent montrer.",
+        "Les femmes et les histoires d’amour occupent une place plus grande à l’écran.",
+        "Le cinéma iranien obtient immédiatement des prix dans les festivals internationaux."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le nouveau régime impose des règles islamiques et une censure stricte.",
+      "explanation": "Le texte relie la révolution à un nouveau régime, à des règles islamiques et à une censure stricte ; les autres options contredisent les effets indiqués ou concernent une autre époque."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "伊朗电影史",
+      "summary": "伊朗电影诞生于20世纪初。它随着1979年革命而改变，并从20世纪90年代起在世界范围内出名。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影于1900年传入伊朗。",
+            "沙阿 Mozaffaredin Shah 在法国看到一部电影，并让他的摄影师购买一台摄影机。",
+            "最早的影片是为宫廷订制的影片。",
+            "第一家公共放映厅于1904年在德黑兰开放。"
+          ]
+        },
+        {
+          "sentences": [
+            "起初，电影主要只面向男性和富裕阶层。",
+            "1928年，女性放映厅开放，但它们很快关闭。",
+            "同年，出现了男女混合、座位分开的放映厅。",
+            "最早的伊朗无声电影展示政治场景和仪式。"
+          ]
+        },
+        {
+          "sentences": [
+            "20世纪50年代，电影业生产大量商业片，被称为 film fārsi。",
+            "这些是带有歌唱、舞蹈和打斗的情节剧。",
+            "1969年，《Qeysar》和《La Vache》标志着一个转折点。",
+            "一种更现实主义、更具艺术性的电影发展起来。"
+          ]
+        },
+        {
+          "sentences": [
+            "1979年革命改变了伊朗电影。",
+            "新政权实施伊斯兰规则和严格审查。",
+            "女性和爱情常常从银幕上消失。",
+            "在两伊战争期间，许多电影谈论战争。"
+          ]
+        },
+        {
+          "sentences": [
+            "从20世纪90年代起，伊朗电影赢得国际奖项。",
+            "Abbas Kiarostami 的《樱桃的滋味》于1997年在戛纳获得金棕榈奖。",
+            "像 Samira Makhmalbaf 这样的女导演也受到关注。",
+            "今天，伊朗电影经常入选大型电影节。"
+          ]
+        }
+      ],
+      "glossary": {
+        "photographe": "负责拍照或摄影的人；此处指沙阿身边的摄影师。",
+        "commande": "订购、委托；文中“films de commande”指按宫廷委托拍摄的影片。",
+        "mixtes": "混合的；文中指男女都可入场的放映厅。",
+        "muets": "无声的；文中指没有对白的早期电影。",
+        "mélodrames": "情节剧；一种强调戏剧性情节和情感效果的影片类型。",
+        "bagarres": "打斗、斗殴；文中指影片中的肢体冲突场面。",
+        "tournant": "转折点；文中指电影发展方向发生变化的时刻。",
+        "censure": "审查；文中指对影片内容进行限制和删改。",
+        "réalisatrices": "女导演；文中指女性电影创作者。",
+        "sélectionnés": "被选中的；文中指影片入选电影节展映或竞赛。"
+      },
+      "questions": {
+        "q1": "证据句说沙阿先在法国看到一部电影，然后才让摄影师购买摄影机；因此原因是第一项“他曾在法国看过一部电影”。第二项是1904年开设公共放映厅，时间在后；第三项说的是最早影片的性质，不是购买摄影机的理由；第四项是后来男女混合放映厅的情况。",
+        "q2": "证据句用“但是”连接“女性放映厅开放”和“很快关闭”，所以第二项正确。第一项中的男女分开座位是同一段后面提到的混合放映厅，不是女性放映厅；第三项是最初的一般情况；第四项把时间错放到1979年后。",
+        "q4": "证据说1969年《Qeysar》和《La Vache》标志转折点，后一句解释为更现实主义、更具艺术性的电影发展；所以第四项正确。第一项与1950年代商业片相反；第二项是早期宫廷订制；第三项是1979年革命后的规则。",
+        "q5": "文章从1900年电影传入伊朗讲到1990年代后的国际电影节，按时间顺序覆盖多个阶段，所以第一项概括主旨。第二项只涉及开头沙阿和摄影师；第三项只涉及1979年后审查；第四项只涉及两位影人。",
+        "q6": "证据说1979年后的新政权实施伊斯兰规则和严格审查；这意味着宗教权力限制电影能展示的内容，故第二项正确。第一项与文中1950年代商业片及革命后变化不符；第三项与“女性和爱情常常消失”相反；第四项把1990年代起的国际获奖提前为立即获奖。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么沙阿 Mozaffaredin Shah 让他的摄影师购买一台摄影机？",
+          "options": [
+            "因为他曾在法国看过一部电影。",
+            "因为他想在德黑兰开设一家公共放映厅。",
+            "因为最早的影片是为宫廷订制的影片。",
+            "因为出现了男女混合、座位分开的放映厅。"
+          ]
+        },
+        "q2": {
+          "prompt": "1928年，女性放映厅发生了什么？",
+          "options": [
+            "它们开放，并设有男女分开的座位。",
+            "它们开放，但很快关闭。",
+            "它们仍然只留给男性和富裕阶层。",
+            "它们是在1979年革命后创建的。"
+          ]
+        },
+        "q4": {
+          "prompt": "1969年《Qeysar》和《La Vache》宣告了什么变化？",
+          "options": [
+            "它们为带歌唱和舞蹈的更商业化电影开辟道路。",
+            "它们标志着宫廷订制影片的回归。",
+            "它们强制推行伊斯兰规则和严格审查。",
+            "它们使电影走向更现实、更具艺术性的影片。"
+          ]
+        },
+        "q5": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "伊朗电影史，从1900年传入到今天出现在电影节上。",
+            "沙阿 Mozaffaredin Shah 的传记及其摄影师的作用。",
+            "自1979年以来伊斯兰审查对伊朗电影的影响。",
+            "Abbas Kiarostami 和 Samira Makhmalbaf 的职业生涯。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，1979年革命对伊朗电影有什么影响？",
+          "options": [
+            "带歌唱和舞蹈的商业片变得更多。",
+            "一个宗教权力实施规则，并极大限制电影能展示的内容。",
+            "女性和爱情故事在银幕上占据更大位置。",
+            "伊朗电影立刻在国际电影节上获奖。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma iranien",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=235811177",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "235811177"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

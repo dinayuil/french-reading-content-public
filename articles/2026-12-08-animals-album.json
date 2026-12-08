@@ -1,0 +1,298 @@
+{
+  "id": "2026-12-08-animals-album",
+  "title": "Animals de Pink Floyd : un tournant politique et musical",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Sorti en 1977, Animals est un album-concept de Pink Floyd inspiré de La Ferme des animaux d’Orwell, qui critique la société britannique et marque un tournant musical, malgré des tensions internes.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Animals, dixième album studio de Pink Floyd, paraît au Royaume-Uni le 21 janvier 1977.",
+        "Cet album-concept critique les conditions socio-politiques du pays à la fin des années 1970 et constitue un tournant stylistique par rapport à Wish You Were Here.",
+        "L’enregistrement se déroule à Britannia Row, à Londres, où les premiers désaccords entre les membres apparaissent.",
+        "Ces tensions annoncent le départ du claviériste Richard Wright deux ans plus tard."
+      ]
+    },
+    {
+      "sentences": [
+        "Inspiré de La Ferme des animaux de George Orwell, l’album reprend des archétypes animaliers pour dénoncer le cynisme et l’agressivité sociale.",
+        "Il rompt avec les thèmes de Wish You Were Here et de The Dark Side of the Moon en adoptant un ton nettement politique.",
+        "À cette époque, la scène anglaise est marquée par l’ascension du punk, auquel Animals répond en réaffirmant l’ambition du rock progressif.",
+        "Nick Mason accueille même l’« insurrection punk rock » comme un retour bienvenu de Pink Floyd à l’underground."
+      ]
+    },
+    {
+      "sentences": [
+        "La pochette, imaginée par Roger Waters et réalisée par Hipgnosis, montre un cochon gonflable entre deux cheminées de Battersea Power Station.",
+        "À sa sortie, l’album reçoit un accueil critique favorable et atteint la deuxième place des charts britanniques ainsi que la troisième du Billboard 200.",
+        "Même s’il ne reste que six mois dans les charts américains, il est certifié quatre fois disque de platine grâce à des ventes continues."
+      ]
+    },
+    {
+      "sentences": [
+        "La tournée In the Flesh, première conçue pour promouvoir un album précis, use de cochons gonflables et révèle des tensions croissantes.",
+        "La répartition des redevances selon le nombre de chansons créditées provoque des conflits, notamment entre Waters et Gilmour.",
+        "À Montréal, en juillet 1977, Waters crache sur un fan, incident qui inspire plus tard le concept de The Wall."
+      ]
+    },
+    {
+      "sentences": [
+        "Les paroles associent les chiens aux ambitieux pragmatiques, les cochons aux dirigeants despotiques et les moutons à une masse docile et exploitée.",
+        "Contrairement au roman d’Orwell, l’album critique surtout le capitalisme et montre les moutons se révoltant contre les chiens.",
+        "La réédition remasterisée paraît finalement le 16 septembre 2022, après de nouvelles tensions entre Waters et Gilmour."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "album-concept"
+    },
+    {
+      "term": "tournant stylistique"
+    },
+    {
+      "term": "claviériste"
+    },
+    {
+      "term": "archétypes animaliers"
+    },
+    {
+      "term": "cynisme"
+    },
+    {
+      "term": "ascension"
+    },
+    {
+      "term": "underground"
+    },
+    {
+      "term": "cochon gonflable"
+    },
+    {
+      "term": "redevances"
+    },
+    {
+      "term": "despotiques"
+    },
+    {
+      "term": "remasterisée"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi les tensions apparues pendant l’enregistrement à Britannia Row sont-elles importantes dans l’histoire du groupe ?",
+      "options": [
+        "Elles expliquent le choix d’un cochon gonflable pour la pochette.",
+        "Elles laissent présager un départ au sein du groupe dans les années qui suivent.",
+        "Elles provoquent l’annulation de la tournée In the Flesh.",
+        "Elles entraînent une chute des ventes aux États-Unis."
+      ],
+      "answerIndex": 1,
+      "evidence": "Ces tensions annoncent le départ du claviériste Richard Wright deux ans plus tard.",
+      "explanation": "Le texte relie les désaccords apparus en studio à une séparation future, celle de Richard Wright, sans en faire la cause immédiate d’autres événements."
+    },
+    {
+      "id": "q3",
+      "prompt": "En quoi l’album se distingue-t-il du roman d’Orwell selon l’article ?",
+      "options": [
+        "Il fait des cochons les alliés des moutons face aux chiens.",
+        "Il rend les moutons responsables de la cupidité des dirigeants.",
+        "Il déplace la critique vers le système économique et donne aux moutons un rôle actif.",
+        "Il efface les rapports de force pour ne garder qu’une fable morale."
+      ],
+      "answerIndex": 2,
+      "evidence": "Contrairement au roman d’Orwell, l’album critique surtout le capitalisme et montre les moutons se révoltant contre les chiens.",
+      "explanation": "L’article marque un contraste : la critique de l’album porte surtout sur le capitalisme et les moutons y deviennent acteurs d’une révolte, alors que le roman ne leur donne pas ce rôle."
+    },
+    {
+      "id": "q4",
+      "prompt": "Que suggère la description des animaux dans les paroles de l’album ?",
+      "options": [
+        "Elle fait des moutons les principaux responsables de la cupidité des dirigeants.",
+        "Elle montre que les chiens et les cochons subissent la domination des moutons.",
+        "Elle reprend Orwell en présentant les cochons comme des victimes du capitalisme.",
+        "Elle relie des groupes sociaux à des bêtes pour dénoncer des rapports de domination."
+      ],
+      "answerIndex": 3,
+      "evidence": "Les paroles associent les chiens aux ambitieux pragmatiques, les cochons aux dirigeants despotiques et les moutons à une masse docile et exploitée.",
+      "explanation": "Les trois catégories animales servent à figurer des rôles sociaux — ambitieux, dirigeants, masse exploitée — donc à dénoncer des rapports de pouvoir."
+    },
+    {
+      "id": "q5",
+      "prompt": "Comment expliquer que l’album obtienne quatre disques de platine aux États-Unis malgré une présence de six mois dans les charts ?",
+      "options": [
+        "Les six mois de classement ont suffi à écouler toutes les copies en une seule fois.",
+        "La certification récompense des ventes étalées dans le temps, indépendamment de la durée de classement.",
+        "La certification américaine s’explique par la deuxième place obtenue au Royaume-Uni.",
+        "Les ventes ont été relancées par la réédition remasterisée de 2022."
+      ],
+      "answerIndex": 1,
+      "evidence": "Même s’il ne reste que six mois dans les charts américains, il est certifié quatre fois disque de platine grâce à des ventes continues.",
+      "explanation": "Le classement court n’empêche pas une certification élevée : celle-ci s’explique par des ventes qui se prolongent, et non par la seule durée de présence dans les charts."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle conséquence l’incident de Montréal a-t-il eue selon l’article ?",
+      "options": [
+        "Il met fin à la tournée In the Flesh.",
+        "Il provoque le départ de Richard Wright.",
+        "Il fournit le point de départ d’un futur album-concept.",
+        "Il conduit à la réédition remasterisée de 2022."
+      ],
+      "answerIndex": 2,
+      "evidence": "À Montréal, en juillet 1977, Waters crache sur un fan, incident qui inspire plus tard le concept de The Wall.",
+      "explanation": "L’incident n’est pas présenté comme la fin de la tournée, mais comme une source d’inspiration ultérieure pour un projet d’album."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "平克·弗洛伊德的《Animals》：政治与音乐上的转折",
+      "summary": "1977年发行的《Animals》是平克·弗洛伊德受奥威尔《动物农场》启发的概念专辑，批评英国社会并标志音乐转折，尽管存在内部紧张。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "平克·弗洛伊德的第十张录音室专辑《Animals》于1977年1月21日在英国发行。",
+            "这张概念专辑批判20世纪70年代末该国的社会政治状况，并且相对于《Wish You Were Here》构成风格上的转折。",
+            "录音在伦敦的Britannia Row进行，成员之间最初的若干分歧在那里出现。",
+            "这些紧张关系预示着键盘手理查德·赖特两年后的离队。"
+          ]
+        },
+        {
+          "sentences": [
+            "受乔治·奥威尔《动物农场》启发，这张专辑借用动物原型来揭露社会中的犬儒主义与攻击性。",
+            "它采用明显政治化的语调，从而与《Wish You Were Here》和《The Dark Side of the Moon》的主题决裂。",
+            "当时，英国乐坛以朋克的崛起为标志，而《Animals》通过重申前卫摇滚的抱负来回应朋克。",
+            "尼克·梅森甚至把这场“朋克摇滚起义”视为平克·弗洛伊德可喜地回归地下的一次机会。"
+          ]
+        },
+        {
+          "sentences": [
+            "封面由罗杰·沃特斯构思、由Hipgnosis制作，展示了一只充气猪位于巴特西发电站的两座烟囱之间。",
+            "发行时，这张专辑获得好评，并在英国排行榜上达到第二名，在Billboard 200上达到第三名。",
+            "尽管它在美国排行榜上只停留六个月，但凭借持续销售，它获得了四次白金唱片认证。"
+          ]
+        },
+        {
+          "sentences": [
+            "In the Flesh巡演是首次为推广某张特定专辑而设计的巡演，它使用了充气猪，并暴露出日益加剧的紧张关系。",
+            "按署名歌曲数量分配版税引发冲突，尤其是沃特斯与吉尔莫之间。",
+            "1977年7月在蒙特利尔，沃特斯向一名歌迷吐口水，这一事件后来启发了《The Wall》的概念。"
+          ]
+        },
+        {
+          "sentences": [
+            "歌词把狗与有野心的务实者、猪与专制统治者、羊与顺从且被剥削的大众联系起来。",
+            "与奥威尔的小说相反，这张专辑主要批判资本主义，并表现羊起来反抗狗。",
+            "在沃特斯与吉尔莫之间出现新的紧张关系之后，重制版最终于2022年9月16日发行。"
+          ]
+        }
+      ],
+      "glossary": {
+        "album-concept": "概念专辑：围绕统一主题或叙事来组织歌曲的专辑。",
+        "tournant stylistique": "风格转折：作品在音乐或表达方式上出现明显变化。",
+        "claviériste": "键盘手：演奏键盘乐器（如钢琴、合成器）的乐手。",
+        "archétypes animaliers": "动物原型：用动物形象代表固定的人类性格或社会角色。",
+        "cynisme": "犬儒主义：对社会规范、他人动机持怀疑和冷嘲态度。",
+        "ascension": "崛起：力量、地位或影响力逐渐增强。",
+        "underground": "地下：脱离主流商业体系、面向小众或实验性的文化领域。",
+        "cochon gonflable": "充气猪：可充气的猪形大型道具或模型。",
+        "redevances": "版税：按作品销售或使用支付给权利人的报酬。",
+        "despotiques": "专制的：以独断、压迫方式行使权力的。",
+        "remasterisée": "重新母带处理的：对原始录音进行技术修复和音质优化的。"
+      },
+      "questions": {
+        "q1": "文中说这些紧张关系“预示着键盘手理查德·赖特两年后的离队”，所以其重要性在于预示随后的人事变动，而不是封面创意、巡演取消或美国销量下滑。",
+        "q3": "文章用“与奥威尔的小说相反”来突出差异：专辑主要批判资本主义，并让羊反抗狗，因此是把批判重心移向经济制度、让羊成为行动者；文中并未说猪羊结盟、羊应为领导者的贪婪负责，或抹去权力关系。",
+        "q4": "歌词把狗对应有野心的务实者、猪对应专制统治者、羊对应被剥削的顺从大众，这种动物分类正是用比喻揭示社会支配关系；其他说法把责任、支配方向或受害者身份颠倒了。",
+        "q5": "证据说美国榜只停留六个月，却因“持续销售”获得四白金，说明认证看的是长期累计销量而非上榜时长；不是六个月一次卖完，也不是靠英国第二名或2022年再版解释当时的认证。",
+        "q6": "证据说沃特斯在蒙特利尔向歌迷吐口水，这一事件后来启发了《The Wall》的概念，因此它成为未来概念专辑的起点；文章没有说它结束巡演、导致赖特离队或直接引发2022年重制版。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么在Britannia Row录音期间出现的紧张关系在乐队历史上很重要？",
+          "options": [
+            "它们解释了封面为何选择充气猪。",
+            "它们预示着随后几年乐队内部会有人离队。",
+            "它们导致In the Flesh巡演被取消。",
+            "它们造成美国销量下滑。"
+          ]
+        },
+        "q3": {
+          "prompt": "根据文章，这张专辑在哪些方面不同于奥威尔的小说？",
+          "options": [
+            "它让猪成为羊对抗狗的盟友。",
+            "它让羊为领导者的贪婪负责。",
+            "它把批判转向经济制度，并赋予羊主动角色。",
+            "它抹去权力关系，只保留道德寓言。"
+          ]
+        },
+        "q4": {
+          "prompt": "专辑歌词中对动物的描写暗示了什么？",
+          "options": [
+            "它让羊成为领导者贪婪的主要责任人。",
+            "它表明狗和猪受到羊的支配。",
+            "它沿用奥威尔，把猪呈现为资本主义的受害者。",
+            "它把社会群体与动物联系起来，以揭露支配关系。"
+          ]
+        },
+        "q5": {
+          "prompt": "如何解释这张专辑在美国排行榜只停留六个月却获得四张白金唱片？",
+          "options": [
+            "六个月的榜上时间足以一次性售完全部唱片。",
+            "认证奖励的是随着时间累积的销量，与榜上时长无关。",
+            "美国认证可由在英国获得的第二名来解释。",
+            "销量因2022年重制版再版而重新上升。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文章，蒙特利尔事件产生了什么后果？",
+          "options": [
+            "它终止了In the Flesh巡演。",
+            "它导致理查德·赖特离队。",
+            "它为一张未来的概念专辑提供了起点。",
+            "它促成了2022年的重制版再版。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Animals (album)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241379847",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "241379847"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-08-animals-album-5d7f6e66db76.jpg",
+    "alt": "A pig balloon flying over the Battersea Power Station as part of Pink Floyd's Why Pink Floyd...? re-release campaign",
+    "author": "Bex Walton",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_pig_2.jpg?oldid=893088893",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1163,
+    "height": 715,
+    "byteLength": 154760,
+    "sha256": "5d7f6e66db76ebcbc21f03a234d722da7d66cbe0419deb292320890ce679a836",
+    "fileRevisionId": "893088893",
+    "retrievedAt": "2026-12-08"
+  }
+}

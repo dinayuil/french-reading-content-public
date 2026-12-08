@@ -1,0 +1,291 @@
+{
+  "id": "2026-12-08-animals-album-a2",
+  "title": "Animals de Pink Floyd",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Animals est le dixième album de Pink Floyd, sorti en 1977. Il critique la société et s’inspire du livre La Ferme des animaux de George Orwell.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Animals est le dixième album du groupe britannique Pink Floyd.",
+        "Il sort le 21 janvier 1977 au Royaume-Uni.",
+        "Le groupe enregistre l’album dans son studio Britannia Row, à Londres."
+      ]
+    },
+    {
+      "sentences": [
+        "L’album parle de la société et de la politique de la fin des années 1970.",
+        "Il s’inspire du livre La Ferme des animaux de George Orwell.",
+        "Les chiens, les cochons et les moutons représentent des groupes de personnes.",
+        "L’album critique surtout le capitalisme."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant l’enregistrement, les membres du groupe ne sont pas toujours d’accord.",
+        "Richard Wright quitte Pink Floyd deux ans plus tard.",
+        "La pochette montre un cochon entre deux cheminées de Battersea Power Station."
+      ]
+    },
+    {
+      "sentences": [
+        "Animals marche bien à sa sortie.",
+        "Il atteint la deuxième place au Royaume-Uni et la troisième aux États-Unis.",
+        "Il devient quatre fois disque de platine aux États-Unis."
+      ]
+    },
+    {
+      "sentences": [
+        "Après l’album, Pink Floyd fait la tournée In the Flesh.",
+        "À Montréal, Roger Waters crache sur un fan.",
+        "Cet incident donne l’idée d’un nouvel album, The Wall."
+      ]
+    },
+    {
+      "sentences": [
+        "Animals est réédité plusieurs fois.",
+        "Une nouvelle version sort le 16 septembre 2022.",
+        "L’album reste important dans l’histoire de Pink Floyd."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "dixième"
+    },
+    {
+      "term": "britannique"
+    },
+    {
+      "term": "enregistre"
+    },
+    {
+      "term": "Britannia Row"
+    },
+    {
+      "term": "s’inspire"
+    },
+    {
+      "term": "capitalisme"
+    },
+    {
+      "term": "enregistrement"
+    },
+    {
+      "term": "cheminées"
+    },
+    {
+      "term": "Battersea Power Station"
+    },
+    {
+      "term": "platine"
+    },
+    {
+      "term": "tournée"
+    },
+    {
+      "term": "réédité"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quand est-ce que l’album Animals sort au Royaume-Uni ?",
+      "options": [
+        "Le 16 septembre 2022",
+        "Le 21 janvier 1976",
+        "Le 21 janvier 1977",
+        "Le 2 janvier 1977"
+      ],
+      "answerIndex": 2,
+      "evidence": "Il sort le 21 janvier 1977 au Royaume-Uni.",
+      "explanation": "Le texte donne la date de sortie au Royaume-Uni : le 21 janvier 1977. Les autres dates correspondent à d’autres événements ou à une erreur d’année."
+    },
+    {
+      "id": "q3",
+      "prompt": "De quoi parle principalement l’article ?",
+      "options": [
+        "La création, le succès et les suites de l’album Animals",
+        "La vie de George Orwell et ses livres",
+        "La construction de Battersea Power Station",
+        "La tournée de Pink Floyd en 2022"
+      ],
+      "answerIndex": 0,
+      "evidence": "Animals est le dixième album du groupe britannique Pink Floyd.",
+      "explanation": "L’article présente d’abord l’album, puis son contenu, sa pochette, son succès et ses rééditions. Il ne raconte pas la vie d’Orwell ni la construction de la centrale."
+    },
+    {
+      "id": "q4",
+      "prompt": "Après le concert de Montréal, pourquoi Roger Waters pense-t-il à un nouveau projet ?",
+      "options": [
+        "Il veut écrire une chanson pour la tournée en cours",
+        "Il décide de quitter Pink Floyd tout de suite",
+        "Il imagine un futur album à partir de cet incident",
+        "Il souhaite changer la photo de la pochette d’Animals"
+      ],
+      "answerIndex": 2,
+      "evidence": "Cet incident donne l’idée d’un nouvel album, The Wall.",
+      "explanation": "Le texte relie le crachat à Montréal à l’idée de The Wall. Il ne dit pas que Waters arrête le groupe, modifie la pochette ou écrit pour la tournée en cours."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quand est-ce que la nouvelle version d’Animals sort ?",
+      "options": [
+        "Le 21 janvier 1977",
+        "Le 16 septembre 2020",
+        "Le 16 septembre 2021",
+        "Le 16 septembre 2022"
+      ],
+      "answerIndex": 3,
+      "evidence": "Une nouvelle version sort le 16 septembre 2022.",
+      "explanation": "La réédition est datée du 16 septembre 2022. Les autres choix proposent une date de sortie originale ou des années proches mais fausses."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Pink Floyd 的《Animals》",
+      "summary": "《Animals》是 Pink Floyd 的第十张专辑，于 1977 年发行。它批判社会，并受 George Orwell 的《动物农场》一书启发。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "《Animals》是英国乐队 Pink Floyd 的第十张专辑。",
+            "它于1977年1月21日在英国发行。",
+            "乐队在伦敦的 Britannia Row 录音室录制了这张专辑。"
+          ]
+        },
+        {
+          "sentences": [
+            "这张专辑谈论20世纪70年代末的社会和政治。",
+            "它受 George Orwell 的《动物农场》一书启发。",
+            "狗、猪和羊代表不同的人群。",
+            "这张专辑尤其批判资本主义。"
+          ]
+        },
+        {
+          "sentences": [
+            "在录制期间，乐队成员并不总是意见一致。",
+            "Richard Wright 两年后离开 Pink Floyd。",
+            "封面展示了一只猪在巴特西发电站的两座烟囱之间。"
+          ]
+        },
+        {
+          "sentences": [
+            "《Animals》发行后很成功。",
+            "它在英国达到第二名，在美国达到第三名。",
+            "它在美国四次获得白金唱片认证。"
+          ]
+        },
+        {
+          "sentences": [
+            "在这张专辑之后，Pink Floyd 进行了 In the Flesh 巡演。",
+            "在蒙特利尔，Roger Waters 朝一名歌迷吐口水。",
+            "这一事件催生了新专辑《The Wall》的想法。"
+          ]
+        },
+        {
+          "sentences": [
+            "《Animals》被多次再版。",
+            "一个新版本于2022年9月16日发行。",
+            "这张专辑在 Pink Floyd 的历史中仍然重要。"
+          ]
+        }
+      ],
+      "glossary": {
+        "dixième": "表示“第十”，用于说明《Animals》是 Pink Floyd 的第十张专辑。",
+        "britannique": "意为“英国的”，文中指 Pink Floyd 是英国乐队。",
+        "enregistre": "动词 enregistrer 的第三人称单数，意为“录制”，文中指乐队录制专辑。",
+        "Britannia Row": "Pink Floyd 在伦敦的录音室名称。",
+        "s’inspire": "意为“受……启发/借鉴”，文中说专辑受 George Orwell 的书启发。",
+        "capitalisme": "资本主义，文中说专辑主要批判资本主义。",
+        "enregistrement": "录音/录制过程，文中指乐队录制专辑期间。",
+        "cheminées": "烟囱，文中指巴特西发电站的两座烟囱。",
+        "Battersea Power Station": "巴特西发电站，伦敦的一座发电站，出现在专辑封面上。",
+        "platine": "白金唱片，指唱片销量达到一定高标准的认证；文中说在美国四次获得白金唱片认证。",
+        "tournée": "巡演，文中指 Pink Floyd 在专辑之后进行的 In the Flesh 巡演。",
+        "réédité": "再版/重新发行，文中说《Animals》被多次再版。"
+      },
+      "questions": {
+        "q1": "文中直接给出英国发行日期为1977年1月21日；2022年9月16日是后来新版本发行日，1976年1月21日和1977年1月2日则与原文日期不符。",
+        "q3": "文章从专辑是 Pink Floyd 第十张专辑写起，接着谈内容、封面、商业成绩和再版，因此主旨是创作、成功及后续；它没有讲述 Orwell 生平、发电站建设或2022年巡演。",
+        "q4": "文中把蒙特利尔事件与“新专辑 The Wall 的灵感”联系起来，说明 Waters 是由这次事件想到未来的专辑主题；不是为当前巡演写歌、立刻退出乐队或改《Animals》封面。",
+        "q5": "文中明确说新版本于2022年9月16日发行；1977年1月21日是原专辑英国发行日，2020年和2021年9月16日都不是原文给出的年份。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "《Animals》专辑何时在英国发行？",
+          "options": [
+            "2022年9月16日",
+            "1976年1月21日",
+            "1977年1月21日",
+            "1977年1月2日"
+          ]
+        },
+        "q3": {
+          "prompt": "文章主要讲什么？",
+          "options": [
+            "《Animals》专辑的创作、成功及其后续",
+            "George Orwell 的生平和他的书",
+            "巴特西发电站的建设",
+            "Pink Floyd 2022 年的巡演"
+          ]
+        },
+        "q4": {
+          "prompt": "在蒙特利尔之后，为什么 Roger Waters 想到一个新项目？",
+          "options": [
+            "他想为正在进行的巡演写一首新歌",
+            "他决定立刻退出 Pink Floyd",
+            "他根据这件事设想一张未来的专辑",
+            "他想更换《Animals》的封面照片"
+          ]
+        },
+        "q5": {
+          "prompt": "《Animals》的新版本何时发行？",
+          "options": [
+            "1977年1月21日",
+            "2020年9月16日",
+            "2021年9月16日",
+            "2022年9月16日"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Animals (album)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241379847",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "241379847"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-08-animals-album-a2-5d7f6e66db76.jpg",
+    "alt": "A pig balloon flying over the Battersea Power Station as part of Pink Floyd's Why Pink Floyd...? re-release campaign",
+    "author": "Bex Walton",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_pig_2.jpg?oldid=893088893",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 1163,
+    "height": 715,
+    "byteLength": 154760,
+    "sha256": "5d7f6e66db76ebcbc21f03a234d722da7d66cbe0419deb292320890ce679a836",
+    "fileRevisionId": "893088893",
+    "retrievedAt": "2026-12-08"
+  }
+}

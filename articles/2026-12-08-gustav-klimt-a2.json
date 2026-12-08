@@ -1,0 +1,262 @@
+{
+  "id": "2026-12-08-gustav-klimt-a2",
+  "title": "Gustav Klimt, peintre autrichien",
+  "level": "A2",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Gustav Klimt est un peintre autrichien célèbre. Il a créé des tableaux dorés et des fresques décoratives au début du XXe siècle.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Gustav Klimt est un peintre autrichien.",
+        "Il est né à Vienne en 1862 et il est mort dans cette ville en 1918.",
+        "Il peint à la fin du XIXe et au début du XXe, dans le style du symbolisme.",
+        "Il fait aussi partie du mouvement Art nouveau."
+      ]
+    },
+    {
+      "sentences": [
+        "Son tableau le plus célèbre s'appelle Le Baiser.",
+        "Il l'a peint en 1907 sur une toile carrée de 180 cm sur 180.",
+        "Il a utilisé de la peinture à l'huile et des feuilles d'or.",
+        "Le tableau montre un couple qui s'embrasse sur des fleurs."
+      ]
+    },
+    {
+      "sentences": [
+        "Le Portrait d'Adele Bloch-Bauer I est une commande de Ferdinand Bloch-Bauer.",
+        "Cet homme est un riche industriel viennois.",
+        "Klimt a vu les mosaïques byzantines de Ravenne avec leur fond d'or.",
+        "Il a donc ajouté de l'or et de l'argent sur ses toiles."
+      ]
+    },
+    {
+      "sentences": [
+        "Le tableau mesure 138 cm sur 138 cm.",
+        "Il a été fini en 1907, après trois ans.",
+        "Une autre version existe en 1912.",
+        "Il a été vendu 135 millions de dollars en juin 2006."
+      ]
+    },
+    {
+      "sentences": [
+        "Klimt a peint L'Arbre de vie en 1909 dans un palais à Bruxelles.",
+        "Cette fresque montre un arbre en spirales et un couple enlacé.",
+        "Klimt a laissé 230 tableaux, dont beaucoup de femmes et 54 paysages.",
+        "Ses paysages sont carrés et sans personnages."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "autrichien"
+    },
+    {
+      "term": "symbolisme"
+    },
+    {
+      "term": "Art nouveau"
+    },
+    {
+      "term": "célèbre"
+    },
+    {
+      "term": "toile"
+    },
+    {
+      "term": "huile"
+    },
+    {
+      "term": "mosaïques"
+    },
+    {
+      "term": "byzantines"
+    },
+    {
+      "term": "industriel"
+    },
+    {
+      "term": "fresque"
+    },
+    {
+      "term": "spirales"
+    },
+    {
+      "term": "personnages"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dans quelle ville Gustav Klimt est-il né et mort ?",
+      "options": [
+        "À Vienne",
+        "À Ravenne",
+        "À Bruxelles",
+        "À Paris"
+      ],
+      "answerIndex": 0,
+      "evidence": "Il est né à Vienne en 1862 et il est mort dans cette ville en 1918.",
+      "explanation": "Le texte dit que Klimt est né à Vienne et qu’il est mort dans cette même ville. Ravenne et Bruxelles sont cités pour d’autres informations, pas pour sa naissance ou sa mort."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi Klimt a-t-il ajouté de l’or et de l’argent sur ses toiles ?",
+      "options": [
+        "Parce qu’il a vendu un tableau très cher en 2006.",
+        "Parce qu’il voulait peindre des paysages sans personnages.",
+        "Parce qu’il a vu les mosaïques byzantines de Ravenne avec leur fond d’or.",
+        "Parce qu’il a fini un portrait après trois ans."
+      ],
+      "answerIndex": 2,
+      "evidence": "Klimt a vu les mosaïques byzantines de Ravenne avec leur fond d'or.",
+      "explanation": "Le texte relie l’ajout d’or et d’argent au fait que Klimt a vu les mosaïques de Ravenne. Les autres options donnent d’autres informations présentes dans l’article, mais pas cette cause."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "Les mosaïques byzantines de Ravenne.",
+        "La vie et quelques œuvres de Gustav Klimt.",
+        "Le prix des tableaux en 2006.",
+        "Les paysages carrés de Bruxelles."
+      ],
+      "answerIndex": 1,
+      "evidence": "Gustav Klimt est un peintre autrichien.",
+      "explanation": "L’article présente d’abord Gustav Klimt, puis plusieurs de ses tableaux et quelques éléments de sa vie. Ravenne, le prix de 2006 et les paysages ne sont que des détails dans l’article."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "古斯塔夫·克里姆特，奥地利画家",
+      "summary": "古斯塔夫·克里姆特是著名的奥地利画家。他在20世纪初创作了金色画作和装饰性壁画。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "古斯塔夫·克里姆特是一位奥地利画家。",
+            "他于1862年出生在维也纳，并于1918年在这座城市去世。",
+            "他在19世纪末和20世纪初以象征主义风格作画。",
+            "他也属于新艺术运动。"
+          ]
+        },
+        {
+          "sentences": [
+            "他最著名的画作名为《吻》。",
+            "他于1907年在180厘米×180厘米的方形画布上画了这幅画。",
+            "他使用了油画颜料和金箔。",
+            "这幅画描绘了一对在花丛上接吻的情侣。"
+          ]
+        },
+        {
+          "sentences": [
+            "《阿黛尔·布洛赫-鲍尔肖像I》是费迪南德·布洛赫-鲍尔的委托作品。",
+            "这个人是维也纳富有的实业家。",
+            "克里姆特见过拉文纳的拜占庭马赛克镶嵌画，它们带有金色背景。",
+            "因此，他在自己的画布上添加了金和银。"
+          ]
+        },
+        {
+          "sentences": [
+            "这幅画尺寸为138厘米×138厘米。",
+            "它于1907年完成，历时三年。",
+            "另有一个1912年的版本。",
+            "它于2006年6月以1.35亿美元售出。"
+          ]
+        },
+        {
+          "sentences": [
+            "克里姆特于1909年在布鲁塞尔的一座宫殿里画了《生命之树》。",
+            "这幅壁画描绘了一棵呈螺旋状的树和一对相拥的情侣。",
+            "克里姆特留下了230幅画作，其中许多是女性题材，还有54幅风景画。",
+            "他的风景画是方形的，且没有人物。"
+          ]
+        }
+      ],
+      "glossary": {
+        "autrichien": "奥地利的；奥地利人。",
+        "symbolisme": "象征主义，19世纪末至20世纪初的文艺流派。",
+        "Art nouveau": "新艺术运动，19世纪末至20世纪初的装饰艺术风格。",
+        "célèbre": "著名的、出名的。",
+        "toile": "画布；油画布。",
+        "huile": "油；在绘画中指油画颜料（peinture à l'huile）。",
+        "mosaïques": "马赛克；镶嵌画。",
+        "byzantines": "拜占庭的，与拜占庭帝国或艺术相关。",
+        "industriel": "工业的；作名词时指实业家、工业家。",
+        "fresque": "壁画，尤指绘制在墙面上的大型画作。",
+        "spirales": "螺旋形；螺旋状。",
+        "personnages": "人物（文学、绘画等作品中的人物）。"
+      },
+      "questions": {
+        "q1": "原文说克里姆特于1862年出生在维也纳，并于1918年在这座城市去世，因此出生和去世的城市是维也纳，对应第一项（维也纳）。拉文纳和布鲁塞尔在文中用于其他信息，巴黎未出现，都不是答案。",
+        "q2": "原文先说他见过拉文纳带有金色背景的拜占庭马赛克镶嵌画，紧接着说因此他在画布上添加了金和银；所以原因是第三项（他见过拉文纳的拜占庭马赛克镶嵌画及其金色背景）。其他选项分别是2006年高价售出、想画无人物风景、历时三年完成肖像等信息，文中并未把它们说成添加金银的原因。",
+        "q3": "文章开头介绍古斯塔夫·克里姆特是奥地利画家，随后讲他的若干作品（《吻》《阿黛尔·布洛赫-鲍尔肖像I》《生命之树》）以及生平与创作特点，因此主旨是第二项（他的生平与若干作品）。拉文纳马赛克、2006年售价和布鲁塞尔的方形风景都只是文中的细节，不能概括全文。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "古斯塔夫·克里姆特出生并去世于哪座城市？",
+          "options": [
+            "维也纳",
+            "拉文纳",
+            "布鲁塞尔",
+            "巴黎"
+          ]
+        },
+        "q2": {
+          "prompt": "克里姆特为什么在自己的画布上添加金和银？",
+          "options": [
+            "因为他于2006年以很高价格卖出了一幅画。",
+            "因为他想画没有人物出现的风景画。",
+            "因为他见过拉文纳带有金色背景的拜占庭马赛克镶嵌画。",
+            "因为他历时三年完成了一幅肖像画。"
+          ]
+        },
+        "q3": {
+          "prompt": "这篇文章的主要主题是什么？",
+          "options": [
+            "拉文纳的拜占庭马赛克镶嵌画。",
+            "古斯塔夫·克里姆特的生平与若干作品。",
+            "2006年画作的价格。",
+            "布鲁塞尔的方形风景画。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Gustav Klimt",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2752375&title=Gustav%20Klimt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "2752375"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-08-gustav-klimt-a2-eada5f5b5260.jpg",
+    "alt": "Photographic portrait of Gustav Klimt",
+    "author": "Josef Anton Trčka",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klimt.jpg?oldid=1204059920",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 780,
+    "height": 997,
+    "byteLength": 417493,
+    "sha256": "eada5f5b5260e8e70183196809874b63b7f14f463f23ccb44a4daab72a4fd0e3",
+    "fileRevisionId": "1204059920",
+    "retrievedAt": "2026-12-08"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "id": "2026-12-08-cinema-iranien",
+  "title": "Le cinéma iranien : un siècle entre tradition, censure et reconnaissance internationale",
+  "level": "B2",
+  "theme": "culture",
+  "date": "2026-12-08",
+  "summary": "Cet article retrace l’histoire du cinéma iranien, depuis son introduction en 1900 jusqu’à sa reconnaissance internationale, en montrant comment la politique et la censure ont façonné sa production.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Le cinéma arrive en Iran en 1900, lorsque le chah Mozaffaredin Shah découvre une projection en France et demande l’achat d’une caméra Gaumont.",
+        "Les premières salles publiques ouvrent en 1904 à Téhéran, mais le cinéma reste d’abord réservé aux hommes et aux classes aisées.",
+        "Dans les années 1920, le nombre de salles augmente, tandis que des projections mixtes apparaissent avec des règles strictes."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1932, Abdolhossein Sepanta réalise Dokhtar-e Lor, considéré comme le premier film parlant iranien, tourné en Inde avec des techniciens locaux.",
+        "Après 1947, Esmail Koushan fonde Pars Films et développe une production commerciale, notamment le film fārsi, un mélodrame populaire mêlant chants, danses et bagarres.",
+        "À partir de 1969, Qeysar de Massoud Kimiaei et La Vache de Dariush Mehrjui marquent l’essor d’un cinéma plus réaliste et intellectuel, appelé cinéma motefavet."
+      ]
+    },
+    {
+      "sentences": [
+        "La révolution islamique de 1979 transforme profondément le cinéma iranien, car le nouveau régime impose des règles morales et une censure stricte.",
+        "Les femmes et l’amour disparaissent presque des écrans pendant les premières années, et la guerre Iran-Irak favorise les films de propagande.",
+        "Malgré ces contraintes, des réalisateurs continuent de créer et le cinéma devient peu à peu un espace de critique sociale."
+      ]
+    },
+    {
+      "sentences": [
+        "À partir des années 1990, les films iraniens sont régulièrement sélectionnés dans les grands festivals internationaux et y remportent de nombreux prix.",
+        "En 1997, Le Goût de la cerise d’Abbas Kiarostami obtient la Palme d’or à Cannes, ce qui renforce la reconnaissance mondiale du cinéma iranien.",
+        "D’autres cinéastes, comme Jafar Panahi ou Asghar Farhadi, sont ensuite récompensés à Venise, Berlin ou Cannes."
+      ]
+    },
+    {
+      "sentences": [
+        "Aujourd’hui, le cinéma iranien reste marqué par le contrôle de l’État, mais il conserve une forte réputation artistique à l’étranger.",
+        "Des réalisatrices et des réalisateurs continuent de produire des œuvres variées, parfois interdites en Iran mais présentées dans le monde entier.",
+        "Cette situation paradoxale explique en partie l’intérêt durable que le public international porte à ce cinéma."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "chah"
+    },
+    {
+      "term": "Gaumont"
+    },
+    {
+      "term": "fārsi"
+    },
+    {
+      "term": "mélodrame"
+    },
+    {
+      "term": "motefavet"
+    },
+    {
+      "term": "censure"
+    },
+    {
+      "term": "propagande"
+    },
+    {
+      "term": "Palme d’or"
+    },
+    {
+      "term": "paradoxale"
+    },
+    {
+      "term": "réalisatrices"
+    },
+    {
+      "term": "cinéastes"
+    },
+    {
+      "term": "réputation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi le cinéma est-il arrivé en Iran en 1900, selon l’article ?",
+      "options": [
+        "Parce que les premières salles publiques de Téhéran avaient été ouvertes pour un public mixte.",
+        "Parce que le souverain, après avoir vu une projection en France, a ordonné l’achat d’une caméra Gaumont.",
+        "Parce qu’Abdolhossein Sepanta souhaitait tourner le premier film parlant iranien en Inde.",
+        "Parce qu’Esmail Koushan voulait développer une production commerciale avec Pars Films."
+      ],
+      "answerIndex": 1,
+      "evidence": "Le cinéma arrive en Iran en 1900, lorsque le chah Mozaffaredin Shah découvre une projection en France et demande l’achat d’une caméra Gaumont.",
+      "explanation": "Le texte attribue l’arrivée du cinéma à l’initiative du chah après une séance découverte en France et à la commande d’une caméra ; les autres options renvoient à des événements postérieurs, comme les salles de 1904, Sepanta en 1932 ou Koushan après 1947."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel effet la révolution islamique de 1979 a-t-elle eu sur le cinéma iranien d’après le texte ?",
+      "options": [
+        "Le nouveau pouvoir a soumis les films à des exigences morales et à un contrôle rigoureux.",
+        "Les femmes et l’amour sont devenus les sujets centraux des écrans dès les premières années.",
+        "La guerre Iran-Irak a immédiatement favorisé les films de festivals internationaux.",
+        "Les réalisateurs ont été contraints de se consacrer uniquement aux films de propagande."
+      ],
+      "answerIndex": 0,
+      "evidence": "La révolution islamique de 1979 transforme profondément le cinéma iranien, car le nouveau régime impose des règles morales et une censure stricte.",
+      "explanation": "Le passage indique que le régime issu de 1979 a imposé des règles morales et une censure stricte ; les autres options contredisent le texte, qui mentionne la quasi-disparition des femmes et de l’amour, des films de propagande liés à la guerre et la poursuite de la création."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que dit l’article sur Dokhtar-e Lor ?",
+      "options": [
+        "Il a été produit par Pars Films et a lancé le film fārsi.",
+        "Il a été tourné à Téhéran par Abdolhossein Sepanta avec des techniciens iraniens.",
+        "Il a marqué l’apparition du cinéma motefavet en 1969.",
+        "Il a été réalisé hors d’Iran, avec une équipe technique recrutée dans le pays de tournage."
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1932, Abdolhossein Sepanta réalise Dokhtar-e Lor, considéré comme le premier film parlant iranien, tourné en Inde avec des techniciens locaux.",
+      "explanation": "Le film est présenté comme le premier film parlant iranien, tourné en Inde avec des techniciens locaux ; les autres options le confondent avec la production de Pars Films, un tournage en Iran ou le cinéma motefavet."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quel changement le texte associe-t-il à l’année 1969 ?",
+      "options": [
+        "Le lancement du film fārsi, mélodrame commercial populaire.",
+        "L’ouverture des premières salles publiques à Téhéran.",
+        "L’apparition d’un courant davantage attaché au réalisme et à des préoccupations intellectuelles.",
+        "L’instauration d’une censure stricte par le nouveau régime islamique."
+      ],
+      "answerIndex": 2,
+      "evidence": "À partir de 1969, Qeysar de Massoud Kimiaei et La Vache de Dariush Mehrjui marquent l’essor d’un cinéma plus réaliste et intellectuel, appelé cinéma motefavet.",
+      "explanation": "Le texte situe en 1969 l’essor d’un cinéma plus réaliste et intellectuel avec Qeysar et La Vache ; les autres options correspondent à des périodes ou à des phénomènes différents."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quelle idée principale le dernier paragraphe développe-t-il ?",
+      "options": [
+        "Le contrôle de l’État a progressivement éloigné le cinéma iranien des préoccupations artistiques.",
+        "Malgré la tutelle de l’État, le cinéma iranien conserve une renommée artistique mondiale qui alimente l’intérêt durable du public étranger.",
+        "Les films iraniens sont désormais surtout appréciés à l’intérieur du pays, loin des festivals.",
+        "La reconnaissance internationale a mis fin aux interdictions dont souffrent les réalisateurs en Iran."
+      ],
+      "answerIndex": 1,
+      "evidence": "Aujourd’hui, le cinéma iranien reste marqué par le contrôle de l’État, mais il conserve une forte réputation artistique à l’étranger.",
+      "explanation": "Le paragraphe souligne à la fois le maintien du contrôle étatique, la réputation artistique à l’étranger et l’intérêt paradoxal du public international ; les autres options nient ou déplacent ces éléments."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que se passe-t-il malgré les contraintes imposées au cinéma iranien après 1979 ?",
+      "options": [
+        "Le régime assouplit immédiatement les règles morales après la guerre.",
+        "Les films de propagande liés à la guerre Iran-Irak ont remplacé toute autre forme de cinéma.",
+        "Les femmes reviennent sur les écrans dès les premières années de la révolution.",
+        "La création se poursuit et le cinéma acquiert peu à peu un rôle de critique de la société."
+      ],
+      "answerIndex": 3,
+      "evidence": "Malgré ces contraintes, des réalisateurs continuent de créer et le cinéma devient peu à peu un espace de critique sociale.",
+      "explanation": "Le texte oppose aux contraintes la persistance de l’activité des réalisateurs et la transformation du cinéma en espace de critique sociale ; les autres options contredisent directement le passage."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "伊朗电影：在传统、审查与国际认可之间的一百年",
+      "summary": "本文追溯伊朗电影从1900年传入到赢得国际认可的历史，并说明政治与审查如何塑造其制作。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "电影于1900年传入伊朗，当时沙阿穆扎法尔丁·沙在法国看到一场放映，并要求购买一台高蒙摄影机。",
+            "最早的公共影院于1904年在德黑兰开放，但电影起初仍只面向男性和富裕阶层。",
+            "20世纪20年代，影院数量增加，同时出现了有严格规定的男女混合放映。"
+          ]
+        },
+        {
+          "sentences": [
+            "1932年，阿卜杜勒侯赛因·塞潘塔拍摄了《洛尔姑娘》，该片被视为伊朗第一部有声电影，在印度由当地技术人员参与拍摄。",
+            "1947年后，埃斯梅尔·库尚创立Pars Films，发展商业制作，尤其是fārsi电影——一种融合歌唱、舞蹈和打斗的通俗情节剧。",
+            "从1969年起，马苏德·基米亚伊的《Qeysar》和达里乌什·梅赫朱伊的《奶牛》标志着一种更现实主义、更具思想性的电影兴起，被称为motefavet电影。"
+          ]
+        },
+        {
+          "sentences": [
+            "1979年伊斯兰革命深刻改变了伊朗电影，因为新政权强加道德规则和严格审查。",
+            "最初几年，女性和爱情几乎从银幕上消失，而两伊战争促进了宣传片。",
+            "尽管有这些限制，导演们仍继续创作，电影逐渐成为一个社会批评空间。"
+          ]
+        },
+        {
+          "sentences": [
+            "从20世纪90年代起，伊朗电影经常入选大型国际电影节，并在那里获得众多奖项。",
+            "1997年，阿巴斯·基亚罗斯塔米的《樱桃的滋味》在戛纳获得金棕榈奖，这加强了伊朗电影的世界认可。",
+            "其他电影人，如贾法·帕纳希或阿斯哈·法哈蒂，随后在威尼斯、柏林或戛纳获奖。"
+          ]
+        },
+        {
+          "sentences": [
+            "今天，伊朗电影仍受国家控制的影响，但在国外保持着很高的艺术声誉。",
+            "女导演和男导演继续创作多样作品，有些在伊朗被禁，却在全世界展映。",
+            "这种矛盾状况部分解释了国际公众为何对伊朗电影保持持久兴趣。"
+          ]
+        }
+      ],
+      "glossary": {
+        "chah": "波斯语“沙”，伊朗君主的称号。",
+        "Gaumont": "高蒙，法国早期电影设备与制片公司。",
+        "fārsi": "fārsi（波斯语）在此指film fārsi，伊朗商业通俗情节剧类型。",
+        "mélodrame": "情节剧，一种强调夸张情感、音乐和戏剧冲突的通俗剧形式。",
+        "motefavet": "motefavet（波斯语“不同的”）指1960年代末兴起的更现实主义、更具思想性的伊朗电影潮流。",
+        "censure": "审查，官方对内容进行限制、删改或禁止。",
+        "propagande": "宣传，为政治目的传播特定信息。",
+        "Palme d’or": "金棕榈奖，戛纳电影节最高奖项。",
+        "paradoxale": "矛盾的；看似不合常理的。",
+        "réalisatrices": "女导演（复数）。",
+        "cinéastes": "电影导演、电影创作者。",
+        "réputation": "声誉、名声。"
+      },
+      "questions": {
+        "q1": "文本把电影传入伊朗归因于1900年沙阿在法国看到放映后要求购买高蒙摄影机；因此正确项“君主在法国看过放映后下令购买高蒙摄影机”概括了这一因果链。其余选项对应更晚事件：1904年德黑兰公共影院、1932年塞潘塔在印度拍片、1947年后库尚与Pars Films，均不是1900年传入的原因。",
+        "q2": "1979年革命后新政权实施道德规则和严格审查，所以正确项“新政权使影片服从道德要求和严格控制”。文本说最初几年女性和爱情几乎从银幕消失，故第二项相反；两伊战争促进宣传片而非国际电影节影片；导演继续创作，并非只拍宣传片，故第三、第四项错误。",
+        "q3": "文本称《洛尔姑娘》1932年由塞潘塔导演，被视为伊朗第一部有声片，在印度由当地技术人员拍摄。正确项“在伊朗境外拍摄，技术团队从拍摄国招募”对应“在印度与当地技术人员”。其他项混淆Pars Films与fārsi、在德黑兰拍摄、1969年motefavet电影。",
+        "q4": "1969年《Qeysar》和《奶牛》标志更现实主义、知识性电影兴起，即motefavet；正确项“更关注现实主义与思想关切的潮流”是该定义的改写。fārsi电影在1947年后，公共影院在1904年，伊斯兰审查在1979年后，故其余选项错误。",
+        "q5": "最后一段同时说国家控制仍在、国外艺术声誉强、国际公众兴趣持久且矛盾；正确项综合“尽管受国家监管仍保有世界艺术声誉并促成外国公众持久兴趣”。其他项说远离艺术、只在国内受欢迎、禁令结束，均与段落相反。",
+        "q6": "文本在列举限制后转折：导演继续创作，电影逐渐成为社会批评空间；正确项“创作仍在继续，电影逐渐获得社会批评角色”概括此转折。其他项称战后立即放宽、宣传片取代一切、女性最初几年回归，均与文本矛盾。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "根据文章，电影为什么在1900年传入伊朗？",
+          "options": [
+            "因为德黑兰最早的公共影院已面向男女混合观众开放。",
+            "因为君主在法国看过一场放映后，下令购买一台高蒙摄影机。",
+            "因为阿卜杜勒侯赛因·塞潘塔希望在印度拍摄伊朗第一部有声片。",
+            "因为埃斯梅尔·库尚想通过Pars Films发展商业制作。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，1979年伊斯兰革命对伊朗电影产生了什么影响？",
+          "options": [
+            "新政权使影片服从道德要求和严格控制。",
+            "最初几年，女性和爱情就成为银幕中心题材。",
+            "两伊战争立即促进了国际电影节影片。",
+            "导演们被迫只专注于宣传片。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章如何评述《洛尔姑娘》（Dokhtar-e Lor）？",
+          "options": [
+            "它由Pars Films制作，并开启了fārsi电影。",
+            "它由阿卜杜勒侯赛因·塞潘塔在德黑兰拍摄，使用伊朗技术人员。",
+            "它标志着1969年motefavet电影的出现。",
+            "它是在伊朗境外拍摄的，技术团队从拍摄国招募。"
+          ]
+        },
+        "q4": {
+          "prompt": "文本将1969年与什么变化联系起来？",
+          "options": [
+            "商业通俗情节剧fārsi电影的兴起。",
+            "德黑兰最早公共影院的开设。",
+            "出现更关注现实主义与思想关切的潮流。",
+            "伊斯兰新政权实行严格审查。"
+          ]
+        },
+        "q5": {
+          "prompt": "最后一段展开的主要观点是什么？",
+          "options": [
+            "国家控制逐渐使伊朗电影远离艺术关切。",
+            "尽管受国家监管，伊朗电影仍保有世界艺术声誉，并促成外国公众持久的兴趣。",
+            "伊朗电影如今主要在国内受欣赏，远离电影节。",
+            "国际认可终结了伊朗导演遭受的禁令。"
+          ]
+        },
+        "q6": {
+          "prompt": "尽管1979年后伊朗电影受到种种限制，发生了什么？",
+          "options": [
+            "战后政权立即放宽道德规则。",
+            "与两伊战争相关的宣传片取代了所有其他电影形式。",
+            "革命最初几年女性就重返银幕。",
+            "创作仍在继续，电影逐渐获得社会批评的角色。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Cinéma iranien",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=235811177",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-08",
+    "revisionId": "235811177"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

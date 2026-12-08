@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-07-thelred-roi-du-wessex-a2",
+  "title": "Æthelred, roi du Wessex",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-07",
+  "summary": "Æthelred est roi du Wessex de 865 à 871 ; il combat les Vikings et meurt jeune, puis son frère Alfred lui succède.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Æthelred est le quatrième fils du roi Æthelwulf.",
+        "Il devient roi du Wessex en 865, après la mort de son frère Æthelberht."
+      ]
+    },
+    {
+      "sentences": [
+        "En 870, les Vikings de la Grande Armée entrent dans le Wessex.",
+        "Æthelred et son frère Alfred se battent contre eux.",
+        "Ils perdent à Reading en janvier 871, mais ils gagnent à Ashdown quatre jours plus tard."
+      ]
+    },
+    {
+      "sentences": [
+        "Ensuite, les Anglais perdent encore à Basing et à Meretun.",
+        "Æthelred collabore avec la Mercie, le royaume voisin.",
+        "Il utilise la même monnaie que son beau-frère Burgred, roi de Mercie."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred meurt en 871, peu après Pâques.",
+        "Il a moins de trente ans.",
+        "Il est enterré à Wimborne Minster, dans le Dorset."
+      ]
+    },
+    {
+      "sentences": [
+        "Æthelred laisse deux fils, Æthelhelm et Æthelwold.",
+        "Mais ses fils sont jeunes.",
+        "C'est Alfred qui devient roi du Wessex.",
+        "Plus tard, Æthelwold essaie de prendre le pouvoir, mais il échoue."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "quatrième"
+    },
+    {
+      "term": "Vikings"
+    },
+    {
+      "term": "Grande Armée"
+    },
+    {
+      "term": "Ashdown"
+    },
+    {
+      "term": "Basing"
+    },
+    {
+      "term": "Meretun"
+    },
+    {
+      "term": "collabore"
+    },
+    {
+      "term": "beau-frère"
+    },
+    {
+      "term": "enterré"
+    },
+    {
+      "term": "échoue"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "La vie d’Æthelred, roi du Wessex, et ce qui arrive après sa mort.",
+        "Les voyages d’Æthelred en Mercie avec son frère Alfred.",
+        "Les lois du Wessex sous le roi Æthelwulf.",
+        "La vie de Burgred, roi de Mercie, et ses monnaies."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il devient roi du Wessex en 865, après la mort de son frère Æthelberht.",
+      "explanation": "L’article présente Æthelred de son accession au trône jusqu’à sa mort, puis la succession avec Alfred et Æthelwold. Les autres options portent sur des points absents ou secondaires."
+    },
+    {
+      "id": "q3",
+      "prompt": "Que se passe-t-il quatre jours après la défaite de Reading ?",
+      "options": [
+        "Les Vikings entrent dans le Wessex.",
+        "Æthelred et Alfred perdent à Basing.",
+        "Æthelred et Alfred gagnent à Ashdown.",
+        "Æthelred utilise la même monnaie que Burgred."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ils perdent à Reading en janvier 871, mais ils gagnent à Ashdown quatre jours plus tard.",
+      "explanation": "Le texte oppose une défaite à Reading et une victoire à Ashdown peu après. Les autres options concernent d’autres moments ou d’autres faits."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pourquoi est-ce Alfred, et non un fils d’Æthelred, qui devient roi du Wessex ?",
+      "options": [
+        "Parce que les fils d’Æthelred sont morts avant lui.",
+        "Parce qu’Æthelred n’a pas de fils.",
+        "Parce que les Vikings choisissent Alfred.",
+        "Parce que les fils d’Æthelred sont jeunes."
+      ],
+      "answerIndex": 3,
+      "evidence": "Mais ses fils sont jeunes.",
+      "explanation": "Le texte dit qu’Æthelred laisse deux fils, mais qu’ils sont jeunes ; c’est donc Alfred qui devient roi. Les autres options contredisent le texte ou ajoutent une information absente."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "威塞克斯国王埃塞尔雷德",
+      "summary": "埃塞尔雷德于865年至871年任威塞克斯国王；他与维京人作战并英年早逝，随后其弟阿尔弗雷德继位。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "埃塞尔雷德是国王埃塞尔伍尔夫的第四个儿子。",
+            "他在其兄埃塞尔伯特去世后，于865年成为威塞克斯国王。"
+          ]
+        },
+        {
+          "sentences": [
+            "870年，来自大军的维京人进入威塞克斯。",
+            "埃塞尔雷德和他的兄弟阿尔弗雷德与他们作战。",
+            "他们于871年1月在雷丁战败，但四天后在阿什当获胜。"
+          ]
+        },
+        {
+          "sentences": [
+            "随后，英格兰人又在贝辛和梅雷顿战败。",
+            "埃塞尔雷德与邻国麦西亚合作。",
+            "他使用与其姻亲、麦西亚国王伯格雷德相同的货币。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德于871年复活节后不久去世。",
+            "他不到三十岁。",
+            "他被安葬在多塞特郡的温伯恩明斯特。"
+          ]
+        },
+        {
+          "sentences": [
+            "埃塞尔雷德留下两个儿子：埃塞尔赫尔姆和埃塞尔沃尔德。",
+            "但他的儿子们还年幼。",
+            "成为威塞克斯国王的是阿尔弗雷德。",
+            "后来，埃塞尔沃尔德试图夺取权力，但失败了。"
+          ]
+        }
+      ],
+      "glossary": {
+        "quatrième": "第四个，表示排行第四。",
+        "Vikings": "维京人，中世纪斯堪的纳维亚的航海劫掠者。",
+        "Grande Armée": "大军，指入侵英格兰的维京军队。",
+        "Ashdown": "阿什当，英格兰地名，871年战役发生地。",
+        "Basing": "贝辛，英格兰地名，871年战役发生地。",
+        "Meretun": "梅雷顿，英格兰地名，871年战役发生地。",
+        "collabore": "合作，与某人或某国共同行动。",
+        "beau-frère": "姻亲，可指姐妹的丈夫或配偶的兄弟等。",
+        "enterré": "被安葬，埋葬。",
+        "échoue": "失败，未能达到目的。"
+      },
+      "questions": {
+        "q1": "文章从埃塞尔雷德865年继任威塞克斯国王写起，叙述他与维京人作战、去世，以及阿尔弗雷德继位和埃塞尔沃尔德夺权失败，因此主题是他的一生及死后之事。第二项说与阿尔弗雷德去麦西亚旅行，文中没有；第三项说埃塞尔伍尔夫时期的法律，文中没有；第四项说伯格雷德生平与货币，文中只把他作为使用同一种货币的姻亲提及，并非主题。",
+        "q3": "证据句说他们871年1月在雷丁战败，但四天后在阿什当获胜；因此四天后的事件是第三项“在阿什当获胜”。第一项维京人进入威塞克斯发生在870年，早于雷丁；第二项在贝辛战败是后文另一次失败；第四项与伯格雷德使用同一种货币是另一事实，并非雷丁战败四天后的结果。",
+        "q4": "证据“但他的儿子们还年幼”紧接在埃塞尔雷德留下两个儿子之后，说明儿子们虽有继承资格却因年幼未能继位，所以由阿尔弗雷德成为国王；正确选项是第四项“儿子们还年幼”。第一项说儿子们先于他去世，与“留下两个儿子”矛盾；第二项说他没有儿子，直接矛盾；第三项说维京人选择阿尔弗雷德，文中没有这一信息。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "威塞克斯国王埃塞尔雷德的一生，以及他死后发生的事情。",
+            "埃塞尔雷德与兄弟阿尔弗雷德前往麦西亚的旅行。",
+            "国王埃塞尔伍尔夫统治时期威塞克斯的法律。",
+            "麦西亚国王伯格雷德的生平及其货币。"
+          ]
+        },
+        "q3": {
+          "prompt": "雷丁战败四天后发生了什么？",
+          "options": [
+            "维京人进入威塞克斯。",
+            "埃塞尔雷德和阿尔弗雷德在贝辛战败。",
+            "埃塞尔雷德和阿尔弗雷德在阿什当获胜。",
+            "埃塞尔雷德使用与伯格雷德相同的货币。"
+          ]
+        },
+        "q4": {
+          "prompt": "为什么成为威塞克斯国王的是阿尔弗雷德，而不是埃塞尔雷德的儿子？",
+          "options": [
+            "因为埃塞尔雷德的儿子们在他之前去世了。",
+            "因为埃塞尔雷德没有儿子。",
+            "因为维京人选择了阿尔弗雷德。",
+            "因为埃塞尔雷德的儿子们还年幼。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Æthelred (roi du Wessex)",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=238248508",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-07",
+    "revisionId": "238248508"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-08",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-07-thelred-roi-du-wessex-a2-dae419789e0c.jpg",
+    "alt": "Wimborne Minster, Dorset",
+    "author": "Michael Day",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wimborne_Minster%2C_Dorset.jpg?oldid=1183799904",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Réduite à 1280×960 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 960,
+    "byteLength": 352595,
+    "sha256": "dae419789e0c8f96cd0b4d07665b9528d7e65ef8e8842eaa2d3de0f93ec4f1ba",
+    "fileRevisionId": "1183799904",
+    "retrievedAt": "2026-12-08"
+  }
+}
