@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-09-arnica-des-montagnes-a2",
+  "title": "L’arnica des montagnes, une plante rare à protéger",
+  "level": "A2",
+  "theme": "environnement",
+  "date": "2026-12-09",
+  "summary": "L’arnica des montagnes est une plante rare. L’agriculture intensive et la cueillette menacent ses milieux, mais des règles et des cultures peuvent l’aider.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Arnica montana est une plante des montagnes en Europe.",
+        "Elle pousse sur des sols acides et pauvres.",
+        "Aujourd'hui, elle devient rare."
+      ]
+    },
+    {
+      "sentences": [
+        "L'agriculture intensive lui fait du mal.",
+        "Le surpâturage, les engrais et les labours détruisent ses milieux.",
+        "Les moutons peuvent aussi la faire disparaître en un ou deux ans."
+      ]
+    },
+    {
+      "sentences": [
+        "La cueillette sauvage fournit les laboratoires.",
+        "La demande européenne est d'environ 50 tonnes de capitules secs par an.",
+        "Trop de cueillette peut surexploiter quelques sites."
+      ]
+    },
+    {
+      "sentences": [
+        "En médecine traditionnelle, on utilise l'arnica contre de petits traumatismes.",
+        "Mais les études scientifiques ne montrent pas son efficacité.",
+        "Les préparations homéopathiques ne font pas mieux qu'un placebo."
+      ]
+    },
+    {
+      "sentences": [
+        "Des pays protègent l'arnica et limitent la cueillette.",
+        "En France, une convention existe dans les Vosges.",
+        "Des chercheurs essaient aussi de cultiver la plante."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Arnica montana"
+    },
+    {
+      "term": "sols acides"
+    },
+    {
+      "term": "surpâturage"
+    },
+    {
+      "term": "engrais"
+    },
+    {
+      "term": "labours"
+    },
+    {
+      "term": "capitules"
+    },
+    {
+      "term": "surexploiter"
+    },
+    {
+      "term": "traumatismes"
+    },
+    {
+      "term": "homéopathiques"
+    },
+    {
+      "term": "placebo"
+    },
+    {
+      "term": "convention"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi l’agriculture intensive est-elle une menace pour l’arnica ?",
+      "options": [
+        "Parce que les chercheurs la cultivent trop souvent",
+        "Parce que certaines pratiques agricoles abîment son milieu",
+        "Parce que les laboratoires en achètent trop",
+        "Parce que les promeneurs la ramassent en hiver"
+      ],
+      "answerIndex": 1,
+      "evidence": "L'agriculture intensive lui fait du mal.",
+      "explanation": "Le texte relie directement l’agriculture intensive à la dégradation de la plante et précise ensuite que le pâturage excessif, les engrais et les labours détruisent ses milieux. Les autres options concernent la cueillette, la culture ou une saison non mentionnée."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "Les études scientifiques sur les médicaments",
+        "La vie des moutons dans les Vosges",
+        "La culture de l’arnica dans les jardins",
+        "La protection d’une plante rare, l’arnica des montagnes"
+      ],
+      "answerIndex": 3,
+      "evidence": "Aujourd'hui, elle devient rare.",
+      "explanation": "L’article présente d’abord l’arnica, explique pourquoi elle devient rare, puis parle de sa cueillette, de ses usages et des mesures de protection. Les autres options ne portent que sur un détail ou ne correspondent pas au sujet d’ensemble."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pourquoi la cueillette sauvage peut-elle poser problème ?",
+      "options": [
+        "Parce qu’elle rend les capitules plus secs",
+        "Parce qu’elle fournit trop de plantes aux laboratoires",
+        "Parce qu’elle peut épuiser certains endroits",
+        "Parce qu’elle empêche les moutons de pâturer"
+      ],
+      "answerIndex": 2,
+      "evidence": "Trop de cueillette peut surexploiter quelques sites.",
+      "explanation": "Le texte explique que la cueillette sauvage alimente les laboratoires, mais qu’en quantité excessive elle peut mettre en danger quelques sites. Les autres options déforment la conséquence ou introduisent une cause absente."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que disent les études scientifiques sur l’usage de l’arnica en médecine traditionnelle ?",
+      "options": [
+        "Elles n’ont pas prouvé que l’arnica soigne vraiment",
+        "Elles montrent que l’arnica guérit tous les petits traumatismes",
+        "Elles prouvent que l’homéopathie est plus efficace",
+        "Elles interdisent l’arnica dans les Vosges"
+      ],
+      "answerIndex": 0,
+      "evidence": "Mais les études scientifiques ne montrent pas son efficacité.",
+      "explanation": "Le passage distingue l’usage traditionnel de l’arnica et les résultats des recherches : celles-ci ne confirment pas un effet réel. Les autres options affirment au contraire une efficacité ou une interdiction qui ne figure pas dans le texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "山地山金车，一种需要保护的稀有植物",
+      "summary": "山地山金车是一种稀有植物。集约农业和采摘威胁它的生境，但规则和种植可以帮助它。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Arnica montana 是欧洲山地的一种植物。",
+            "它生长在酸性且贫瘠的土壤上。",
+            "如今，它变得稀少了。"
+          ]
+        },
+        {
+          "sentences": [
+            "集约农业对它造成伤害。",
+            "过度放牧、肥料和耕翻破坏它的生境。",
+            "羊群也可能在一两年内使它消失。"
+          ]
+        },
+        {
+          "sentences": [
+            "野生采摘为实验室提供原料。",
+            "欧洲的需求约为每年50吨干燥头状花序。",
+            "过度采摘可能使少数地点被过度开发。"
+          ]
+        },
+        {
+          "sentences": [
+            "在传统医学中，人们用山金车治疗小外伤。",
+            "但科学研究没有显示它的有效性。",
+            "顺势疗法制剂并不比安慰剂更有效。"
+          ]
+        },
+        {
+          "sentences": [
+            "一些国家保护山金车并限制采摘。",
+            "在法国，孚日地区存在一项协议。",
+            "研究人员也尝试种植这种植物。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Arnica montana": "山金车（学名），一种菊科植物，常生长在欧洲山地。",
+        "sols acides": "酸性土壤，指pH较低、养分通常较少的土壤。",
+        "surpâturage": "过度放牧，指牲畜过多啃食植被，导致草地退化。",
+        "engrais": "肥料，用于给土壤补充养分。",
+        "labours": "耕翻，指翻动土壤的农业操作。",
+        "capitules": "头状花序，菊科植物的花头；此处指可采收的干燥花头。",
+        "surexploiter": "过度开发或过度采挖，指利用超过资源恢复能力。",
+        "traumatismes": "外伤或损伤，指身体受到的小创伤。",
+        "homéopathiques": "顺势疗法的，指使用高度稀释制剂的疗法。",
+        "placebo": "安慰剂，指没有有效药物成分的对照处理。",
+        "convention": "协议或公约，此处指地方性的保护或采集规范。"
+      },
+      "questions": {
+        "q2": "文中把集约农业与伤害直接联系起来，并列举牲畜过多、施肥和耕翻会破坏生境；正确选项概括的正是这些做法。研究种植、实验室购买和冬季散步者采摘都不是文中给出的农业威胁。",
+        "q3": "文章先介绍山金车并说明它为何稀少，再谈采摘、用途和保护措施；整体落点是保护这种稀有植物。药物研究、孚日羊群或花园种植都只是局部细节或未展开内容，不能概括全文。",
+        "q4": "文中说野生采摘供应实验室，但采摘过量会让少数地点被过度开发；正确选项的“耗尽某些地点”正对应这一点。让头状花序更干、向实验室供应太多或阻止放牧都不是文中说的核心后果。",
+        "q5": "文段把传统用途和科研结论分开：有人用小外伤用途，但研究没有确认疗效，顺势疗法制剂也不优于安慰剂。“治愈所有小外伤”“顺势疗法更有效”和“在孚日禁止”都与文本不符。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么集约农业会威胁山金车？",
+          "options": [
+            "因为研究人员过于频繁地种植它",
+            "因为牲畜过多、施肥和翻耕等农业做法会损害它的生境",
+            "因为实验室购买太多山金车",
+            "因为散步的人在冬天采摘它"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "关于药物的科学研究",
+            "孚日地区羊的生活",
+            "在花园里种植山金车",
+            "保护一种稀有植物——山地山金车"
+          ]
+        },
+        "q4": {
+          "prompt": "为什么野生采摘可能造成问题？",
+          "options": [
+            "因为它使头状花序更干燥",
+            "因为它向实验室供应太多植物",
+            "因为它可能耗尽某些地点",
+            "因为它阻止羊群放牧"
+          ]
+        },
+        "q5": {
+          "prompt": "科学研究对传统医学中使用山金车怎么说？",
+          "options": [
+            "它们没有证明山金车真的能治病",
+            "它们表明山金车能治愈所有小外伤",
+            "它们证明顺势疗法更有效",
+            "它们禁止在孚日使用山金车"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Arnica des montagnes",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241618559",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241618559"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-arnica-des-montagnes-a2-e26e2b02f504.jpg",
+    "alt": "Arnica montana, young shoot, Warsaw University Botanical Garden",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnica_montana_kz01.jpg?oldid=1065811286",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×914 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 914,
+    "byteLength": 355438,
+    "sha256": "e26e2b02f504ec2a8bda5311a469cdab3f382986bcf18861e513373e1b9936ea",
+    "fileRevisionId": "1065811286",
+    "retrievedAt": "2026-12-09"
+  }
+}

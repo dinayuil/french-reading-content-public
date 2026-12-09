@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "id": "2026-12-09-histoire-de-lille",
+      "title": "Histoire de Lille, une ville façonnée par les conflits et les reconstructions",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-09",
+      "summary": "Cet article retrace l’histoire de Lille, de ses origines préhistoriques et légendaires à son développement industriel, en montrant comment les sièges, les occupations et les reconstructions ont façonné la ville.",
+      "path": "articles/2026-12-09-histoire-de-lille.json",
+      "variants": [
+        {
+          "id": "2026-12-09-histoire-de-lille-b1",
+          "title": "Lille, une histoire longue et riche",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-09",
+          "summary": "L’article raconte l’histoire de Lille, depuis la Préhistoire et la légende des géants jusqu’aux guerres, à l’industrie et aux grands projets modernes.",
+          "path": "articles/2026-12-09-histoire-de-lille-b1.json"
+        },
+        {
+          "id": "2026-12-09-histoire-de-lille-a2",
+          "title": "Lille, une histoire longue et riche",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-09",
+          "summary": "Lille a une histoire longue et mouvementée. La ville a connu de nombreux sièges et a appartenu à plusieurs États avant de devenir française.",
+          "path": "articles/2026-12-09-histoire-de-lille-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-arnica-des-montagnes",
+      "title": "Arnica montana : une plante montagnarde entre protection et usages médicinaux",
+      "level": "B2",
+      "theme": "environnement",
+      "date": "2026-12-09",
+      "summary": "Arnica montana, plante montagnarde menacée par l’agriculture intensive et la cueillette sauvage, est protégée tandis que ses usages médicinaux traditionnels restent peu confirmés scientifiquement.",
+      "path": "articles/2026-12-09-arnica-des-montagnes.json",
+      "variants": [
+        {
+          "id": "2026-12-09-arnica-des-montagnes-b1",
+          "title": "L’arnica des montagnes, une plante rare à protéger",
+          "level": "B1",
+          "theme": "environnement",
+          "date": "2026-12-09",
+          "summary": "L’arnica des montagnes est une plante de montagne utilisée en médecine traditionnelle. Elle devient rare à cause de l’agriculture intensive et de la cueillette, mais des protections et des essais de culture existent.",
+          "path": "articles/2026-12-09-arnica-des-montagnes-b1.json"
+        },
+        {
+          "id": "2026-12-09-arnica-des-montagnes-a2",
+          "title": "L’arnica des montagnes, une plante rare à protéger",
+          "level": "A2",
+          "theme": "environnement",
+          "date": "2026-12-09",
+          "summary": "L’arnica des montagnes est une plante rare. L’agriculture intensive et la cueillette menacent ses milieux, mais des règles et des cultures peuvent l’aider.",
+          "path": "articles/2026-12-09-arnica-des-montagnes-a2.json"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-andronic-ii-paleologue",
+      "title": "Andronic II Paléologue, un empereur face au déclin de Byzance",
+      "level": "B2",
+      "theme": "histoire",
+      "date": "2026-12-09",
+      "summary": "Andronic II Paléologue règne sur Byzance de 1282 à 1328, mais il hérite d’un Empire affaibli. Malgré des réformes et un soutien à la culture, il ne peut enrayer le déclin militaire et financier.",
+      "path": "articles/2026-12-09-andronic-ii-paleologue.json",
+      "variants": [
+        {
+          "id": "2026-12-09-andronic-ii-paleologue-b1",
+          "title": "Andronic II Paléologue, un empereur face au déclin de Byzance",
+          "level": "B1",
+          "theme": "histoire",
+          "date": "2026-12-09",
+          "summary": "Andronic II a gouverné l’Empire byzantin de 1282 à 1328. Il a hérité d’un État affaibli et a dû faire face à des problèmes d’argent, de religion et de guerre.",
+          "path": "articles/2026-12-09-andronic-ii-paleologue-b1.json"
+        },
+        {
+          "id": "2026-12-09-andronic-ii-paleologue-a2",
+          "title": "Andronic II, empereur byzantin face au déclin",
+          "level": "A2",
+          "theme": "histoire",
+          "date": "2026-12-09",
+          "summary": "Andronic II dirige l’Empire byzantin de 1282 à 1328. Il hérite d’un État affaibli et doit faire face à de nombreux problèmes.",
+          "path": "articles/2026-12-09-andronic-ii-paleologue-a2.json"
+        }
+      ]
+    }
+  ]
+}

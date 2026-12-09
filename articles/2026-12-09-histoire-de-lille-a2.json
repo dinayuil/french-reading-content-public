@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-09-histoire-de-lille-a2",
+  "title": "Lille, une histoire longue et riche",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "Lille a une histoire longue et mouvementée. La ville a connu de nombreux sièges et a appartenu à plusieurs États avant de devenir française.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Lille a une histoire très ancienne.",
+        "Des peuplements existaient déjà à la Préhistoire.",
+        "La ville est mentionnée dans les archives en 1066, sous le nom Isla.",
+        "Elle était entourée par la rivière Deûle."
+      ]
+    },
+    {
+      "sentences": [
+        "Au Moyen Âge, Lille appartenait au comté de Flandre.",
+        "La ville s'est développée grâce au commerce et aux draps de laine.",
+        "Elle a connu beaucoup de sièges, dès 1127 et 1128.",
+        "En 1213, le roi Philippe Auguste l'a assiégée."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1667, Louis XIV a conquis Lille.",
+        "Vauban a construit une citadelle en forme d'étoile.",
+        "En 1713, le traité d'Utrecht a rendu Lille à la France.",
+        "Pendant la Révolution, la ville est restée surtout catholique."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XIXe siècle, Lille est devenue un grand centre industriel.",
+        "Le textile, surtout le coton et le lin, a fait sa richesse.",
+        "En 1846, la première ligne de chemin de fer a relié Paris et Lille.",
+        "En 1896, Gustave Delory est devenu le premier maire socialiste de France."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Première Guerre mondiale, Lille a été occupée.",
+        "Louise de Bettignies a aidé les Alliés avec un réseau de renseignement.",
+        "La ville a été libérée le 17 octobre 1918.",
+        "Pendant la Seconde Guerre mondiale, Lille a été occupée de 1940 à 1944."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Préhistoire"
+    },
+    {
+      "term": "archives"
+    },
+    {
+      "term": "comté"
+    },
+    {
+      "term": "Flandre"
+    },
+    {
+      "term": "draps"
+    },
+    {
+      "term": "sièges"
+    },
+    {
+      "term": "citadelle"
+    },
+    {
+      "term": "textile"
+    },
+    {
+      "term": "lin"
+    },
+    {
+      "term": "renseignement"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q5",
+      "prompt": "Quel est le sujet principal de l'article ?",
+      "options": [
+        "L'histoire de Lille à travers les siècles.",
+        "La construction de la citadelle par Vauban.",
+        "Le commerce du textile au XIXe siècle.",
+        "La vie de Louise de Bettignies pendant la guerre."
+      ],
+      "answerIndex": 0,
+      "evidence": "Lille a une histoire très ancienne.",
+      "explanation": "L'article présente plusieurs périodes de l'histoire de Lille, de la Préhistoire à la Seconde Guerre mondiale. Les autres options ne concernent qu'un seul moment ou un seul aspect du texte."
+    },
+    {
+      "id": "q6",
+      "prompt": "Au Moyen Âge, qu'est-ce qui a permis à Lille de se développer ?",
+      "options": [
+        "La construction d'une citadelle en forme d'étoile.",
+        "L'arrivée du chemin de fer depuis Paris.",
+        "Les échanges commerciaux et la fabrication de tissus en laine.",
+        "La victoire de Philippe Auguste en 1213."
+      ],
+      "answerIndex": 2,
+      "evidence": "La ville s'est développée grâce au commerce et aux draps de laine.",
+      "explanation": "Le texte dit que le commerce et les draps de laine ont permis ce développement. Les autres options concernent la citadelle, le chemin de fer ou un siège."
+    },
+    {
+      "id": "q7",
+      "prompt": "Qu'est-ce qui a permis à Lille de redevenir française en 1713 ?",
+      "options": [
+        "La construction d'une citadelle par Vauban.",
+        "Un traité appelé traité d'Utrecht.",
+        "Une ligne de chemin de fer entre Paris et Lille.",
+        "L'élection d'un maire socialiste."
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1713, le traité d'Utrecht a rendu Lille à la France.",
+      "explanation": "Le texte attribue le retour de Lille à la France en 1713 au traité d'Utrecht. Les autres éléments appartiennent à d'autres moments de l'histoire de la ville."
+    },
+    {
+      "id": "q8",
+      "prompt": "Au XIXe siècle, quelle activité a rendu Lille riche ?",
+      "options": [
+        "La fabrication de tissus, en particulier avec le coton et le lin.",
+        "Le commerce des draps au Moyen Âge.",
+        "La construction de la citadelle en forme d'étoile.",
+        "Le réseau de renseignement pendant la guerre."
+      ],
+      "answerIndex": 0,
+      "evidence": "Le textile, surtout le coton et le lin, a fait sa richesse.",
+      "explanation": "Le texte indique que le textile, surtout le coton et le lin, a fait la richesse de Lille au XIXe siècle. Les autres options renvoient au Moyen Âge, à la citadelle ou à la guerre."
+    },
+    {
+      "id": "q9",
+      "prompt": "Quel a été le rôle de Louise de Bettignies pendant la Première Guerre mondiale ?",
+      "options": [
+        "Elle a construit une citadelle en forme d'étoile.",
+        "Elle est devenue maire socialiste de Lille.",
+        "Elle a relié Paris et Lille par le chemin de fer.",
+        "Elle a organisé un réseau pour donner des informations aux Alliés."
+      ],
+      "answerIndex": 3,
+      "evidence": "Louise de Bettignies a aidé les Alliés avec un réseau de renseignement.",
+      "explanation": "Le texte présente Louise de Bettignies comme une aide aux Alliés grâce à un réseau de renseignement. Les autres rôles ne lui sont pas attribués."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "里尔，一段悠久而丰富的历史",
+      "summary": "里尔有着漫长而动荡的历史。这座城市经历过多次围攻，在成为法国城市之前曾属于多个国家。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "里尔有着非常古老的历史。",
+            "史前时期就已经有人类聚落。",
+            "1066年，该城以“伊斯拉”之名出现在档案中。",
+            "它被德勒河环绕。"
+          ]
+        },
+        {
+          "sentences": [
+            "在中世纪，里尔属于佛兰德伯爵领地。",
+            "这座城市因商业和羊毛织物而发展起来。",
+            "它经历过许多次围攻，最早可追溯到1127年和1128年。",
+            "1213年，国王菲利普·奥古斯特围攻了它。"
+          ]
+        },
+        {
+          "sentences": [
+            "1667年，路易十四征服了里尔。",
+            "沃邦建造了一座星形要塞。",
+            "1713年，《乌得勒支条约》将里尔归还法国。",
+            "大革命期间，这座城市仍以天主教为主。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪，里尔成为重要的工业中心。",
+            "纺织业，尤其是棉花和亚麻，造就了它的财富。",
+            "1846年，第一条铁路线连接了巴黎和里尔。",
+            "1896年，古斯塔夫·德洛里成为法国第一位社会党市长。"
+          ]
+        },
+        {
+          "sentences": [
+            "第一次世界大战期间，里尔被占领。",
+            "路易丝·德·贝蒂尼通过一个情报网络帮助盟军。",
+            "这座城市于1918年10月17日解放。",
+            "第二次世界大战期间，里尔从1940年到1944年被占领。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Préhistoire": "史前时期；文字出现之前的人类历史阶段。",
+        "archives": "档案；保存下来的历史记录或文献。",
+        "comté": "伯爵领地；中世纪由伯爵管辖的地区。",
+        "Flandre": "佛兰德；欧洲历史地区，位于今法国北部和比利时一带。",
+        "draps": "呢绒；尤指羊毛织成的布料。",
+        "sièges": "围攻；军事上包围城市以迫使其投降。",
+        "citadelle": "要塞；通常指城市防御工事或城堡。",
+        "textile": "纺织业；与织物制造有关的产业。",
+        "lin": "亚麻；一种用于织布的植物纤维。",
+        "renseignement": "情报；秘密收集或提供的信息。"
+      },
+      "questions": {
+        "q5": "文章从史前、中世纪、1667年与1713年、19世纪工业以及两次世界大战等多个时期介绍里尔，所以主旨是“里尔数世纪以来的历史”。第二项只讲沃邦的星形要塞，第三项只讲19世纪纺织贸易，第四项只讲战争中的路易丝·德·贝蒂尼，都只覆盖一个方面。",
+        "q6": "文本把中世纪里尔的发展归因于商业和羊毛织物，所以正确项是第三项“商业往来和羊毛织物制造”。第一项星形要塞是后来沃邦所建，不是中世纪发展原因；第二项铁路是1846年的事；第四项1213年菲利普·奥古斯特的围攻也不是发展原因。",
+        "q7": "文本把1713年里尔回归法国归因于《乌得勒支条约》，这对应第二项；第一项是沃邦建造星形要塞，第三项是后来1846年的铁路，第四项是1896年古斯塔夫·德洛里成为社会党市长，均与1713年回归无关。",
+        "q8": "文本说纺织业，尤其是棉花和亚麻，造就了里尔的财富，因此正确项是第一项“制造织物，尤其是使用棉花和亚麻”。第二项呢绒贸易属于中世纪，第三项星形要塞是沃邦所建，第四项情报网络属于第一次世界大战，都不是19世纪致富的原因。",
+        "q9": "文本说路易丝·德·贝蒂尼通过情报网络帮助盟军，因此正确项是第四项“她组织了一个向盟军提供信息的网络”。第一项星形要塞是沃邦所建，第二项社会党市长是古斯塔夫·德洛里，第三项铁路连接是1846年的事，都不是她的角色。"
+      },
+      "questionTexts": {
+        "q5": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "里尔数世纪以来的历史。",
+            "沃邦建造要塞。",
+            "19世纪的纺织贸易。",
+            "路易丝·德·贝蒂尼在战争期间的生活。"
+          ]
+        },
+        "q6": {
+          "prompt": "在中世纪，是什么让里尔得以发展？",
+          "options": [
+            "建造一座星形要塞。",
+            "巴黎方向铁路的到来。",
+            "商业往来和羊毛织物制造。",
+            "菲利普·奥古斯特在1213年的胜利。"
+          ]
+        },
+        "q7": {
+          "prompt": "是什么让里尔在1713年重新归属法国？",
+          "options": [
+            "沃邦建造一座要塞。",
+            "一项名为《乌得勒支条约》的条约。",
+            "巴黎与里尔之间的一条铁路线。",
+            "一位社会党市长的当选。"
+          ]
+        },
+        "q8": {
+          "prompt": "在19世纪，哪项活动使里尔富裕？",
+          "options": [
+            "制造织物，尤其是使用棉花和亚麻。",
+            "中世纪的呢绒贸易。",
+            "建造星形要塞。",
+            "战争期间的情报网络。"
+          ]
+        },
+        "q9": {
+          "prompt": "路易丝·德·贝蒂尼在第一次世界大战期间的角色是什么？",
+          "options": [
+            "她建造了一座星形要塞。",
+            "她成为里尔的社会党市长。",
+            "她通过铁路连接巴黎和里尔。",
+            "她组织了一个向盟军提供信息的网络。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Histoire de Lille",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2030960&title=Histoire%20de%20Lille",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "2030960"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-histoire-de-lille-a2-5eeff46e48ea.jpg",
+    "alt": "Portrait de Jeanne de Constantinople par Arnould de Vuez (détail) au musée de l'Hospice Comtesse de Lille.",
+    "author": "Arnould de Vuez",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lille_A_de_Vuez_Jeanne_de_Constantinople.JPG?oldid=1294204334",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 440667,
+    "sha256": "5eeff46e48eafa1f5d604d447e0cdb1a365babdad586fddf0c56bd1769186eed",
+    "fileRevisionId": "1294204334",
+    "retrievedAt": "2026-12-09"
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "id": "2026-12-09-arnica-des-montagnes",
+  "title": "Arnica montana : une plante montagnarde entre protection et usages médicinaux",
+  "level": "B2",
+  "theme": "environnement",
+  "date": "2026-12-09",
+  "summary": "Arnica montana, plante montagnarde menacée par l’agriculture intensive et la cueillette sauvage, est protégée tandis que ses usages médicinaux traditionnels restent peu confirmés scientifiquement.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Arnica montana est une plante herbacée vivace de la famille des Asteraceae, typique des montagnes européennes et des sols acides pauvres en nutriments.",
+        "Ses populations deviennent rares à cause de l’agriculture intensive, ce qui explique sa protection par plusieurs textes de loi et par la Directive habitats européenne."
+      ]
+    },
+    {
+      "sentences": [
+        "En médecine traditionnelle, elle est utilisée contre de petits traumatismes comme les hématomes, mais cet usage n’est pas confirmé par des études scientifiques.",
+        "Les préparations homéopathiques n’ont pas montré d’efficacité supérieure à celle d’un placebo.",
+        "Pour répondre à une demande européenne estimée à 50 tonnes de capitules secs par an, la plante est surtout cueillie à l’état sauvage."
+      ]
+    },
+    {
+      "sentences": [
+        "Cette cueillette se concentre sur quelques sites, car les stations sauvages diminuent et la culture reste difficile en raison des exigences écologiques de la plante.",
+        "La recherche sur sa culture progresse toutefois, et l’Allemagne comme l’Union européenne ont ouvert leur pharmacopée à une plante thérapeutiquement équivalente.",
+        "Des conventions entre acteurs cherchent aussi à concilier économie et écologie."
+      ]
+    },
+    {
+      "sentences": [
+        "Arnica montana mesure généralement de 20 à 40 cm et fleurit entre mai et août selon l’altitude.",
+        "Elle est pollinisée par les insectes, tandis que ses graines sont dispersées par le vent.",
+        "Ses capitules jaune-orangé, assez grands et solitaires, dégagent une odeur aromatique caractéristique.",
+        "La plante préfère les sols acides, pauvres en bases et en éléments nutritifs, et elle peut servir de bioindicateur."
+      ]
+    },
+    {
+      "sentences": [
+        "L’agriculture intensive menace l’espèce par le surpâturage, les engrais, le chaulage, les labours et le remplacement des bovins par des ovins.",
+        "À l’inverse, une agriculture extensive, avec un pâturage modéré ou une fauche tardive, peut favoriser son maintien.",
+        "En France, les deux variétés sont soumises à des réglementations, et une réintroduction de près de 2 000 pieds a été lancée en 2025 dans les Ardennes.",
+        "Enfin, la plante reste toxique en usage interne, même si elle est populaire en phytothérapie externe et en homéopathie."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "herbacée"
+    },
+    {
+      "term": "vivace"
+    },
+    {
+      "term": "Asteraceae"
+    },
+    {
+      "term": "nutriments"
+    },
+    {
+      "term": "capitules"
+    },
+    {
+      "term": "homéopathiques"
+    },
+    {
+      "term": "bioindicateur"
+    },
+    {
+      "term": "chaulage"
+    },
+    {
+      "term": "extensive"
+    },
+    {
+      "term": "phytothérapie"
+    },
+    {
+      "term": "réintroduction"
+    },
+    {
+      "term": "surpâturage"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pourquoi Arnica montana est-elle protégée par plusieurs textes de loi et par la Directive habitats européenne ?",
+      "options": [
+        "La raréfaction des populations due à l’agriculture intensive.",
+        "La forte demande européenne en capitules secs.",
+        "La difficulté de la culture en raison des exigences écologiques.",
+        "La popularité de la plante en phytothérapie externe."
+      ],
+      "answerIndex": 0,
+      "evidence": "Ses populations deviennent rares à cause de l’agriculture intensive, ce qui explique sa protection par plusieurs textes de loi et par la Directive habitats européenne.",
+      "explanation": "Le texte établit un lien direct entre la raréfaction causée par l’agriculture intensive et la protection légale. Les autres options concernent la demande, la culture ou les usages, mais ne sont pas présentées comme la raison de cette protection."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la culture d’Arnica montana reste-t-elle difficile ?",
+      "options": [
+        "Parce que les stations sauvages diminuent.",
+        "Parce que la demande européenne est estimée à 50 tonnes.",
+        "À cause des exigences écologiques de la plante.",
+        "Parce que les deux variétés sont soumises à des réglementations."
+      ],
+      "answerIndex": 2,
+      "evidence": "Cette cueillette se concentre sur quelques sites, car les stations sauvages diminuent et la culture reste difficile en raison des exigences écologiques de la plante.",
+      "explanation": "La phrase attribue explicitement la difficulté de culture aux exigences écologiques de la plante. La diminution des stations sauvages explique plutôt la concentration de la cueillette, et les autres options ne sont pas données comme causes de cette difficulté."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel rôle joue la mention de la demande européenne dans le deuxième paragraphe ?",
+      "options": [
+        "Elle prouve que les préparations homéopathiques sont efficaces.",
+        "Elle explique pourquoi la plante est surtout cueillie à l’état sauvage.",
+        "Elle montre que la culture suffit à couvrir les besoins.",
+        "Elle indique que l’usage interne est devenu sans danger."
+      ],
+      "answerIndex": 1,
+      "evidence": "Pour répondre à une demande européenne estimée à 50 tonnes de capitules secs par an, la plante est surtout cueillie à l’état sauvage.",
+      "explanation": "La demande européenne est mise en relation avec la cueillette sauvage, qui apparaît comme le principal moyen d’approvisionnement. Les autres options contredisent des informations du texte ou ne correspondent pas à cette phrase."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle pratique agricole peut favoriser le maintien de l’Arnica montana ?",
+      "options": [
+        "Un surpâturage.",
+        "Un pâturage modéré ou une fauche tardive.",
+        "L’emploi d’engrais et le chaulage.",
+        "Le remplacement des bovins par des ovins."
+      ],
+      "answerIndex": 1,
+      "evidence": "À l’inverse, une agriculture extensive, avec un pâturage modéré ou une fauche tardive, peut favoriser son maintien.",
+      "explanation": "Le texte oppose une agriculture extensive favorable à des pratiques intensives qui menacent l’espèce. Le surpâturage, les engrais, le chaulage et le remplacement des bovins par des ovins sont cités parmi les menaces."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que peut-on conclure de l’usage d’Arnica montana d’après le dernier paragraphe ?",
+      "options": [
+        "Son emploi externe est courant, mais l’ingestion présente un danger.",
+        "Son usage interne est sans risque lorsqu’elle est prescrite en phytothérapie.",
+        "Sa popularité en homéopathie garantit son innocuité par voie orale.",
+        "Elle est toxique uniquement lorsqu’elle est appliquée sur la peau."
+      ],
+      "answerIndex": 0,
+      "evidence": "Enfin, la plante reste toxique en usage interne, même si elle est populaire en phytothérapie externe et en homéopathie.",
+      "explanation": "Le texte oppose la popularité de la plante en usage externe et en homéopathie à sa toxicité lorsqu’elle est absorbée. Les autres options contredisent cette mise en garde ou déplacent la toxicité vers le seul usage cutané."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle action a été entreprise en France en 2025 pour l’Arnica montana ?",
+      "options": [
+        "Les deux variétés ont été retirées des réglementations.",
+        "La cueillette sauvage a été interdite dans les Ardennes.",
+        "Des plants ont été remis dans leur milieu naturel, à peu près deux mille, dans les Ardennes.",
+        "Une pharmacopée européenne a été ouverte aux deux variétés."
+      ],
+      "answerIndex": 2,
+      "evidence": "En France, les deux variétés sont soumises à des réglementations, et une réintroduction de près de 2 000 pieds a été lancée en 2025 dans les Ardennes.",
+      "explanation": "La réintroduction correspond à une remise en milieu naturel de plants, dont le nombre est proche de deux mille. Les autres options inversent le rapport aux réglementations ou attribuent aux Ardennes ou à la pharmacopée des mesures qui ne sont pas dans la phrase."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quelle idée ressort du troisième paragraphe ?",
+      "options": [
+        "La cueillette sauvage suffit durablement à l’approvisionnement.",
+        "La progression de la culture et les accords entre acteurs peuvent rapprocher économie et écologie.",
+        "La recherche a prouvé que la culture est impossible.",
+        "Les conventions ont supprimé les exigences écologiques de la plante."
+      ],
+      "answerIndex": 1,
+      "evidence": "Des conventions entre acteurs cherchent aussi à concilier économie et écologie.",
+      "explanation": "Le paragraphe présente la culture comme une voie en progrès et les conventions comme un moyen de concilier activité économique et protection écologique. Les autres options contredisent ou exagèrent les informations du texte."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "Arnica montana：一种介于保护与药用用途之间的山地植物",
+      "summary": "Arnica montana 是一种山地植物，受集约农业和野生采集威胁，因此受到保护，而其传统药用用途仍鲜有科学证实。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "Arnica montana 是菊科（Asteraceae）的多年生草本植物，典型分布于欧洲山地以及贫瘠缺营养的酸性土壤中。",
+            "由于集约农业，其种群变得稀少，这解释了为何它受到多项法律文本和欧洲《栖息地指令》的保护。"
+          ]
+        },
+        {
+          "sentences": [
+            "在传统医学中，它被用于治疗血肿等小创伤，但这种用途并未得到科学研究证实。",
+            "顺势疗法制剂未显示出优于安慰剂的疗效。",
+            "为满足估计每年 50 吨干燥头状花序的欧洲需求，这种植物主要从野外采集。"
+          ]
+        },
+        {
+          "sentences": [
+            "这种采集集中在少数地点，因为野生种群地点在减少，而且由于该植物的生态要求，栽培仍然困难。",
+            "不过，关于其栽培的研究正在取得进展，德国和欧盟都已让其药典接纳一种治疗上等效的植物。",
+            "各方之间的协议也试图兼顾经济与生态。"
+          ]
+        },
+        {
+          "sentences": [
+            "Arnica montana 通常高 20 至 40 厘米，并依海拔在五月至八月间开花。",
+            "它由昆虫传粉，而其种子由风传播。",
+            "其黄橙色的头状花序相当大且单生，散发出特有的芳香气味。",
+            "这种植物偏好酸性、缺乏碱和营养元素的土壤，并可作为生物指示剂。"
+          ]
+        },
+        {
+          "sentences": [
+            "集约农业通过过度放牧、肥料、施石灰、耕作以及用绵羊替代牛来威胁该物种。",
+            "相反，粗放农业，配合适度放牧或延迟割草，可有利于其维持。",
+            "在法国，两个变种都受到法规约束，并且 2025 年在阿登地区启动了约 2 000 株的重新引入。",
+            "最后，这种植物在内部使用时仍有毒性，尽管它在外部植物疗法和顺势疗法中很受欢迎。"
+          ]
+        }
+      ],
+      "glossary": {
+        "herbacée": "草本植物的；指茎柔软、非木质的植物。",
+        "vivace": "多年生的；指能存活多年并多次开花的植物。",
+        "Asteraceae": "菊科；双子叶植物的一科，包含许多具头状花序的植物。",
+        "nutriments": "营养物质；生物生长所需的养分。",
+        "capitules": "头状花序；菊科植物中由多朵小花密集组成的花序。",
+        "homéopathiques": "顺势疗法的；属于一种以极低剂量物质为基础的替代医学。",
+        "bioindicateur": "生物指示剂；能反映环境条件的生物。",
+        "chaulage": "施石灰；向土壤加入石灰以调节酸碱度。",
+        "extensive": "粗放的；指投入较少、利用大面积土地的农业方式。",
+        "phytothérapie": "植物疗法；使用植物制剂治疗或保健。",
+        "réintroduction": "重新引入；将植物重新放回其自然栖息地。",
+        "surpâturage": "过度放牧；牲畜放牧强度超过植被恢复能力。"
+      },
+      "questions": {
+        "q1": "文中直接说明，集约农业导致其种群稀少，因此多项法律和欧洲《栖息地指令》对它加以保护。第二项谈欧洲需求，第三项谈栽培困难，第四项谈外部植物疗法中的受欢迎程度，它们都不是文中给出的保护理由。",
+        "q2": "句子明确把栽培困难归因于该植物的生态要求。第二项“欧洲需求估计为 50 吨”与采集需求有关，第四项“两个变种受法规约束”是法规状况；第一项“野生地点减少”解释的是采集集中于少数地点，而不是栽培困难本身。",
+        "q3": "欧洲需求被用来解释为何主要从野外采集：为满足每年 50 吨干燥头状花序的估计需求，植物主要靠野生采集供应。第一项说顺势疗法有效、第三项说栽培足以满足需求、第四项说内部使用变得安全，均与原文相反或无关。",
+        "q4": "文中把粗放农业、适度放牧或延迟割草列为有利于其维持的做法，而过度放牧、肥料、施石灰以及用绵羊替代牛则被列为威胁。因此只有“适度放牧或延迟割草”符合。",
+        "q5": "句子把外部使用和顺势疗法中的受欢迎，与摄入时的毒性相对照：外部用途常见并不等于可以安全食用。第二项说内部使用无风险、第三项说顺势疗法保证口服无害、第四项说只在外用时有毒，均与这一警示相反或曲解。正确选项应理解为：尽管外部使用和顺势疗法中受欢迎，但被摄入仍危险。",
+        "q6": "句子提到在法国，两个变种受法规约束，并且 2025 年在阿登启动了约 2000 株的重新引入；重新引入就是把植株放回自然环境，数量接近两千。第一项与“受法规约束”相反，第二项把重新引入误成禁止采集，第四项把药典开放说成欧洲层面，且不是 2025 年阿登行动。",
+        "q7": "本段把栽培研究进展与各方协议并置，说明这些协议试图兼顾经济与生态。第一项说野生采集可持久供应、第三项说研究证明栽培不可能、第四项说协议取消了生态要求，均与原文不符或夸大。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "为什么 Arnica montana 受到多项法律文本和欧洲《栖息地指令》的保护？",
+          "options": [
+            "集约农业导致其种群稀少。",
+            "欧洲对干燥头状花序的高需求。",
+            "由于该植物的生态要求，栽培困难。",
+            "该植物在外部植物疗法中的受欢迎程度。"
+          ]
+        },
+        "q2": {
+          "prompt": "为什么 Arnica montana 的栽培仍然困难？",
+          "options": [
+            "因为野生地点在减少。",
+            "因为欧洲需求估计为 50 吨。",
+            "由于该植物的生态要求。",
+            "因为两个变种都受到法规约束。"
+          ]
+        },
+        "q3": {
+          "prompt": "第二段提到欧洲需求起什么作用？",
+          "options": [
+            "它证明顺势疗法制剂有效。",
+            "它解释为什么这种植物主要从野外采集。",
+            "它表明栽培足以满足需求。",
+            "它表明内部使用已变得没有危险。"
+          ]
+        },
+        "q4": {
+          "prompt": "哪种农业实践可能有利于 Arnica montana 的维持？",
+          "options": [
+            "过度放牧。",
+            "适度放牧或延迟割草。",
+            "使用肥料和施石灰。",
+            "用绵羊替代牛。"
+          ]
+        },
+        "q5": {
+          "prompt": "根据最后一段，可以就 Arnica montana 的使用得出什么结论？",
+          "options": [
+            "尽管它在外部使用和顺势疗法中很受欢迎，但被摄入仍然危险。",
+            "在植物疗法中开具时，其内部使用没有风险。",
+            "它在顺势疗法中的受欢迎程度保证了口服无害。",
+            "它仅在涂抹于皮肤时才有毒。"
+          ]
+        },
+        "q6": {
+          "prompt": "2025 年法国为 Arnica montana 采取了什么行动？",
+          "options": [
+            "两个变种被移出法规监管。",
+            "阿登地区的野生采集被禁止。",
+            "该物种的植株已被重新放回自然环境中，数量约两千株，地点在阿登。",
+            "一部欧洲药典已向两个变种开放。"
+          ]
+        },
+        "q7": {
+          "prompt": "第三段强调了什么观点？",
+          "options": [
+            "野生采集可以长期满足供应。",
+            "栽培的进展和各方协议可以使经济与生态相协调。",
+            "研究已证明栽培不可能。",
+            "这些协议取消了该植物的生态要求。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Arnica des montagnes",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241618559",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241618559"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-arnica-des-montagnes-e26e2b02f504.jpg",
+    "alt": "Arnica montana, young shoot, Warsaw University Botanical Garden",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnica_montana_kz01.jpg?oldid=1065811286",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×914 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 914,
+    "byteLength": 355438,
+    "sha256": "e26e2b02f504ec2a8bda5311a469cdab3f382986bcf18861e513373e1b9936ea",
+    "fileRevisionId": "1065811286",
+    "retrievedAt": "2026-12-09"
+  }
+}

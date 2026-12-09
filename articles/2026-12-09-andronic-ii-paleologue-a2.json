@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-09-andronic-ii-paleologue-a2",
+  "title": "Andronic II, empereur byzantin face au déclin",
+  "level": "A2",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "Andronic II dirige l’Empire byzantin de 1282 à 1328. Il hérite d’un État affaibli et doit faire face à de nombreux problèmes.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Andronic II est empereur byzantin de 1282 à 1328.",
+        "Son père a repris Constantinople en 1261.",
+        "Mais l’Empire reste très faible et pauvre.",
+        "Andronic II hérite donc d’un État épuisé."
+      ]
+    },
+    {
+      "sentences": [
+        "Le trésor de l’État est vide.",
+        "L’armée et la flotte sont réduites.",
+        "Il doit aussi payer des tributs pour acheter la paix.",
+        "Andronic II doit aussi affronter les Turcs en Asie mineure."
+      ]
+    },
+    {
+      "sentences": [
+        "Il s’oppose à l’union avec l’Église de Rome.",
+        "Les querelles religieuses divisent encore l’Empire.",
+        "Il tente des réformes financières et judiciaires.",
+        "Il réduit aussi les effectifs de l’armée."
+      ]
+    },
+    {
+      "sentences": [
+        "Il protège la culture et les intellectuels.",
+        "Il fonde une école appelée Mouseion.",
+        "Il soutient la renaissance culturelle byzantine.",
+        "Mais son règne est marqué par le déclin."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1321, une guerre civile commence avec son petit-fils Andronic III.",
+        "Il perd le pouvoir en 1328.",
+        "Il devient moine et meurt en 1332."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "hérite"
+    },
+    {
+      "term": "épuisé"
+    },
+    {
+      "term": "tributs"
+    },
+    {
+      "term": "flotte"
+    },
+    {
+      "term": "affronter"
+    },
+    {
+      "term": "querelles"
+    },
+    {
+      "term": "effectifs"
+    },
+    {
+      "term": "Mouseion"
+    },
+    {
+      "term": "renaissance"
+    },
+    {
+      "term": "déclin"
+    },
+    {
+      "term": "moine"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que dit l’article sur le règne d’Andronic II en général ?",
+      "options": [
+        "C’est un règne long mais marqué par de grandes difficultés.",
+        "C’est un règne court qui apporte richesse et puissance.",
+        "C’est un règne sans problème religieux ni militaire.",
+        "C’est un règne consacré surtout à la conquête de Rome."
+      ],
+      "answerIndex": 0,
+      "evidence": "Mais son règne est marqué par le déclin.",
+      "explanation": "L’article décrit plusieurs difficultés et donne un bilan négatif de son règne ; les autres options contredisent le texte ou parlent de sujets secondaires."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pourquoi Andronic II reçoit-il un État épuisé ?",
+      "options": [
+        "Parce que son père a perdu Constantinople en 1261.",
+        "Parce que l’Empire est très faible et pauvre.",
+        "Parce qu’il a perdu le pouvoir en 1328.",
+        "Parce qu’il a soutenu la renaissance culturelle."
+      ],
+      "answerIndex": 1,
+      "evidence": "Mais l’Empire reste très faible et pauvre.",
+      "explanation": "La pauvreté et la faiblesse de l’Empire expliquent la situation difficile qu’il reçoit ; les autres réponses sont fausses ou concernent la fin de son règne."
+    },
+    {
+      "id": "q4",
+      "prompt": "En quelle année commence la guerre civile avec Andronic III ?",
+      "options": [
+        "En 1282",
+        "En 1328",
+        "En 1332",
+        "En 1321"
+      ],
+      "answerIndex": 3,
+      "evidence": "En 1321, une guerre civile commence avec son petit-fils Andronic III.",
+      "explanation": "La date est donnée au début du dernier paragraphe ; les autres années renvoient au début du règne, à la perte du pouvoir ou à sa mort."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安德罗尼卡二世：面对衰落的拜占庭皇帝",
+      "summary": "安德罗尼卡二世于1282年至1328年统治拜占庭帝国。他继承了一个衰弱的国家，并必须面对许多问题。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "安德罗尼卡二世于1282年至1328年任拜占庭皇帝。",
+            "他的父亲于1261年收复了君士坦丁堡。",
+            "但帝国仍然非常虚弱和贫穷。",
+            "因此，安德罗尼卡二世继承的是一个耗尽的国家。"
+          ]
+        },
+        {
+          "sentences": [
+            "国库空虚。",
+            "军队和舰队被削减。",
+            "他还必须支付贡赋以换取和平。",
+            "安德罗尼卡二世还必须在安纳托利亚对抗土耳其人。"
+          ]
+        },
+        {
+          "sentences": [
+            "他反对与罗马教会合并。",
+            "宗教纷争仍然使帝国分裂。",
+            "他尝试财政和司法改革。",
+            "他还削减了军队的兵力。"
+          ]
+        },
+        {
+          "sentences": [
+            "他保护文化和知识分子。",
+            "他创办了一所名为缪塞昂（Mouseion）的学校。",
+            "他支持拜占庭文化复兴。",
+            "但他的统治以衰落为标志。"
+          ]
+        },
+        {
+          "sentences": [
+            "1321年，他与孙子安德罗尼卡三世之间的内战开始。",
+            "他于1328年失去权力。",
+            "他成为修士，并于1332年去世。"
+          ]
+        }
+      ],
+      "glossary": {
+        "hérite": "继承；此处指继位时承接前代留下的国家状况。",
+        "épuisé": "耗尽的、精疲力竭的；文中形容国家衰弱贫困。",
+        "tributs": "贡赋；向强国缴纳的钱物，以换取和平。",
+        "flotte": "舰队；海军力量。",
+        "affronter": "对抗、迎战；文中指与土耳其人作战。",
+        "querelles": "争吵、纷争；文中指宗教上的冲突。",
+        "effectifs": "人员数量、兵力；文中指军队人数。",
+        "Mouseion": "缪塞昂；文中指安德罗尼卡二世创办的学校或学园。",
+        "renaissance": "复兴；文中指拜占庭文化的复兴。",
+        "déclin": "衰落；文中指帝国和他统治的衰败。",
+        "moine": "修士；文中指他退位后成为修士。"
+      },
+      "questions": {
+        "q1": "文章列举了国库空虚、军队和舰队缩减、支付贡赋、对抗土耳其人以及宗教纷争等困难，并以“但他的统治以衰落为标志”作总结，因此总体上应理解为充满重大困难的统治；第一项“漫长但充满重大困难”与此相符。第二项说短暂却带来财富和强盛，与文意相反；第三项说没有宗教或军事问题，与文中宗教纷争和对抗土耳其人矛盾；第四项说主要致力于征服罗马，并非文章内容。",
+        "q3": "文中说“但帝国仍然非常虚弱和贫穷”，因此安德罗尼卡二世接手的是一个虚弱贫穷的国家，即第二项“因为帝国非常虚弱和贫穷”。父亲在1261年收复君士坦丁堡并非失去该城；1328年失去权力和文化复兴都发生在其统治期间或之后，不是他接手国家耗尽的原因。",
+        "q4": "最后一段开头写明“1321年，一场内战开始……”，所以与安德罗尼卡三世的内战开始年份是1321，即第四项“1321年”。1282年是统治开始，1328年是失去权力，1332年是去世。 "
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "文章总体上如何描述安德罗尼卡二世的统治？",
+          "options": [
+            "这是一个漫长但充满重大困难的统治。",
+            "这是一个短暂却带来财富和强盛的统治。",
+            "这是一个没有宗教或军事问题的统治。",
+            "这是一个主要致力于征服罗马的统治。"
+          ]
+        },
+        "q3": {
+          "prompt": "为什么安德罗尼卡二世接手的是一个耗尽的国家？",
+          "options": [
+            "因为他的父亲在1261年失去了君士坦丁堡。",
+            "因为帝国非常虚弱和贫穷。",
+            "因为他在1328年失去了权力。",
+            "因为他支持了文化复兴。"
+          ]
+        },
+        "q4": {
+          "prompt": "与安德罗尼卡三世的内战在哪一年开始？",
+          "options": [
+            "1282年",
+            "1328年",
+            "1332年",
+            "1321年"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Andronic II Paléologue",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241743731",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241743731"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau A2 ; phrases très courtes ; vocabulaire fréquent.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-andronic-ii-paleologue-a2-cce8333dc0a9.jpg",
+    "alt": "Andronikos II Palaiologos Gold Hyperpyron",
+    "author": "PHGCOM",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AndronicosIIGoldHyperpyron.jpg?oldid=1248777627",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 621,
+    "height": 630,
+    "byteLength": 175541,
+    "sha256": "cce8333dc0a9fe713eae0a5d9d8bb47c11d74d1983b8282398003e5674762b1a",
+    "fileRevisionId": "1248777627",
+    "retrievedAt": "2026-12-09"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "2026-12-09-histoire-de-lille",
+  "title": "Histoire de Lille, une ville façonnée par les conflits et les reconstructions",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "Cet article retrace l’histoire de Lille, de ses origines préhistoriques et légendaires à son développement industriel, en montrant comment les sièges, les occupations et les reconstructions ont façonné la ville.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’histoire de Lille est longue et riche, puisque des traces de peuplement remontent au Mésolithique, il y a environ 9 000 à 10 000 ans.",
+        "La ville est mentionnée pour la première fois dans les archives en 1066, sous le nom Isla, qui signifie île.",
+        "Selon la légende, elle aurait été fondée par Lydéric, qui aurait tué le géant Phinaert pour venger son père.",
+        "Ville la plus assiégée de France, Lille a longtemps subi des conflits et a dépendu de plusieurs États étrangers."
+      ]
+    },
+    {
+      "sentences": [
+        "Au Moyen Âge, Lille appartenait au comté de Flandre et s’est développée grâce au commerce et à la fabrication de draps de laine.",
+        "La ville, organisée autour de la Grand’Place et du Vieux Lille, était protégée par des cours d’eau et un château-fort.",
+        "En 1369, elle fut rattachée au duché de Bourgogne après le mariage de Marguerite de Flandre et de Philippe le Hardi.",
+        "Elle devint ensuite une capitale importante de l’État bourguignon, avant de passer à la maison de Habsbourg."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XVIIe siècle, Lille fut conquise par Louis XIV en 1667 et intégrée au royaume de France par le traité d’Aix-la-Chapelle en 1668.",
+        "Vauban y fit construire une citadelle en forme d’étoile, tandis que la ville fut occupée par la coalition pendant la guerre de Succession d’Espagne.",
+        "Elle ne fut rendue à la France qu’en 1713, après le traité d’Utrecht.",
+        "Pendant la Révolution, la ville resta profondément catholique, puis elle résista au siège autrichien de 1792."
+      ]
+    },
+    {
+      "sentences": [
+        "Au XIXe siècle, Lille devint un grand centre industriel, notamment dans le textile, mais les conditions de vie des ouvriers restèrent très difficiles.",
+        "En 1896, Gustave Delory fut élu maire, ce qui fit de Lille la première municipalité socialiste de France.",
+        "Pendant la Première Guerre mondiale, la ville fut occupée et durement bombardée, avant d’être libérée en octobre 1918.",
+        "Elle dut ensuite être reconstruite, alors que les prix augmentaient et que des conflits sociaux agitaient la population."
+      ]
+    },
+    {
+      "sentences": [
+        "Durant la Seconde Guerre mondiale, Lille fut occupée par l’Allemagne nazie du 31 mai 1940 au 4 septembre 1944 et rattachée à la Belgique.",
+        "La vie quotidienne y fut marquée par les restrictions, le marché noir et la Résistance, tandis que des mouvements de collaboration se développèrent aussi.",
+        "Après la guerre, la ville se reconstruisit lentement et affronta une crise du textile et de la métallurgie dans les années 1960 et 1970.",
+        "À partir des années 1980, elle se tourna vers le tertiaire et développa ses transports."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1983, Lille inaugura le premier métro entièrement automatisé au monde, puis le TGV et l’Eurostar renforcèrent ses liens avec Paris, Londres et Bruxelles.",
+        "Le quartier d’affaires Euralille fut construit près des gares, et la ville fut désignée capitale européenne de la culture en 2004.",
+        "Ces projets ont permis à Lille de gagner une reconnaissance internationale et d’accueillir des millions de visiteurs."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Mésolithique"
+    },
+    {
+      "term": "assiégée"
+    },
+    {
+      "term": "draps de laine"
+    },
+    {
+      "term": "château-fort"
+    },
+    {
+      "term": "coalition"
+    },
+    {
+      "term": "marché noir"
+    },
+    {
+      "term": "Résistance"
+    },
+    {
+      "term": "collaboration"
+    },
+    {
+      "term": "métallurgie"
+    },
+    {
+      "term": "tertiaire"
+    },
+    {
+      "term": "entièrement automatisé"
+    },
+    {
+      "term": "capitale européenne de la culture"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pour quelle raison principale Lille s’est-elle développée au Moyen Âge, selon le texte ?",
+      "options": [
+        "Grâce à la construction de la citadelle par Vauban",
+        "Grâce à son rattachement à la Belgique en 1940",
+        "Grâce au commerce et à la fabrication de draps de laine",
+        "Grâce à l’inauguration du métro automatisé en 1983"
+      ],
+      "answerIndex": 2,
+      "evidence": "Au Moyen Âge, Lille appartenait au comté de Flandre et s’est développée grâce au commerce et à la fabrication de draps de laine.",
+      "explanation": "Le texte attribue l’essor médiéval au négoce et à la production textile, non aux événements plus tardifs proposés dans les autres options."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel événement est à l’origine du rattachement de Lille au duché de Bourgogne en 1369 ?",
+      "options": [
+        "Le traité d’Utrecht de 1713",
+        "Le mariage de Marguerite de Flandre et de Philippe le Hardi",
+        "La conquête de la ville par Louis XIV en 1667",
+        "L’élection de Gustave Delory comme maire en 1896"
+      ],
+      "answerIndex": 1,
+      "evidence": "En 1369, elle fut rattachée au duché de Bourgogne après le mariage de Marguerite de Flandre et de Philippe le Hardi.",
+      "explanation": "C’est le mariage mentionné dans la phrase qui entraîne ce changement de souveraineté ; les autres dates correspondent à d’autres étapes de l’histoire de Lille."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle idée principale le premier paragraphe donne-t-il de l’histoire ancienne de Lille ?",
+      "options": [
+        "Elle commence véritablement avec l’élection de Gustave Delory en 1896.",
+        "Elle est uniquement légendaire et ne repose sur aucune mention écrite.",
+        "Elle se confond avec la construction du quartier Euralille dans les années 1980.",
+        "Elle est marquée par une présence humaine très ancienne et par de nombreux conflits."
+      ],
+      "answerIndex": 3,
+      "evidence": "Ville la plus assiégée de France, Lille a longtemps subi des conflits et a dépendu de plusieurs États étrangers.",
+      "explanation": "Le paragraphe combine traces anciennes, première mention écrite, récit légendaire et statut de ville très assiégée ; la bonne réponse en fait la synthèse."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que dit le texte des effets du développement industriel de Lille au XIXe siècle ?",
+      "options": [
+        "Il met fin à la fabrication de draps de laine au Moyen Âge.",
+        "Il permet à Lille d’éviter l’occupation pendant la Première Guerre mondiale.",
+        "Il conduit à la construction de la citadelle par Vauban.",
+        "Il s’accompagne de conditions de vie ouvrières très difficiles."
+      ],
+      "answerIndex": 3,
+      "evidence": "Au XIXe siècle, Lille devint un grand centre industriel, notamment dans le textile, mais les conditions de vie des ouvriers restèrent très difficiles.",
+      "explanation": "Le texte souligne le contraste entre l’essor industriel et la dureté des conditions ouvrières ; les autres options déplacent des faits vers le XIXe siècle."
+    },
+    {
+      "id": "q6",
+      "prompt": "Selon le texte, quelle difficulté Lille rencontre-t-elle après sa reconstruction d’après-guerre ?",
+      "options": [
+        "Une occupation allemande du 31 mai 1940 au 4 septembre 1944.",
+        "Un siège autrichien en 1792.",
+        "Une crise du textile et de la métallurgie dans les années 1960 et 1970.",
+        "Une conquête par Louis XIV en 1667."
+      ],
+      "answerIndex": 2,
+      "evidence": "Après la guerre, la ville se reconstruisit lentement et affronta une crise du textile et de la métallurgie dans les années 1960 et 1970.",
+      "explanation": "Le passage situe cette crise après la reconstruction et avant le virage vers le tertiaire des années 1980 ; les autres événements appartiennent à des périodes antérieures."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quel rôle les projets de la fin du XXe siècle et du début du XXIe siècle ont-ils joué pour Lille, d’après le texte ?",
+      "options": [
+        "Ils ont provoqué son rattachement au duché de Bourgogne.",
+        "Ils ont renforcé ses liens avec Paris, Londres et Bruxelles et lui ont donné une reconnaissance internationale.",
+        "Ils ont mis fin à la crise du textile dès les années 1960.",
+        "Ils ont remplacé le métro par un réseau de transports traditionnels."
+      ],
+      "answerIndex": 1,
+      "evidence": "Ces projets ont permis à Lille de gagner une reconnaissance internationale et d’accueillir des millions de visiteurs.",
+      "explanation": "La phrase-ancre insiste sur la reconnaissance internationale ; le passage indique aussi que le TGV et l’Eurostar ont renforcé les liens avec Paris, Londres et Bruxelles."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "里尔的历史：一座由冲突与重建塑造的城市",
+      "summary": "本文追溯里尔从史前与传说起源到工业发展的历史，说明围城、占领与重建如何塑造这座城市。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "里尔的历史悠久而丰富，因为人类定居的痕迹可追溯到约9000至10000年前的中石器时代。",
+            "这座城市于1066年首次出现在档案记载中，名称为“Isla”，意为岛屿。",
+            "根据传说，它由利德里克建立，他为了替父亲报仇而杀死了巨人菲纳尔特。",
+            "作为法国被围困次数最多的城市，里尔长期遭受冲突，并曾依附于多个外国国家。"
+          ]
+        },
+        {
+          "sentences": [
+            "在中世纪，里尔属于佛兰德伯爵领，并因商业和羊毛呢制造而发展起来。",
+            "这座城市围绕大广场和旧里尔组织起来，受到水道和一座城堡的保护。",
+            "1369年，在佛兰德的玛格丽特与大胆的菲利普结婚后，它被并入勃艮第公国。",
+            "随后它成为勃艮第国家的重要首府，之后又转入哈布斯堡家族手中。"
+          ]
+        },
+        {
+          "sentences": [
+            "17世纪，里尔于1667年被路易十四征服，并于1668年通过《艾克斯拉沙佩勒条约》并入法兰西王国。",
+            "沃邦在那里建造了一座星形城堡，而西班牙王位继承战争期间城市被联军占领。",
+            "直到1713年《乌得勒支条约》之后，它才被归还给法国。",
+            "大革命期间，这座城市仍保持深厚的天主教信仰，随后又抵抗了1792年的奥地利围城。"
+          ]
+        },
+        {
+          "sentences": [
+            "19世纪，里尔成为重要的工业中心，尤其是在纺织业方面，但工人的生活条件仍然非常艰难。",
+            "1896年，古斯塔夫·德洛里当选市长，这使里尔成为法国第一个社会主义市镇。",
+            "第一次世界大战期间，这座城市被占领并遭到猛烈轰炸，随后于1918年10月获得解放。",
+            "它随后不得不重建，而当时物价上涨，社会冲突也搅动着民众。"
+          ]
+        },
+        {
+          "sentences": [
+            "第二次世界大战期间，里尔从1940年5月31日至1944年9月4日被纳粹德国占领，并被并入比利时。",
+            "日常生活以配给限制、黑市和抵抗运动为特征，同时也出现了通敌运动。",
+            "战后，这座城市缓慢重建，并在20世纪60年代和70年代遭遇纺织业和冶金业的危机。",
+            "从20世纪80年代起，它转向第三产业并发展交通。"
+          ]
+        },
+        {
+          "sentences": [
+            "1983年，里尔开通了世界上第一条完全自动化的地铁，随后TGV和欧洲之星加强了它与巴黎、伦敦和布鲁塞尔的联系。",
+            "商业区Euralille建在火车站附近，这座城市于2004年被指定为欧洲文化之都。",
+            "这些项目使里尔赢得了国际认可，并接待了数百万游客。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Mésolithique": "中石器时代，约公元前一万年至前五千年的史前时期；文中用来说明里尔有人类定居痕迹的年代。",
+        "assiégée": "被围困的；文中说里尔是法国被围困次数最多的城市，长期经历军事围城。",
+        "draps de laine": "羊毛呢、羊毛织物；中世纪里尔因商业和羊毛织物制造而发展。",
+        "château-fort": "防御性城堡、要塞；文中指保护里尔的一座城堡。",
+        "coalition": "联盟、联军；文中指西班牙王位继承战争中占领里尔的联盟军队。",
+        "marché noir": "黑市；二战占领时期非法买卖稀缺物资的市场。",
+        "Résistance": "抵抗运动；二战期间反对纳粹占领和通敌的地下斗争。",
+        "collaboration": "通敌合作；二战期间与纳粹占领当局合作的行为或运动。",
+        "métallurgie": "冶金业；文中指20世纪60至70年代里尔遭遇危机的工业部门之一。",
+        "tertiaire": "第三产业、服务业；文中指1980年代起里尔转向的经济部门。",
+        "entièrement automatisé": "完全自动化的；文中指1983年里尔开通的世界上第一条全自动地铁。",
+        "capitale européenne de la culture": "欧洲文化之都；里尔于2004年获得的称号。"
+      },
+      "questions": {
+        "q2": "原文把中世纪里尔的发展直接归因于商业和羊毛呢制造，所以应选第三项“商业和羊毛呢制造”。第一项“沃邦建造城堡”属于17世纪，第二项“1940年并入比利时”属于二战时期，第四项“1983年开通自动化地铁”属于20世纪末，均不是中世纪发展的原因。",
+        "q3": "原文明确把1369年并入勃艮第公国与佛兰德的玛格丽特和大胆的菲利普的婚姻相连，因此答案是第二项“佛兰德的玛格丽特与大胆的菲利普结婚”。《乌得勒支条约》、1667年路易十四征服、1896年德洛里当选分别属于其他时期的事件，不解释1369年的归属变化。",
+        "q4": "第一段把约9000至10000年前的定居痕迹、1066年首次书面记载、利德里克传说以及“法国被围困次数最多的城市”这一说法放在一起，说明里尔古代史既有极古老的人类活动，也充满冲突；因此第四项“以非常古老的人类存在和众多冲突为标志”是对该段的概括。第一项把起点放到1896年，第二项否认有书面记载，第三项把古代史混同于1980年代的Euralille，均与段落内容不符。",
+        "q5": "原文说19世纪里尔成为大工业中心，尤其纺织业，但工人生活条件仍非常艰难；因此答案是第四项“伴随非常艰难的工人生活条件”。第一项把中世纪羊毛呢制造说成被19世纪结束，第二项把一战占领与19世纪工业发展混在一起，第三项把17世纪沃邦城堡移入19世纪，均不符合时间关系。",
+        "q6": "原文把战后缓慢重建之后遭遇的困难具体说成20世纪60至70年代的纺织业和冶金业危机，所以选第三项“20世纪60年代和70年代纺织业和冶金业的危机”。德国占领发生在二战期间，奥地利围城在1792年，路易十四征服在1667年，均不是战后重建之后的困难。",
+        "q7": "原文说这些项目使里尔获得国际认可并接待数百万游客，同时前文说TGV和欧洲之星加强了它与巴黎、伦敦和布鲁塞尔的联系；因此第二项“加强了与巴黎、伦敦和布鲁塞尔的联系，并赋予它国际认可”符合。第一项把勃艮第公国归属提前到20世纪末，第三项说1960年代就结束纺织危机，第四项说用传统交通取代地铁，均与原文相反或无据。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "根据文本，里尔在中世纪发展的主要原因是什么？",
+          "options": [
+            "由于沃邦建造了城堡",
+            "由于1940年并入比利时",
+            "由于商业和羊毛呢制造",
+            "由于1983年开通自动化地铁"
+          ]
+        },
+        "q3": {
+          "prompt": "什么事件导致里尔于1369年并入勃艮第公国？",
+          "options": [
+            "1713年的《乌得勒支条约》",
+            "佛兰德的玛格丽特与大胆的菲利普结婚",
+            "1667年路易十四征服该城",
+            "1896年古斯塔夫·德洛里当选市长"
+          ]
+        },
+        "q4": {
+          "prompt": "第一段对里尔古代史给出了什么主要观点？",
+          "options": [
+            "它真正开始于1896年古斯塔夫·德洛里当选。",
+            "它只属于传说，没有任何书面记载依据。",
+            "它与20世纪80年代Euralille街区的建设混为一体。",
+            "它以非常古老的人类存在和众多冲突为标志。"
+          ]
+        },
+        "q5": {
+          "prompt": "文本如何说明里尔19世纪工业发展的影响？",
+          "options": [
+            "它结束了中世纪的羊毛呢制造。",
+            "它使里尔在第一次世界大战期间免遭占领。",
+            "它导致沃邦建造了城堡。",
+            "它伴随着非常艰难的工人生活条件。"
+          ]
+        },
+        "q6": {
+          "prompt": "根据文本，里尔在战后重建之后遇到什么困难？",
+          "options": [
+            "1940年5月31日至1944年9月4日的德国占领。",
+            "1792年的奥地利围城。",
+            "20世纪60年代和70年代纺织业和冶金业的危机。",
+            "1667年路易十四的征服。"
+          ]
+        },
+        "q7": {
+          "prompt": "根据文本，20世纪末和21世纪初的项目对里尔起了什么作用？",
+          "options": [
+            "它们导致里尔并入勃艮第公国。",
+            "它们加强了里尔与巴黎、伦敦和布鲁塞尔的联系，并赋予它国际认可。",
+            "它们在20世纪60年代就结束了纺织业危机。",
+            "它们用传统交通网络取代了地铁。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Histoire de Lille",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2030960&title=Histoire%20de%20Lille",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "2030960"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-histoire-de-lille-5eeff46e48ea.jpg",
+    "alt": "Portrait de Jeanne de Constantinople par Arnould de Vuez (détail) au musée de l'Hospice Comtesse de Lille.",
+    "author": "Arnould de Vuez",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lille_A_de_Vuez_Jeanne_de_Constantinople.JPG?oldid=1294204334",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 440667,
+    "sha256": "5eeff46e48eafa1f5d604d447e0cdb1a365babdad586fddf0c56bd1769186eed",
+    "fileRevisionId": "1294204334",
+    "retrievedAt": "2026-12-09"
+  }
+}

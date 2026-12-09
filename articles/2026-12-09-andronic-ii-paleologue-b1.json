@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-09-andronic-ii-paleologue-b1",
+  "title": "Andronic II Paléologue, un empereur face au déclin de Byzance",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "Andronic II a gouverné l’Empire byzantin de 1282 à 1328. Il a hérité d’un État affaibli et a dû faire face à des problèmes d’argent, de religion et de guerre.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Andronic II est empereur byzantin de 1282 à 1328.",
+        "Il est né en 1259 et mort en 1332.",
+        "Son père Michel VIII a repris Constantinople en 1261.",
+        "Mais l’Empire reste très affaibli."
+      ]
+    },
+    {
+      "sentences": [
+        "À son arrivée, le trésor est vide et l’armée est réduite.",
+        "Andronic II diminue encore les dépenses militaires.",
+        "Il supprime aussi la flotte de guerre.",
+        "Il veut réformer les finances et la justice."
+      ]
+    },
+    {
+      "sentences": [
+        "Il refuse l’union religieuse avec Rome.",
+        "Il soutient ceux qui sont contre cette union.",
+        "Il cherche aussi à calmer les conflits dans l’Église.",
+        "Ces querelles fragilisent encore l’Empire."
+      ]
+    },
+    {
+      "sentences": [
+        "En Asie mineure, les Turcs avancent peu à peu.",
+        "Andronic II perd plusieurs territoires et ne peut pas arrêter cette progression.",
+        "Les Catalans viennent aider, mais ils pillent ensuite la Thrace.",
+        "L’Empire dépend de Gênes et de Venise pour le commerce."
+      ]
+    },
+    {
+      "sentences": [
+        "Malgré les difficultés, Andronic II protège la culture.",
+        "Il fonde le Mouseion et soutient des savants.",
+        "Sa réforme judiciaire crée une cour de douze juges."
+      ]
+    },
+    {
+      "sentences": [
+        "Une guerre civile l’oppose à son petit-fils Andronic III.",
+        "En 1328, Andronic III entre dans Constantinople et prend le pouvoir.",
+        "Andronic II devient moine et meurt en 1332."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "affaibli"
+    },
+    {
+      "term": "flotte de guerre"
+    },
+    {
+      "term": "union religieuse"
+    },
+    {
+      "term": "Asie mineure"
+    },
+    {
+      "term": "Catalans"
+    },
+    {
+      "term": "Thrace"
+    },
+    {
+      "term": "Mouseion"
+    },
+    {
+      "term": "réforme judiciaire"
+    },
+    {
+      "term": "guerre civile"
+    },
+    {
+      "term": "moine"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Que fait Andronic II concernant les dépenses militaires ?",
+      "options": [
+        "Il les réduit encore.",
+        "Il les augmente fortement.",
+        "Il les confie aux Catalans.",
+        "Il les remplace par des impôts."
+      ],
+      "answerIndex": 0,
+      "evidence": "Andronic II diminue encore les dépenses militaires.",
+      "explanation": "La phrase indique une baisse supplémentaire des moyens militaires ; les autres réponses proposent une hausse, un transfert aux Catalans ou une solution fiscale que le passage ne mentionne pas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Quel est le résultat de la venue des Catalans selon le texte ?",
+      "options": [
+        "Ils aident et restaurent la flotte byzantine.",
+        "Ils viennent aider, puis pillent la Thrace.",
+        "Ils prennent Constantinople et renversent Andronic II.",
+        "Ils défendent l’Asie mineure contre les Turcs."
+      ],
+      "answerIndex": 1,
+      "evidence": "Les Catalans viennent aider, mais ils pillent ensuite la Thrace.",
+      "explanation": "Le mot « mais » marque une opposition : après leur venue pour aider, les Catalans se livrent au pillage en Thrace. Les autres options leur attribuent des rôles non décrits."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle idée générale le texte donne-t-il de l’Empire au début du règne d’Andronic II ?",
+      "options": [
+        "L’Empire est riche et dispose d’une armée nombreuse.",
+        "L’Empire a retrouvé sa puissance grâce à Michel VIII.",
+        "L’Empire reste très affaibli malgré la reprise de Constantinople.",
+        "L’Empire n’a plus de capitale depuis 1261."
+      ],
+      "answerIndex": 2,
+      "evidence": "Mais l’Empire reste très affaibli.",
+      "explanation": "Cette phrase résume le déséquilibre : la reprise de la capitale ne s’accompagne pas d’un redressement, puisque le trésor est vide et l’armée réduite."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle est la position d’Andronic II sur l’union religieuse avec Rome ?",
+      "options": [
+        "Il l’accepte pour renforcer l’Empire.",
+        "Il demande au pape de la reporter.",
+        "Il la considère comme sans importance.",
+        "Il la refuse et soutient ses adversaires."
+      ],
+      "answerIndex": 3,
+      "evidence": "Il refuse l’union religieuse avec Rome.",
+      "explanation": "Le passage situe Andronic II du côté des opposants à l’union avec Rome ; accepter, reporter ou juger sans importance ne correspond pas à cette position."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安德罗尼卡二世·帕莱奥洛格：面对拜占庭衰落的皇帝",
+      "summary": "安德罗尼卡二世于1282年至1328年统治拜占庭帝国。他继承了一个衰弱的国家，不得不面对金钱、宗教和战争问题。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "安德罗尼卡二世于1282年至1328年担任拜占庭皇帝。",
+            "他生于1259年，卒于1332年。",
+            "他的父亲米海尔八世于1261年收复了君士坦丁堡。",
+            "但帝国仍然非常衰弱。"
+          ]
+        },
+        {
+          "sentences": [
+            "他即位时，国库空虚，军队规模缩减。",
+            "安德罗尼卡二世进一步削减军事开支。",
+            "他还取消了战争舰队。",
+            "他希望改革财政和司法。"
+          ]
+        },
+        {
+          "sentences": [
+            "他拒绝与罗马的宗教联合。",
+            "他支持反对这一联合的人。",
+            "他也试图平息教会内部的冲突。",
+            "这些争端进一步削弱了帝国。"
+          ]
+        },
+        {
+          "sentences": [
+            "在小亚细亚，突厥人逐步推进。",
+            "安德罗尼卡二世失去若干领土，无法阻止这一推进。",
+            "加泰罗尼亚人前来援助，但随后劫掠了色雷斯。",
+            "帝国的贸易依赖热那亚和威尼斯。"
+          ]
+        },
+        {
+          "sentences": [
+            "尽管困难重重，安德罗尼卡二世仍保护文化。",
+            "他创建了Mouseion，并支持学者。",
+            "他的司法改革设立了一个由十二名法官组成的法庭。"
+          ]
+        },
+        {
+          "sentences": [
+            "一场内战使他与孙子安德罗尼卡三世对立。",
+            "1328年，安德罗尼卡三世进入君士坦丁堡并夺取政权。",
+            "安德罗尼卡二世成为修士，并于1332年去世。"
+          ]
+        }
+      ],
+      "glossary": {
+        "affaibli": "变得虚弱、削弱的；文中指帝国国力衰退。",
+        "flotte de guerre": "用于作战的海军舰队。",
+        "union religieuse": "此处指拜占庭教会与罗马教会的宗教合一。",
+        "Asie mineure": "小亚细亚，即今土耳其安纳托利亚地区。",
+        "Catalans": "加泰罗尼亚人，来自伊比利亚半岛东北部的群体；文中指受雇或前来援助的加泰罗尼亚部队。",
+        "Thrace": "色雷斯，巴尔干半岛东南部地区。",
+        "Mouseion": "缪斯宫/学术机构；文中指安德罗尼卡二世创建的文化机构。",
+        "réforme judiciaire": "司法改革，指对法院和审判制度的调整。",
+        "guerre civile": "国内不同政治或军事集团之间的战争。",
+        "moine": "修士，脱离世俗生活、遵守宗教戒律的人。"
+      },
+      "questions": {
+        "q1": "文中说“安德罗尼卡二世进一步削减军事开支”，这直接对应“他进一步减少它们”。第一项“他进一步减少它们”正确；第二项“他大幅增加它们”与削减相反；第三项“他把它们交给加泰罗尼亚人”文中没有说军事开支交给加泰罗尼亚人；第四项“他用税收取代它们”也不是文中内容。",
+        "q2": "文中“加泰罗尼亚人前来援助，但随后劫掠了色雷斯”中的“但”表示转折：援助之后发生劫掠。因此第二项“他们前来援助，随后劫掠色雷斯”符合文意。第一项说恢复拜占庭舰队，文中无此内容；第三项说占领君士坦丁堡并推翻安德罗尼卡二世，不是加泰罗尼亚人的行为；第四项说保卫小亚细亚抵御突厥人，文中也未描述。",
+        "q3": "文中说“但帝国仍然非常衰弱”，并提到国库空虚、军队缩减，说明收复首都并未带来复兴。因此第三项“尽管收复了君士坦丁堡，帝国仍然非常衰弱”概括了这一点。第一项与国库空虚、军队缩减相反；第二项说因米海尔八世恢复强盛，与“仍然非常衰弱”不符；第四项说自1261年起没有首都，与米海尔八世1261年收复君士坦丁堡矛盾。",
+        "q4": "文中明确说“他拒绝与罗马的宗教联合”，并支持反对这一联合的人。因此第四项“他拒绝它并支持其反对者”正确。第一项“他接受它以加强帝国”与拒绝相反；第二项“他请求教皇推迟它”文中没有提到；第三项“他认为它无关紧要”也不符合明确拒绝的立场。"
+      },
+      "questionTexts": {
+        "q1": {
+          "prompt": "安德罗尼卡二世对军事开支做了什么？",
+          "options": [
+            "他进一步减少它们。",
+            "他大幅增加它们。",
+            "他把它们交给加泰罗尼亚人。",
+            "他用税收取代它们。"
+          ]
+        },
+        "q2": {
+          "prompt": "根据文本，加泰罗尼亚人到来的结果是什么？",
+          "options": [
+            "他们提供帮助并恢复拜占庭舰队。",
+            "他们前来援助，随后劫掠色雷斯。",
+            "他们占领君士坦丁堡并推翻安德罗尼卡二世。",
+            "他们保卫小亚细亚抵御突厥人。"
+          ]
+        },
+        "q3": {
+          "prompt": "文本对安德罗尼卡二世统治初期的帝国给出了什么总体看法？",
+          "options": [
+            "帝国富有并拥有一支庞大的军队。",
+            "帝国因米海尔八世而恢复了强盛。",
+            "尽管收复了君士坦丁堡，帝国仍然非常衰弱。",
+            "自1261年起帝国不再有首都。"
+          ]
+        },
+        "q4": {
+          "prompt": "安德罗尼卡二世对与罗马的宗教联合持什么立场？",
+          "options": [
+            "他接受它以加强帝国。",
+            "他请求教皇推迟它。",
+            "他认为它无关紧要。",
+            "他拒绝它并支持其反对者。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Andronic II Paléologue",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241743731",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241743731"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-andronic-ii-paleologue-b1-cce8333dc0a9.jpg",
+    "alt": "Andronikos II Palaiologos Gold Hyperpyron",
+    "author": "PHGCOM",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AndronicosIIGoldHyperpyron.jpg?oldid=1248777627",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 621,
+    "height": 630,
+    "byteLength": 175541,
+    "sha256": "cce8333dc0a9fe713eae0a5d9d8bb47c11d74d1983b8282398003e5674762b1a",
+    "fileRevisionId": "1248777627",
+    "retrievedAt": "2026-12-09"
+  }
+}

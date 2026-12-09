@@ -1,0 +1,336 @@
+{
+  "id": "2026-12-09-andronic-ii-paleologue",
+  "title": "Andronic II Paléologue, un empereur face au déclin de Byzance",
+  "level": "B2",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "Andronic II Paléologue règne sur Byzance de 1282 à 1328, mais il hérite d’un Empire affaibli. Malgré des réformes et un soutien à la culture, il ne peut enrayer le déclin militaire et financier.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "Andronic II Paléologue devient empereur byzantin le 11 décembre 1282, après un règne de son père Michel VIII marqué par la reprise de Constantinople en 1261.",
+        "Il hérite toutefois d’un Empire restauré mais profondément affaibli, dont le trésor est vide et les frontières sont menacées de plusieurs côtés.",
+        "Malgré cette situation précaire, il tente de réformer l’État et de stabiliser une puissance régionale en déclin."
+      ]
+    },
+    {
+      "sentences": [
+        "Dès son accession, Andronic II abandonne la politique d’union religieuse avec Rome que son père avait défendue pour protéger l’Empire.",
+        "Il soutient les anti-unionistes, exile l’ancien patriarche unioniste et cherche à apaiser les querelles qui divisent l’Église byzantine.",
+        "Le schisme arsénite continue pourtant de troubler le clergé et la population, malgré plusieurs conciles et décisions impériales."
+      ]
+    },
+    {
+      "sentences": [
+        "Pour réduire les dépenses, Andronic II diminue fortement les effectifs de l’armée et supprime la flotte de guerre, ce qui affaiblit la défense byzantine.",
+        "Byzance dépend alors de Gênes et doit acheter la paix, tandis que Venise et Gênes concurrencent son commerce au détriment de ses revenus.",
+        "En Asie mineure, les Turcs avancent progressivement, prennent des villes byzantines et profitent de l’arrivée puis de la révolte des Catalans en Thrace."
+      ]
+    },
+    {
+      "sentences": [
+        "Malgré ce contexte difficile, Andronic II mène une réforme judiciaire après le tremblement de terre qui frappe Constantinople en 1296.",
+        "Il crée une cour de douze juges chargés de lutter contre la corruption et de rendre la justice avec impartialité, même envers l’empereur.",
+        "Son règne favorise aussi une renaissance culturelle : il protège des intellectuels, préside des assemblées savantes et fonde le Mouseion."
+      ]
+    },
+    {
+      "sentences": [
+        "La succession provoque une guerre civile entre Andronic II et son petit-fils Andronic III, soutenu par une grande partie de l’aristocratie.",
+        "Ce dernier s’empare de Constantinople en mai 1328 et dépose son grand-père sans violence, après un long conflit politique et militaire.",
+        "Andronic II devient moine sous le nom d’Antoine et meurt au mont Athos le 13 février 1332, laissant l’image d’un règne marqué par le déclin malgré de réels efforts."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "anti-unionistes"
+    },
+    {
+      "term": "schisme arsénite"
+    },
+    {
+      "term": "conciles"
+    },
+    {
+      "term": "effectifs"
+    },
+    {
+      "term": "impartialité"
+    },
+    {
+      "term": "Mouseion"
+    },
+    {
+      "term": "aristocratie"
+    },
+    {
+      "term": "dépose"
+    },
+    {
+      "term": "unioniste"
+    },
+    {
+      "term": "précaire"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Quelle conséquence la politique militaire d’Andronic II a-t-elle selon l’article ?",
+      "options": [
+        "L’Empire devient moins capable de se protéger contre les attaques.",
+        "L’Empire peut augmenter ses revenus commerciaux grâce à Gênes.",
+        "Les Turcs cessent d’avancer en Asie mineure.",
+        "Byzance remplace sa flotte par une armée de mercenaires catalans."
+      ],
+      "answerIndex": 0,
+      "evidence": "Pour réduire les dépenses, Andronic II diminue fortement les effectifs de l’armée et supprime la flotte de guerre, ce qui affaiblit la défense byzantine.",
+      "explanation": "La réduction des forces terrestres et navales rend la défense byzantine plus faible ; les autres options contredisent le texte ou attribuent aux Catalans un rôle qui n’est pas indiqué."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quelle situation économique et diplomatique le texte décrit-il pour Byzance après la réduction de ses forces ?",
+      "options": [
+        "Byzance doit payer pour obtenir la paix et subit la concurrence commerciale de Gênes et Venise, qui réduit ses ressources.",
+        "Byzance s’allie à Gênes pour vaincre Venise et augmenter ses revenus.",
+        "Byzance abandonne le commerce maritime au profit de Gênes, qui lui verse un tribut.",
+        "Venise et Gênes financent la flotte byzantine pour lutter contre les Turcs."
+      ],
+      "answerIndex": 0,
+      "evidence": "Byzance dépend alors de Gênes et doit acheter la paix, tandis que Venise et Gênes concurrencent son commerce au détriment de ses revenus.",
+      "explanation": "L’Empire est placé dans une position de dépendance et doit payer la paix, tandis que la concurrence des deux cités marchandes diminue ses revenus ; les autres options présentent une alliance ou un tribut que le texte ne mentionne pas."
+    },
+    {
+      "id": "q4",
+      "prompt": "Quelle fonction joue le passage sur la réforme judiciaire dans l’article ?",
+      "options": [
+        "Il explique la cause directe de la révolte des Catalans.",
+        "Il décrit la fin de la flotte de guerre byzantine.",
+        "Il annonce la guerre civile entre Andronic II et son petit-fils.",
+        "Il montre qu’Andronic II agit malgré un contexte défavorable."
+      ],
+      "answerIndex": 3,
+      "evidence": "Malgré ce contexte difficile, Andronic II mène une réforme judiciaire après le tremblement de terre qui frappe Constantinople en 1296.",
+      "explanation": "L’expression malgré ce contexte difficile relie la réforme à la situation précaire et souligne l’effort de réforme ; les autres options renvoient à des passages différents."
+    },
+    {
+      "id": "q5",
+      "prompt": "Que prévoit la réforme judiciaire d’Andronic II ?",
+      "options": [
+        "Une cour de douze juges doit rendre des décisions équitables, y compris lorsque l’empereur est concerné.",
+        "Une cour de douze juges doit contrôler les élections du patriarche.",
+        "Les juges sont chargés de lever de nouveaux impôts pour remplir le trésor.",
+        "L’empereur peut juger seul les affaires de corruption les plus graves."
+      ],
+      "answerIndex": 0,
+      "evidence": "Il crée une cour de douze juges chargés de lutter contre la corruption et de rendre la justice avec impartialité, même envers l’empereur.",
+      "explanation": "La cour doit juger de façon impartiale et ne pas épargner l’empereur lui-même ; les autres options ajoutent des missions fiscales ou religieuses absentes du passage."
+    },
+    {
+      "id": "q6",
+      "prompt": "Comment Andronic III met-il fin au pouvoir de son grand-père ?",
+      "options": [
+        "Il obtient la démission d’Andronic II après un accord signé au mont Athos.",
+        "Il attaque Constantinople par la mer et fait prisonnier l’empereur en 1328.",
+        "Il entre dans la capitale avec ses partisans en 1328 et oblige son grand-père à abandonner le trône, sans effusion de sang.",
+        "Il impose une guerre civile jusqu’à la mort d’Andronic II en 1332."
+      ],
+      "answerIndex": 2,
+      "evidence": "Ce dernier s’empare de Constantinople en mai 1328 et dépose son grand-père sans violence, après un long conflit politique et militaire.",
+      "explanation": "Le texte présente une prise de Constantinople en 1328 suivie d’une déposition sans violence ; les autres options ajoutent un accord au mont Athos, une attaque maritime ou une prolongation du conflit jusqu’à la mort d’Andronic II."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quelle idée générale l’article donne-t-il du règne d’Andronic II ?",
+      "options": [
+        "Un règne sans réforme qui n’a connu que des défaites militaires.",
+        "Un règne marqué par le déclin, malgré des tentatives de réforme et un soutien culturel.",
+        "Un règne qui a rétabli la puissance byzantine grâce à une armée et une flotte renforcées.",
+        "Un règne consacré surtout à l’union religieuse avec Rome."
+      ],
+      "answerIndex": 1,
+      "evidence": "Malgré cette situation précaire, il tente de réformer l’État et de stabiliser une puissance régionale en déclin.",
+      "explanation": "L’article insiste sur un contexte de déclin auquel Andronic II répond par des efforts de réforme ; les options 0, 2 et 3 exagèrent le déclin, inversent le bilan militaire ou contredisent sa politique religieuse."
+    },
+    {
+      "id": "q8",
+      "prompt": "Quel élément montre que le règne d’Andronic II favorise aussi la culture ?",
+      "options": [
+        "Il attire des savants et crée une institution appelée le Mouseion.",
+        "Il supprime la flotte de guerre pour financer des assemblées savantes.",
+        "Il exile le patriarche unioniste pour développer l’enseignement.",
+        "Il crée une cour de douze juges chargée des affaires culturelles."
+      ],
+      "answerIndex": 0,
+      "evidence": "Son règne favorise aussi une renaissance culturelle : il protège des intellectuels, préside des assemblées savantes et fonde le Mouseion.",
+      "explanation": "Le passage mentionne la protection des intellectuels et la fondation du Mouseion ; les autres options rattachent à la culture des mesures militaires, religieuses ou judiciaires qui ne sont pas présentées ainsi."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "安德洛尼卡二世·巴列奥略：面对拜占庭衰落的皇帝",
+      "summary": "安德洛尼卡二世·巴列奥略于1282年至1328年统治拜占庭，但他继承的是一个衰弱的帝国。尽管推行改革并支持文化，他仍无法遏止军事和财政上的衰落。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "安德洛尼卡二世·巴列奥略于1282年12月11日成为拜占庭皇帝，其父米海尔八世的统治以1261年收复君士坦丁堡为标志。",
+            "然而，他继承的是一个虽已恢复却极度虚弱的帝国，国库空虚，边境在多方受到威胁。",
+            "尽管处境不稳，他仍试图改革国家，并稳定一个正在衰落的地区强国。"
+          ]
+        },
+        {
+          "sentences": [
+            "即位之初，安德洛尼卡二世便放弃其父为保护帝国而主张的与罗马宗教联合政策。",
+            "他支持反联合派，流放前任联合派牧首，并试图平息分裂拜占庭教会的争端。",
+            "然而，尽管召开过多次公会议并作出多项皇帝决定，阿尔塞尼特分裂仍继续困扰神职人员与民众。"
+          ]
+        },
+        {
+          "sentences": [
+            "为减少开支，安德洛尼卡二世大幅削减军队人数并取消战列舰队，这削弱了拜占庭的防御。",
+            "拜占庭当时依赖热那亚，必须出钱换取和平，而威尼斯和热那亚竞争其贸易，损害其收入。",
+            "在小亚细亚，突厥人逐步推进，攻占拜占庭城市，并利用加泰罗尼亚人抵达色雷斯及其后的叛乱。"
+          ]
+        },
+        {
+          "sentences": [
+            "尽管背景艰难，安德洛尼卡二世在1296年君士坦丁堡地震后推行司法改革。",
+            "他设立一个由十二名法官组成的法庭，负责反腐并公正司法，甚至对皇帝也如此。",
+            "他的统治还促进了文化复兴：他保护知识分子，主持学术会议，并创立Mouseion。"
+          ]
+        },
+        {
+          "sentences": [
+            "继承问题引发安德洛尼卡二世与其孙安德洛尼卡三世之间的内战，后者得到大部分贵族的支持。",
+            "安德洛尼卡三世于1328年5月夺取君士坦丁堡，并在长期政治军事冲突后无暴力地废黜祖父。",
+            "安德洛尼卡二世以安东尼为名成为修士，于1332年2月13日在阿索斯山去世，留下一个虽有实际努力却仍以衰落为标志的统治形象。"
+          ]
+        }
+      ],
+      "glossary": {
+        "anti-unionistes": "反联合派；反对与罗马教会进行宗教联合的拜占庭派别。",
+        "schisme arsénite": "阿尔塞尼特分裂；指因君士坦丁堡牧首阿尔塞尼乌斯被罢免而引发的拜占庭教会分裂。",
+        "conciles": "公会议；文中指为解决教会争端而召集的主教会议。",
+        "effectifs": "人员编制、兵力；文中指军队的人数。",
+        "impartialité": "公正无私；指司法时不偏袒任何一方。",
+        "Mouseion": "Mouseion；文中指安德洛尼卡二世创立的学术机构。",
+        "aristocratie": "贵族阶层；文中指支持安德洛尼卡三世的大部分贵族。",
+        "dépose": "废黜；指迫使皇帝放弃皇位。",
+        "unioniste": "联合派；支持与罗马教会联合的人。",
+        "précaire": "不稳定的、危急的；文中指帝国处境脆弱。"
+      },
+      "questions": {
+        "q2": "文中说为减少开支，他大幅削减军队人数并取消战列舰队，从而削弱拜占庭防御；因此第一项正确。第二项说可借热那亚增加商业收入，与文中热那亚和威尼斯竞争、损害收入相反；第三项说突厥停止推进，与文中突厥逐步推进相反；第四项说用加泰罗尼亚佣兵取代舰队，文中只说加泰罗尼亚人到来和叛乱，并未说这种取代。",
+        "q3": "文中说拜占庭依赖热那亚并须购买和平，同时威尼斯和热那亚竞争其贸易、损害收入；因此第一项正确。第二项说与热那亚结盟击败威尼斯并增加收入，第三项说热那亚进贡，第四项说威尼斯和热那亚资助拜占庭舰队，均无文中依据或与依赖、竞争、收入受损相矛盾。",
+        "q4": "文中“尽管处境艰难”引出司法改革，说明他在不利背景下仍采取行动；因此第四项正确。第一项把改革说成加泰罗尼亚人起义的直接原因，文中未如此联系；第二项说描述舰队终结，属于前文军事财政内容；第三项说预示内战，改革段并未承担此功能。",
+        "q5": "文中说设立十二名法官的法庭，反腐并公正司法，甚至对皇帝也如此；因此第一项正确。第二项说监督牧首选举，第三项说征税，第四项说皇帝可独审重大腐败案，均非该段内容。",
+        "q6": "文中叙述安德洛尼卡三世在1328年5月取得君士坦丁堡，经过长期政治军事冲突后未流血地使祖父退位；因此第三项正确，即他率支持者进入首都、迫使祖父放弃皇位且未流血。第一项说在山阿索斯签署协议后辞职，第二项说海上进攻并囚禁皇帝，第四项说内战持续到1332年安德洛尼卡二世去世，均与文中1328年无暴力废黜不符。",
+        "q7": "文中说尽管处境不稳定，他仍试图改革国家并稳定一个衰落的地区强国；文章整体呈现为虽有改革和文化支持，仍难阻衰落；因此第二项正确。第一项说毫无改革且只有军事失败，第三项说恢复国力靠增强军队舰队，第四项说主要致力于与罗马宗教联合，均与文中削减军力、放弃联合及文化改革等不符。",
+        "q8": "文中说其统治促进文化复兴：保护知识分子、主持学术会议并创立Mouseion；因此第一项正确。第二项说取消舰队以资助学术会议，文中未把二者因果联系；第三项说流放联合派牧首以发展教育，无依据；第四项说十二法官法庭负责文化事务，混淆司法改革与文化支持。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "根据文章，安德洛尼卡二世的军事政策带来了什么后果？",
+          "options": [
+            "帝国抵御攻击的能力下降。",
+            "帝国可以借助热那亚增加商业收入。",
+            "突厥人停止在小亚细亚推进。",
+            "拜占庭用加泰罗尼亚雇佣军取代其舰队。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章描述了拜占庭在削减军力后的何种经济与外交处境？",
+          "options": [
+            "拜占庭必须付钱换取和平，并承受热那亚和威尼斯的商业竞争，这减少了它的资源。",
+            "拜占庭与热那亚结盟以击败威尼斯并增加收入。",
+            "拜占庭放弃海上贸易，让利于热那亚，而热那亚向其进贡。",
+            "威尼斯和热那亚资助拜占庭舰队以对抗突厥人。"
+          ]
+        },
+        "q4": {
+          "prompt": "文章中关于司法改革的段落起什么作用？",
+          "options": [
+            "它解释加泰罗尼亚人起义的直接原因。",
+            "它描述拜占庭战列舰队的终结。",
+            "它预告安德洛尼卡二世与其孙之间的内战。",
+            "它表明安德洛尼卡二世在不利背景下仍采取行动。"
+          ]
+        },
+        "q5": {
+          "prompt": "安德洛尼卡二世的司法改革规定什么？",
+          "options": [
+            "一个由十二名法官组成的法庭应作出公正裁决，即使涉及皇帝也是如此。",
+            "一个由十二名法官组成的法庭应监督牧首选举。",
+            "法官负责征收新税以充实国库。",
+            "皇帝可以独自审判最严重的腐败案件。"
+          ]
+        },
+        "q6": {
+          "prompt": "安德洛尼卡三世如何结束其祖父的权力？",
+          "options": [
+            "他通过在山阿索斯签署的协议使安德洛尼卡二世辞职。",
+            "他于1328年从海上进攻君士坦丁堡并俘虏皇帝。",
+            "他于1328年率支持者进入首都，迫使祖父放弃皇位，且未流血。",
+            "他强加一场内战，直到安德洛尼卡二世于1332年去世。"
+          ]
+        },
+        "q7": {
+          "prompt": "文章对安德洛尼卡二世的统治给出了什么总体看法？",
+          "options": [
+            "一个毫无改革、只经历军事失败的统治。",
+            "一个以衰落为特征、尽管有改革尝试和文化支持的统治。",
+            "一个通过增强军队和舰队恢复拜占庭强权的统治。",
+            "一个主要致力于与罗马宗教联合的统治。"
+          ]
+        },
+        "q8": {
+          "prompt": "哪个因素表明安德洛尼卡二世的统治也促进了文化？",
+          "options": [
+            "他吸引学者并创立名为Mouseion的机构。",
+            "他取消战列舰队以资助学术会议。",
+            "他流放联合派牧首以发展教育。",
+            "他设立一个负责文化事务的十二名法官法庭。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Andronic II Paléologue",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241743731",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241743731"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B2 ; phrases structurées ; vocabulaire varié.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-andronic-ii-paleologue-cce8333dc0a9.jpg",
+    "alt": "Andronikos II Palaiologos Gold Hyperpyron",
+    "author": "PHGCOM",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AndronicosIIGoldHyperpyron.jpg?oldid=1248777627",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Fichier original téléchargé depuis Wikimedia Commons ; aucune modification.",
+    "width": 621,
+    "height": 630,
+    "byteLength": 175541,
+    "sha256": "cce8333dc0a9fe713eae0a5d9d8bb47c11d74d1983b8282398003e5674762b1a",
+    "fileRevisionId": "1248777627",
+    "retrievedAt": "2026-12-09"
+  }
+}

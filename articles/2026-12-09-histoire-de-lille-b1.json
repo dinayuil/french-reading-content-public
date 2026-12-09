@@ -1,0 +1,291 @@
+{
+  "id": "2026-12-09-histoire-de-lille-b1",
+  "title": "Lille, une histoire longue et riche",
+  "level": "B1",
+  "theme": "histoire",
+  "date": "2026-12-09",
+  "summary": "L’article raconte l’histoire de Lille, depuis la Préhistoire et la légende des géants jusqu’aux guerres, à l’industrie et aux grands projets modernes.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’histoire de Lille est très ancienne.",
+        "Des archéologues ont trouvé des traces d’un peuplement du Mésolithique, il y a environ 9 000 à 10 000 ans.",
+        "La ville est mentionnée dans les archives en 1066, sous le nom Isla.",
+        "Ce nom vient du latin insula, qui veut dire « île »."
+      ]
+    },
+    {
+      "sentences": [
+        "Selon la légende, deux géants, Lydéric et Phinaert, ont fondé Lille.",
+        "Lydéric a tué Phinaert en duel en 640 pour venger son père.",
+        "Aujourd’hui encore, des géants sont portés dans les rues pendant les fêtes."
+      ]
+    },
+    {
+      "sentences": [
+        "Au Moyen Âge, Lille appartenait au comté de Flandre.",
+        "La ville était connue pour sa foire aux draps et son économie.",
+        "Elle a été assiégée plusieurs fois, par exemple en 1127, 1213 et 1304.",
+        "Elle est restée la ville la plus assiégée de France."
+      ]
+    },
+    {
+      "sentences": [
+        "En 1369, Lille est passée au duché de Bourgogne.",
+        "Elle a connu une période prospère et comptait 25 000 habitants en 1445.",
+        "En 1667, Louis XIV a pris la ville.",
+        "Par le traité d’Aix-la-Chapelle, Lille est devenue française en 1668."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Révolution française, la ville est restée surtout catholique.",
+        "Au XIXe siècle, Lille est devenue un grand centre industriel, surtout pour le textile.",
+        "Les conditions de vie des ouvriers étaient difficiles.",
+        "En 1896, Lille a élu le premier maire socialiste de France, Gustave Delory."
+      ]
+    },
+    {
+      "sentences": [
+        "Pendant la Première Guerre mondiale, Lille a été occupée par les Allemands, puis libérée en octobre 1918.",
+        "Pendant la Seconde Guerre mondiale, elle a été occupée de 1940 à 1944.",
+        "Après la guerre, la ville s’est reconstruite et a développé ses transports.",
+        "En 1983, Lille a ouvert le premier métro automatique du monde et, en 2004, elle a été capitale européenne de la culture."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Mésolithique"
+    },
+    {
+      "term": "archives"
+    },
+    {
+      "term": "insula"
+    },
+    {
+      "term": "comté"
+    },
+    {
+      "term": "foire aux draps"
+    },
+    {
+      "term": "assiégée"
+    },
+    {
+      "term": "duché"
+    },
+    {
+      "term": "prospère"
+    },
+    {
+      "term": "textile"
+    },
+    {
+      "term": "métro automatique"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q3",
+      "prompt": "Que retient le texte des sièges subis par Lille au Moyen Âge ?",
+      "options": [
+        "Ils ont eu lieu uniquement en 1304.",
+        "Ils ont été nombreux, au point qu’elle est restée la ville la plus assiégée de France.",
+        "Ils ont permis à Lille d’organiser sa foire aux draps.",
+        "Ils ont cessé après le siège de 1127."
+      ],
+      "answerIndex": 1,
+      "evidence": "Elle est restée la ville la plus assiégée de France.",
+      "explanation": "Le texte mentionne plusieurs sièges, en 1127, 1213 et 1304, et conclut que Lille est restée la ville la plus assiégée de France. Les autres options contredisent cette répétition ou ajoutent un lien absent."
+    },
+    {
+      "id": "q4",
+      "prompt": "Comment Lille est-elle devenue française en 1668 ?",
+      "options": [
+        "Elle est devenue française en passant au duché de Bourgogne en 1369.",
+        "Elle est devenue française grâce à sa prospérité et à ses 25 000 habitants en 1445.",
+        "Elle est devenue française après l’élection de Gustave Delory en 1896.",
+        "Elle est devenue française par le traité d’Aix-la-Chapelle, après sa prise par Louis XIV en 1667."
+      ],
+      "answerIndex": 3,
+      "evidence": "Par le traité d’Aix-la-Chapelle, Lille est devenue française en 1668.",
+      "explanation": "Le texte situe la prise de la ville par Louis XIV en 1667, puis son passage à la France par le traité d’Aix-la-Chapelle en 1668. Les autres dates correspondent à d’autres étapes de l’histoire de Lille."
+    },
+    {
+      "id": "q5",
+      "prompt": "Quel événement politique est associé à Lille en 1896 ?",
+      "options": [
+        "Lille a ouvert le premier métro automatique du monde.",
+        "Lille est devenue capitale européenne de la culture.",
+        "Lille a élu Gustave Delory, premier maire socialiste de France.",
+        "Lille a été libérée après la Première Guerre mondiale."
+      ],
+      "answerIndex": 2,
+      "evidence": "En 1896, Lille a élu le premier maire socialiste de France, Gustave Delory.",
+      "explanation": "La date de 1896 correspond à l’élection de Gustave Delory comme premier maire socialiste de France. Les autres événements sont cités pour d’autres dates ou périodes."
+    },
+    {
+      "id": "q6",
+      "prompt": "Quelle idée générale l’article donne-t-il de l’histoire de Lille ?",
+      "options": [
+        "Elle se résume surtout aux fêtes où l’on porte des géants dans les rues.",
+        "Elle est très ancienne et marquée par de nombreux événements et changements.",
+        "Elle commence avec Louis XIV, qui a fondé la ville en 1668.",
+        "Elle est restée identique depuis le Moyen Âge, sans transformation importante."
+      ],
+      "answerIndex": 1,
+      "evidence": "L’histoire de Lille est très ancienne.",
+      "explanation": "Le texte ouvre sur l’ancienneté de Lille, puis présente une succession d’époques, de dominations et d’événements jusqu’au XXe siècle. Les autres options réduisent cette histoire à un détail ou contredisent son évolution."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "里尔：一段悠久而丰富的历史",
+      "summary": "文章讲述里尔的历史，从史前时期和巨人传说，一直到战争、工业以及现代大型项目。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "里尔的历史非常悠久。",
+            "考古学家发现了约9000至10000年前中石器时代有人类居住的痕迹。",
+            "这座城市在1066年的档案中以 Isla 之名被提及。",
+            "这个名字来自拉丁语 insula，意思是“岛”。"
+          ]
+        },
+        {
+          "sentences": [
+            "根据传说，两个巨人利德里克和菲纳尔特建立了里尔。",
+            "利德里克在640年的一场决斗中杀死了菲纳尔特，为父亲报仇。",
+            "今天，人们仍会在节庆期间抬着巨人穿过街道。"
+          ]
+        },
+        {
+          "sentences": [
+            "在中世纪，里尔属于佛兰德伯爵领。",
+            "这座城市以呢绒集市和经济闻名。",
+            "它曾多次被围困，例如1127年、1213年和1304年。",
+            "它一直是法国被围困最多的城市。"
+          ]
+        },
+        {
+          "sentences": [
+            "1369年，里尔归属勃艮第公国。",
+            "它经历了一段繁荣时期，1445年有25000名居民。",
+            "1667年，路易十四攻占了这座城市。",
+            "通过《亚琛条约》，里尔于1668年成为法国城市。"
+          ]
+        },
+        {
+          "sentences": [
+            "在法国大革命期间，这座城市主要仍信奉天主教。",
+            "19世纪，里尔成为重要的工业中心，尤其是纺织业。",
+            "工人的生活条件十分艰难。",
+            "1896年，里尔选出了法国第一位社会党市长古斯塔夫·德洛里。"
+          ]
+        },
+        {
+          "sentences": [
+            "在第一次世界大战期间，里尔被德国人占领，随后于1918年10月解放。",
+            "在第二次世界大战期间，它从1940年到1944年被占领。",
+            "战后，这座城市得以重建并发展了交通。",
+            "1983年，里尔开通了世界上第一条自动地铁；2004年，它成为欧洲文化之都。"
+          ]
+        }
+      ],
+      "glossary": {
+        "Mésolithique": "中石器时代，旧石器时代与新石器时代之间的史前阶段。",
+        "archives": "档案，保存历史记录的资料。",
+        "insula": "拉丁语词，意为“岛”；文中用来解释 Isla 这一名称的来源。",
+        "comté": "伯爵领地；文中指中世纪佛兰德伯爵领。",
+        "foire aux draps": "呢绒集市，即买卖毛织布料的重要集市。",
+        "assiégée": "被围困的；文中说里尔多次遭受围城。",
+        "duché": "公国；文中指勃艮第公国。",
+        "prospère": "繁荣的、兴旺的。",
+        "textile": "纺织业；文中指里尔工业以纺织为主。",
+        "métro automatique": "自动地铁，即无人驾驶的地铁系统。"
+      },
+      "questions": {
+        "q3": "证据句说里尔一直是法国被围困最多的城市，而前文还列出1127年、1213年和1304年等多个围城例子，说明围城次数很多，所以正确项是第二个选项“围城次数很多，以至于它一直是法国被围困最多的城市”。第一个选项说只发生在1304年，与文中多个年份矛盾；第三个选项说围城使里尔得以举办呢绒集市，文中没有建立这种因果联系；第四个选项说1127年围城之后就停止了，与后文1213年和1304年仍被围困矛盾。",
+        "q4": "证据句说通过《亚琛条约》，里尔于1668年成为法国城市；前一句还说明路易十四在1667年攻占了里尔，因此正确项是第四个选项“它在1667年被路易十四攻占后，通过《亚琛条约》成为法国城市”。第一个选项把1369年归属勃艮第公国误当成成为法国城市；第二个选项把1445年的繁荣和人口误当成归属法国的原因；第三个选项把1896年古斯塔夫·德洛里当选误当成1668年成为法国城市的事件。",
+        "q5": "证据句明确指出1896年里尔选出了法国第一位社会党市长古斯塔夫·德洛里，因此正确项是第三个选项“里尔选举古斯塔夫·德洛里为法国第一位社会党市长”。第一个选项对应1983年开通自动地铁；第二个选项对应2004年成为欧洲文化之都；第四个选项对应第一次世界大战后1918年的解放，都不是1896年的政治事件。",
+        "q6": "证据句开篇说里尔的历史非常悠久，后文又按时间列举史前痕迹、巨人传说、中世纪围城、勃艮第与法国统治、工业发展和现代项目，说明历史古老且经历许多事件和变化，所以正确项是第二个选项“它非常古老，并以众多事件和变化为标志”。第一个选项把全文缩减为抬巨人的节庆；第三个选项说路易十四在1668年建立城市，与文中1667年攻占、1668年成为法国城市不符；第四个选项说自中世纪以来没有重大转变，与后文多次变迁矛盾。"
+      },
+      "questionTexts": {
+        "q3": {
+          "prompt": "文章对里尔在中世纪遭受的围城作了什么概括？",
+          "options": [
+            "它们只发生在1304年。",
+            "围城次数很多，以至于它一直是法国被围困最多的城市。",
+            "它们使里尔得以举办呢绒集市。",
+            "它们在1127年围城之后停止了。"
+          ]
+        },
+        "q4": {
+          "prompt": "里尔在1668年是如何成为法国城市的？",
+          "options": [
+            "它于1369年归属勃艮第公国时成为法国城市。",
+            "它凭借1445年的繁荣和25000名居民成为法国城市。",
+            "它在1896年古斯塔夫·德洛里当选后成为法国城市。",
+            "它在1667年被路易十四攻占后，通过《亚琛条约》成为法国城市。"
+          ]
+        },
+        "q5": {
+          "prompt": "1896年，哪个政治事件与里尔有关？",
+          "options": [
+            "里尔开通了世界上第一条自动地铁。",
+            "里尔成为欧洲文化之都。",
+            "里尔选举古斯塔夫·德洛里为法国第一位社会党市长。",
+            "里尔在第一次世界大战后获得解放。"
+          ]
+        },
+        "q6": {
+          "prompt": "文章对里尔的历史给出了怎样的总体印象？",
+          "options": [
+            "它主要概括为人们在街上抬着巨人的节庆。",
+            "它非常古老，并以众多事件和变化为标志。",
+            "它始于路易十四，他在1668年建立了这座城市。",
+            "它自中世纪以来一直保持不变，没有重大转变。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Vikidia",
+    "title": "Histoire de Lille",
+    "authors": [
+      "Contributeurs de Vikidia"
+    ],
+    "url": "https://fr.vikidia.org/w/index.php?oldid=2030960&title=Histoire%20de%20Lille",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "2030960"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-histoire-de-lille-b1-5eeff46e48ea.jpg",
+    "alt": "Portrait de Jeanne de Constantinople par Arnould de Vuez (détail) au musée de l'Hospice Comtesse de Lille.",
+    "author": "Arnould de Vuez",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lille_A_de_Vuez_Jeanne_de_Constantinople.JPG?oldid=1294204334",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Réduite à 960×1280 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 960,
+    "height": 1280,
+    "byteLength": 440667,
+    "sha256": "5eeff46e48eafa1f5d604d447e0cdb1a365babdad586fddf0c56bd1769186eed",
+    "fileRevisionId": "1294204334",
+    "retrievedAt": "2026-12-09"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-09-arnica-des-montagnes-b1",
+  "title": "L’arnica des montagnes, une plante rare à protéger",
+  "level": "B1",
+  "theme": "environnement",
+  "date": "2026-12-09",
+  "summary": "L’arnica des montagnes est une plante de montagne utilisée en médecine traditionnelle. Elle devient rare à cause de l’agriculture intensive et de la cueillette, mais des protections et des essais de culture existent.",
+  "paragraphs": [
+    {
+      "sentences": [
+        "L’arnica des montagnes, ou Arnica montana, est une plante vivace de la famille des Asteraceae.",
+        "Elle pousse surtout en Europe, dans les montagnes et sur des sols acides et pauvres.",
+        "Ses populations sont de plus en plus rares à cause de l’agriculture intensive.",
+        "Elle est protégée par des textes de loi, notamment la Directive habitats européenne."
+      ]
+    },
+    {
+      "sentences": [
+        "En médecine traditionnelle, on utilise l’arnica contre de petits traumatismes comme les hématomes.",
+        "Cependant, cet usage n’est pas confirmé par des études scientifiques.",
+        "Les préparations homéopathiques n’ont pas montré d’efficacité supérieure à un placebo."
+      ]
+    },
+    {
+      "sentences": [
+        "Les laboratoires ont besoin d’environ 50 tonnes de capitules secs par an en Europe.",
+        "La plante est surtout cueillie à l’état sauvage.",
+        "La demande augmente, mais les sites naturels diminuent.",
+        "La cueillette se concentre donc sur quelques endroits et peut les surexploiter."
+      ]
+    },
+    {
+      "sentences": [
+        "La culture de l’arnica reste difficile, car la plante a beaucoup d’exigences.",
+        "Des recherches sont en cours pour mieux la cultiver.",
+        "L’Allemagne et l’Union européenne acceptent aussi une plante proche, Arnica chamissonis, comme équivalent thérapeutique.",
+        "Des conventions locales cherchent à concilier économie et écologie."
+      ]
+    },
+    {
+      "sentences": [
+        "En France, l’arnica est protégée dans plusieurs régions.",
+        "En 2025, le Conservatoire botanique national du Bassin parisien a prévu de réintroduire près de 2 000 pieds dans les Ardennes.",
+        "Cette action vise à sauver une espèce en danger critique d’extinction."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "vivace"
+    },
+    {
+      "term": "Asteraceae"
+    },
+    {
+      "term": "acides"
+    },
+    {
+      "term": "hématomes"
+    },
+    {
+      "term": "homéopathiques"
+    },
+    {
+      "term": "capitules"
+    },
+    {
+      "term": "surexploiter"
+    },
+    {
+      "term": "exigences"
+    },
+    {
+      "term": "équivalent thérapeutique"
+    },
+    {
+      "term": "réintroduire"
+    },
+    {
+      "term": "extinction"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2",
+      "prompt": "Pourquoi la cueillette de l’arnica peut-elle surexploiter certains endroits ?",
+      "options": [
+        "Parce que les laboratoires disposent de 50 tonnes de capitules secs par an.",
+        "Parce que la demande augmente alors que les sites naturels diminuent.",
+        "Parce que l’Allemagne accepte une plante proche comme équivalent thérapeutique.",
+        "Parce que l’arnica est protégée dans plusieurs régions françaises."
+      ],
+      "answerIndex": 1,
+      "evidence": "La demande augmente, mais les sites naturels diminuent.",
+      "explanation": "Le texte met en relation la hausse de la demande et la baisse des sites naturels, ce qui concentre la cueillette et risque de surexploiter certains lieux. Les autres options concernent la culture, la protection ou un équivalent thérapeutique, sans expliquer ce risque."
+    },
+    {
+      "id": "q3",
+      "prompt": "Quel est le sujet principal de l’article ?",
+      "options": [
+        "Les effets prouvés de l’homéopathie contre les hématomes.",
+        "La culture facile de l’arnica dans toute l’Europe.",
+        "Une plante rare, ses usages et les efforts pour la protéger.",
+        "La réintroduction de l’arnica dans toutes les régions françaises."
+      ],
+      "answerIndex": 2,
+      "evidence": "L’arnica des montagnes, ou Arnica montana, est une plante vivace de la famille des Asteraceae.",
+      "explanation": "L’article présente d’abord l’arnica et sa rareté, puis ses usages, la demande, les difficultés de culture et les actions de protection. Les autres options sont soit contredites, soit trop générales."
+    },
+    {
+      "id": "q6",
+      "prompt": "Que dit l’article sur l’usage traditionnel de l’arnica contre les petits traumatismes ?",
+      "options": [
+        "Il est traditionnel mais n’est pas confirmé par les études scientifiques.",
+        "Il est prouvé par les études sur les hématomes.",
+        "Il est réservé aux préparations homéopathiques.",
+        "Il est interdit par la Directive habitats européenne."
+      ],
+      "answerIndex": 0,
+      "evidence": "Cependant, cet usage n’est pas confirmé par des études scientifiques.",
+      "explanation": "Le texte reconnaît un usage traditionnel contre de petits traumatismes, mais précise ensuite qu’il n’est pas validé scientifiquement. Les autres options ajoutent une preuve, une restriction ou une interdiction absentes du passage."
+    },
+    {
+      "id": "q7",
+      "prompt": "Quelle difficulté l’article souligne-t-il pour la culture de l’arnica ?",
+      "options": [
+        "Ses besoins particuliers rendent sa culture compliquée.",
+        "Les laboratoires manquent de capitules secs.",
+        "La cueillette sauvage est plus rentable.",
+        "L’Union européenne interdit sa culture."
+      ],
+      "answerIndex": 0,
+      "evidence": "La culture de l’arnica reste difficile, car la plante a beaucoup d’exigences.",
+      "explanation": "La phrase indique que la culture est difficile en raison des nombreuses exigences de la plante. Les autres options portent sur la demande, la cueillette ou une prétendue interdiction, sans lien avec cette difficulté."
+    }
+  ],
+  "translations": {
+    "zh": {
+      "title": "山金车：一种需要保护的稀有植物",
+      "summary": "山金车是一种用于传统医学的高山植物。由于集约化农业和采摘，它正变得稀有，但已有保护措施和种植试验。",
+      "paragraphs": [
+        {
+          "sentences": [
+            "山金车（Arnica montana）是菊科的一种多年生植物。",
+            "它主要生长在欧洲的山区以及酸性贫瘠的土壤上。",
+            "由于集约化农业，它的种群正变得越来越稀少。",
+            "它受到法律文本的保护，尤其是欧盟《栖息地指令》。"
+          ]
+        },
+        {
+          "sentences": [
+            "在传统医学中，山金车被用于治疗血肿等轻微创伤。",
+            "然而，这种用途并未得到科学研究的证实。",
+            "顺势疗法制剂未显示出优于安慰剂的疗效。"
+          ]
+        },
+        {
+          "sentences": [
+            "在欧洲，实验室每年需要约50吨干燥头状花序。",
+            "这种植物主要从野外采集。",
+            "需求在增加，但自然栖息地在减少。",
+            "因此，采集集中在少数地点，并可能使这些地点被过度采挖。"
+          ]
+        },
+        {
+          "sentences": [
+            "山金车的种植仍然困难，因为这种植物有许多要求。",
+            "目前正在进行研究，以便更好地种植它。",
+            "德国和欧盟也接受一种近缘植物——Arnica chamissonis——作为治疗等效物。",
+            "地方协议力求兼顾经济与生态。"
+          ]
+        },
+        {
+          "sentences": [
+            "在法国，山金车在多个地区受到保护。",
+            "2025年，巴黎盆地国家植物园保护机构计划在阿登地区重新引入近2000株。",
+            "这一行动旨在拯救一种极危物种。"
+          ]
+        }
+      ],
+      "glossary": {
+        "vivace": "多年生：生命周期超过两年，能持续存活并开花。",
+        "Asteraceae": "菊科：开花植物的一大科，山金车属于该科。",
+        "acides": "酸性的：指土壤pH值较低。",
+        "hématomes": "血肿：皮下出血形成的淤青。",
+        "homéopathiques": "顺势疗法的：指基于高度稀释物质的顺势疗法制剂。",
+        "capitules": "头状花序：菊科植物具有的花序结构。",
+        "surexploiter": "过度采挖：采集速度超过自然恢复能力。",
+        "exigences": "要求：植物对生长条件的具体需求。",
+        "équivalent thérapeutique": "治疗等效物：被认为可替代另一药物的治疗用植物。",
+        "réintroduire": "重新引入：把物种放回其原有或适合的野外地点。",
+        "extinction": "灭绝：物种完全消失。"
+      },
+      "questions": {
+        "q2": "文中把需求上升与自然地点减少并列：可采集的地方变少，而需求更大，采集就会集中在少数地点，从而可能过度采挖。第一项只提实验室所需数量，不能说明集中采集；第三项讲替代植物；第四项讲保护，均不能解释过度采挖风险。",
+        "q3": "文章先介绍山金车及其稀有性，再讲用途、需求、种植困难与保护行动，因此第三项概括全文。第一项与文中“未证实”相反；第二项与“种植仍困难”矛盾；第四项把仅在阿登地区的计划说成法国所有地区，范围过大。",
+        "q6": "文中先承认传统上用于轻微创伤，随后明确说该用途未获科学证实，所以第一项正确。第二项与原文相反；第三项把顺势疗法制剂另作限制，文中没有这种限定；第四项混淆保护法律与使用禁令。",
+        "q7": "原文说种植仍然困难，因为植物有许多要求，即特殊需求导致种植复杂，故第一项正确。第二项讲实验室需求而非种植困难；第三项文中未比较收益；第四项文中没有欧盟禁止种植。"
+      },
+      "questionTexts": {
+        "q2": {
+          "prompt": "为什么采集山金车可能使某些地点被过度采挖？",
+          "options": [
+            "因为实验室每年拥有50吨干燥头状花序。",
+            "因为需求增加而自然栖息地减少。",
+            "因为德国接受一种近缘植物作为治疗等效物。",
+            "因为山金车在法国多个地区受到保护。"
+          ]
+        },
+        "q3": {
+          "prompt": "文章的主要主题是什么？",
+          "options": [
+            "顺势疗法对血肿已被证实的疗效。",
+            "山金车在整个欧洲容易种植。",
+            "一种稀有植物、其用途以及保护它的努力。",
+            "在法国所有地区重新引入山金车。"
+          ]
+        },
+        "q6": {
+          "prompt": "关于山金车用于轻微创伤的传统用途，文章说了什么？",
+          "options": [
+            "这是传统用途，但未得到科学研究证实。",
+            "它已被关于血肿的研究证实。",
+            "它只限于顺势疗法制剂。",
+            "它被欧盟《栖息地指令》禁止。"
+          ]
+        },
+        "q7": {
+          "prompt": "文章指出了山金车种植的什么困难？",
+          "options": [
+            "它的特殊需求使种植变得复杂。",
+            "实验室缺乏干燥头状花序。",
+            "野外采集更有利可图。",
+            "欧盟禁止种植它。"
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "site": "Wikipédia en français",
+    "title": "Arnica des montagnes",
+    "authors": [
+      "Contributeurs de Wikipédia"
+    ],
+    "url": "https://fr.wikipedia.org/w/index.php?oldid=241618559",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrievedAt": "2026-12-09",
+    "revisionId": "241618559"
+  },
+  "adaptation": {
+    "model": "deepseek-v4.1-flash",
+    "date": "2026-12-09",
+    "changes": "Simplifié au niveau B1 ; phrases courtes ; vocabulaire courant.",
+    "reviewer": "glm-5.3-flash"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "image": {
+    "path": "images/2026-12-09-arnica-des-montagnes-b1-e26e2b02f504.jpg",
+    "alt": "Arnica montana, young shoot, Warsaw University Botanical Garden",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arnica_montana_kz01.jpg?oldid=1065811286",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Réduite à 1280×914 px par Wikimedia Commons ; aucun autre changement.",
+    "width": 1280,
+    "height": 914,
+    "byteLength": 355438,
+    "sha256": "e26e2b02f504ec2a8bda5311a469cdab3f382986bcf18861e513373e1b9936ea",
+    "fileRevisionId": "1065811286",
+    "retrievedAt": "2026-12-09"
+  }
+}
